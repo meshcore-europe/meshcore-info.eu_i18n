@@ -2765,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Grupo que construye una red MeshCore abierta en el distrito de Grafschaft Bentheim, en la frontera con los Países Bajos. Usa el canal #grafschaft-mesh, la región grafschaft-bentheim y un grupo de Signal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "Grupo de MeshCore y Meshtastic para Mecklemburgo-Pomerania Occidental, con sede en Rostock. Tiene el canal #mv y un grupo de Telegram.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Grupo de usuarios de radio en malla del condado de Mayo.",
     "_ai": true,
@@ -3419,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Actualiza el firmware de repetidores nRF52840 por radio, en un enlace GFSK aparte junto a MeshCore. Incluye un bootloader en el repetidor, un proxy ESP32 y una app web y móvil: te quedas cerca del proxy en vez de subir al repetidor.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Un catálogo del ecosistema MeshCore: redes regionales con sus ajustes de radio, dispositivos, versiones de firmware y software. También incluye carcasas imprimibles en 3D y una lista de comandos de repetidor.",
     "_ai": true,
@@ -3658,6 +3676,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "8877399e"
+  },
+  "area_change_de_mv_regions": {
+    "value": "Añade las regiones que cubre tu repetidor, cada una dentro de la anterior: Europe, Germany, Mecklenburg-Vorpommern y tu ciudad.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
   },
   "area_change_fr_regions": {
     "value": "Añade las regiones a las que da servicio tu repetidor, cada una dentro de la anterior: Europa, Francia y tu región. Francia pasa a ser la región predeterminada y la región de origen.",

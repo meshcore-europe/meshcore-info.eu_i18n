@@ -2765,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Grupp, kes ehitab avatud MeshCore'i võrku Grafschaft Bentheimi maakonnas Hollandi piiril. Neil on kanal #grafschaft-mesh, piirkond grafschaft-bentheim ja Signali grupp.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "MeshCore'i ja Meshtasticu grupp Mecklenburg-Vorpommerni jaoks, asukohaga Rostockis. Neil on kanal #mv ja Telegrami grupp.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Mayo krahvkonna mesh-raadio kasutajate rühm.",
     "_ai": true,
@@ -3419,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Uuendab nRF52840 repiiterite püsivara raadio kaudu, eraldi GFSK-ühendusel MeshCore'i kõrval. Repiiteril on alglaadur, lisaks ESP32 proksi ning veebi- ja telefonirakendus. Nii jääd proksi lähedale ega pea repiiteri juurde ronima.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore'i ökosüsteemi kataloog: piirkondlikud võrgud koos raadioseadetega, seadmed, püsivara versioonid ja tarkvara. Seal on ka 3D-prinditavad korpused ja repiitri käskude loend.",
     "_ai": true,
@@ -3658,6 +3676,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "8877399e"
+  },
+  "area_change_de_mv_regions": {
+    "value": "Lisa piirkonnad, mida su repiiter teenindab, igaüks eelmise sees: Europe, Germany, Mecklenburg-Vorpommern ja sinu linn.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
   },
   "area_change_fr_regions": {
     "value": "Lisa piirkonnad, mida su repiiter teenindab, igaüks ülemise sees: Europe, France ja sinu piirkond. France saab vaikepiirkonnaks ja kodupiirkonnaks.",

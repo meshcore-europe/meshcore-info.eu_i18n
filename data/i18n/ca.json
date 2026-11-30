@@ -2765,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Grup que construeix una xarxa MeshCore oberta al districte de Grafschaft Bentheim, a la frontera neerlandesa, amb el canal #grafschaft-mesh, la regió grafschaft-bentheim i un grup de Signal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "Grup de MeshCore i Meshtastic per a Mecklemburg-Pomerània Occidental, amb seu a Rostock, amb el canal #mv i un grup de Telegram.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Grup d'usuaris de ràdio mesh del comtat de Mayo.",
     "_ai": true,
@@ -3419,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Actualitza el firmware dels repetidors nRF52840 per ràdio, amb un enllaç GFSK separat al costat de MeshCore. Inclou un bootloader al repetidor, un proxy ESP32 i una app web i de mòbil: així et quedes a prop del proxy i no has de pujar fins al repetidor.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Un catàleg de l'ecosistema MeshCore: xarxes regionals amb la seva configuració de ràdio, dispositius, compilacions de firmware i programari. També té carcasses imprimibles en 3D i una llista d'ordres per a repetidors.",
     "_ai": true,
@@ -3658,6 +3676,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "8877399e"
+  },
+  "area_change_de_mv_regions": {
+    "value": "Afegeix les regions que cobreix el teu repetidor, cadascuna dins de la superior: Europe, Germany, Mecklenburg-Vorpommern i la teva població.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
   },
   "area_change_fr_regions": {
     "value": "Afegeix les regions que cobreix el teu repetidor, cadascuna dins de la regió superior: Europe, France i la teva regió. France es converteix en la regió per defecte i la regió d'origen.",

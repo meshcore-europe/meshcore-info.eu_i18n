@@ -2765,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Skupina gradi odprto omrežje MeshCore v okrožju Grafschaft Bentheim ob nizozemski meji, s kanalom #grafschaft-mesh, regijo grafschaft-bentheim in skupino na Signalu.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "Skupina za MeshCore in Meshtastic v deželi Mecklenburg - Predpomorjanska s sedežem v Rostocku, s kanalom #mv in skupino na Telegramu.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Skupina uporabnikov radijskih omrežij mesh za grofijo Mayo.",
     "_ai": true,
@@ -3419,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Posodablja vdelano programsko opremo repetitorjev nRF52840 po radiu, prek ločene povezave GFSK poleg MeshCore. Vključuje zagonski nalagalnik na repetitorju, posrednik ESP32 ter spletno in telefonsko aplikacijo, zato ostaneš ob posredniku in ti ni treba plezati do repetitorja.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Katalog ekosistema MeshCore: regionalna omrežja z radijskimi nastavitvami, naprave, različice vdelane programske opreme in programska oprema. Vsebuje tudi ohišja za 3D-tisk in seznam ukazov za repetitorje.",
     "_ai": true,
@@ -3658,6 +3676,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "8877399e"
+  },
+  "area_change_de_mv_regions": {
+    "value": "Dodaj regije, ki jim tvoj repetitor služi, vsako znotraj tiste nad njo: Europe, Germany, Mecklenburg-Vorpommern in tvoj kraj.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
   },
   "area_change_fr_regions": {
     "value": "Dodaj regije, ki jih tvoj repetitor pokriva, vsako znotraj tiste nad njo: Europe, France in tvojo regijo. France postane privzeta in domača regija.",

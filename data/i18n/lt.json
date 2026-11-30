@@ -2765,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Grupė kuria atvirą MeshCore tinklą Grafschaft Bentheim apskrityje prie Nyderlandų sienos. Turi kanalą #grafschaft-mesh, regioną grafschaft-bentheim ir Signal grupę.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "MeshCore ir Meshtastic grupė Meklenburgui-Pomeranijai, įsikūrusi Rostoke. Turi kanalą #mv ir Telegram grupę.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Mesh radijo naudotojų grupė Mayo grafystėje.",
     "_ai": true,
@@ -3419,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Atnaujina nRF52840 retransliatorių programinę įrangą per radiją, atskiru GFSK ryšiu šalia MeshCore. Sudaro įkrovos programa retransliatoriuje, ESP32 tarpinis įrenginys ir žiniatinklio bei telefono programėlė, tad tu lieki prie tarpinio įrenginio ir nelipi prie retransliatoriaus.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "MeshCore ekosistemos katalogas: regioniniai tinklai su jų radijo nustatymais, įrenginiai, programinės įrangos versijos ir programos. Jame taip pat yra 3D spausdinami korpusai ir retransliatoriaus komandų sąrašas.",
     "_ai": true,
@@ -3658,6 +3676,12 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "8877399e"
+  },
+  "area_change_de_mv_regions": {
+    "value": "Pridėk regionus, kuriuos aptarnauja tavo retransliatorius, kiekvieną aukštesniojo viduje: Europe, Germany, Mecklenburg-Vorpommern ir tavo miestą.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
   },
   "area_change_fr_regions": {
     "value": "Pridėk regionus, kuriuos aptarnauja tavo retransliatorius, kiekvieną po aukštesniuoju: Europe, France ir savo regioną. France tampa numatytuoju ir namų regionu.",

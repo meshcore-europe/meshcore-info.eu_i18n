@@ -2765,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Grupp som bygger ett öppet MeshCore-nätverk i distriktet Grafschaft Bentheim vid holländska gränsen, med kanalen #grafschaft-mesh, regionen grafschaft-bentheim och en Signal-grupp.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "MeshCore- och Meshtastic-grupp för Mecklenburg-Vorpommern med bas i Rostock, med kanalen #mv och en Telegram-grupp.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Användargrupp för mesh-radio i County Mayo.",
     "_ai": true,
@@ -3419,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Uppdaterar firmware på nRF52840-repeatrar via radio, på en separat GFSK-länk bredvid MeshCore. En bootloader på repeatern, en ESP32-proxy och en webb- och telefonapp, så att du stannar nära proxyn i stället för att klättra upp till repeatern.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "En katalog över MeshCore-ekosystemet: regionala nät med sina radioinställningar, enheter, firmwarebyggen och mjukvara. Den har också 3D-utskrivbara höljen och en lista med repeater-kommandon.",
     "_ai": true,
@@ -3658,6 +3676,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "8877399e"
+  },
+  "area_change_de_mv_regions": {
+    "value": "Lägg till de regioner som din repeater betjänar, var och en inuti den ovanför: Europe, Germany, Mecklenburg-Vorpommern och din ort.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
   },
   "area_change_fr_regions": {
     "value": "Lägg till de regioner som din repeater betjänar, var och en inuti den ovanför: Europe, France och din region. France blir standard och hemregion.",

@@ -2765,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Grupa budująca otwartą sieć MeshCore w powiecie Grafschaft Bentheim przy granicy z Holandią, z kanałem #grafschaft-mesh, regionem grafschaft-bentheim i grupą na Signal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "Grupa MeshCore i Meshtastic dla Meklemburgii-Pomorza Przedniego z siedzibą w Rostocku, z kanałem #mv i grupą na Telegram.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Grupa użytkowników radia mesh w hrabstwie Mayo.",
     "_ai": true,
@@ -3419,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Aktualizuje firmware przekaźników nRF52840 drogą radiową, przez osobne łącze GFSK obok MeshCore. Bootloader na przekaźniku, proxy ESP32 oraz aplikacja webowa i na telefon, więc zostajesz przy proxy i nie wspinasz się do przekaźnika.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Katalog ekosystemu MeshCore: sieci regionalne z ich ustawieniami radiowymi, urządzenia, wersje firmware i oprogramowanie. Znajdziesz tu też obudowy do druku 3D i listę poleceń przekaźnika.",
     "_ai": true,
@@ -3658,6 +3676,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "8877399e"
+  },
+  "area_change_de_mv_regions": {
+    "value": "Dodaj regiony, które obsługuje twój przekaźnik, każdy wewnątrz regionu nad nim: Europe, Germany, Mecklenburg-Vorpommern i twoje miasto.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
   },
   "area_change_fr_regions": {
     "value": "Dodaj regiony, które obsługuje twój przekaźnik, każdy wewnątrz regionu powyżej: Europe, France i twój region. France staje się regionem domyślnym i regionem macierzystym.",

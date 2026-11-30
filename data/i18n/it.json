@@ -2765,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Gruppo che costruisce una rete MeshCore aperta nel distretto di Grafschaft Bentheim, al confine olandese, con il canale #grafschaft-mesh, la regione grafschaft-bentheim e un gruppo Signal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "Gruppo MeshCore e Meshtastic per il Meclemburgo-Pomerania Anteriore, con base a Rostock, con il canale #mv e un gruppo Telegram.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Gruppo di utenti di radio mesh per la contea di Mayo.",
     "_ai": true,
@@ -3414,6 +3426,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Aggiorna il firmware dei ripetitori nRF52840 via radio, su un collegamento GFSK separato accanto a MeshCore. Comprende un bootloader sul ripetitore, un proxy ESP32 e un'app web e per telefono: così resti vicino al proxy invece di arrampicarti fino al ripetitore.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Un catalogo dell'ecosistema MeshCore: reti regionali con le loro impostazioni radio, dispositivi, build del firmware e software. Contiene anche case stampabili in 3D e un elenco di comandi per ripetitori.",
     "_ai": true,
@@ -3653,6 +3671,12 @@
     "_ai": true,
     "_seeded": "2026-10-26",
     "_source": "8877399e"
+  },
+  "area_change_de_mv_regions": {
+    "value": "Aggiungi le regioni servite dal tuo ripetitore, ognuna dentro quella superiore: Europe, Germany, Mecklenburg-Vorpommern e la tua città.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
   },
   "area_change_fr_regions": {
     "value": "Aggiungi le regioni servite dal tuo ripetitore, ognuna dentro quella sopra: Europe, France e la tua regione. France diventa la regione predefinita e la regione di casa.",
