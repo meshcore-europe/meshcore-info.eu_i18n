@@ -53,7 +53,8 @@ def site_languages(root: Path = ROOT) -> list[Language]:
     return [l for l in languages(root) if l.key == "en" or (root / "content" / l.key / "_index.md").is_file()]
 
 
-class _StringDateLoader(yaml.SafeLoader):
+# libyaml where PyYAML has it: the same result, several times faster.
+class _StringDateLoader(getattr(yaml, "CSafeLoader", yaml.SafeLoader)):
     """SafeLoader that keeps dates as the strings written in the file.
 
     JSON Schema validates strings, and the tools compare dates as text.
