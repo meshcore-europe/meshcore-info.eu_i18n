@@ -38,7 +38,7 @@ Instala un repetidor donde falte cobertura:
 - tu grupo local dice que la zona lo necesita.
 
 Un mapa muestra dónde están los repetidores, no si tu companion los alcanza.
-Compruébalo antes de decidir:<br>
+Compruébalo antes de decidir:
 
 - **Descubre los nodos cercanos.** Esta herramienta de la app de MeshCore pide a los
   repetidores que tienes a alcance directo que respondan, y muestra lo bien que te oye cada uno.
