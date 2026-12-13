@@ -28,7 +28,7 @@ kohinatason, viimeisimmän signaalin voimakkuuden ja vastaanottovirheet.
 get radio
 ```
 
-Neljän arvon (taajuus, kaistanleveys, levityskerroin ja koodaussuhde) on
+Näiden 4 arvon (taajuus, kaistanleveys, levityskerroin ja koodaussuhde) on
 vastattava [alueesi asetusten](/guides/settings/) esiasetusta. Jos yksikin
 arvo poikkeaa, toistin ei kuule mitään.
 

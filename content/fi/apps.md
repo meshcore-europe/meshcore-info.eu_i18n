@@ -13,7 +13,7 @@ translation:
 ---
 
 Tämä sivu perustuu viralliseen MeshCore-sovelluksen versioon 1.52.0, jonka
-tarkistimme 2.12.2026, sekä MeshCore-laiteohjelmiston versioon 1.19.0.
+tarkistimme 2. joulukuuta 2026, sekä MeshCore-laiteohjelmiston versioon 1.19.0.
 
 Sovellus on yhteydessä omaan radioosi, *companioniin*: se on solmu, josta
 lähetät viestisi. Ilman companionia sovelluksella ei ole mitään, minkä kautta

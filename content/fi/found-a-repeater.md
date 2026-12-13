@@ -34,4 +34,4 @@ Laitteen tarrassa voi lukea, kuka siitä huolehtii ja miten hänet tavoittaa. Jo
 
 Sinä päätät, mitä rakennukseesi tulee. Jos kukaan ei kysynyt sinulta lupaa, kerro tarrassa mainitulle henkilölle tai paikalliselle ryhmälle, että haluat laitteen pois.
 
-Voit myös antaa sen jäädä, nyt kun tiedät, mikä se on. Rakennuksen omistajalle tarkoitetulla sivulla on [esimerkkisopimus](/guides/host-a-repeater/#agreement) teille 2 osapuolelle. Siinä sovitaan, kuka saa käydä paikalla, kuka maksaa vahingot ja miten toistin myöhemmin poistetaan.
+Voit myös antaa sen jäädä, nyt kun tiedät, mikä se on. Rakennuksen omistajalle tarkoitetulla sivulla on [esimerkkisopimus](/guides/host-a-repeater/#agreement) 2 osapuolelle. Siinä sovitaan, kuka saa käydä paikalla, kuka maksaa vahingot ja miten toistin myöhemmin poistetaan.

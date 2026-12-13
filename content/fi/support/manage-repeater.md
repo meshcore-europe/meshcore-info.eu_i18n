@@ -1,7 +1,7 @@
 ---
 title: Toistimen hallinta
 lead: Kirjaudu sovelluksesta ylläpitäjänä ja muuta toistimen asetuksia radion kautta, ilman että kiipeät sen luo. Muutama komento vaatii USB-kaapelin.
-description: 'Määritä MeshCore-toistin etänä: kirjaudu sovelluksesta ylläpitäjänä, muuta sen asetuksia meshin kautta, aseta sen kello ja katso, mikä vaatii USB:n. Tarkistettu laiteohjelmistoversiota 1.19.0 vasten.'
+description: 'Määritä MeshCore-toistin etänä: kirjaudu sovelluksesta ylläpitäjänä, muuta sen asetuksia meshin kautta, aseta sen kello ja katso, mikä vaatii USB-yhteyden. Tarkistettu laiteohjelmistoa 1.19.0 vasten.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai

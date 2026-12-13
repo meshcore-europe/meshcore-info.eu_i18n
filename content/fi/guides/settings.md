@@ -54,6 +54,7 @@ set flood.max.unscoped 1
   kulkevat enintään 3 hyppyä.
 - `flood.max.unscoped 1`: viesti, jolla ei ole aluetta, kulkee enintään yhden toistimen
   kautta.
+
 **Katso, paljonko ilmoitukset vievät.** Montrealin meshissä yli 1 paketti 6:sta
 oli ilmoitus: 188 927 pakettia 1 051 112:sta 30 päivän aikana, laskettuna 20. syyskuuta 2026.
 Meshin ylläpitäjät neuvovat nyt

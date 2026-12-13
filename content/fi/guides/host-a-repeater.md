@@ -5,11 +5,11 @@ description: 'MeshCore-toistin katollasi tai mastossasi: mitä se vaatii rakennu
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '00000000'
+  source_hash: '2a5cc073'
   seeded: '2026-12-13'
   fields: {title: 'c48c0c90', lead: '5c09c7aa', description: 'c5fccc6f'}
-  sections: ['f29b106e', 'ab54b994', '5c95379c', '', '71f20e96', '4302b7b8', '875239dd']
-  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '', '', '', '', '', '', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
+  sections: ['f29b106e', 'ab54b994', '5c95379c', 'fd10a18e', '71f20e96', '4302b7b8', '875239dd']
+  blocks: ['94e92b22', 'ab70f4aa', '773e2256', 'b81b10f7', 'a0d3d0cf', '306c4aaa', '84690fad', '807f329f', 'c8aa3e48', '06cdcd6e', '000205e5', '06bdf598', '9b44838e', '87d25959', 'a2fbe844', '4a15c7c8', 'b6de4f0b', 'd28a50ca', '7328e552', 'bce9b588', '6a884e42', '64c312eb', '3502393c', '17338e4b', '3882dce9', '2aa5dba6', '65b34a95', '95d40c13', 'e26d6478', '8b9879b6']
 ---
 
 Toistin on pieni radio, joka välittää lyhyitä tekstiviestejä lähellä oleville
@@ -49,34 +49,35 @@ Joskus se tuo kuitenkin vierailijan. Rakentaja tulee takaisin huoltamaan,
 esimerkiksi vaihtamaan akun. Sopikaa, montako päivää etukäteen hän pyytää
 pääsyä ja kehen hän ottaa yhteyttä.
 
-## The radio signal {#radio}
+## Radiosignaali {#radio}
 
-A repeater sends by radio, so the law sets where, how strong and how long.
+Toistin lähettää radiolla, joten laki määrää, missä, kuinka voimakkaasti ja kuinka kauan.
 
 {{< callout type="legal" verified="2026-10-02" >}}
-A repeater sends between 869.40 and 869.65 MHz. In the EU, the UK, Switzerland
-and Norway this needs no licence, within these limits:
+Toistin lähettää 869.40 ja 869.65 MHz:n välillä. EU:ssa, Isossa-Britanniassa,
+Sveitsissä ja Norjassa tämä ei vaadi lupaa, kun pysytään näissä rajoissa:
 
-- at most 500 mW e.r.p., the power the antenna radiates;
-- at most 10% of the time: 6 minutes in an hour.
+- enintään 500 mW e.r.p., eli antennin säteilemä teho;
+- enintään 10 % ajasta: 6 minuuttia tunnissa.
 {{< /callout >}}
 
-The builder has to keep the repeater within these limits. The repeater guide
-has [the rules and their sources](/repeater-guide/#legal).
+Rakentajan on pidettävä toistin näissä rajoissa. Toistinoppaassa ovat
+[säännöt ja niiden lähteet](/repeater-guide/#legal).
 
-Wi-Fi, television and mobile phones use other frequencies than the repeater.
-Some wireless alarms, meters and weather stations do send near 868 MHz. If
-one of yours stops working after the repeater went up, tell the builder, so
-they can switch it off and check.
+Wi-Fi, televisio ja matkapuhelimet käyttävät muita taajuuksia kuin toistin.
+Jotkin langattomat hälyttimet, mittarit ja sääasemat lähettävät kuitenkin
+lähellä 868 MHz:ää. Jos jokin omistasi lakkaa toimimasta toistimen
+asennuksen jälkeen, kerro siitä rakentajalle, jotta hän voi sammuttaa toistimen
+ja tarkistaa asian.
 
-For people near an antenna there is an international limit. ICNIRP, the
-International Commission on Non-Ionizing Radiation Protection, sets it for the
-public. At this frequency it is
-[4.3 watts per square metre](https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf).
-We calculated what a repeater comes to at 1 m from its antenna, at full legal
-power and sending non-stop. It stays below 0.07 watts per square metre, less
-than 2% of the limit. This calculation is ours, made from the legal limits
-above.
+Antennin lähellä oleville ihmisille on kansainvälinen raja-arvo. Sen asettaa
+väestölle ICNIRP, kansainvälinen ionisoimattoman säteilyn suojelukomissio.
+Tällä taajuudella raja on
+[4.3 wattia neliömetrillä](https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf).
+Laskimme, mihin toistin yltää 1 m:n päässä antennistaan, kun se lähettää
+lain sallimalla täydellä teholla taukoamatta. Tulos jää alle 0.07 watin
+neliömetrillä, eli alle 2 prosenttiin rajasta. Laskelma on meidän omamme, ja se
+perustuu yllä oleviin lakisääteisiin rajoihin.
 
 ## Mikä voi mennä vikaan {#risks}
 
