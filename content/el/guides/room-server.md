@@ -5,11 +5,11 @@ description: 'Στήσε έναν room server για το MeshCore: φόρτωσ
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '00000000'
+  source_hash: 'e6b089dc'
   seeded: '2026-12-13'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', '', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', '', '', '', '', '', '', '', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Αυτή η σελίδα αφορά το υλικολογισμικό MeshCore 1.19.0.
@@ -37,34 +37,34 @@ server. Άνοιξε τον [flasher](/firmware/flasher/), διάλεξε την
 Raspberry Pi. Ο πηγαίος κώδικάς του έχει έκδοση room server για το Raspberry
 Pi Pico W, μια μικρή πλακέτα μικροελεγκτή.
 
-## 2. Set it up over USB {#setup}
+## 2. Ρύθμισέ τον μέσω USB {#setup}
 
-Keep the board on the USB cable. Open the [serial console](/firmware/console/)
-in Chrome or Edge, and type these commands:
+Άφησε την πλακέτα συνδεδεμένη με το καλώδιο USB. Άνοιξε τη [σειριακή κονσόλα](/firmware/console/)
+στο Chrome ή στο Edge και πληκτρολόγησε αυτές τις εντολές:
 
-| What | Command |
+| Τι | Εντολή |
 | --- | --- |
-| Your area's preset | `set radio <freq>,<bw>,<sf>,<cr>` |
-| Its name | `set name <name>` |
-| Admin password | `password <new password>` |
-| Password to join | `set guest.password <password>` |
-| Its position, optional | `set lat <lat>` and `set lon <lon>` |
-| Restart | `reboot` |
+| Η προρύθμιση της περιοχής σου | `set radio <freq>,<bw>,<sf>,<cr>` |
+| Το όνομά του | `set name <name>` |
+| Κωδικός διαχειριστή | `password <new password>` |
+| Κωδικός συμμετοχής | `set guest.password <password>` |
+| Η θέση του, προαιρετικά | `set lat <lat>` και `set lon <lon>` |
+| Επανεκκίνηση | `reboot` |
 
-[Recommended settings](/guides/settings/) lists the preset values per area.
-Without the right preset, the room server does not hear the mesh.
+Οι [Προτεινόμενες ρυθμίσεις](/guides/settings/) έχουν τις τιμές της προρύθμισης ανά περιοχή.
+Χωρίς τη σωστή προρύθμιση, ο room server δεν ακούει το mesh.
 
-**Change the admin password.** It starts as `password`, and anyone who logs in
-with it becomes an admin. Since 1.19 it has to differ from the password to
-join.
+**Άλλαξε τον κωδικό διαχειριστή.** Ξεκινά ως `password`, και όποιος συνδεθεί
+με αυτόν γίνεται διαχειριστής. Από την έκδοση 1.19 πρέπει να διαφέρει από τον
+κωδικό συμμετοχής.
 
-**Pick the password to join.** Most builds start with `hello`; `get
-guest.password` shows yours. Everyone who knows it can read and post. Share it
-with the people you want in the room.
+**Διάλεξε τον κωδικό συμμετοχής.** Οι περισσότερες εκδόσεις ξεκινούν με `hello`· το `get
+guest.password` δείχνει τον δικό σου. Όποιος τον ξέρει μπορεί να διαβάζει και να αναρτά.
+Μοιράσου τον με όσους θέλεις στο δωμάτιο.
 
-**Let others read without a password**, if you want: `set allow.read.only on`
-lets anyone in to read, but not to post. It is off by default, so a wrong password
-gets no answer.
+**Άφησε άλλους να διαβάζουν χωρίς κωδικό**, αν θέλεις: το `set allow.read.only on`
+αφήνει οποιονδήποτε να διαβάζει, αλλά όχι να αναρτά. Είναι απενεργοποιημένο από
+προεπιλογή, οπότε ένας λάθος κωδικός δεν παίρνει απάντηση.
 
 ## 3. Τοποθέτησέ τον {#place}
 
