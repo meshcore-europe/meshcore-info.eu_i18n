@@ -7,7 +7,7 @@ description: MeshCore radio preset po području u Europi, njegove regije te post
 translation:
   status: ai
   source_hash: '2c23f83a'
-  seeded: '2026-12-12'
+  seeded: '2026-12-13'
   fields: {title: 'cfb32983', lead: 'f3f16725', description: '7ccc6b06'}
   sections: ['eaaa40dc', 'bfe72ac0', 'd85c203d']
   blocks: ['d685f78e', '5e3f50d7', '85c2203d', 'cbf74b1d', 'bdf5fa4e', '7d5318e9', '8179033d', '28f83120', 'fe27027b', '1fd51907', '9b361ec0', '5ff7aa12', 'cb46c7f4', 'ae556876', '59589364', '763f1750', '7aa118b2', '9b66e506']
@@ -55,6 +55,7 @@ set flood.max.unscoped 1
 - `flood.max.advert 3`: adverti, kojima se čvor najavljuje mreži, putuju
   najviše 3 skoka.
 - `flood.max.unscoped 1`: poruka bez regije prolazi kroz najviše jedan repetitor.
+
 **Pogledaj koliko koštaju adverti.** U montrealskom meshu više od 1 od 6 paketa
 bio je advert: 188.927 od 1.051.112 u 30 dana, prebrojano 20. rujna 2026.
 Operateri tog mesha sada savjetuju

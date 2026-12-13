@@ -32,8 +32,8 @@ a nju provjera regije ne zaustavlja. Pitaj svoju
 
 **Poruka stiže, a potvrda ne.** Druga osoba je pročitala tvoju poruku, a tvoja
 aplikacija i dalje čeka. Put natrag može biti slabiji od puta tamo. Kod prve
-poruke aplikacija primatelja šalje potvrdu kao flood u svojoj regiji. Ako su
-vam regije različite i nijedan repetitor nema obje, potvrda do tebe nikad ne
+poruke aplikacija primatelja šalje potvrdu kao flood u svojoj regiji. Ako se tvoja regija
+i regija primatelja razlikuju i nijedan repetitor nema obje, potvrda do tebe nikad ne
 stigne. Dogovori se sa svojim kontaktom oko jedne regije ili pitaj svoju
 [lokalnu grupu](/community/) koju koristiti.
 

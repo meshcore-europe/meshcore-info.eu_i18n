@@ -57,5 +57,5 @@ Ti odlučuješ što se postavlja na tvoju zgradu. Ako te nitko nije pitao, javi 
 naljepnice ili lokalnoj grupi da želiš da se kutija ukloni.
 
 Možeš je i ostaviti, sad kad znaš što je. Stranica za vlasnika zgrade ima
-[primjer sporazuma](/guides/host-a-repeater/#agreement) za vas 2. Sporazum određuje
+[primjer sporazuma](/guides/host-a-repeater/#agreement) za 2 strane. Sporazum određuje
 tko smije dolaziti, tko plaća štetu i kako se repetitor poslije uklanja.

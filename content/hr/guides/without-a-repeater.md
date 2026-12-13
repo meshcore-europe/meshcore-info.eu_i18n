@@ -20,7 +20,7 @@ Companioni su čvorovi s kojih šalješ poruke. Kad su u izravnom dometu,
 čuju se i bez repetitora. Ne treba ti ništa dodatno.
 
 - Svima postavi isti preset.
-- Za izravne poruke svatko od vas dvoje mora imati drugoga kao kontakt.
+- Za izravne poruke svaka strana mora imati drugu kao kontakt.
   Pošalji advert; u dometu je dovoljan advert bez skokova (zero-hop).
 - Za cijelu grupu koristi privatni kanal sa zajedničkim ključem ili
   hashtag kanal.
