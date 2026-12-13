@@ -60,7 +60,8 @@ set flood.max.unscoped 1
   magát a mesh hálózatnak, legfeljebb 3 ugrást tesznek meg.
 - `flood.max.unscoped 1`: a régió nélküli üzenet legfeljebb egy átjátszón
   halad át.
-**Nézd meg, mibe kerülnek az advertek.** A montreali mesh-ben több mint minden 6. csomag
+
+**Nézd meg, mibe kerülnek az advertek.** A montreali mesh-ben a csomagok több mint 1/6-a
 advert volt: 30 nap alatt 1 051 112-ből 188 927, a 2026. szeptember 20-i számlálás szerint.
 Az ottani üzemeltetők most
 [kevesebb advertet és alacsonyabb ugráskorlátot](https://lora.reseaulibre.ca/news/2026/09/25/please-limit-adverts-loops-and-floods/) javasolnak.

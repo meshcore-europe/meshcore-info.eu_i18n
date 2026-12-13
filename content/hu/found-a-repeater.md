@@ -57,5 +57,5 @@ címkén szereplő személynek vagy a helyi csoportnak, hogy szeretnéd, ha elvi
 
 Most, hogy tudod, mi ez, a helyén is hagyhatod. Az épülettulajdonosoknak szóló
 oldalon van egy [mintamegállapodás](/guides/host-a-repeater/#agreement)
-kettőtök számára. Ez rendezi, ki jöhet a helyszínre, ki fizeti a károkat, és
+2 fél számára. Ez rendezi, ki jöhet a helyszínre, ki fizeti a károkat, és
 hogyan kerül le később az átjátszó.

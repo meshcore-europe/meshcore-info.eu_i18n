@@ -1,7 +1,7 @@
 ---
 title: Nem működik a webes flasher
 lead: A böngésző nem látja a lapkát, vagy a flashelés félúton leáll. Ellenőrizd a böngészőt, a kábelt és a lapka üzemmódját.
-description: Nem működik a MeshCore webes flasher? Használj Chrome, Edge vagy Opera böngészőt és adatkábelt, válaszd ki a jó portot, nRF52 lapkán kapcsolj DFU módba, Linuxon pedig adj magadnak hozzáférést a soros porthoz. A 2026-os ellenőrzés alapja a firmware 1.19.0.
+description: Nem működik a MeshCore webes flasher? Használj Chrome, Edge vagy Opera böngészőt és adatkábelt, válaszd ki a jó portot, nRF52 lapkán kapcsolj DFU módba, Linuxon pedig adj magadnak hozzáférést a soros porthoz. Ellenőrizve a firmware 1.19.0 ellen.
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai

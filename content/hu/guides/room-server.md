@@ -5,11 +5,11 @@ description: 'MeshCore room server beállítása: flasheld, állítsd be az elő
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: '00000000'
+  source_hash: 'e6b089dc'
   seeded: '2026-12-13'
   fields: {title: 'f009824a', lead: 'fee6ea65', description: '64bad31d'}
-  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', '', 'a7e43b6c', '90136e6c']
-  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', '', '', '', '', '', '', '', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
+  sections: ['e445de0c', 'd5a2ba81', 'a2cac539', 'd9f101ec', 'a7e43b6c', '90136e6c']
+  blocks: ['83a99ea7', '2a59dfc9', 'ea00d951', '7e664843', '8d420aad', '5af18a4f', 'e0312c5c', 'ed7ec5eb', 'ab1e7d03', 'adc42fbc', 'e239d5d7', '3ecc7110', '99c60406', '65274640', '3b844705', 'a414b40c', 'd4b15a52', '3710550c', '280cac91', '6483d354', '74b9da73']
 ---
 
 Ez az oldal a MeshCore 1.19.0-s firmware-ét követi.
@@ -37,34 +37,33 @@ A MeshCore firmware LoRa paneleken fut, Raspberry Pi számítógépen nem.
 A forráskódban van room server változat a Raspberry Pi Pico W-hez is. Ez egy
 kis mikrovezérlős panel.
 
-## 2. Set it up over USB {#setup}
+## 2. Állítsd be USB-n {#setup}
 
-Keep the board on the USB cable. Open the [serial console](/firmware/console/)
-in Chrome or Edge, and type these commands:
+Hagyd a panelt az USB-kábelen. Nyisd meg a [soros konzolt](/firmware/console/)
+Chrome-ban vagy Edge-ben, és írd be ezeket a parancsokat:
 
-| What | Command |
+| Mit | Parancs |
 | --- | --- |
-| Your area's preset | `set radio <freq>,<bw>,<sf>,<cr>` |
-| Its name | `set name <name>` |
-| Admin password | `password <new password>` |
-| Password to join | `set guest.password <password>` |
-| Its position, optional | `set lat <lat>` and `set lon <lon>` |
-| Restart | `reboot` |
+| A környéked előbeállítása | `set radio <freq>,<bw>,<sf>,<cr>` |
+| A neve | `set name <name>` |
+| Admin jelszó | `password <new password>` |
+| Belépési jelszó | `set guest.password <password>` |
+| A helye, nem kötelező | `set lat <lat>` és `set lon <lon>` |
+| Újraindítás | `reboot` |
 
-[Recommended settings](/guides/settings/) lists the preset values per area.
-Without the right preset, the room server does not hear the mesh.
+Az [Ajánlott beállítások](/guides/settings/) oldalon találod az előbeállítások
+értékeit környékenként. A megfelelő előbeállítás nélkül a room server nem hallja a meshet.
 
-**Change the admin password.** It starts as `password`, and anyone who logs in
-with it becomes an admin. Since 1.19 it has to differ from the password to
-join.
+**Változtasd meg az admin jelszót.** Kezdetben `password`, és aki ezzel lép be,
+az admin lesz. Az 1.19-es verzió óta különbözni kell a belépési jelszótól.
 
-**Pick the password to join.** Most builds start with `hello`; `get
-guest.password` shows yours. Everyone who knows it can read and post. Share it
-with the people you want in the room.
+**Válaszd ki a belépési jelszót.** A legtöbb build `hello` jelszóval indul; a `get
+guest.password` megmutatja a tiédet. Aki ismeri, az olvashat és bejegyzést írhat.
+Add meg azoknak, akiket a szobába vársz.
 
-**Let others read without a password**, if you want: `set allow.read.only on`
-lets anyone in to read, but not to post. It is off by default, so a wrong password
-gets no answer.
+**Engedd, hogy mások jelszó nélkül olvassanak**, ha szeretnéd: a `set allow.read.only on`
+bárkit beenged olvasni, de bejegyzést nem írhat. Alapból ki van kapcsolva, ezért a hibás jelszóra
+nem jön válasz.
 
 ## 3. Helyezd el {#place}
 
