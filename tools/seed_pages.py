@@ -348,7 +348,10 @@ def seed_page_changed(root: Path, lang: Language, page: str, translate_text: Tra
     parts = []
     for number, (en, h) in enumerate(zip(en_parts, new_parts), 1):
         if done.get(h):
-            parts.append(done[h].pop(0))
+            # The English part's trailing blank lines, not the old ones: the last block of a page ends without a
+            # blank line, and once English adds a block after it, the two would run together into one.
+            reused = done[h].pop(0)
+            parts.append(reused.rstrip("\n") + en[len(en.rstrip("\n")):] if reused.strip() else reused)
             continue
         text, ok = translate_section(en, lang, translate_text, terms, "".join(parts).strip())
         problem = ""
