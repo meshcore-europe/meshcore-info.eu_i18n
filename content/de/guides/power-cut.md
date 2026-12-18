@@ -5,11 +5,11 @@ description: 'Bereite MeshCore auf einen langen Stromausfall vor: lade und teste
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'cceac6d0'
+  source_hash: 'd4600a45'
   seeded: '2026-12-18'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'be5b9b05']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6']
+  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Ein Companion und ein Repeater mit Akku leiten weiter Nachrichten weiter, wenn
@@ -80,3 +80,9 @@ was du sonst noch zu Hause haben solltest, etwa
 [Denk vooruit](https://www.denkvooruit.nl) in den Niederlanden und das
 [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/vorsorge_node.html)
 in Deutschland.
+
+Die [Leitlinien zur Vorsorge der Bevölkerung](https://civil-protection-knowledge-network.europa.eu/preparedness-0/guidelines-population-preparedness)
+der Europäischen Kommission vom November 2026 empfehlen, dass ein Notfallplan
+für deinen Haushalt festhält, wie du Familie und Freunde erreichst, wenn das
+Mobilfunknetz ausfällt. Das Mesh kann ein Weg dafür sein, wenn du es von zu
+Hause aus getestet hast. Die Leitlinien nennen kein Mesh-Funkgerät.

@@ -5,11 +5,11 @@ description: 'Bereid MeshCore voor op een lange stroomstoring: laad en test je c
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
   status: ai
-  source_hash: 'cceac6d0'
+  source_hash: 'd4600a45'
   seeded: '2026-12-18'
   fields: {title: 'd0928dc1', lead: 'c2cd8f40', description: '69fbf406'}
-  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'be5b9b05']
-  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6']
+  sections: ['1aeff80d', 'c0199dfb', '420b03c9', 'b1c1ebc7', 'ef224612']
+  blocks: ['adb0f29e', 'bed6b0c8', 'c9437770', 'c958a61a', 'f25705d0', '390e3cb9', 'c181d419', 'bd673703', '1e1539fa', 'c0c80516', 'df5bb7e6', '5f9ed6c5']
 ---
 
 Een companion en een repeater op een accu blijven berichten doorgeven als
@@ -77,3 +77,9 @@ verder in huis haalt, zoals
 [Denk vooruit](https://www.denkvooruit.nl) in Nederland en het
 [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/vorsorge_node.html)
 in Duitsland.
+
+De [richtlijnen voor paraatheid van de bevolking](https://civil-protection-knowledge-network.europa.eu/preparedness-0/guidelines-population-preparedness)
+van de Europese Commissie, van november 2026, raden aan dat een noodplan voor je
+huishouden zegt hoe je familie en vrienden bereikt als het mobiele netwerk plat
+ligt. De mesh kan daar één manier voor zijn, als je hem vanuit huis hebt getest.
+De richtlijnen noemen geen meshradio.
