@@ -63,6 +63,7 @@ LANG_NAMES = {
     "gl": "Galician",
     "cy": "Welsh",
     "lb": "Luxembourgish",
+    "ar": "Arabic",
 }
 
 # The rules every translation follows, from docs/design/ui-copy.md

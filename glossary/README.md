@@ -29,7 +29,7 @@ repeater	repeater
   da, nb, fi, hu, ro, el. `tools/sync_glossary.py` copies them verbatim; do
   not edit them here. Propose changes to kiekr-i18n, then run the sync.
 - **Local**: languages kiekr-i18n lacks (fy, bg, hr, et, ga, lv, lt, mt, sk,
-  sl, sr, uk, ca, eu, gl, cy, lb). They are created here and offered upstream
+  sl, sr, uk, ca, eu, gl, cy, lb, and since 21 December 2026 ar). They are created here and offered upstream
   to kiekr-i18n. Once kiekr-i18n has a file for the language, the sync takes
   it over. These files came on 3 November 2026 with kiekr's core terms plus
   public and private key: each takes the word its translations already used

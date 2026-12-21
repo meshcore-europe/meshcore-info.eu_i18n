@@ -48,6 +48,7 @@ ADDRESS = {
     "gl": ("ti, never vostede or vós", [r"\bvostedes?\b", r"\bvós\b", r"\bvos[oa]s?\b"]),
     "cy": ("ti, never chi", [r"\bchi\b", r"\beich\b"]),
     "lb": ("du, never Dir", [r"MID:\bDir\b", r"\bIech\b", r"MID:\bÄr\w*\b"]),
+    "ar": ("أنت, one reader, never أنتم or حضرتك", [r"\bأنتم\b", r"\bحضرتك\b", r"\bسيادتك\b"]),
 }
 
 # ui-copy.md sections 3 and 6, and the English proof of 20 October 2026:
@@ -87,6 +88,7 @@ APPROX = {
     "gl": [r"\baproximadamente\b", r"\barredor de\b", r"\buns\b", r"\bunhas\b"],
     "cy": [r"\btua\b", r"\boddeutu\b", r"\bo gwmpas\b"],
     "lb": [r"\bongeféier\b", r"\bronn\b", r"\bcirca\b", r"\bca\."],
+    "ar": [r"\bحوالي\b", r"\bتقريب[اًا]*\b", r"\bقرابة\b"],
 }
 
 # ui-copy.md section 9: no doubled negation. Only the word that negates a
@@ -126,6 +128,7 @@ NEGATION = {
     "gl": [r"\bnon\b", r"\bnunca\b", r"\bsen\b"],
     "cy": [r"\bddim\b", r"\bnad\b", r"\bheb\b"],
     "lb": [r"\bnet\b", r"\bkee(n|ng)\w*\b", r"\bni\b", r"\bnäischt\b", r"\bouni\b"],
+    "ar": [r"\bلا\b", r"\bلم\b", r"\bلن\b", r"\bليس\w*\b", r"\bبدون\b"],
 }
 
 # ui-copy.md section 6: no count sentence before a list. The number words 2
@@ -164,6 +167,7 @@ NUMBER_WORDS = {
     "gl": "dous tres catro cinco seis sete oito nove dez",
     "cy": "dau tri pedwar pump chwech saith wyth naw deg",
     "lb": "zwee dräi véier fënnef sechs siwen aacht néng zéng",
+    "ar": "اثنان ثلاثة أربعة خمسة ستة سبعة ثمانية تسعة عشرة",
 }
 
 # ui-copy.md section 3 (filler, sales and generated-text words) and the
@@ -219,6 +223,7 @@ POLITE = {
     "gl": [r"\bpor favor\b", r"\bsentímolo\b", r"\bdesculpa\w*\b", r"\blamentablemente\b", r"\bdesafortunadamente\b", r"\bnon dubides\b"],
     "cy": [r"\bos gwelwch yn dda\b", r"\bplîs\b", r"\byn anffodus\b", r"\bsori\b"],
     "lb": [r"\bwann ech gelift\b", r"\bleider\b", r"\bentschëllegt\b", r"\bpardon\b"],
+    "ar": [r"\bمن فضلك\b", r"\bللأسف\b", r"\bعذر[اًا]*\b", r"\bنعتذر\b", r"\bآسف\w*\b"],
 }
 
 # ui-copy.md sections 3 and 8, and the English proof: words a visitor never

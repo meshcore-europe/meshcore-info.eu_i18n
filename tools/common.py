@@ -25,6 +25,7 @@ class Language:
     key: str      # URL prefix, content directory and strings file name
     label: str    # display name, also _meta.name of its strings file
     locale: str   # lang/hreflang value; the key unless hugo.toml sets one
+    direction: str = "ltr"   # writing direction, the dir value; rtl where hugo.toml sets direction = "rtl" (Arabic)
 
 
 @dataclass(frozen=True)
@@ -44,7 +45,7 @@ def languages(root: Path = ROOT) -> list[Language]:
     """The site languages in hugo.toml weight order; English first."""
     config = tomllib.loads((root / "hugo.toml").read_text(encoding="utf-8"))
     entries = sorted(config["languages"].items(), key=lambda kv: kv[1].get("weight", 0))
-    return [Language(key, conf["label"], conf.get("locale", key)) for key, conf in entries]
+    return [Language(key, conf["label"], conf.get("locale", key), conf.get("direction", "ltr")) for key, conf in entries]
 
 
 def site_languages(root: Path = ROOT) -> list[Language]:
