@@ -94,13 +94,14 @@ COPY_RULES = (
 
 STRING_SYSTEM = (
     "You translate short texts for meshcore-info.eu, a non-commercial community website "
-    "about MeshCore, a LoRa radio mesh messaging system. The texts are interface labels, "
+    "about MeshCore, a LoRa radio mesh messaging system, and for the MeshCore Analyzer, which "
+    "shows what the network does. The texts are interface labels, "
     "buttons and one- or two-sentence descriptions.\n"
     + COPY_RULES +
     "Rules for the form:\n"
     "- Match the register of the English: a label stays a label, a button stays a short "
     "imperative.\n"
-    "- Keep placeholders in curly braces, such as {shown}, exactly as written.\n"
+    "- Keep placeholders in curly braces, such as {shown}, and HTML tags, such as <b>, exactly as written.\n"
     "- Keep the protected terms, numbers with units (869.618 MHz, 25 mW), channel names "
     "starting with # and product names exactly as written.\n"
     "- Use the glossary translations for the terms it lists.\n"
@@ -299,9 +300,12 @@ def chat_raw(config: Config, system: str, user: str) -> str:
 
 BATCH_SYSTEM = STRING_SYSTEM.replace(
     "- Output only the translation: no quotes, no notes, no alternatives.",
-    "- You get a JSON object of keys and English texts. Translate each text on its own; the keys "
-    "only name the place in the interface.\n"
-    "- Output only a JSON object with the same keys and the translations as values, nothing else.")
+    "- You get a JSON object of numbered texts, each with its place in the interface and the "
+    "English. Translate each text on its own; the place only tells you what the text is for.\n"
+    "- A text can have an earlier translation, of an older English text. Keep its wording where it "
+    "still says what the English says now.\n"
+    "- Output only a JSON object with the same numbers as keys and the translations as values, "
+    "nothing else.")
 
 
 def parse_batch(answer: str) -> dict[str, str]:
@@ -312,10 +316,16 @@ def parse_batch(answer: str) -> dict[str, str]:
 
 
 def batch_translator(config: Config, root: Path = ROOT):
-    """A function ({key: English}, language) -> {key: translation}, one request per call."""
-    def translate(texts: dict[str, str], lang: Language) -> dict[str, str]:
-        source = json.dumps(texts, ensure_ascii=False, indent=1)
-        return parse_batch(chat_raw(config, BATCH_SYSTEM, prompt(lang, source, root)))
+    """A function ({key: English}, language) -> {key: translation}, one request per call.
+
+    A text translated before comes as {"english", "earlier"}. The model answers with
+    numbers instead of keys, because output costs the most."""
+    def translate(texts: dict[str, str | dict], lang: Language) -> dict[str, str]:
+        numbered = {str(n): {"place": key, **(text if isinstance(text, dict) else {"english": text})}
+                    for n, (key, text) in enumerate(texts.items(), 1)}
+        source = "{\n" + ",\n".join(f'"{n}": {json.dumps(t, ensure_ascii=False)}' for n, t in numbered.items()) + "\n}"
+        answer = parse_batch(chat_raw(config, BATCH_SYSTEM, prompt(lang, source, root)))
+        return {numbered[n]["place"]: text for n, text in answer.items() if n in numbered}
     return translate
 
 

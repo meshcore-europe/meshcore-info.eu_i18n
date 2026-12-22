@@ -1,7 +1,7 @@
 # Translating with an agent
 
 This file is for a coding agent (Claude Code, Codex and the like) that helps a
-volunteer translate meshcore-info.eu. The README explains the files and the
+volunteer translate meshcore-info.eu and the MeshCore Analyzer. The README explains the files and the
 checks; read it first. Generated from the site repository
 (tools/i18n-repo/); edit it there.
 
@@ -30,9 +30,9 @@ batches of 50 strings, and ask after each batch whether to go on.
    LLM_MODEL=claude-opus-5-5 python tools/seed_pages.py --langs <lang>
    ```
    `tools/llm.py` lists the settings for a local model instead.
-3. **Review.** Take the next 50 entries in `data/i18n/<lang>.json` that are
+3. **Review.** Take the next 50 entries in `catalog/<lang>.json` that are
    marked `_ai`, the ones from step 2 first. Show them as a compact table:
-   key, English (from `data/i18n/en.json`), translation. Read only those
+   English (the key of the entry), translation. Read only those
    entries, not whole files, and do not translate them again.
 4. **Apply the answers.** An approved line becomes a plain string. A
    corrected line becomes the volunteer's wording, as a plain string. A
@@ -44,5 +44,5 @@ batches of 50 strings, and ask after each batch whether to go on.
    a pull request. List what the seeders translated and which keys the
    volunteer reviewed.
 
-Never edit `data/i18n/en.json`, `content/en/`, `glossary/` or `tools/`: they
+Never edit `content/en/`, `glossary/` or `tools/`: they
 are copied from the site, and a change there is lost at the next sync.

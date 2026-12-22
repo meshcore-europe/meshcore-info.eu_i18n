@@ -5,8 +5,9 @@ Compares the working tree with the point where it branched off a base git
 ref (the merge base with the PR's target branch, so reviews merged into the
 target later do not count) and fails when a change would undo a native
 speaker's review:
-- a plain-string (human) value in data/i18n/<lang>.json became an _ai
-  object, null, or disappeared while en.json still has the key;
+- a plain-string (human) value in data/i18n/<lang>.json, or in
+  catalog/<lang>.json in the translations repository, became an _ai
+  object, null, or disappeared while the English text is still in use;
 - a content/<lang>/ page with translation.status human lost that status,
   or was deleted while its English source still exists.
 
@@ -25,6 +26,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import catalog
 from common import ROOT, Problem, content_pages, is_ai, languages, load_json, report, split_front_matter
 
 
@@ -48,8 +50,8 @@ def is_human_page(text: str | None) -> bool:
     return isinstance(block, dict) and block.get("status") == "human"
 
 
-def string_problems(root: Path, base: str, lang: str, en: dict, base_files: set[str]) -> list[Problem]:
-    path = f"data/i18n/{lang}.json"
+def string_problems(root: Path, base: str, path: str, en: set[str], base_files: set[str]) -> list[Problem]:
+    """en holds the keys of the file whose English is still in use."""
     if path not in base_files:
         return []
     before = json.loads(at_base(root, base, path) or "{}")
@@ -62,7 +64,7 @@ def string_problems(root: Path, base: str, lang: str, en: dict, base_files: set[
         if isinstance(entry, str):
             continue
         what = "machine text" if is_ai(entry) else "nothing"
-        found.append(Problem(path, f"{key}: reviewed string was replaced by {what}"))
+        found.append(Problem(path, f"{key.replace(catalog.SEP, ' | ')}: reviewed string was replaced by {what}"))
     return found
 
 
@@ -85,12 +87,13 @@ def check(root: Path = ROOT, base: str = "origin/main") -> list[Problem]:
         raise SystemExit(f"base ref {base!r} not found; fetch it first")
     fork = git(root, "merge-base", base, "HEAD").stdout.strip()
     base = fork or base
-    en = load_json(root / "data" / "i18n" / "en.json")
+    in_catalog = (root / "catalog").is_dir()
+    en = set(catalog.labels(root).values()) if in_catalog else set(load_json(root / "data" / "i18n" / "en.json"))
     en_pages = set(content_pages(root, "en"))
-    base_files = set(git(root, "ls-tree", "-r", "--name-only", base, "--", "data/i18n", "content").stdout.splitlines())
+    base_files = set(git(root, "ls-tree", "-r", "--name-only", base, "--", "data/i18n", "catalog", "content").stdout.splitlines())
     found = []
     for lang in (l.key for l in languages(root) if l.key != "en"):
-        found += string_problems(root, base, lang, en, base_files)
+        found += string_problems(root, base, f"catalog/{lang}.json" if in_catalog else f"data/i18n/{lang}.json", en, base_files)
         found += page_problems(root, base, lang, en_pages, base_files)
     return found
 

@@ -9,8 +9,8 @@ an upstream file named after the language's locale, then its key
 Languages kiekr lacks keep their local file; new terms for them are
 offered upstream by pull request, so a later sync replaces the local copy.
 
-glossary/site/<lang>.tsv holds the terms only this site uses (antenna and
-clock words, for example), in the same format, so kiekr-i18n can take a
+glossary/site/<lang>.tsv holds the terms kiekr lacks and this site or the analyser
+uses (antenna and clock words, packet, airtime), in the same format, so kiekr-i18n can take a
 file over as it is. A site term must not repeat a term of glossary/<lang>.tsv:
 then the two files join into one without a conflict. rows() gives both.
 

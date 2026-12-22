@@ -18,8 +18,9 @@ repeater	repeater
 
 ## Where each file comes from
 
-- **Site terms**: `site/<lang>.tsv`, the words only this site needs, such as
-  antenna and clock terms. Same format as the files above, so kiekr-i18n can
+- **Site terms**: `site/<lang>.tsv`, the words this site and the MeshCore
+  Analyzer need and kiekr-i18n lacks, such as antenna and clock terms, packet and
+  airtime. Same format as the files above, so kiekr-i18n can
   take a file over as it is. A site term never repeats a term of
   `<lang>.tsv` (`tools/sync_glossary.py --validate` fails on it), so the two
   can be joined into one file without a conflict. The seeders and graders

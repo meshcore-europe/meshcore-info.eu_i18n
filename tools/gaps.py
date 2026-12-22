@@ -3,9 +3,9 @@
 
 For every non-English language: pages that exist in English but not in the
 language (missing), pages whose source_hash no longer matches the English
-source (stale), interface strings present in en.json but not in the
-language file, and machine strings whose English changed since they were
-seeded (stale strings, by their _source hash). Informational by default (exit 0), because a language that is
+source (stale), interface texts without a translation in the catalog, and
+machine translations whose English changed since they were seeded (stale
+strings, tools/catalog.py). Informational by default (exit 0), because a language that is
 still being translated is a normal state; `--fail` exits 1 when any language
 has a gap, for strict full-parity gating.
 """
@@ -15,24 +15,24 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-from common import ROOT, content_pages, is_ai, languages, load_json, split_front_matter
-from seed_strings import stale
+import catalog
+from common import ROOT, content_pages, languages, split_front_matter
 from source_hash import source_hash
+
+LISTED = 25   # strings named per language; a new product has thousands
 
 
 def gaps(root: Path = ROOT):
-    en_strings = load_json(root / "data" / "i18n" / "en.json")
+    texts = catalog.labels(root)
     en_pages = {page: source_hash(root / "content" / "en" / page)
                 for page in content_pages(root, "en")}
     result = []
     for lang in languages(root):
         if lang.key == "en":
             continue
-        strings_file = root / "data" / "i18n" / f"{lang.key}.json"
-        strings = load_json(strings_file) if strings_file.is_file() else {}
-        missing_strings = sorted(k for k in en_strings if k != "_meta" and k not in strings)
-        stale_strings = sorted(k for k, v in strings.items()
-                               if k in en_strings and is_ai(v) and stale(v, en_strings[k]))
+        strings = catalog.load(root, lang.key)
+        missing_strings = sorted(label for label, id_ in texts.items() if id_ not in strings)
+        stale_strings = sorted(label for label, id_ in texts.items() if catalog.stale(strings.get(id_)))
         pages = content_pages(root, lang.key)
         missing_pages, stale_pages = [], []
         for page, en_hash in sorted(en_pages.items()):
@@ -60,10 +60,11 @@ def main(argv: list[str] | None = None) -> int:
             print(f"    missing page: {page}")
         for page in stale_pages:
             print(f"    stale page:   {page}")
-        for key in missing_strings:
-            print(f"    missing string: {key}")
-        for key in stale_strings:
-            print(f"    stale string: {key}")
+        for kind, keys in (("missing", missing_strings), ("stale", stale_strings)):
+            for key in keys[:LISTED]:
+                print(f"    {kind} string: {key}")
+            if len(keys) > LISTED:
+                print(f"    and {len(keys) - LISTED} more {kind} strings")
     print("no gaps" if not any_gap else "translation gaps above")
     return 1 if (fail and any_gap) else 0
 

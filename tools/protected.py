@@ -12,6 +12,7 @@ in the German compound "868-MHz-Band".
 from __future__ import annotations
 
 import re
+from collections import Counter
 from pathlib import Path
 
 from common import ROOT
@@ -22,6 +23,24 @@ MEASUREMENT = re.compile(
     rf"(?<![\w.,\-−+])(?:({NUMBER})(\s?[-–]\s?|\s+to\s+))?({NUMBER})(?:\s+|-)?{UNIT}"
     r"|\b(SF\d{1,2})\b"
 )
+
+PLACEHOLDER = re.compile(r"\{\w+\}")
+TAG = re.compile(r"</?[a-zA-Z][^<>]*>")
+
+
+def placeholders(text: str) -> list[str]:
+    return sorted(PLACEHOLDER.findall(text))
+
+
+def changed(en: str, translated: str, terms: list[str]) -> list[str]:
+    """Everything an interface text must keep that the translation changed."""
+    found = []
+    if Counter(placeholders(translated)) != Counter(placeholders(en)):
+        found.append(f"placeholders {placeholders(translated)} differ from English {placeholders(en)}")
+    # A tag the English lacks could put a link or a script on a page.
+    if Counter(TAG.findall(translated)) != Counter(TAG.findall(en)):
+        found.append(f"HTML tags {sorted(TAG.findall(translated))} differ from English {sorted(TAG.findall(en))}")
+    return found + problems(en, translated, terms)
 
 
 def load_terms(root: Path = ROOT) -> list[str]:

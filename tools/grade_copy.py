@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Search-rule graders for visitor text, per language (issue #55 step 1).
 
-Holds every string in data/i18n/<lang>.json and every page in
-content/<lang>/ to the rules of docs/design/ui-copy.md that a search can
+Holds every interface text (data/i18n/<lang>.json on the site, catalog/<lang>.json in the
+translations repository) and every page in content/<lang>/ to the rules of docs/design/ui-copy.md that a search can
 decide. The word lists per language are in tools/copy_rules.py; whether a
 translation keeps the meaning of its source is for tools/judge.py.
 
@@ -63,6 +63,7 @@ from collections import Counter
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
+import catalog
 import copy_rules as R
 import parity
 import protected
@@ -70,7 +71,7 @@ import sync_glossary
 from source_hash import source_hash
 from common import (ROOT, content_pages, is_ai, languages, load_json, split_front_matter,
                     string_value)
-from validate_i18n import placeholders
+from protected import placeholders
 from validate_pages import TRANSLATED
 
 HARD = ["em-dash", "broken-word", "address", "placeholders", "protected", "numbers", "approx", "abbreviations", "never",
@@ -100,7 +101,7 @@ LOOKALIKE_SCRIPT = re.compile("[\u0370-\u03ff\u0400-\u052f]")
 class Unit:
     lang: str
     kind: str          # "string" or "page"
-    id: str            # data/i18n/nl.json:key or content/nl/about.md
+    id: str            # data/i18n/nl.json:key, catalog/nl.json:key or content/nl/about.md
     source: str        # the English, raw (string value or whole page file)
     text: str          # the translation, raw; for English the English again
     stale: bool = False  # a page whose English changed after it was translated
@@ -402,10 +403,26 @@ def changed_since(root: Path, ref: str, lang: str) -> tuple[set[str], set[str]]:
     names = git(root, "diff", "--name-only", base, "--", f"content/{lang}").stdout.splitlines()
     names += git(root, "ls-files", "--others", "--exclude-standard", f"content/{lang}").stdout.splitlines()
     pages = {n.split("/", 2)[2] for n in names if n.endswith(".md")}
-    path = f"data/i18n/{lang}.json"
+    in_catalog = (root / "catalog").is_dir()
+    path = f"catalog/{lang}.json" if in_catalog else f"data/i18n/{lang}.json"
     before = json.loads(at_base(root, base, path) or "{}")
     now = load_json(root / path) if (root / path).is_file() else {}
-    return pages, {k for k, v in now.items() if k != "_meta" and before.get(k) != v}
+    keys = catalog.labels(root) if in_catalog else {k: k for k in now if k != "_meta"}
+    return pages, {k for k, id_ in keys.items() if id_ in now and before.get(id_) != now[id_]}
+
+
+def interface(root: Path, lang: str) -> list[tuple[str, str, object]]:
+    """(id, English, entry) of every interface text: the catalog where there is one (the
+    translations repository), else data/i18n (the site)."""
+    if (root / "catalog").is_dir():
+        entries = catalog.load(root, lang)
+        return [(f"catalog/{lang}.json:{label}", catalog.text_of(id_),
+                 catalog.text_of(id_) if lang == "en" else entries.get(id_))
+                for label, id_ in catalog.labels(root).items()]
+    en = load_json(root / "data" / "i18n" / "en.json")
+    data = en if lang == "en" else load_json(root / "data" / "i18n" / f"{lang}.json")
+    return [(f"data/i18n/{lang}.json:{key}", source, data.get(key))
+            for key, source in en.items() if key != "_meta" and isinstance(source, str)]
 
 
 def units(root: Path, lang: str, kind: str | None = None, only_ai: bool = False,
@@ -413,18 +430,15 @@ def units(root: Path, lang: str, kind: str | None = None, only_ai: bool = False,
     """Strings and pages of one language; pages and keys (shell globs) limit them."""
     out = []
     if kind in (None, "strings"):
-        en = load_json(root / "data" / "i18n" / "en.json")
-        data = en if lang == "en" else load_json(root / "data" / "i18n" / f"{lang}.json")
-        for key, source in en.items():
-            entry = data.get(key)
-            text = string_value(entry)
-            if key == "_meta" or not isinstance(source, str) or text is None:
+        for id_, source, entry in interface(root, lang):
+            key, text = id_.split(":", 1)[1], string_value(entry)
+            if text is None:
                 continue
             if keys and not any(fnmatch.fnmatchcase(key, p) for p in keys):
                 continue
             if only_ai and lang != "en" and not is_ai(entry):
                 continue
-            out.append(Unit(lang, "string", f"data/i18n/{lang}.json:{key}", source, text))
+            out.append(Unit(lang, "string", id_, source, text))
     if kind in (None, "pages"):
         english = content_pages(root, "en")
         for page, path in content_pages(root, lang).items():

@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 echo "== interface text"
-python tools/validate_i18n.py
+python tools/check_catalog.py
 echo "== pages"
 python tools/validate_pages.py
 echo "== glossaries"
