@@ -76,6 +76,7 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "1 check now counts on Ranking.": "1 Prüfung zählt jetzt in der Rangliste mit.",
   "1 code": "1 Code",
   "1 companion relayed traffic like a repeater in the last 24 h.": "1 Companion hat in den letzten 24 h Verkehr wie ein Repeater weitergeleitet.",
   "1 copy was heard directly.": "1 Kopie wurde direkt gehört.",
@@ -136,6 +137,7 @@
   "1 reception in all": "1 Empfang insgesamt",
   "1 repeater": "1 Repeater",
   "1 repeater checked": "1 Repeater geprüft",
+  "1 repeater checked in the last 24 hours": "1 Repeater in den letzten 24 Stunden geprüft",
   "1 repeater is the only path for {min} or more nodes": "1 Repeater ist für {min} oder mehr Nodes der einzige Weg",
   "1 repeater not heard": "1 Repeater nicht gehört",
   "1 repeater or room starts with {byte} and was heard in the last 7 d. It lies within {km} km of where observers hear it at the fewest hops.": "1 Repeater oder Room beginnt mit {byte} und wurde in den letzten 7 d gehört. Er liegt höchstens {km} km von dem Ort entfernt, an dem Observer es mit den wenigsten Hops hören.",
@@ -2301,6 +2303,7 @@
   "Connect your own radio in the browser.": "Verbinde dein eigenes Funkgerät im Browser.",
   "Connect your radio": "Verbinde dein Funkgerät",
   "Connect your radio\u0004nx_home_tip_dm_link": "Funkgerät verbinden",
+  "Connect your radio if you want these checks to count on Ranking.": "Verbinde dein Funkgerät, wenn diese Prüfungen in der Rangliste mitzählen sollen.",
   "Connect your radio to add a channel.": "Verbinde dein Funkgerät, um einen Kanal hinzuzufügen.",
   "Connect your radio to start mapping.": "Verbinde dein Funkgerät, um zu starten.",
   "Connect your repeater": {
@@ -7129,6 +7132,7 @@
   "No neighbours found": "Keine Nachbarn gefunden",
   "No neighbours: it was not heard in the last {range}. The places on the map are where it was heard, in the period below the map.": "Keine Nachbarn: in den letzten {range} wurde er nicht gehört. Die Stellen auf der Karte zeigen, wo er gehört wurde, im Zeitraum unter der Karte.",
   "No networks found yet.": "Noch keine Netzwerke gefunden.",
+  "No new repeaters to count. A repeater counts once for each radio.": "Keine neuen Repeater zum Zählen. Ein Repeater zählt pro Funkgerät 1 Mal.",
   "No node has signed validly yet.": "Noch hat kein Node gültig signiert.",
   "No node has this key.": "Kein Node hat diesen Schlüssel.",
   "No node is heard without a signal.": "Kein Node wurde ohne Signal gehört.",
@@ -7485,6 +7489,7 @@
   "Not a valid channel link": "Kein gültiger Kanallink",
   "Not a valid contact link": "Kein gültiger Kontaktlink",
   "Not advertised": "Nicht angekündigt",
+  "Not all checks count yet. Turn the switch off and on to try again.": "Noch zählen nicht alle Prüfungen mit. Schalte den Schalter aus und wieder ein, um es noch einmal zu versuchen.",
   "Not asked yet": "Noch nicht angefragt",
   "Not available yet. Ping needs a shared limit on airtime first.": "Noch nicht verfügbar. Pingen braucht erst ein gemeinsames Limit für Airtime.",
   "Not checked": "Nicht geprüft",
@@ -12897,6 +12902,7 @@
     "_seeded": "2026-10-26"
   },
   "Trying signatures on 30 days…": "Signaturen auf 30 Tagen testen…",
+  "Turn it on now, and the checks above count too.": "Schaltest du das jetzt ein, zählen auch die Prüfungen oben mit.",
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Schalte das Advert aus, das nur deine direkten Nachbarn hören.",
     "_ai": true,
@@ -14356,6 +14362,7 @@
   "Your radio heard {n} packets, and your phone had no position for them.": "Dein Funkgerät hat {n} Pakete gehört, und dein Handy hatte dazu keine Position.",
   "Your radio hears packets. Each one lands on the coverage map, in the cell where you heard it.": "Dein Funkgerät hört Pakete. Jedes landet auf der Abdeckungskarte, in der Zelle, in der du es gehört hast.",
   "Your radio is full": "Dein Funkgerät ist voll",
+  "Your radio is signing the checks.": "Dein Funkgerät signiert die Prüfungen.",
   "Your radio preset": {
     "value": "Dein Funk-Preset",
     "_ai": true,
@@ -16433,6 +16440,7 @@
   },
   "{n} characters left": "noch {n} Zeichen",
   "{n} chars": "{n} Zeichen",
+  "{n} checks now count on Ranking.": "{n} Prüfungen zählen jetzt in der Rangliste mit.",
   "{n} clamp event(s) in the last 24h.": "{n}-mal begrenzt in den letzten 24h.",
   "{n} codes": "{n} Codes",
   "{n} colliding prefixes": "{n} kollidierende Prefixe",
@@ -16672,6 +16680,7 @@
   "{n} repeaters are the only path for {min} or more nodes": "{n} Repeater sind für {min} oder mehr Nodes der einzige Weg",
   "{n} repeaters carry this region, last {days} days": "{n} Repeater geben diese Region weiter, letzte {days} Tage",
   "{n} repeaters checked": "{n} Repeater geprüft",
+  "{n} repeaters checked in the last 24 hours": "{n} Repeater in den letzten 24 Stunden geprüft",
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": "{n} Repeater haben den Hash {hash}. Nur dieser steht höchstens {km} km vom Halt davor oder danach.",
   "{n} repeaters have hash {hash}: {names}. Which one passed it on is not clear.": "{n} Repeater haben den Hash {hash}: {names}. Welcher es weitergab, ist nicht klar.",
   "{n} repeaters here": "{n} Repeater hier",

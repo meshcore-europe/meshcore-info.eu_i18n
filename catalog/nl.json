@@ -76,6 +76,7 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "1 check now counts on Ranking.": "1 controle telt nu mee op de ranglijst.",
   "1 code": "1 code",
   "1 companion relayed traffic like a repeater in the last 24 h.": "1 companion stuurde de afgelopen 24 h verkeer door zoals een repeater.",
   "1 copy was heard directly.": "1 kopie is direct gehoord.",
@@ -136,6 +137,7 @@
   "1 reception in all": "1 ontvangst in totaal",
   "1 repeater": "1 repeater",
   "1 repeater checked": "1 repeater gecontroleerd",
+  "1 repeater checked in the last 24 hours": "1 repeater gecontroleerd in de afgelopen 24 uur",
   "1 repeater is the only path for {min} or more nodes": "1 repeater is het enige pad voor {min} of meer nodes",
   "1 repeater not heard": "1 repeater niet gehoord",
   "1 repeater or room starts with {byte} and was heard in the last 7 d. It lies within {km} km of where observers hear it at the fewest hops.": "1 repeater of room begint met {byte} en is in de laatste 7 d gehoord. Hij ligt binnen {km} km van waar observers het met de minste hops horen.",
@@ -2305,6 +2307,7 @@
   "Connect your own radio in the browser.": "Verbind je eigen radio in de browser.",
   "Connect your radio": "Verbind je radio",
   "Connect your radio\u0004nx_home_tip_dm_link": "Verbind je radio",
+  "Connect your radio if you want these checks to count on Ranking.": "Verbind je radio als je deze controles wilt laten meetellen op de ranglijst.",
   "Connect your radio to add a channel.": "Verbind je radio om een kanaal toe te voegen.",
   "Connect your radio to start mapping.": "Verbind je radio om te beginnen.",
   "Connect your repeater": {
@@ -7133,6 +7136,7 @@
   "No neighbours found": "Geen buren gevonden",
   "No neighbours: it was not heard in the last {range}. The places on the map are where it was heard, in the period below the map.": "Geen buren: in de afgelopen {range} is hij niet gehoord. De plekken op de kaart zijn waar hij gehoord is, in de periode onder de kaart.",
   "No networks found yet.": "Nog geen netwerken gevonden.",
+  "No new repeaters to count. A repeater counts once for each radio.": "Geen nieuwe repeaters om te tellen. Een repeater telt 1 keer per radio.",
   "No node has signed validly yet.": "Er heeft nog geen node geldig getekend.",
   "No node has this key.": "Er is geen node met deze sleutel.",
   "No node is heard without a signal.": "Er is geen node zonder signaal gehoord.",
@@ -7489,6 +7493,7 @@
   "Not a valid channel link": "Geen geldige kanaallink",
   "Not a valid contact link": "Geen geldige contactlink",
   "Not advertised": "Niet geadverteerd",
+  "Not all checks count yet. Turn the switch off and on to try again.": "Nog niet alle controles tellen mee. Zet de schakelaar uit en weer aan om het opnieuw te proberen.",
   "Not asked yet": "Nog niet gevraagd",
   "Not available yet. Ping needs a shared limit on airtime first.": "Nog niet beschikbaar. Pingen heeft eerst een gedeelde limiet op airtime nodig.",
   "Not checked": "Niet gecontroleerd",
@@ -12901,6 +12906,7 @@
     "_seeded": "2026-10-26"
   },
   "Trying signatures on 30 days…": "Signatures testen op 30 dagen…",
+  "Turn it on now, and the checks above count too.": "Zet je dit nu aan, dan tellen de controles hierboven ook mee.",
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Zet de advert uit die alleen je directe buren horen.",
     "_ai": true,
@@ -14360,6 +14366,7 @@
   "Your radio heard {n} packets, and your phone had no position for them.": "Je radio hoorde {n} pakketten, en je telefoon had er geen positie bij.",
   "Your radio hears packets. Each one lands on the coverage map, in the cell where you heard it.": "Je radio hoort pakketten. Elk pakket komt op de dekkingskaart, in de cel waar je het hoorde.",
   "Your radio is full": "Je radio zit vol",
+  "Your radio is signing the checks.": "Je radio ondertekent de controles.",
   "Your radio preset": {
     "value": "Je radiopreset",
     "_ai": true,
@@ -16437,6 +16444,7 @@
   },
   "{n} characters left": "nog {n} tekens",
   "{n} chars": "{n} tekens",
+  "{n} checks now count on Ranking.": "{n} controles tellen nu mee op de ranglijst.",
   "{n} clamp event(s) in the last 24h.": "{n} keer begrensd in de afgelopen 24h.",
   "{n} codes": "{n} codes",
   "{n} colliding prefixes": "{n} botsende prefixen",
@@ -16676,6 +16684,7 @@
   "{n} repeaters are the only path for {min} or more nodes": "{n} repeaters zijn het enige pad voor {min} of meer nodes",
   "{n} repeaters carry this region, last {days} days": "{n} repeaters geven deze regio door, laatste {days} dagen",
   "{n} repeaters checked": "{n} repeaters gecontroleerd",
+  "{n} repeaters checked in the last 24 hours": "{n} repeaters gecontroleerd in de afgelopen 24 uur",
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": "{n} repeaters hebben hash {hash}. Alleen deze staat binnen {km} km van de stop ervoor of erna.",
   "{n} repeaters have hash {hash}: {names}. Which one passed it on is not clear.": "{n} repeaters hebben hash {hash}: {names}. Welke het doorstuurde, is niet duidelijk.",
   "{n} repeaters here": "{n} repeaters hier",
