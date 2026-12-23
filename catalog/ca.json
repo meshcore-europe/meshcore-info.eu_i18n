@@ -3199,6 +3199,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Antenna height of {name} in metres": {
+    "value": "Alçada de l'antena de {name} en metres",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Antenna height, if you know it": {
     "value": "Alçada de l'antena, si la saps",
     "_ai": true,
@@ -8029,6 +8034,11 @@
     "value": "Dos observadors senten el mateix?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Do you know how high the antenna is above the ground? Fill it in, or leave it empty.": {
+    "value": "Saps a quina alçada del terra és l'antena? Omple-ho o deixa-ho buit.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Do you run an MQTT broker? Offer it here, and the analyser shows what your observers send to it.": {
     "value": "Tens un broker MQTT? Ofereix-lo aquí, i l'analitzador mostra el que hi envien els teus observadors.",
@@ -13400,6 +13410,16 @@
     "value": "Illa de Man",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "It answered, but its position may be wrong. We saved nothing.": {
+    "value": "Ha respost, però potser la seva posició és incorrecta. No hem desat res.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "It answered, but the check was not saved.": {
+    "value": "Ha respost, però la comprovació no s'ha desat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "It does not work through MeshMonitor's virtual node, because that does not pass the key on.": {
     "value": "No funciona a través del node virtual de MeshMonitor, perquè aquest no transmet la clau.",
@@ -20216,6 +20236,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not saved. A height can be added up to 24 hours after the check.": {
+    "value": "No s'ha desat. Pots afegir una alçada fins a 24 hores després de la comprovació.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Not saved. Try again.\u0004nx_mapper_auto_f": {
+    "value": "No s'ha desat. Torna-ho a provar.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Not shared right now. Reload the page later to try again.": {
     "value": "Ara no s'ha pogut compartir. Torna a carregar la pàgina més tard per tornar-ho a provar.",
     "_ai": true,
@@ -22160,6 +22190,11 @@
     "value": "Obre el mapa de la xarxa",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open the node": {
+    "value": "Obre el node",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Open the node page": {
     "value": "Obre la pàgina del node",
@@ -24231,6 +24266,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Press Home: the readout stays above your other app.": {
+    "value": "Prem Inici: la lectura es queda per sobre de l'altra app.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Press Play to watch this window in 24 seconds.": {
     "value": "Prem Reprodueix per veure aquesta finestra en 24 segons.",
     "_ai": true,
@@ -26001,6 +26041,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Repeater checked: {name}": {
+    "value": "Repetidor comprovat: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeater checklist": {
     "value": "Llista de comprovació del repetidor",
     "_ai": true,
@@ -27221,6 +27266,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Save height": {
+    "value": "Desa l'alçada",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Save history on this device": {
     "value": "Desa l'historial en aquest dispositiu",
     "_ai": true,
@@ -27240,6 +27290,11 @@
     "value": "Desades",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Saved\u0004nx_mapper_auto_saved": {
+    "value": "Desat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Saved.": {
     "value": "Desat.",
@@ -27580,6 +27635,11 @@
     "value": "Mira la xarxa",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "See the noise": {
+    "value": "Mira el soroll",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "See the spot": {
     "value": "Mostra el lloc",
@@ -29175,6 +29235,11 @@
     "value": "Mostra els paquets dels últims 15 min a mesura que arriben.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the readout above other apps": {
+    "value": "Mostra la lectura per sobre d'altres apps",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Show the repeaters of one scope": {
     "value": "Mostra els repetidors d'un àmbit",
@@ -32125,6 +32190,11 @@
     "value": "El flasher necessita JavaScript. Sense JavaScript, {link} tenen tots els fitxers.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "The floating readout did not open in this browser.": {
+    "value": "La lectura flotant no s'ha obert en aquest navegador.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The flood packets this observer heard in the last 30 days. A packet that reached it twice counts once.": {
     "value": "Els paquets d'inundació que aquest observador ha sentit en els últims 30 dies. Un paquet que hi ha arribat dues vegades compta una vegada.",
@@ -38661,6 +38731,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio also measured the noise, in 1 place. The lower, the quieter the band.": {
+    "value": "La teva ràdio també ha mesurat el soroll, en 1 lloc. Com més baix, més tranquil·la és la banda.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Your radio also measured the noise, in {n} places. The lower, the quieter the band.": {
+    "value": "La teva ràdio també ha mesurat el soroll, en {n} llocs. Com més baix, més tranquil·la és la banda.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your radio choice hides {n} nodes": {
     "value": "La teva tria de ràdio amaga {n} nodes",
     "_ai": true,
@@ -41615,6 +41695,11 @@
     "value": "nodes dels quals aquest observador ha escoltat anuncis sense cap repetidor entremig, {range}. La barra és el millor SNR.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "noise dBm": {
+    "value": "soroll dBm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "noise floor": {
     "value": "soroll de fons",
@@ -47240,6 +47325,11 @@
     "value": "{n} rutes encaixen igual de bé.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} per min": {
+    "value": "{n} per min",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} percentage points more than {name}": {
     "value": "{n} punts percentuals més que {name}",
