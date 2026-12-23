@@ -109,6 +109,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "+ against another measure": {
+    "value": "+ toista mittaria vasten",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "+ against another node": {
     "value": "+ vertaa toiseen solmuun",
     "_ai": true,
@@ -128,6 +133,11 @@
     "value": "+ vertaa toiseen tarkkailijaan tai mittariin",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "+ against another place or measure": {
+    "value": "+ vertaa toiseen paikkaan tai mittariin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "+ your community here": {
     "value": "+ sinun yhteisösi tähän",
@@ -258,6 +268,11 @@
     "value": "1 kanava kuultu maassa {country}.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "1 check now counts on Ranking.": {
+    "value": "1 tarkistus lasketaan nyt Rankingiin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "1 companion relayed traffic like a repeater in the last 24 h.": {
     "value": "1 companion välitti liikennettä toistimen tapaan viimeisen 24 h aikana.",
@@ -514,6 +529,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater checked": {
+    "value": "1 toistin tarkistettu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "1 repeater checked in the last 24 hours": {
+    "value": "1 toistin tarkistettu viimeisten 24 tunnin aikana",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 repeater is the only path for {min} or more nodes": {
     "value": "1 toistin on ainoa reitti vähintään {min} solmulle",
     "_ai": true,
@@ -614,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1, a few or dozens": {
+    "value": "1, muutama tai kymmeniä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1-byte hash, 256 buckets": {
     "value": "1 tavun tiiviste, 256 lokeroa",
     "_ai": true,
@@ -628,6 +658,11 @@
     "value": "1. Etsi vapaa etuliite",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "10 to 49 observers": {
+    "value": "10–49 tarkkailijaa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "14 days": {
     "value": "14 päivää",
@@ -658,6 +693,11 @@
     "value": "2–1 000 ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "2 to 9 observers": {
+    "value": "2–9 tarkkailijaa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "2, 4 or 6 hex chars, or a 64-char key": {
     "value": "2, 4 tai 6 hex-merkkiä tai 64 merkin avain",
@@ -748,6 +788,11 @@
     "value": "443, WebSocket ja TLS. Mikä tahansa polku toimii.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "50 or more observers": {
+    "value": "50 tai enemmän tarkkailijaa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "64 bytes hex (128 chars)": {
     "value": "64 tavua heksana (128 merkkiä)",
@@ -949,6 +994,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A computer made most of this translation. Do you see a mistake?": {
+    "value": "Tietokone teki suurimman osan tästä käännöksestä. Huomaatko virheen?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A copy heard directly cannot be faked.": {
     "value": "Suoraan kuultua kopiota ei voi väärentää.",
     "_ai": true,
@@ -983,6 +1033,11 @@
     "value": "Pisteviiva nimen alla tarkoittaa parasta osumaa: yksikään tunnettu solmu ei allekirjoittanut tilaviestiä.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A fall can be a leak, but also new firmware or another setting.": {
+    "value": "Lasku voi olla vuoto, mutta myös uusi laiteohjelmisto tai toinen asetus.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A feature, a graph you miss, or something else. Write down the one you want most.": {
     "value": "Ominaisuus, kaipaamasi kaavio tai jotain muuta. Kirjoita se, jota haluat eniten.",
@@ -1088,6 +1143,11 @@
     "value": "Ilmoitustaulu alueellesi: kantaman ulkopuolella olleet saavat viestit, joista jäivät paitsi.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A message counts in every area where an observer heard it.": {
+    "value": "Viesti lasketaan jokaisella alueella, jossa tarkkailija kuuli sen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A message on a region only travels through repeaters set to that region. Each coloured area joins the repeaters that carry that region.": {
     "value": "Alueelle lähetetty viesti kulkee vain toistimien kautta, joille se alue on asetettu. Kukin värialue yhdistää toistimet, jotka välittävät sitä aluetta.",
@@ -1204,10 +1264,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
+    "value": "Paketti lasketaan kerran, kuulipa sen kuinka moni tarkkailija tahansa. Maalle tai alueelle laskemme vastaanotot, koska paketti voi kuulua useammalla alueella.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A packet counts once, however many observers heard it. More observers hear more packets.": {
     "value": "Paketti lasketaan kerran, kuuli sen kuinka moni tarkkailija tahansa. Useampi tarkkailija kuulee useampia paketteja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A packet counts once. For a country it counts once in each area that heard it, with the observers there. Kept 90 days.": {
+    "value": "Paketti lasketaan kerran. Maalle se lasketaan kerran jokaisella sen kuulleella alueella, sen alueen tarkkailijoineen. Säilytetään 90 päivää.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A packet goes from the sender through 3 repeaters to you. The sender starts its path with 3 made-up IDs. Each repeater adds its own ID at the end, so the end of the path is real and the start is not.": {
     "value": "Paketti kulkee lähettäjältä 3 toistimen kautta sinulle. Lähettäjä aloittaa reittinsä 3 keksityllä tunnisteella. Jokainen toistin lisää oman tunnisteensa loppuun, joten reitin loppu on aito ja alku ei.",
@@ -1704,6 +1774,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Active observers": {
+    "value": "Aktiiviset tarkkailijat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Active observers / day": {
     "value": "Aktiiviset tarkkailijat / päivä",
     "_ai": true,
@@ -2144,6 +2219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Adverts at least one observer heard, per day, {from} to {to}. Zero-hop goes no further than the range of the node itself.": {
+    "value": "Ilmoitukset, jotka vähintään yksi tarkkailija kuuli, päivittäin, {from}–{to}. Nollahyppy ei kulje solmun oman kantaman ulkopuolelle.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Adverts heard": {
     "value": "Kuullut ilmoitukset",
     "_ai": true,
@@ -2254,6 +2334,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Against time on": {
+    "value": "Päälläoloaikaa vasten",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Against {name}": {
     "value": "Vertaa: {name}",
     "_ai": true,
@@ -2278,6 +2363,11 @@
     "value": "Lentokenttä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Airport\u0004nx_dl_fl_g_iata": {
+    "value": "Lentoasema",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Airport / Country": {
     "value": "Lentokenttä / maa",
@@ -2434,6 +2524,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All adverts": {
+    "value": "Kaikki ilmoitukset",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All bands": {
     "value": "Kaikki kaistat",
     "_ai": true,
@@ -2518,6 +2613,11 @@
     "value": "Kaikki solmut ilmoittavat johdonmukaisen hash-koon.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "All nodes observers ever heard, per day, {from} to {to}.": {
+    "value": "Kaikki solmut, jotka tarkkailijat ovat koskaan kuulleet, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "All observers": {
     "value": "Kaikki tarkkailijat",
@@ -2639,6 +2739,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All {n}": {
+    "value": "Kaikki {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All {n} hops resolved": {
     "value": "Kaikki {n} hyppyä tunnistettu",
     "_ai": true,
@@ -2694,6 +2799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Also repeater {n}": {
+    "value": "Myös toistin {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Always on": {
     "value": "Aina päällä",
     "_ai": true,
@@ -2738,6 +2848,11 @@
     "value": "Ilmoitus on voimassa",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An advert counts once. For a country or area we count receptions.": {
+    "value": "Ilmoitus lasketaan kerran. Maalle tai alueelle laskemme vastaanotot.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An advert is the message a node sends to say it exists. This counts the adverts an observer heard, out of the ones it should have sent in the last {w}. It counts one kind, flood or zero hop, and the card names which.": {
     "value": "Ilmoitus on viesti, jolla solmu kertoo olevansa olemassa. Tämä laskee tarkkailijan kuulemat ilmoitukset niistä, jotka solmun olisi pitänyt lähettää viimeisen {w} aikana. Se laskee yhtä lajia, flood tai nollahyppy, ja kortti kertoo kumpaa.",
@@ -2999,6 +3114,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Another country or area": {
+    "value": "Toinen maa tai alue",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Another node": {
     "value": "Toinen solmu",
     "_ai": true,
@@ -3044,6 +3164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Answers": {
+    "value": "Vastaukset",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Antenna at {a} points": {
     "value": "Antenni kohteessa {a} osoittaa",
     "_ai": true,
@@ -3073,6 +3198,11 @@
     "value": "Antennin korkeus metreinä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Antenna height of {name} in metres": {
+    "value": "Solmun {name} antennin korkeus metreinä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Antenna height, if you know it": {
     "value": "Antennin korkeus, jos tiedät sen",
@@ -3219,6 +3349,11 @@
     "value": "Alueella {area}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Areas": {
+    "value": "Alueet",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Areas from what neighbours hear, with a line to the reported position when it does not match": {
     "value": "Alueet naapurien kuulemien perusteella, ja viiva ilmoitettuun sijaintiin, kun se ei täsmää",
@@ -3529,6 +3664,11 @@
     "value": "Kohteessa {name} ainoa broker-yhteys toimi {p} ajasta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "At {name}, {d} percentage points {word} arrived broken than at {other}.": {
+    "value": "Kohteessa {name} rikki saapui {d} prosenttiyksikköä {word} kuin kohteessa {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "At {name}, {v} of the {n} broker links worked on average.": {
     "value": "Kohteessa {name} toimi keskimäärin {v} {n} broker-yhteydestä.",
@@ -4229,6 +4369,21 @@
     "value": "Lähetä tämän yhteystiedon ilmoitus radio-meshiin",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Broken copies": {
+    "value": "Rikkinäiset kopiot",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Broken packets as a share of everything that arrived, per day, {from} to {to}.": {
+    "value": "Rikkinäiset paketit osuutena kaikesta saapuneesta, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Broken packets as a share of everything that arrived, per hour, {from} to {to}.": {
+    "value": "Rikkinäiset paketit osuutena kaikesta saapuneesta, tunneittain, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Broken pollers": {
     "value": "Rikkinäiset kysyjät",
@@ -5079,6 +5234,11 @@
     "value": "Tarkista paikan päällä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Check repeaters on the way": {
+    "value": "Tarkista toistimet matkan varrella",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Check that it works": {
     "value": "Tarkista, että se toimii",
@@ -6145,6 +6305,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect your radio if you want these checks to count on Ranking.": {
+    "value": "Yhdistä radiosi, jos haluat näiden tarkistusten näkyvän Rankingissa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Connect your radio to add a channel.": {
     "value": "Yhdistä radiosi lisätäksesi kanavan.",
     "_ai": true,
@@ -6464,6 +6629,11 @@
     "value": "CoreScope-instanssi Tšekin verkolle, reaaliaikaisella pakettisyötteellä, solmukartalla ja solmukohtaisilla tilastoilla.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Correct it on GitHub": {
+    "value": "Korjaa se GitHubissa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "Korjaa sijainti solmun asetuksissa; sen seuraava ilmoitus kuljettaa uuden sijainnin.",
@@ -6820,6 +6990,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Count me on Ranking": {
+    "value": "Laske minut mukaan Rankingiin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Count this check for {name}": {
     "value": "Laske tämä tarkistus nimelle {name}",
     "_ai": true,
@@ -6931,9 +7106,9 @@
     "_seeded": "2026-12-23"
   },
   "Counts every node ever heard, not only recently active ones; the Nodes report splits them by last seen.": {
-    "value": "Laskee jokaisen koskaan kuullun solmun, ei vain äskettäin aktiivisia; Nodes-raportti jakaa ne viimeisen havainnon mukaan.",
+    "value": "Laskee jokaisen koskaan kuullun solmun, ei vain äskettäin aktiivisia; Solmut-raportti jakaa ne viimeisen havainnon mukaan.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "Counts only packets heard on these radio settings: {profile}.": {
     "value": "Laskee vain paketit, jotka kuultiin näillä radioasetuksilla: {profile}.",
@@ -7114,6 +7289,11 @@
     "value": "DMC-laiteohjelmisto",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "DMC firmware {n}": {
+    "value": "DMC-laiteohjelmisto {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Danish guides on getting started, radio settings and hardware, with a solar repeater build log and a live analyser.": {
     "value": "Tanskankieliset oppaat aloittamiseen, radioasetuksiin ja laitteistoon, sekä aurinkotoistimen rakennuspäiväkirja ja reaaliaikainen analysaattori.",
@@ -7555,6 +7735,31 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Difference is the last day minus the first. All lines have the same scale.": {
+    "value": "Ero on viimeinen päivä miinus ensimmäinen. Kaikilla viivoilla on sama asteikko.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Difference is the middle of today minus that of the first day, of observers measured on both. All lines have the same scale.": {
+    "value": "Ero on tämän päivän keskikohta miinus ensimmäisen päivän keskikohta, molempina päivinä mitatuista tarkkailijoista. Kaikilla viivoilla on sama asteikko.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Different nodes in an hour, the average per day, {from} to {to}.": {
+    "value": "Eri solmut tunnissa, päivän keskiarvo, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Different nodes observers heard, per day, {from} to {to}.": {
+    "value": "Eri solmut, jotka tarkkailijat kuulivat, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Different nodes the observer heard, per hour, {from} to {to}.": {
+    "value": "Eri solmut, jotka tarkkailija kuuli, tunneittain, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Different packets the observers there heard, per day, {from} to {to}.": {
     "value": "Siellä olevien tarkkailijoiden kuulemat eri paketit, päivittäin, {from}–{to}.",
     "_ai": true,
@@ -7830,6 +8035,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Do you know how high the antenna is above the ground? Fill it in, or leave it empty.": {
+    "value": "Tiedätkö, kuinka korkealla antenni on maanpinnasta? Täytä korkeus tai jätä kenttä tyhjäksi.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Do you run an MQTT broker? Offer it here, and the analyser shows what your observers send to it.": {
     "value": "Ylläpidätkö MQTT-välittäjää? Tarjoa se tässä, niin analysaattori näyttää, mitä tarkkailijasi lähettävät sille.",
     "_ai": true,
@@ -7920,10 +8130,25 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Dots": {
+    "value": "Pisteet",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Down 1 place on the 7 days before": {
     "value": "Laskenut 1 sijan edeltäviin 7 päivään verrattuna",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Down at least 0.1 V": {
+    "value": "Laskenut vähintään 0.1 V",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Down at least 10 kB": {
+    "value": "Laskenut vähintään 10 kB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Down from {place}": {
     "value": "Laskenut sijalta {place}",
@@ -8736,6 +8961,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Every dot is an observer: {x} to the right, {y} upwards.": {
+    "value": "Jokainen piste on tarkkailija: {x} oikealle, {y} ylöspäin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Every firmware stores its settings in a new format.": {
     "value": "Jokainen laiteohjelmisto tallentaa asetuksensa uudessa muodossa.",
     "_ai": true,
@@ -8845,6 +9075,16 @@
     "value": "Jokainen paketin kuuleva tarkkailija laskee sen, joten tämä laskee yhteen kaikkien tarkkailijoiden kuuleman. Vertaa osuuksia.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every packet counts at each observer that heard it, per day, {from} to {to}.": {
+    "value": "Jokainen paketti lasketaan jokaisella sen kuulleella tarkkailijalla, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every packet counts at each observer that heard it, per hour, {from} to {to}.": {
+    "value": "Jokainen paketti lasketaan jokaisella sen kuulleella tarkkailijalla, tunneittain, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Every packet shown was heard direct.": {
     "value": "Jokainen näytetty paketti kuultiin suoraan.",
@@ -9716,6 +9956,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "First day": {
+    "value": "Ensimmäinen päivä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "First heard": {
     "value": "Ensin kuultu",
     "_ai": true,
@@ -10291,6 +10536,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Free memory per day, the average of what the observer reports, {from} to {to}.": {
+    "value": "Vapaa muisti päivittäin, tarkkailijan ilmoittamien arvojen keskiarvo, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Free memory per hour, the average of what the observer reports, {from} to {to}.": {
+    "value": "Vapaa muisti tunneittain, tarkkailijan ilmoittamien arvojen keskiarvo, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Free memory, in bytes": {
     "value": "Vapaa muisti, tavuina",
     "_ai": true,
@@ -10471,10 +10726,25 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "From the battery voltage observers report themselves. Kept 90 days, per hour 10.": {
+    "value": "Akkujännitteestä, jonka tarkkailijat itse ilmoittavat. Säilytetään 90 päivää, tunneittain 10.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the battery voltage {name} reports itself, on {radio}. Kept 90 days, per hour 10.": {
+    "value": "Akkujännitteestä, jonka {name} itse ilmoittaa, taajuudella {radio}. Säilytetään 90 päivää, tunneittain 10.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the counters observers report themselves.": {
     "value": "Laskureista, jotka tarkkailijat itse ilmoittavat.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the counters observers report themselves. Not every observer reports both received and broken packets.": {
+    "value": "Laskureista, jotka tarkkailijat itse ilmoittavat. Kaikki tarkkailijat eivät ilmoita sekä vastaanotettuja että rikkinäisiä paketteja.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the counters observers report themselves. Not every observer reports broken packets.": {
     "value": "Laskureista, jotka tarkkailijat itse ilmoittavat. Kaikki tarkkailijat eivät ilmoita rikkinäisiä paketteja.",
@@ -10506,6 +10776,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the free memory the observer reports itself. About 1 in 3 observers report it.": {
+    "value": "Vapaasta muistista, jonka tarkkailija itse ilmoittaa. Noin 1 tarkkailija 3:sta ilmoittaa sen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the latest report of every observer that sent something in the last 24 hours. {n} of the {total} report this.": {
+    "value": "Jokaisen viimeisten 24 tunnin aikana jotain lähettäneen tarkkailijan viimeisimmästä raportista. {n}/{total} ilmoittaa tämän.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the mesh across Europe": {
     "value": "Meshistä eri puolilta Eurooppaa",
     "_ai": true,
@@ -10515,6 +10795,16 @@
     "value": "Nimestä, jonka ylläpitäjä antoi solmulle.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the neighbour list observers report themselves. Only what they heard directly. Not every observer reports one.": {
+    "value": "Naapuriluettelosta, jonka tarkkailijat itse ilmoittavat. Vain suoraan kuullut. Kaikki tarkkailijat eivät ilmoita sitä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the neighbour list {name} reports itself, on {radio}. Only what it heard directly. Kept 90 days.": {
+    "value": "Naapuriluettelosta, jonka {name} itse ilmoittaa, taajuudella {radio}. Vain suoraan kuullut. Säilytetään 90 päivää.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the newest {n} packets of {window}:": {
     "value": "Ajanjakson {window} uusimmasta {n} paketista:",
@@ -10550,6 +10840,16 @@
     "value": "Perustuu kunkin solmun nimen virtaemojiin. {m} toistinta ei ilmoita virtalähdettä, ja ne jätetään pois.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the send and receive time observers report themselves.": {
+    "value": "Lähetys- ja vastaanottoajasta, jonka tarkkailijat itse ilmoittavat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the send and receive time {name} reports itself, on {radio}.": {
+    "value": "Lähetys- ja vastaanottoajasta, jonka {name} itse ilmoittaa, taajuudella {radio}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the team behind this analyser": {
     "value": "Tämän analysaattorin tiimiltä",
@@ -10591,10 +10891,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From what observers received themselves: directly and over repeaters. Kept 90 days.": {
+    "value": "Siitä, mitä tarkkailijat itse vastaanottivat: suoraan ja toistimien kautta. Säilytetään 90 päivää.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From what the observer reports itself. About 1 in 6 observers report this. It does not report which broker dropped out.": {
     "value": "Perustuu siihen, mitä tarkkailija ilmoittaa itse. Noin 1 tarkkailija 6:sta ilmoittaa tämän. Se ei kerro, mikä välittäjä putosi pois.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From what the observers report themselves, the average per day.": {
+    "value": "Tarkkailijoiden itse ilmoittamista arvoista, päivän keskiarvo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From what {name} itself received, on {radio}: directly and over repeaters. Kept 90 days.": {
+    "value": "Siitä, mitä {name} itse vastaanotti, taajuudella {radio}: suoraan ja toistimien kautta. Säilytetään 90 päivää.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From your browser": {
     "value": "Selaimestasi",
@@ -11091,6 +11406,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Groups with fewer than 5 observers are left out: {n}.": {
+    "value": "Ryhmät, joissa on alle 5 tarkkailijaa, jätetään pois: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Guernsey": {
     "value": "Guernsey",
     "_ai": true,
@@ -11150,6 +11470,11 @@
     "value": "Puolet kaikista linkeistä on alle {median} km pitkiä; pisin ulottuu {max} km.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Half of the observers sit in between": {
+    "value": "Puolet tarkkailijoista on välissä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Half of the traces pass this many repeaters or fewer. Traces without path data do not count.": {
     "value": "Puolet traceista kulkee näin monen toistimen kautta tai vähemmän. Traceja ilman reittitietoja ei lasketa.",
@@ -11696,6 +12021,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Highest\u0004nx_dl_fl_fig_high": {
+    "value": "Suurin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Highest build": {
     "value": "Korkein koontiversio",
     "_ai": true,
@@ -11706,10 +12036,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Highest first": {
+    "value": "Suurin ensin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Highest hour": {
     "value": "Korkein tunti",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Highest noise": {
+    "value": "Korkein kohina",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Highest voltage": {
+    "value": "Korkein jännite",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Hillshade": {
     "value": "Rinnevarjostus",
@@ -12156,6 +12501,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many different names sent a message, per day, {from} to {to}.": {
+    "value": "Kuinka monta eri nimeä lähetti viestin, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Kuinka moni sen kautta kulkenut yksityisviesti ja pyyntö sai vastauksen.",
     "_ai": true,
@@ -12170,6 +12520,11 @@
     "value": "Kuinka moni tarkkailija kuuli sen",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How many observers sit at each value": {
+    "value": "Kuinka monta tarkkailijaa on kussakin arvossa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "How many of each role do we have?": {
     "value": "Montako kutakin roolia meillä on?",
@@ -12641,6 +12996,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the middle": {
+    "value": "Keskellä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, 1 observer heard {name}, in the other hours {lo}.": {
     "value": "Niinä {k} tuntina, joina {top}, 1 tarkkailija kuuli solmun {name}, muina tunteina {lo}.",
     "_ai": true,
@@ -12650,6 +13010,11 @@
     "value": "Niinä {k} tuntina, joina {top}, solmun {name} akun jännite oli {hi} V, muina tunteina {lo} V.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, the channel at {name} was busy {hi} of the time, in the other hours {lo}.": {
+    "value": "Niinä {k} tuntina, joina oli {top}, kanava oli kohteessa {name} varattuna {hi} ajasta, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, the filter of {name} stopped 1 packet an hour, in the other hours {lo}.": {
     "value": "Niinä {k} tuntina, joina {top}, solmun {name} suodatin pysäytti 1 paketin tunnissa, muina tunteina {lo}.",
@@ -12666,10 +13031,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the {k} hours with {top}, {hi} arrived broken at {name}, in the other hours {lo}.": {
+    "value": "Niinä {k} tuntina, joina oli {top}, kohteeseen {name} saapui rikki {hi}, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, {hi} observers heard {name}, in the other hours {lo}.": {
     "value": "Niinä {k} tuntina, joina {top}, {hi} tarkkailijaa kuuli solmun {name}, muina tunteina {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, {name} had {hi} kB of memory free, in the other hours {lo} kB.": {
+    "value": "Niinä {k} tuntina, joina oli {top}, {name}:lla oli {hi} kB vapaata muistia, muina tunteina {lo} kB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, {name} heard 1 node, in the other hours {lo}.": {
+    "value": "Niinä {k} tuntina, joina oli {top}, {name} kuuli 1 solmun, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, {name} heard {hi} nodes, in the other hours {lo}.": {
+    "value": "Niinä {k} tuntina, joina oli {top}, {name} kuuli {hi} solmua, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, {name} received 1 broken packet an hour, in the other hours {lo}.": {
     "value": "Niinä {k} tuntina, joina {top}, {name} vastaanotti 1 rikkinäisen paketin tunnissa, muina tunteina {lo}.",
@@ -12691,6 +13076,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the {k} hours with {top}, {name} relayed 1 packet an hour, in the other hours {lo}.": {
+    "value": "Niinä {k} tuntina, joina oli {top}, {name} välitti tunnissa 1 paketin, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, {name} relayed {hi} packets an hour, in the other hours {lo}.": {
+    "value": "Niinä {k} tuntina, joina oli {top}, {name} välitti tunnissa {hi} pakettia, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, {name} sent 1 packet an hour, in the other hours {lo}.": {
     "value": "Niinä {k} tuntina, joina {top}, {name} lähetti 1 paketin tunnissa, muina tunteina {lo}.",
     "_ai": true,
@@ -12700,6 +13095,11 @@
     "value": "Niinä {k} tuntina, joina {top}, {name} lähetti {hi} pakettia tunnissa, muina tunteina {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, {name} was sending {hi} of the time, in the other hours {lo}.": {
+    "value": "Niinä {k} tuntina, joina oli {top}, {name} lähetti {hi} ajasta, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In this period, the first day with a count of sent packets is {date}.": {
     "value": "Tällä jaksolla ensimmäinen päivä, jolta on lähetettyjen pakettien määrä, on {date}.",
@@ -12730,6 +13130,26 @@
     "value": "Konsolissasi asetat logon, värit ja alueen, sitten julkaiset. Haluatko oman verkkotunnuksen, esimerkiksi analyzer.yourdomain.xyz? Lisää se Verkkotunnus-näkymässä. Se näyttää DNS-tietueet, ovatko ne oikein ja mitä puuttuu. Sitten me asetamme varmenteen. Arvostamme linkkiä sivustoltasi osoitteeseen meshcore-analyzer.eu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In {name}, 1 sender wrote on an average day.": {
+    "value": "Kanavalle {name} kirjoitti keskimääräisenä päivänä 1 lähettäjä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In {name}, 1 {word} sender wrote a day than in {other}.": {
+    "value": "Kanavalle {name} kirjoitti päivässä 1 lähettäjä {word} kuin kanavalle {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In {name}, {d} {word} senders wrote a day than in {other}.": {
+    "value": "Kanavalle {name} kirjoitti päivässä {d} lähettäjää {word} kuin kanavalle {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In {name}, {n} senders wrote on an average day.": {
+    "value": "Kanavalle {name} kirjoitti keskimääräisenä päivänä {n} lähettäjää.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In {n} languages.": {
     "value": "{n} kielellä.",
@@ -12990,6 +13410,16 @@
     "value": "Mansaari",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "It answered, but its position may be wrong. We saved nothing.": {
+    "value": "Se vastasi, mutta sen sijainti voi olla väärä. Emme tallentaneet mitään.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "It answered, but the check was not saved.": {
+    "value": "Se vastasi, mutta tarkistusta ei tallennettu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "It does not work through MeshMonitor's virtual node, because that does not pass the key on.": {
     "value": "Tämä ei toimi MeshMonitorin virtuaalisen solmun kautta, koska se ei välitä avainta eteenpäin.",
@@ -13476,6 +13906,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Largest fall first": {
+    "value": "Suurin lasku ensin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Largest rise first": {
+    "value": "Suurin nousu ensin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Last": {
     "value": "Viimeksi",
     "_ai": true,
@@ -13821,6 +14261,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Least memory": {
+    "value": "Vähiten muistia",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Leave full screen": {
     "value": "Poistu koko näytöstä",
     "_ai": true,
@@ -14101,6 +14546,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link length": {
+    "value": "Yhteyden pituus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Link margin": {
     "value": "Linkkivara",
     "_ai": true,
@@ -14180,6 +14630,11 @@
     "value": "Linkit, jotka kuultiin viimeisen {window} aikana",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Links last seen in this period, between two nodes with a position.": {
+    "value": "Tällä jaksolla viimeksi nähdyt yhteydet kahden sijainnin omaavan solmun välillä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Links on SF7": {
     "value": "Yhteydet SF7:llä",
@@ -14856,6 +15311,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Logins": {
+    "value": "Kirjautumiset",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Logo, images, wallpapers and a text about the site": {
     "value": "Logo, kuvat, taustakuvat ja teksti sivustosta",
     "_ai": true,
@@ -14991,10 +15451,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Lowest\u0004nx_dl_fl_fig_low": {
+    "value": "Pienin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Lowest day": {
     "value": "Matalin päivä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Lowest first": {
+    "value": "Pienin ensin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Lowest free memory since start: {kb} kB": {
     "value": "Vähin vapaa muisti käynnistyksestä: {kb} kB",
@@ -15006,6 +15476,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Lowest noise": {
+    "value": "Matalin kohina",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Lowest to highest": {
     "value": "Pienimmästä suurimpaan",
     "_ai": true,
@@ -15015,6 +15490,11 @@
     "value": "Pienin kelvollinen sarjanumero",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Lowest voltage": {
+    "value": "Matalin jännite",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Luxembourg": {
     "value": "Luxemburg",
@@ -16161,6 +16641,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Message length\u0004nx_dl_card_msglen": {
+    "value": "Viestin pituus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Message length is in characters of decrypted text, so only readable channels count.": {
     "value": "Viestin pituus lasketaan puretun tekstin merkkeinä, joten vain luettavat kanavat lasketaan.",
     "_ai": true,
@@ -16276,6 +16761,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages with a region": {
+    "value": "Viestit, joilla on alue",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Messages with “{q}”": {
     "value": "Viestit, joissa on ”{q}”",
     "_ai": true,
@@ -16310,6 +16800,21 @@
     "value": "Mittari: {metric}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Middle": {
+    "value": "Keskikohta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Middle of {beside}": {
+    "value": "Keskikohta: {beside}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Middle, {unit}": {
+    "value": "Keskikohta, {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Min": {
     "value": "Min.",
@@ -16481,6 +16986,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "More observers also hear more packets.": {
+    "value": "Useampi tarkkailija kuulee myös useampia paketteja.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "More packet types": {
     "value": "Lisää pakettityyppejä",
     "_ai": true,
@@ -16570,6 +17080,11 @@
     "value": "Useimmat tunnit: {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Most memory": {
+    "value": "Eniten muistia",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Most observed": {
     "value": "Eniten havaitut",
@@ -17021,6 +17536,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Network and places": {
+    "value": "Verkko ja paikat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Network overview": {
     "value": "Verkon yleiskatsaus",
     "_ai": true,
@@ -17155,6 +17675,11 @@
     "value": "Uusi profiili…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "New repeaters": {
+    "value": "Uudet toistimet",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "New repeaters / month": {
     "value": "Uudet toistimet / kuukausi",
@@ -17636,6 +18161,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "No difference with fewer than {d} days measured.": {
+    "value": "Ei eroa, jos mitattuja päiviä on alle {d}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No direct neighbours heard": {
     "value": "Suoria naapureita ei kuultu",
     "_ai": true,
@@ -18091,6 +18621,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No new repeaters to count. A repeater counts once for each radio.": {
+    "value": "Ei uusia laskettavia toistimia. Toistin lasketaan kerran kutakin radiota kohden.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No node is heard without a signal.": {
     "value": "Yhtään solmua ei kuulla ilman signaalia.",
     "_ai": true,
@@ -18235,6 +18770,11 @@
     "value": "Mikään tarkkailija täällä ei vastaa hakua {q}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer in this choice reports this.": {
+    "value": "Mikään tämän valinnan tarkkailija ei ilmoita tätä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No observer in this selection reports its radio settings, so we cannot estimate how long packets took on air. Pick Packets or Bytes.": {
     "value": "Yksikään tarkkailija tässä valinnassa ei ilmoita radioasetuksiaan, joten emme voi arvioida, kauanko paketit olivat ilmassa. Valitse Paketit tai Tavut.",
@@ -19046,6 +19586,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Node types": {
+    "value": "Solmutyypit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Node types / day": {
     "value": "Solmutyypit / päivä",
     "_ai": true,
@@ -19096,6 +19641,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes ever heard": {
+    "value": "Koskaan kuullut solmut",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes heard": {
     "value": "Kuullut solmut",
     "_ai": true,
@@ -19125,6 +19675,11 @@
     "value": "Solmut, jotka kuultiin viimeisen {range} aikana. Aseta jakso yläpalkista.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nodes heard per hour": {
+    "value": "Kuullut solmut tunnissa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Nodes heard there in the 30 days up to and including each day, {from} to {to}.": {
     "value": "Siellä kuullut solmut kunkin päivän ja sitä edeltävien 30 päivän aikana, {from}–{to}.",
@@ -19416,6 +19971,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not all checks count yet. Turn the switch off and on to try again.": {
+    "value": "Kaikkia tarkistuksia ei vielä lasketa. Kytke kytkin pois ja takaisin päälle yrittääksesi uudelleen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Not asked yet": {
     "value": "Ei vielä pyydetty",
     "_ai": true,
@@ -19676,6 +20236,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not saved. A height can be added up to 24 hours after the check.": {
+    "value": "Ei tallennettu. Voit lisätä korkeuden enintään 24 tuntia tarkistuksen jälkeen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Not saved. Try again.\u0004nx_mapper_auto_f": {
+    "value": "Ei tallennettu. Yritä uudelleen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Not shared right now. Reload the page later to try again.": {
     "value": "Ei jaettu juuri nyt. Lataa sivu myöhemmin uudelleen ja yritä taas.",
     "_ai": true,
@@ -19875,6 +20445,11 @@
     "value": "Nyt {v}. Napauta pistettä.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Now, {unit}": {
+    "value": "Nyt, {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Number": {
     "value": "Numero",
@@ -20166,6 +20741,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers that heard at least one packet, per day, {from} to {to}.": {
+    "value": "Tarkkailijat, jotka kuulivat vähintään yhden paketin, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Observers that heard at least one packet, per hour, {from} to {to}.": {
+    "value": "Tarkkailijat, jotka kuulivat vähintään yhden paketin, tunneittain, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Observers that heard its adverts with no repeater in between, in the last {w}.": {
     "value": "Tarkkailijat, jotka kuulivat sen ilmoitukset ilman välissä olevaa toistinta, viimeisen {w} aikana.",
     "_ai": true,
@@ -20226,6 +20811,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers with a value far from the rest are not in the picture: {n}.": {
+    "value": "Tarkkailijat, joiden arvo on kaukana muista, eivät ole kuvassa: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Observers with at least one clock-skew detection in the last 24 h.": {
     "value": "Tarkkailijat, joilla on vähintään yksi kellon vinoumahavainto viimeisen 24 h aikana.",
     "_ai": true,
@@ -20265,6 +20855,16 @@
     "value": "Naapuriensa lähettämästä {name} välitti {d} prosenttiyksikköä {word} kuin {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of what {name} received, {v} arrived broken in an average hour.": {
+    "value": "Siitä, mitä {name} vastaanotti, {v} saapui rikki keskimääräisen tunnin aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of what {name} received, {v} arrived broken on an average day.": {
+    "value": "Siitä, mitä {name} vastaanotti, {v} saapui rikki keskimääräisenä päivänä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Of {heard} floods from {from}, {node} sent {passed} on: {pct}": {
     "value": "{heard} floodista, jotka tulivat solmulta {from}, {node} välitti {passed}: {pct}",
@@ -20481,6 +21081,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the longest": {
+    "value": "Pisimpään päällä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the map": {
     "value": "Kartalla",
     "_ai": true,
@@ -20490,6 +21095,11 @@
     "value": "Alueiden kartalla",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the shortest": {
+    "value": "Lyhimmän ajan päällä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the two-way share board, a share from few neighbours ranks lower: 19 of 20 (95 %) goes above 11 of 11 (100 %).": {
     "value": "Kaksisuuntaisen osuuden taululla harvoista naapureista laskettu osuus sijoittuu alemmas: 19/20 (95 %) menee 11/11 (100 %) edelle.",
@@ -20531,6 +21141,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, the channel at {name} was busy {hi} of the time, on the other days {lo}.": {
+    "value": "Niinä {k} päivänä, joina oli {top}, kanava oli kohteessa {name} varattuna {hi} ajasta, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, the clock of {name} was off by {hi}, on the other days by {lo}.": {
     "value": "Niinä {k} päivänä, joina oli {top}, solmun {name} kello heitti {hi}, muina päivinä {lo}.",
     "_ai": true,
@@ -20555,6 +21170,11 @@
     "value": "Niinä {k} päivänä, joina oli {top}, solmun {name} signaalinvoimakkuus oli {hi} dBm, muina päivinä {lo} dBm.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {hi} arrived broken at {name}, on the other days {lo}.": {
+    "value": "Niinä {k} päivänä, joina oli {top}, kohteeseen {name} saapui rikki {hi}, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, {hi} observers heard {name}, on the other days {lo}.": {
     "value": "Niinä {k} päivänä, joina oli {top}, {hi} tarkkailijaa kuuli solmun {name}, muina päivinä {lo}.",
@@ -20591,6 +21211,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, {name} heard 1 node an hour, on the other days {lo}.": {
+    "value": "Niinä {k} päivänä, joina oli {top}, {name} kuuli tunnissa 1 solmun, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, {name} heard 1 node directly, on the other days {lo}.": {
     "value": "Niinä {k} päivänä, joina oli {top}, {name} kuuli suoraan 1 solmun, muina päivinä {lo}.",
     "_ai": true,
@@ -20605,6 +21230,11 @@
     "value": "Niinä {k} päivänä, joina oli {top}, {name} kuuli 1 yksilöllisen paketin päivässä, muina päivinä {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {name} heard {hi} nodes an hour, on the other days {lo}.": {
+    "value": "Niinä {k} päivänä, joina oli {top}, {name} kuuli tunnissa {hi} solmua, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, {name} heard {hi} nodes directly, on the other days {lo}.": {
     "value": "Niinä {k} päivänä, joina oli {top}, {name} kuuli suoraan {hi} solmua, muina päivinä {lo}.",
@@ -20675,6 +21305,11 @@
     "value": "Niinä {k} päivänä, joina oli {top}, {name} kävi {hi} hex-solussa päivässä, muina päivinä {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {name} was sending {hi} of the time, on the other days {lo}.": {
+    "value": "Niinä {k} päivänä, joina oli {top}, {name} lähetti {hi} ajasta, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On this page": {
     "value": "Tällä sivulla",
@@ -20771,6 +21406,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One column per day, one colour per number of observers that heard the packet, {from} to {to}.": {
+    "value": "Yksi sarake päivää kohti, yksi väri sen mukaan, montako tarkkailijaa kuuli paketin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One column per day, one colour per type of packet, {from} to {to}.": {
+    "value": "Yksi sarake päivää kohti, yksi väri pakettityyppiä kohti, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One date": {
     "value": "Yksi päivä",
     "_ai": true,
@@ -20836,6 +21481,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One observer reports this: {mid}.": {
+    "value": "Yksi tarkkailija ilmoittaa tämän: {mid}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One of {count} repeaters with this 1 byte ID.": {
     "value": "Yksi {count} toistimesta, joilla on tämä 1 tavun ID.",
     "_ai": true,
@@ -20861,10 +21511,30 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "One packet that 5 observers hear counts 5 times here. Under Traffic it counts once.": {
+    "value": "Paketti, jonka 5 tarkkailijaa kuulee, lasketaan tässä 5 kertaa. Liikenne-kohdassa se lasketaan kerran.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One per visitor. Make it count.": {
     "value": "Yksi kävijää kohden. Käytä se hyvin.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per area, one cell per day, {from} to {to}.": {
+    "value": "Yksi rivi aluetta kohti, yksi solu päivää kohti, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per channel, one cell per day, {from} to {to}.": {
+    "value": "Yksi rivi kanavaa kohti, yksi solu päivää kohti, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Yksi rivi kutakin naapuria kohden, yksi solu päivää kohden keskimääräisellä SNR:llä, {from}–{to}. Voimakkaampi väri on parempi signaali.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One row per neighbour, one cell per day, {from} to {to}.": {
     "value": "Yksi rivi naapuria kohden, yksi solu päivää kohden, {from}–{to}.",
@@ -20890,6 +21560,11 @@
     "value": "Yksi sekunti näyttää {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One value of every observer, side by side": {
+    "value": "Jokaisen tarkkailijan yksi arvo rinnakkain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One way": {
     "value": "Yksi suunta",
@@ -20951,6 +21626,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only a number, no names. Who changes name counts twice.": {
+    "value": "Vain määrä, ei nimiä. Nimensä vaihtava lasketaan kahdesti.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only cells inside the rectangle in the Area field above count.": {
     "value": "Vain yllä olevan Alue-kentän suorakulmion sisällä olevat solut lasketaan.",
     "_ai": true,
@@ -20961,15 +21641,60 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only channels we have the key of. Each message counts once.": {
+    "value": "Vain kanavat, joiden avain meillä on. Jokainen viesti lasketaan kerran.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Vain toistimille, jotka ovat myös tarkkailijoita. Sen oma laskuri sisältää sen omat ilmoitukset. Vain tunnit, joina se ilmoitti itsestään, lasketaan. Säilytetään 30 päivää.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only for the whole mesh. A country or area opens the list of measures.": {
+    "value": "Vain koko meshille. Maa tai alue avaa mittarien luettelon.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
+    "value": "Vain koko meshille. Paketti lasketaan jokaisella sen kuulleella tarkkailijalla. Vain koko meshin läpi kulkevat pyynnöt ja niiden vastaukset.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Vain koko meshille. Jokainen tarkkailijan vastaanotto lasketaan, suoraan ja toistimien kautta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Every reception by an observer counts.": {
+    "value": "Vain koko meshille. Jokainen tarkkailijan vastaanotto lasketaan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Vain koko meshille. Uusi tarkoittaa uutta tarkkailijoillemme: toistin on voinut olla päällä pidempään.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Nodes that are silent now count too.": {
+    "value": "Vain koko meshille. Myös nyt hiljaiset solmut lasketaan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Only messages in channels, also the ones we cannot read.": {
+    "value": "Vain koko meshille. Vain kanavien viestit, myös ne, joita emme voi lukea.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only frames that observers in {where} heard count here. Change the filter or pick a longer window.": {
     "value": "Tässä lasketaan vain kehykset, jotka tarkkailijat alueella {where} kuulivat. Muuta suodatinta tai valitse pidempi aikaväli.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
+    "value": "Vain ilmoituksista, koko meshille. Jokainen tarkkailijan vastaanotto lasketaan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Vain ilmoituksista.",
@@ -21466,6 +22191,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Open the node": {
+    "value": "Avaa solmu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Open the node page": {
     "value": "Avaa solmun sivu",
     "_ai": true,
@@ -21570,6 +22300,11 @@
     "value": "Avaa hyppyjakauman.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Opens the map with every observer path of the most-received request of this pair that day. Paths are kept for about 14 days.": {
+    "value": "Avaa kartan, jossa on tämän parin sen päivän useimmin vastaanotetun pyynnön jokainen tarkkailijareitti. Reitit säilytetään noin 14 päivää.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Opens the requests that named no provider, newest first.": {
     "value": "Avaa pyynnöt, jotka eivät nimenneet toimittajaa, uusin ensin.",
@@ -21991,6 +22726,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packet size\u0004nx_rrf_size": {
+    "value": "Paketin koko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Packet sources": {
     "value": "Pakettilähteet",
     "_ai": true,
@@ -22010,6 +22750,11 @@
     "value": "Pakettityypit",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packet types\u0004nx_dl_fig_rows_ntypes": {
+    "value": "Pakettityypit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Packet types\u0004nx_pkts_types": {
     "value": "Pakettityypit",
@@ -22130,6 +22875,11 @@
     "value": "Sen välittämät paketit, päivittäin, {from}–{to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets it relayed, per hour, {from} to {to}.": {
+    "value": "Sen välittämät paketit tunneittain, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Packets per country": {
     "value": "Paketit maittain",
@@ -22751,6 +23501,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Per day, last 30 days": {
+    "value": "Päivittäin, viimeiset 30 päivää",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Per hour": {
     "value": "Tunnissa",
     "_ai": true,
@@ -22760,6 +23515,11 @@
     "value": "Vuorokauden tunneittain",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Per hour works for reach, noise floor, packets received and sent, receive errors, packets filtered, battery, free memory, messages, traffic, active observers, receptions, packets relayed, channel busy, time on air, share received broken, messages with a region and nodes heard, up to 7 days.": {
+    "value": "Tunneittainen näkymä toimii näille: kantama, kohinataso, vastaanotetut ja lähetetyt paketit, vastaanottovirheet, suodatetut paketit, akku, vapaa muisti, viestit, liikenne, aktiiviset tarkkailijat, vastaanotot, välitetyt paketit, kanava varattuna, lähetysaika, rikki vastaanotettujen osuus, viestit, joissa on alue, ja kuullut solmut, enintään 7 päivää.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Per hour, from the counters in the status reports. The bars show the frames heard in that hour.": {
     "value": "Tunneittain, tilaraporttien laskureista. Palkit näyttävät kyseisellä tunnilla kuullut kehykset.",
@@ -22981,10 +23741,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Pick a second measure. Every observer then becomes one dot.": {
+    "value": "Valitse toinen mittari. Jokaisesta tarkkailijasta tulee silloin yksi piste.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Pick a second node. Its bars stand beside the first ones.": {
     "value": "Valitse toinen solmu. Sen palkit näkyvät ensimmäisten vieressä.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a second node. You get one grid with the difference between the two.": {
+    "value": "Valitse toinen solmu. Saat yhden ruudukon, joka näyttää niiden eron.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a second observer. You get one grid with the difference between the two.": {
     "value": "Valitse toinen tarkkailija. Saat yhden ruudukon, jossa näkyy niiden ero.",
@@ -23005,6 +23775,16 @@
     "value": "Valitse toinen suodatin",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick another group, or set the filter to all observers.": {
+    "value": "Valitse toinen ryhmä tai aseta suodatin kaikkiin tarkkailijoihin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick another measure of this place, or a second country or area.": {
+    "value": "Valitse tämän paikan toinen mittari tai toinen maa tai alue.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick another measure of this radio, or a second node.": {
     "value": "Valitse tämän radion toinen mittari tai toinen solmu.",
@@ -23075,6 +23855,11 @@
     "value": "Valitse alueesi, niin näet, miten sillä menee tänään ja sen osuuden meshistä.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick {name} to compare": {
+    "value": "Valitse {name} vertailuun",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Jos valitset useita lentokenttiä kerralla, kahdella niistä kuultu paketti lasketaan kahdesti. Siksi eri pakettien määrä näkyy vain yhdelle lentokentälle, koko maalle tai koko verkolle.",
@@ -23481,6 +24266,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Press Home: the readout stays above your other app.": {
+    "value": "Paina Koti-painiketta: lukema pysyy toisen sovelluksesi päällä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Press Play to watch this window in 24 seconds.": {
     "value": "Paina Toista, niin näet tämän aikaikkunan 24 sekunnissa.",
     "_ai": true,
@@ -23751,6 +24541,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Put them against each other in one chart": {
+    "value": "Vertaa niitä toisiinsa yhdessä kaaviossa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Put these lines in the env file of the ingestor. The other steps are in docs/deploying.md, under \"A broker somebody offered\".": {
     "value": "Lisää nämä rivit ingestorin env-tiedostoon. Muut vaiheet ovat tiedostossa docs/deploying.md kohdassa \"A broker somebody offered\".",
     "_ai": true,
@@ -23930,6 +24725,11 @@
     "value": "RSSI-jakauma, viimeinen hyppy",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "RSSI in dBm": {
+    "value": "RSSI (dBm)",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "RSSI over time": {
     "value": "RSSI ajan mittaan",
@@ -24666,6 +25466,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Receptions per day, one colour per kind, {from} to {to}.": {
+    "value": "Vastaanotot päivittäin, yksi väri lajia kohti, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Receptions per hour in {where}, by packet type.": {
     "value": "Vastaanotot tunnissa, {where}, pakettityypeittäin.",
     "_ai": true,
@@ -25012,7 +25817,7 @@
     "_seeded": "2026-12-23"
   },
   "Relays for / to": {
-    "value": "Välittää kenelle / kenelle",
+    "value": "Välittää keneltä / kenelle",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -25236,6 +26041,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Repeater checked: {name}": {
+    "value": "Toistin tarkistettu: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeater checklist": {
     "value": "Toistimen tarkistuslista",
     "_ai": true,
@@ -25310,6 +26120,11 @@
     "value": "Toistimet ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Repeaters an observer heard for the first time, per day, {from} to {to}.": {
+    "value": "Toistimet, jotka tarkkailija kuuli ensimmäistä kertaa, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Repeaters and all nodes heard in the last 7 days.": {
     "value": "Viimeisten 7 päivän aikana kuullut toistimet ja kaikki solmut.",
@@ -25531,6 +26346,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Report this": {
+    "value": "Ilmoittaa tämän",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Report what your node hears": {
     "value": "Raportoi, mitä solmusi kuulee",
     "_ai": true,
@@ -25630,6 +26450,11 @@
     "value": "Pyynnöille suunniteltiin myös {n} muuta reittiä.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Requests and answers": {
+    "value": "Pyynnöt ja vastaukset",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Requests by provider": {
     "value": "Pyynnöt tarjoajittain",
@@ -26321,6 +27146,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SNR in dB": {
+    "value": "SNR (dB)",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR now": {
     "value": "SNR nyt",
     "_ai": true,
@@ -26330,6 +27160,11 @@
     "value": "SNR hypyittäin",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR per neighbour": {
+    "value": "SNR naapureittain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR per neighbour over time": {
     "value": "SNR naapureittain ajan mittaan",
@@ -26370,6 +27205,11 @@
     "value": "LoU",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Same place": {
+    "value": "Sama paikka",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Same place as the 7 days before": {
     "value": "Sama sija kuin edeltävinä 7 päivänä",
@@ -26426,6 +27266,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Save height": {
+    "value": "Tallenna korkeus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Save history on this device": {
     "value": "Tallenna historia tälle laitteelle",
     "_ai": true,
@@ -26445,6 +27290,11 @@
     "value": "Tallennetut",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Saved\u0004nx_mapper_auto_saved": {
+    "value": "Tallennettu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Saved.": {
     "value": "Tallennettu.",
@@ -26785,6 +27635,11 @@
     "value": "Katso verkko",
     "_ai": true,
     "_seeded": "2026-10-21"
+  },
+  "See the noise": {
+    "value": "Näytä kohina",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "See the spot": {
     "value": "Katso paikka",
@@ -27791,6 +28646,56 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Share of the links per length, {from} to {to}.": {
+    "value": "Yhteyksien osuus pituuden mukaan, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the messages in channels that is meant for a region, per day, {from} to {to}.": {
+    "value": "Kanavien viesteistä alueelle tarkoitettujen osuus, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the messages in channels that is meant for a region, per hour, {from} to {to}.": {
+    "value": "Kanavien viesteistä alueelle tarkoitettujen osuus, tunneittain, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the receptions per RSSI, {from} to {to}.": {
+    "value": "Vastaanottojen osuus RSSI:n mukaan, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the receptions per SNR, {from} to {to}.": {
+    "value": "Vastaanottojen osuus SNR:n mukaan, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the receptions per size, {from} to {to}.": {
+    "value": "Vastaanottojen osuus koon mukaan, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio itself was sending, per day, {from} to {to}.": {
+    "value": "Osuus ajasta, jonka radio itse lähetti, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio itself was sending, per hour, {from} to {to}.": {
+    "value": "Osuus ajasta, jonka radio itse lähetti, tunneittain, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio was receiving a packet, per day, {from} to {to}.": {
+    "value": "Osuus ajasta, jonka radio vastaanotti pakettia, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio was receiving a packet, per hour, {from} to {to}.": {
+    "value": "Osuus ajasta, jonka radio vastaanotti pakettia, tunneittain, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the {n} channel messages it relayed, counted in whole UTC days.": {
     "value": "Osuus sen välittämistä {n} kanavaviestistä, laskettu kokonaisina UTC-päivinä.",
     "_ai": true,
@@ -27835,6 +28740,11 @@
     "value": "Eteenpäin välitetty osuus",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Share received broken": {
+    "value": "Rikkinäisenä vastaanotettujen osuus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Share the Wrapped": {
     "value": "Jaa Wrapped",
@@ -28326,6 +29236,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show the readout above other apps": {
+    "value": "Näytä lukema muiden sovellusten päällä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Show the repeaters of one scope": {
     "value": "Näytä yhden rajauksen toistimet",
     "_ai": true,
@@ -28410,6 +29325,11 @@
     "value": "Näytä {n} lisää",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show {n} more of {total}": {
+    "value": "Näytä {n} lisää, yhteensä {total}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Show {n} more rows ({left} left)": {
     "value": "Näytä {n} riviä lisää ({left} jäljellä)",
@@ -28690,6 +29610,11 @@
     "value": "Näyttää {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Side by side works for two measures of the same radio or the same place, not for who hears it, messages or regions.": {
+    "value": "Rinnakkain toimii kahdelle saman radion tai saman paikan mittarille, ei sille, kuka sen kuulee, viesteille tai alueille.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Sightings": {
     "value": "Havainnot",
@@ -29236,6 +30161,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sorted by what each observer reports now.": {
+    "value": "Järjestetty sen mukaan, mitä kukin tarkkailija ilmoittaa nyt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Sound": {
     "value": "Ääni",
     "_ai": true,
@@ -29351,6 +30281,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Split by": {
+    "value": "Jaa ryhmiin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Spoken": {
     "value": "Kieli",
     "_ai": true,
@@ -29375,6 +30310,16 @@
     "value": "Hajonta",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Spread of RSSI": {
+    "value": "RSSI:n jakauma",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Spread of SNR": {
+    "value": "SNR:n jakauma",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Spread of hops": {
     "value": "Hyppyjen jakauma",
@@ -29861,6 +30806,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Strongest": {
+    "value": "Vahvin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Strongest neighbours": {
     "value": "Vahvimmat naapurit",
     "_ai": true,
@@ -29925,6 +30875,11 @@
     "value": "Epäilty",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Swap the axes": {
+    "value": "Vaihda akselit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Sweden": {
     "value": "Ruotsi",
@@ -30641,6 +31596,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The USB port did not open. Another program or tab may be using it. Close that program or tab, then try again.": {
+    "value": "USB-portti ei avautunut. Toinen ohjelma tai välilehti voi käyttää sitä. Sulje se ohjelma tai välilehti ja yritä uudelleen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The V3 without a screen. A bare board: add a case, an antenna and a battery.": {
     "value": "V3 ilman näyttöä. Paljas levy: lisää kotelo, antenni ja akku.",
     "_ai": true,
@@ -30871,6 +31831,26 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The channel at {name} is busiest between {from} and {to}: {v} of the time, against {low} at {lowAt}.": {
+    "value": "Kanava kohteessa {name} on vilkkain klo {from}–{to}: {v} ajasta, kun klo {lowAt} osuus on {low}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The channel at {name} was busy {v} of the time in an average hour.": {
+    "value": "Kanava oli kohteessa {name} varattuna {v} ajasta keskimääräisen tunnin aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The channel at {name} was busy {v} of the time on an average day.": {
+    "value": "Kanava kohteessa {name} oli keskimääräisenä päivänä varattuna {v} ajasta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The channel at {name} was {d} percentage points {word} busy than at {other}.": {
+    "value": "Kanava kohteessa {name} oli varattuna {d} prosenttiyksikköä {word} kuin kohteessa {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The channel hash is a 1-byte code made from the channel's key. Packets on the same channel have the same hash. Different channels can share a hash too, so a match is not proof. We use the message authentication code (MAC) to check whether a key fits.": {
     "value": "Kanavan tiiviste on 1 tavun koodi, joka lasketaan kanavan avaimesta. Saman kanavan paketeilla on sama tiiviste. Eri kanavilla voi myös olla sama tiiviste, joten osuma ei ole todiste. Käytämme viestin todennuskoodia (MAC) tarkistaaksemme, sopiiko avain.",
     "_ai": true,
@@ -31046,10 +32026,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The difference is largest between {from} and {to}: the channel at {hi} is then busy for {v} of the time more than at {lo}.": {
+    "value": "Ero on suurin klo {from}–{to}: kanava kohteessa {hi} on silloin varattuna {v} ajasta enemmän kuin kohteessa {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The difference is largest between {from} and {to}: {hi} then receives {v} an hour more than {lo}.": {
     "value": "Ero on suurin välillä {from}–{to}: silloin {hi} vastaanottaa {v} tunnissa enemmän kuin {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The difference is largest between {from} and {to}: {hi} then relays {v} an hour more than {lo}.": {
+    "value": "Ero on suurin klo {from}–{to}: {hi} välittää silloin {v} tunnissa enemmän kuin {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The difference is largest between {from} and {to}: {hi} then sends for {v} of the time more than {lo}.": {
+    "value": "Ero on suurin klo {from}–{to}: {hi} lähettää silloin {v} ajasta enemmän kuin {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The e-paper screen stays readable in sunlight. No battery included.": {
     "value": "E-paperinäyttö pysyy luettavana auringonvalossa. Akku ei sisälly.",
@@ -31196,6 +32191,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The floating readout did not open in this browser.": {
+    "value": "Kelluva lukema ei avautunut tässä selaimessa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The flood packets this observer heard in the last 30 days. A packet that reached it twice counts once.": {
     "value": "Floodipaketit, jotka tämä tarkkailija kuuli viimeisen 30 päivän aikana. Kahdesti tullut paketti lasketaan kerran.",
     "_ai": true,
@@ -31311,6 +32311,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The latest report of every observer": {
+    "value": "Jokaisen tarkkailijan viimeisin raportti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The latest report per observer, from high to low.": {
+    "value": "Viimeisin raportti tarkkailijaa kohden, suurimmasta pienimpään.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The latest report per observer, from low to high.": {
+    "value": "Viimeisin raportti tarkkailijaa kohden, pienimmästä suurimpaan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The latest transmissions attributed to this node.": {
     "value": "Viimeisimmät tälle solmulle kohdistetut lähetykset.",
     "_ai": true,
@@ -31320,6 +32335,11 @@
     "value": "Opittu mesh-verkon graafi: kuka välittää kenelle. Siirrä vetämällä, zoomaa vierittämällä tai nipistämällä, valitse solmu nähdäksesi tiedot.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The line joins the middle of six equal groups of observers, from left to right.": {
+    "value": "Viiva yhdistää kuuden yhtä suuren tarkkailijaryhmän keskikohdat vasemmalta oikealle.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The links did not load. Retrying in a minute.": {
     "value": "Yhteydet eivät latautuneet. Yritetään uudelleen minuutin kuluttua.",
@@ -31471,15 +32491,65 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The middle battery voltage of {who} stayed at {b}.": {
+    "value": "Ryhmän {who} akkujännitteen keskikohta pysyi arvossa {b}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle battery voltage of {who} went from {a} to {b}.": {
+    "value": "Ryhmän {who} akkujännitteen keskikohta muuttui arvosta {a} arvoon {b}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle noise floor of {who} stayed at {b}.": {
+    "value": "Ryhmän {who} kohinatason keskikohta pysyi arvossa {b}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle noise floor of {who} went from {a} to {b}.": {
+    "value": "Ryhmän {who} kohinatason keskikohta muuttui arvosta {a} arvoon {b}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle of {who} stayed at {b} of free memory.": {
+    "value": "Ryhmän {who} keskikohta pysyi vapaan muistin osalta arvossa {b}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle of {who} went from {a} to {b} of free memory.": {
+    "value": "Ryhmän {who} keskikohta muuttui vapaan muistin osalta arvosta {a} arvoon {b}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The middle value of the SNR of all receptions in the period, to the nearest half dB. Each value comes from the last radio that sent the packet. Over hops that is a repeater.": {
     "value": "Jakson kaikkien vastaanottojen SNR:n keskimmäinen arvo puolen dB:n tarkkuudella. Jokainen arvo tulee radiosta, joka lähetti paketin viimeisenä. Hyppyjen yli se on toistin.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The middle value {group}, from high to low.": {
+    "value": "Keskiarvo {group}, suurimmasta pienimpään.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle value {group}, from low to high.": {
+    "value": "Keskiarvo {group}, pienimmästä suurimpaan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle, {unit}": {
+    "value": "Keskikohta, {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The minute Play starts from, 10 minutes ago at the latest. The map shows the nodes at that moment.": {
     "value": "Minuutti, josta Toista alkaa, viimeistään 10 minuuttia sitten. Kartta näyttää solmut sillä hetkellä.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The name of your radio then shows on Repeaters checked.": {
+    "value": "Radiosi nimi näkyy silloin kohdassa Tarkistetut toistimet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Täällä näkyvä nimi on se, jonka solmusi lähettää ilmoituksessaan. Valitset sen itse, joten valitse nimi, jonka kaikki saavat lukea.",
@@ -31866,6 +32936,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The position is right, within {m} m. Repeater {n} of this session.": {
+    "value": "Sijainti on oikein, {m} m:n tarkkuudella. Tämän istunnon toistin {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The position of this node does not match what is heard, so there are no distances.": {
     "value": "Tämän solmun sijainti ei vastaa kuultua, joten etäisyyksiä ei ole.",
     "_ai": true,
@@ -32181,6 +33256,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The series starts on {date}.": {
+    "value": "Sarja alkaa {date}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The server caps the number of cells per request, so this is not every cell in view.": {
     "value": "Palvelin rajaa solujen määrän pyyntöä kohden, joten tässä eivät ole kaikki näkyvät solut.",
     "_ai": true,
@@ -32416,6 +33496,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The type is what the node is now, also for the days before.": {
+    "value": "Tyyppi on se, mikä solmu on nyt, myös aiemmille päiville.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The typical reception has an SNR of {snr} dB and an RSSI of {rssi} dBm at the last hop, which is excellent.": {
     "value": "Tyypillisen vastaanoton SNR on {snr} dB ja RSSI {rssi} dBm viimeisellä hypyllä. Tämä on erinomainen.",
     "_ai": true,
@@ -32505,6 +33590,26 @@
     "value": "{n} uusinta muutosta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The {n} observers that have been on the shortest": {
+    "value": "Ne {n} tarkkailijaa, jotka ovat olleet päällä lyhimmän ajan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {n} observers with the least free memory": {
+    "value": "Ne {n} tarkkailijaa, joilla on vähiten vapaata muistia",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {n} observers with the lowest battery voltage": {
+    "value": "Ne {n} tarkkailijaa, joilla on matalin akkujännite",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {n} observers with the lowest noise floor": {
+    "value": "Ne {n} tarkkailijaa, joilla on matalin kohinataso",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The {n} with the most days, of {total}.": {
     "value": "{n}, joilla on eniten päiviä, yhteensä {total}.",
@@ -32741,6 +33846,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This card reaches back 7 days at most. Paths of received packets are kept 14 days, so a month is not available.": {
+    "value": "Tämä kortti ulottuu enintään 7 päivän taakse. Vastaanotettujen pakettien reitit säilytetään 14 päivää, joten kuukautta ei ole saatavilla.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "This card shows the last 7 d at most. Paths of received packets are kept 14 days, so a month is not available.": {
+    "value": "Tämä kortti näyttää enintään viimeiset 7 vrk. Vastaanotettujen pakettien reitit säilytetään 14 päivää, joten kuukautta ei ole saatavilla.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This channel is encrypted and its key is not known.": {
     "value": "Tämä kanava on salattu, eikä sen avainta tunneta.",
     "_ai": true,
@@ -32895,6 +34010,11 @@
     "value": "Tällä minuutilla on {cap} pakettia tai enemmän. Vain {cap} toistetaan.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This minute is older than 14 days, so it shows fewer routes.": {
+    "value": "Tämä minuutti on yli 14 päivää vanha, joten se näyttää vähemmän reittejä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "Tämä solmu ilmoittaa itsensä Companioniksi, mutta välittää muiden solmujen liikennettä kuin toistin ({n} välitystä / 24 h). MeshCoressa companionit eivät oletuksena toista, mikä pitää reitityksen siistinä ja estää flood-silmukat. Ainoa hyväksytty tapaus on Off-Grid Repeat: companion muutetaan väliaikaisesti toistimeksi täyttämään kuuluvuusaukkoja, joissa erillistä toistinta ei ole. Pysyvässä solmussa se vain tulvii meshin.",
@@ -33311,10 +34431,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Time on": {
+    "value": "Päälläoloaika",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Time on air": {
     "value": "Lähetysaika",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Time on air\u0004nx_rrfc_toa": {
+    "value": "Lähetysaika",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Time range": {
     "value": "Aikaväli",
@@ -33456,6 +34586,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Today is the average so far.": {
+    "value": "Tänään on tähänastinen keskiarvo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Toggle attribution": {
     "value": "Näytä tai piilota lähdetiedot",
     "_ai": true,
@@ -33475,6 +34610,16 @@
     "value": "Tällä jaksolla on liian vähän viestejä viivan piirtämiseen",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Too few observers report both to say anything: {n}.": {
+    "value": "Liian harva tarkkailija ilmoittaa molemmat, jotta voisi sanoa mitään: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Too few observers reported on both the first and the last day to say anything: {n}.": {
+    "value": "Liian harva tarkkailija raportoi sekä ensimmäisenä että viimeisenä päivänä, jotta voisi sanoa mitään: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Too few readings in this period.": {
     "value": "Liian vähän lukemia tällä jaksolla.",
@@ -33981,6 +35126,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Turn it on now, and the checks above count too.": {
+    "value": "Kytke se päälle nyt, niin myös yllä olevat tarkistukset lasketaan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Poista käytöstä ilmoitus, jonka kuulevat vain suorat naapurisi.",
     "_ai": true,
@@ -34440,6 +35590,11 @@
     "value": "Noussut 1 sijan edeltäviin 7 päivään verrattuna",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Up at least 3 dB": {
+    "value": "Noussut vähintään 3 dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Up from {place}": {
     "value": "Noussut sijalta {place}",
@@ -35386,6 +36541,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+    "value": "Lähetämme karttasolun, jossa olet, emme GPS-sijaintiasi. Lähetämme myös radiosi nimen, mallin, laiteohjelmiston ja radioasetukset. Solu on kuusikulmio, jonka sivut ovat noin 460 m. Se näyttää, missä olit kuullessasi solmun, ei missä solmu on. Kun tarkistus on päällä, radiosi pyytää ohittamiltasi toistimilta vastausta. Tallennamme, mitkä sijainnit ovat oikein.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Lähetämme sinulle koodin sivustosi käynnistämiseen. Kirjaudut myös tällä osoitteella, ilman salasanaa.",
     "_ai": true,
@@ -35445,6 +36605,11 @@
     "value": "Heikot kohdat",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Weakest": {
+    "value": "Heikoin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Wearable": {
     "value": "Puettava",
@@ -35921,6 +37086,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
+    "value": "Kun ohitat toistimen, radiosi pyytää siltä vastausta. Jos sen sijainti on oikein, tallennamme sen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Missä toistin kuuluu, sen radioasetusten värillä",
     "_ai": true,
@@ -35935,6 +37105,11 @@
     "value": "Missä kukin toistin kuuluu radioiden mittausten mukaan",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where heard": {
+    "value": "Missä kuultu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Where is coverage thin?": {
     "value": "Missä kattavuus on heikko?",
@@ -36195,6 +37370,11 @@
     "value": "Mitkä solmut lähettävät eniten ilmoituksia (viesti, jolla solmu kertoo olevansa olemassa).",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which observers": {
+    "value": "Mitkä tarkkailijat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Which packets a repeater can drop, and how that keeps the mesh quiet.": {
     "value": "Mitkä paketit toistin voi pudottaa ja miten se pitää meshin hiljaisena.",
@@ -36586,6 +37766,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "With an answer": {
+    "value": "Vastauksen kanssa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "With several airports picked, the distinct-packet total is replaced by receptions: a packet heard at two airports counts twice.": {
     "value": "Kun valitset useita lentokenttiä, eri pakettien määrän tilalla näkyvät vastaanotot: kahdella lentokentällä kuultu paketti lasketaan kahdesti.",
     "_ai": true,
@@ -36672,9 +37857,9 @@
     "_seeded": "2026-12-23"
   },
   "Within a few minutes your node appears on the Observers page with its own reception counters.": {
-    "value": "Muutaman minuutin kuluessa solmusi näkyy Observers-sivulla omine vastaanottolaskureineen.",
+    "value": "Muutaman minuutin kuluessa solmusi näkyy Tarkkailijat-sivulla omine vastaanottolaskureineen.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "Without a comparison": {
     "value": "Ilman vertailua",
@@ -36695,6 +37880,11 @@
     "value": "Ilman toistinta",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "Without an answer": {
+    "value": "Ilman vastausta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Wong charts": {
     "value": "Wong-kaaviot",
@@ -37541,6 +38731,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio also measured the noise, in 1 place. The lower, the quieter the band.": {
+    "value": "Radiosi mittasi myös kohinan 1 paikassa. Mitä pienempi lukema, sitä hiljaisempi kaista.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Your radio also measured the noise, in {n} places. The lower, the quieter the band.": {
+    "value": "Radiosi mittasi myös kohinan {n} paikassa. Mitä pienempi lukema, sitä hiljaisempi kaista.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your radio choice hides {n} nodes": {
     "value": "Radiovalintasi piilottaa {n} solmua",
     "_ai": true,
@@ -37596,6 +38796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is signing the checks.": {
+    "value": "Radiosi allekirjoittaa tarkistuksia.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your radio preset": {
     "value": "Radiosi esiasetus",
     "_ai": true,
@@ -37627,9 +38832,9 @@
     "_seeded": "2026-12-23"
   },
   "Your receptions, when you send them to an MQTT server we read. They show in Packets and Observers.": {
-    "value": "Vastaanottosi, kun lähetät ne MQTT-palvelimelle, jota luemme. Ne näkyvät kohdissa Packets ja Observers.",
+    "value": "Vastaanottosi, kun lähetät ne MQTT-palvelimelle, jota luemme. Ne näkyvät kohdissa Paketit ja Tarkkailijat.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "Your region\u0004nx_home_block_title": {
     "value": "Alueesi",
@@ -37866,6 +39071,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "active observers": {
+    "value": "aktiiviset tarkkailijat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "add your area": {
     "value": "lisää alueesi",
     "_ai": true,
@@ -37916,6 +39126,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "adverts, messages, requests and more": {
+    "value": "ilmoitukset, viestit, pyynnöt ja muut",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "after 1 hop": {
     "value": "1 hypyn jälkeen",
     "_ai": true,
@@ -37961,6 +39176,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "all observers": {
+    "value": "kaikki tarkkailijat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "all time": {
     "value": "koko ajalta",
     "_ai": true,
@@ -37980,6 +39200,11 @@
     "value": "myös tarkkailija",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "also repeater": {
+    "value": "myös toistin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "also {n} other": {
     "value": "myös {n} muu",
@@ -38306,6 +39531,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "bytes\u0004nx_dl_axis_sizes": {
+    "value": "tavua",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "can take 2 minutes, optional": {
     "value": "voi kestää 2 minuuttia, valinnainen",
     "_ai": true,
@@ -38380,6 +39610,11 @@
     "value": "kanava",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "channel busy": {
+    "value": "kanava varattuna",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "channel messages": {
     "value": "kanavaviestit",
@@ -38556,6 +39791,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "dB": {
+    "value": "dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "dBm": {
+    "value": "dBm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "dBm per status report": {
     "value": "dBm tilaraporttia kohden",
     "_ai": true,
@@ -38610,6 +39855,11 @@
     "value": "laitetta",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "different nodes in an hour": {
+    "value": "eri solmut tunnissa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "direct": {
     "value": "suora",
@@ -38745,6 +39995,11 @@
     "value": "kaikki tunnetut solmut, ei vain toistimet",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "every observer counts": {
+    "value": "jokainen tarkkailija lasketaan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "every repeater in the directory; use the filter above to narrow it": {
     "value": "jokainen hakemiston toistin; rajaa yllä olevalla suodattimella",
@@ -39106,6 +40361,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "heard for the first time": {
+    "value": "kuultu ensimmäistä kertaa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "heard in the last {window}": {
     "value": "kuultu viimeisen {window} aikana",
     "_ai": true,
@@ -39246,6 +40506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how far adverts travel": {
+    "value": "kuinka kauas ilmoitukset kulkevat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how far its adverts came": {
     "value": "kuinka kauas sen ilmoitukset tulivat",
     "_ai": true,
@@ -39291,10 +40556,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how many heard something": {
+    "value": "kuinka moni kuuli jotain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how many work": {
     "value": "kuinka moni toimii",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "how many wrote in a channel": {
+    "value": "kuinka moni kirjoitti kanavalle",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "how much its signal moves at each direct hearer, {w}": {
     "value": "kuinka paljon sen signaali vaihtelee kullakin suoralla kuulijalla, {w}",
@@ -39325,6 +40600,11 @@
     "value": "miten verkkorooli lasketaan",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "how well it hears each neighbour": {
+    "value": "kuinka hyvin se kuulee kunkin naapurin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "iOS or Android": {
     "value": "iOS tai Android",
@@ -39501,6 +40781,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "in bytes": {
+    "value": "tavuina",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "in characters": {
+    "value": "merkkeinä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "in kilometres": {
+    "value": "kilometreinä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "in sync": {
     "value": "tahdissa",
     "_ai": true,
@@ -39660,6 +40955,11 @@
     "value": "tyyppiä 0x{kind} ei lähetetä floodina",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "km": {
+    "value": "km",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "languages": {
     "value": "kieltä",
@@ -40046,6 +41346,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages with a region": {
+    "value": "viestit, joilla on alue",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "metres above the ground": {
     "value": "metriä maanpinnasta",
     "_ai": true,
@@ -40150,6 +41455,11 @@
     "value": "uusi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "new repeaters": {
+    "value": "uudet toistimet",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "newest value": {
     "value": "uusin arvo",
@@ -40301,6 +41611,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "node count": {
+    "value": "solmujen määrä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "node no other observer heard": {
     "value": "solmu, jota mikään muu tarkkailija ei kuullut",
     "_ai": true,
@@ -40316,10 +41631,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "nodes ever heard": {
+    "value": "koskaan kuullut solmut",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "nodes heard directly": {
     "value": "suoraan kuullut solmut",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard per hour": {
+    "value": "kuullut solmut tunnissa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "nodes in view": {
     "value": "solmua näkymässä",
@@ -40370,6 +41695,11 @@
     "value": "solmut, joiden ilmoitukset tämä tarkkailija kuuli ilman välissä olevaa toistinta, {range}. Palkki on paras SNR.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "noise dBm": {
+    "value": "kohina dBm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "noise floor": {
     "value": "kohinataso",
@@ -40616,15 +41946,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of all nodes together": {
+    "value": "kaikista solmuista yhteensä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of all repeaters are at a confirmed spot": {
     "value": "kaikista toistimista on vahvistetussa paikassa",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of every reception": {
+    "value": "jokaisesta vastaanotosta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of every reception in {range}": {
     "value": "kaikista vastaanotoista, {range}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of everything that comes in": {
+    "value": "kaikesta sisään tulevasta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of packets": {
     "value": "paketeista",
@@ -40650,6 +41995,16 @@
     "value": "{n} mitatusta päivästä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of the {n} that report this": {
+    "value": "niistä {n}, jotka ilmoittavat tämän",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of the {n} with {d} days or more": {
+    "value": "niistä {n}, joilla on {d} päivää tai enemmän",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of {country} measured": {
     "value": "maasta {country} mitattu",
@@ -40701,6 +42056,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of {n}, measured on both days": {
+    "value": "{n}:stä, mitattu molempina päivinä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of {total} mappers in {level}, with 1 cell": {
     "value": "/ {total} kartoittajaa alueella {level}, 1 ruutu",
     "_ai": true,
@@ -40715,6 +42075,11 @@
     "value": "/ {total} solmua näytetty",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of {total} observers": {
+    "value": "{total} tarkkailijasta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of {total} observers in {level}, with 1 node only it hears": {
     "value": "/ {total} tarkkailijaa alueella {level}, 1 vain sen kuulema solmu",
@@ -40810,6 +42175,11 @@
     "value": "kerran",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "one channel per area": {
+    "value": "yksi kanava alueittain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "one moment": {
     "value": "hetki",
@@ -41081,10 +42451,35 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "per airport code": {
+    "value": "lentoasemakoodeittain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per channel": {
     "value": "kanavittain",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "per channel, per day": {
+    "value": "kanavittain, päivittäin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per country": {
+    "value": "maittain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per day or hour": {
+    "value": "päivittäin tai tunneittain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per firmware": {
+    "value": "laiteohjelmistoittain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "per hour": {
     "value": "tunnissa",
@@ -41096,6 +42491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "per model": {
+    "value": "malleittain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per observer, per day": {
     "value": "tarkkailijoittain, päivittäin",
     "_ai": true,
@@ -41105,6 +42505,11 @@
     "value": "pakettia kohden keskimäärin. Jokainen hyppy lähettää sen uudelleen ja käyttää lähetysaikaa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "per radio setting": {
+    "value": "radioasetuksittain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "per repeater, per day": {
     "value": "toistimittain, päivittäin",
@@ -41125,6 +42530,11 @@
     "value": "tilaväliä kohden, laskureiden erotus",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "per version": {
+    "value": "versioittain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "percentage points": {
     "value": "prosenttiyksikköä",
@@ -41486,6 +42896,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "repeater, companion and more": {
+    "value": "toistin, companion ja muut",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "repeaters": {
     "value": "toistinta",
     "_ai": true,
@@ -41550,6 +42965,11 @@
     "value": "toistinta käyttää sitä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "report both": {
+    "value": "ilmoittaa molemmat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "reported by the device itself, {ago}": {
     "value": "laite ilmoitti itse {ago}",
@@ -41856,6 +43276,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "share of the time it sends itself": {
+    "value": "osuus ajasta, jolloin se itse lähettää",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "share of the time something comes in": {
+    "value": "osuus ajasta, jolloin jotain tulee sisään",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "share of this node’s heard transmissions": {
     "value": "osuus tämän solmun kuulluista lähetyksistä",
     "_ai": true,
@@ -41870,6 +43300,11 @@
     "value": "osuus päivittäin",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "share received broken": {
+    "value": "rikki vastaanotettujen osuus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "shares a 3-byte short ID with another radio heard here, so a path can point at the wrong one.": {
     "value": "jakaa 3-tavuisen lyhyen tunnisteen toisen täällä kuullun radion kanssa, joten reitti voi osoittaa väärään radioon.",
@@ -42081,6 +43516,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the busiest channel": {
+    "value": "varatuin kanava",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the decoder library did not load": {
     "value": "dekooderikirjasto ei latautunut",
     "_ai": true,
@@ -42101,6 +43541,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the highest share broken": {
+    "value": "suurin rikkinäisten osuus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest share passed on": {
     "value": "suurin välitetty osuus",
     "_ai": true,
@@ -42110,6 +43555,11 @@
     "value": "suurin nähty osuus",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the highest share with a region": {
+    "value": "suurin osuus alueellisia viestejä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the highest signal strength": {
     "value": "korkein signaalinvoimakkuus",
@@ -42166,6 +43616,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the most active observers": {
+    "value": "eniten aktiivisia tarkkailijoita",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the most adverts heard": {
     "value": "eniten kuultuja ilmoituksia",
     "_ai": true,
@@ -42190,6 +43645,26 @@
     "value": "eniten naapureita",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most new repeaters": {
+    "value": "eniten uusia toistimia",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most nodes": {
+    "value": "eniten solmuja",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most nodes an hour": {
+    "value": "eniten solmuja tunnissa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most nodes ever heard": {
+    "value": "eniten koskaan kuultuja solmuja",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the most nodes heard directly": {
     "value": "eniten suoraan kuultuja solmuja",
@@ -42230,6 +43705,21 @@
     "value": "eniten vastaanottovirheitä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most receptions": {
+    "value": "eniten vastaanottoja",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most time on air": {
+    "value": "eniten lähetysaikaa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most traffic": {
+    "value": "eniten liikennettä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the most two-way neighbours": {
     "value": "eniten kaksisuuntaisia naapureita",
@@ -42281,6 +43771,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the total since the start": {
+    "value": "kokonaismäärä alusta asti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the two hops before this observer": {
     "value": "kaksi hyppyä ennen tätä tarkkailijaa",
     "_ai": true,
@@ -42300,6 +43795,26 @@
     "value": "{n} vilkkainta solmua, viimeiset {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the {n} that have been on the longest": {
+    "value": "ne {n}, jotka ovat olleet päällä pisimpään",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the {n} with the highest": {
+    "value": "ne {n}, joilla on korkein",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the {n} with the highest\u0004nx_dl_fl_half_high_battery": {
+    "value": "ne {n}, joilla on korkein",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the {n} with the most": {
+    "value": "ne {n}, joilla on eniten",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "thicker = present more of the time": {
     "value": "paksumpi = olemassa useammin",
@@ -42346,10 +43861,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "time on": {
+    "value": "päälläoloaika",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "time on air": {
+    "value": "lähetysaika",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "timeout": {
     "value": "aikakatkaisu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "to\u0004nx_dl_range_to": {
+    "value": "–",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "to the furthest observer": {
     "value": "kaukaisimpaan tarkkailijaan",
@@ -42400,6 +43930,11 @@
     "value": "seurainta",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "traffic": {
+    "value": "liikenne",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "transport-routed": {
     "value": "transport-reititetty",
@@ -42666,6 +44201,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "what gets an answer and what does not": {
+    "value": "mikä saa vastauksen ja mikä ei",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "what its neighbours hear does not settle it yet": {
     "value": "naapureiden kuulema ei vielä ratkaise sitä",
     "_ai": true,
@@ -42901,6 +44441,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{a} and {b} of the same place, per day, {from} to {to}.": {
+    "value": "Saman paikan {a} ja {b}, päivittäin, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} of the same place, per hour, {from} to {to}.": {
+    "value": "Saman paikan {a} ja {b}, tunneittain, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{a} and {b} of the same radio, per day, {from} to {to}.": {
     "value": "Saman radion {a} ja {b}, päivittäin, {from}–{to}.",
     "_ai": true,
@@ -42970,6 +44520,11 @@
     "value": "{a} prosenttia vain A, {both} prosenttia molemmat, {b} prosenttia vain B",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{a} sit at {low} in the middle, {b} at {high}.": {
+    "value": "{a} ovat keskimäärin arvossa {low}, {b} arvossa {high}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{a} to spot {n}": {
     "value": "{a} – paikka {n}",
@@ -43181,6 +44736,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{day}: middle {mid}, half between {low} and {high}": {
+    "value": "{day}: keskikohta {mid}, puolet välillä {low}–{high}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{deg}° {dir}": {
     "value": "{deg}° {dir}",
     "_ai": true,
@@ -43226,6 +44786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{from} to today": {
+    "value": "{from} – tänään",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{from} to {to}": {
     "value": "{from}–{to}",
     "_ai": true,
@@ -43240,6 +44805,11 @@
     "value": "{from}–{to} dB: tiukka",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{from} to {to} {unit}, observers: {n}": {
+    "value": "{from}–{to} {unit}, tarkkailijoita: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{from} to {to}.": {
     "value": "{from}–{to}.",
@@ -43400,6 +44970,16 @@
     "value": "{measure} ulottuu ajankohtaan {since}. Vastaus alkaa siitä.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{measure} of all observers": {
+    "value": "{measure}, kaikki tarkkailijat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{measure} per day, {from} to today.": {
+    "value": "{measure} päivittäin, {from} – tänään.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{measure}, other days": {
     "value": "{measure}, muut päivät",
@@ -43596,6 +45176,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} checked": {
+    "value": "{name} tarkistettu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} did not map in this period.": {
     "value": "{name} ei kartoittanut tällä jaksolla.",
     "_ai": true,
@@ -43631,6 +45216,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} had {d} kB {word} memory free than {other}.": {
+    "value": "{name}: vapaata muistia oli {d} kB {word} kuin kohteella {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} had {d} {word} neighbours a day than {other}.": {
     "value": "Solmulla {name} oli päivässä {d} naapuria {word} kuin solmulla {other}.",
     "_ai": true,
@@ -43655,6 +45245,16 @@
     "value": "Solmulla {name} oli keskimääräisenä päivänä {n} kaksisuuntaista naapuria.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had {v} kB of memory free in an average hour.": {
+    "value": "{name}:lla oli {v} kB vapaata muistia keskimääräisen tunnin aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} had {v} kB of memory free on an average day.": {
+    "value": "{name}: vapaata muistia oli keskimääräisenä päivänä {v} kB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} has 1 neighbour in these 7 days. A repeater needs 10 or more to be on this board.": {
     "value": "Toistimella {name} on 1 naapuri näiden 7 päivän aikana. Toistin tarvitsee 10 tai enemmän päästäkseen taululle.",
@@ -43681,6 +45281,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard 1 node in an average hour.": {
+    "value": "{name} kuuli 1 solmun keskimääräisen tunnin aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard 1 node on an average day that nobody else heard.": {
     "value": "{name} kuuli keskimääräisenä päivänä 1 solmun, jota kukaan muu ei kuullut.",
     "_ai": true,
@@ -43695,6 +45300,11 @@
     "value": "{name} kuuli päivässä 1 solmun {word} kuin {other}, jota kukaan muu ei kuullut.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} heard 1 {word} node an hour than {other}.": {
+    "value": "{name} kuuli tunnissa 1 solmun {word} kuin {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} heard 1 {word} node directly a day than {other}.": {
     "value": "{name} kuuli päivässä suoraan 1 solmun {word} kuin {other}.",
@@ -43716,6 +45326,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard {d} {word} nodes an hour than {other}.": {
+    "value": "{name} kuuli tunnissa {d} solmua {word} kuin {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {d} {word} nodes directly a day than {other}.": {
     "value": "{name} kuuli päivässä suoraan {d} solmua {word} kuin {other}.",
     "_ai": true,
@@ -43731,6 +45346,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard {n} nodes in an average hour.": {
+    "value": "{name} kuuli {n} solmua keskimääräisen tunnin aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {n} nodes on an average day that nobody else heard.": {
     "value": "{name} kuuli keskimääräisenä päivänä {n} solmua, joita kukaan muu ei kuullut.",
     "_ai": true,
@@ -43740,6 +45360,16 @@
     "value": "{name} kuuli keskimääräisenä päivänä {n} yksilöllistä pakettia.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} hears {top} at {v} dB on average, the only neighbour it reported.": {
+    "value": "{name} kuulee kohteen {top} keskimäärin {v} dB:llä. Se on ainoa naapuri, jonka se ilmoitti.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} hears {top} best: {v} dB on average.": {
+    "value": "{name} kuulee parhaiten kohteen {top}: keskimäärin {v} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} hidden": {
     "value": "{name} piilotettu",
@@ -43986,6 +45616,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} relayed 1 packet in an average hour.": {
+    "value": "{name} välitti 1 paketin keskimääräisen tunnin aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed 1 packet on an average day.": {
     "value": "{name} välitti keskimääräisenä päivänä 1 paketin.",
     "_ai": true,
@@ -44001,6 +45636,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} relayed 1 {word} packet an hour than {other}.": {
+    "value": "{name} välitti tunnissa 1 paketin {word} kuin {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed no packets in these {days} days.": {
     "value": "{name} ei välittänyt näinä {days} päivänä yhtään pakettia.",
     "_ai": true,
@@ -44010,6 +45650,16 @@
     "value": "{name} välitti päivässä {d} pakettia {word} kuin {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} relayed {d} {word} packets an hour than {other}.": {
+    "value": "{name} välitti tunnissa {d} pakettia {word} kuin {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed {n} packets in an average hour.": {
+    "value": "{name} välitti {n} pakettia keskimääräisen tunnin aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} relayed {n} packets on an average day.": {
     "value": "{name} välitti keskimääräisenä päivänä {n} pakettia.",
@@ -44021,10 +45671,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} relays the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
+    "value": "{name} välittää eniten paketteja klo {from}–{to}: {v} tunnissa, kun klo {lowAt} määrä on {low}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relays {forwarded} of {seen} requests, and a target does not relay, so it is not the target.": {
     "value": "{name} välittää {forwarded}/{seen} pyyntöä, eikä kohde välitä, joten se ei ole kohde.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} reported no neighbours in these {days} days.": {
+    "value": "{name} ei ilmoittanut naapureita näiden {days} päivän aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} restarted once, after a crash or a hang.": {
     "value": "{name} käynnistyi uudelleen kerran, kaatumisen tai jumiutumisen jälkeen.",
@@ -44050,6 +45710,11 @@
     "value": "{name} käynnistyi uudelleen {n} kertaa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} sends most between {from} and {to}: {v} of the time, against {low} at {lowAt}.": {
+    "value": "{name} lähettää eniten klo {from}–{to}: {v} ajasta, kun klo {lowAt} osuus on {low}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} sent 1 packet in an average hour.": {
     "value": "{name} lähetti keskimääräisen tunnin aikana 1 paketin.",
@@ -44091,6 +45756,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} stayed at {n} nodes ever heard.": {
+    "value": "{name}: koskaan kuultuja solmuja oli edelleen {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} stayed at {n} nodes.": {
     "value": "{name} pysyi {n} solmussa.",
     "_ai": true,
@@ -44115,6 +45785,36 @@
     "value": "{name} kävi liikkeellä keskimääräisenä päivänä {n} hex-solussa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} was heard most in {top}: {n} messages in {days} days.": {
+    "value": "{name} kuultiin eniten alueella {top}: {n} viestiä {days} päivässä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was heard nowhere in these {days} days.": {
+    "value": "{name} ei kuulunut missään näiden {days} päivän aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was sending {d} percentage points {word} of the time than {other}.": {
+    "value": "{name} lähetti {d} prosenttiyksikköä ajasta {word} kuin {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was sending {v} of the time in an average hour.": {
+    "value": "{name} lähetti {v} ajasta keskimääräisen tunnin aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was sending {v} of the time on an average day.": {
+    "value": "{name} lähetti keskimääräisenä päivänä {v} ajasta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} went from {first} to {n} nodes ever heard.": {
+    "value": "{name}: koskaan kuultujen solmujen määrä nousi {first}:stä {n}:ään.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} went from {first} to {n} nodes.": {
     "value": "{name} kasvoi {first} solmusta {n} solmuun.",
@@ -44176,10 +45876,140 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: 1 new repeater was heard on an average day.": {
+    "value": "{name}: keskimääräisenä päivänä kuultiin 1 uusi toistin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 observer heard something in an average hour.": {
+    "value": "{name}: keskimääräisenä tuntina 1 tarkkailija kuuli jotain.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 observer heard something on an average day.": {
+    "value": "{name}: keskimääräisenä päivänä 1 tarkkailija kuuli jotain.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 {word} observer was active in an average hour than in {other}.": {
+    "value": "{name}: keskimääräisenä tuntina aktiivisia tarkkailijoita oli 1 {word} kuin kohteessa {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 {word} observer was active on an average day than in {other}.": {
+    "value": "{name}: keskimääräisenä päivänä aktiivisia tarkkailijoita oli 1 {word} kuin kohteessa {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: adverts most often arrived after {v}.": {
+    "value": "{name}: ilmoitukset saapuivat useimmiten {v} jälkeen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: adverts most often arrived directly.": {
+    "value": "{name}: ilmoitukset saapuivat useimmiten suoraan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: connection lost. Reconnect": {
     "value": "{name}: yhteys katkesi. Yhdistä uudelleen",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
+    "value": "{name}: puolet yhteyksistä on lyhyempiä kuin {half} km, 9/10 lyhyempiä kuin {most} km.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the links are shorter than {half} km, in {other} shorter than {d} km.": {
+    "value": "{name}: puolet yhteyksistä on lyhyempiä kuin {half} km, kohteessa {other} lyhyempiä kuin {d} km.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the links are shorter than {half} km.": {
+    "value": "{name}: puolet yhteyksistä on lyhyempiä kuin {half} km.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
+    "value": "{name}: puolet vastaanotetuista paketeista on pienempiä kuin {half} tavua, 9/10 pienempiä kuin {most}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the packets received are smaller than {half} bytes.": {
+    "value": "{name}: puolet vastaanotetuista paketeista on pienempiä kuin {half} tavua.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the receptions had an SNR below {half} dB, 9 in 10 below {most} dB.": {
+    "value": "{name}: puolessa vastaanotoista SNR oli alle {half} dB, 9/10:ssä alle {most} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the receptions had an SNR below {half} dB.": {
+    "value": "{name}: puolessa vastaanotoista SNR oli alle {half} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the receptions were weaker than {half} dBm.": {
+    "value": "{name}: puolet vastaanotoista oli heikompia kuin {half} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, 1 observer was active, in the other hours {lo}.": {
+    "value": "{name}: niinä {k} tuntina, joina oli {top}, aktiivisia tarkkailijoita oli 1, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers heard 1 packet an hour, in the other hours {lo}.": {
+    "value": "{name}: niinä {k} tuntina, joina oli {top}, tarkkailijat kuulivat 1 paketin tunnissa, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers heard {hi} packets an hour, in the other hours {lo}.": {
+    "value": "{name}: niinä {k} tuntina, joina oli {top}, tarkkailijat kuulivat {hi} pakettia tunnissa, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers together received 1 packet an hour, in the other hours {lo}.": {
+    "value": "{name}: niinä {k} tuntina, joina oli {top}, tarkkailijat vastaanottivat yhteensä 1 paketin tunnissa, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers together received {hi} packets an hour, in the other hours {lo}.": {
+    "value": "{name}: niinä {k} tuntina, joina oli {top}, tarkkailijat vastaanottivat yhteensä {hi} pakettia tunnissa, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
+    "value": "{name}: niinä {k} tuntina, joina oli {top}, aktiivisia tarkkailijoita oli {hi}, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, {hi} of the messages had a region, in the other hours {lo}.": {
+    "value": "{name}: niinä {k} tuntina, joina oli {top}, {hi} viesteistä oli alue, muina tunteina {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the links are {v} km or longer.": {
+    "value": "{name}: yli puolet yhteyksistä on vähintään {v} km pitkiä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the packets received have {v} bytes or more.": {
+    "value": "{name}: yli puolessa vastaanotetuista paketeista on vähintään {v} tavua.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the receptions had an SNR of {v} dB or more.": {
+    "value": "{name}: yli puolessa vastaanotoista SNR oli vähintään {v} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the receptions were {v} dBm or stronger.": {
+    "value": "{name}: yli puolet vastaanotoista oli vähintään {v} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: luettelossa ei ole pyydettyä fragmenttia. Näytä {name}.",
@@ -44211,6 +46041,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: observers heard no messages in these {days} days.": {
+    "value": "{name}: tarkkailijat eivät kuulleet viestejä näiden {days} päivän aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: observers heard {d} {word} packets a day than in {other}.": {
     "value": "{name}: tarkkailijat kuulivat päivässä {d} pakettia {word} kuin alueella {other}.",
     "_ai": true,
@@ -44230,6 +46065,111 @@
     "value": "{name}: tarkkailijat kuulivat keskimääräisenä päivänä {n} pakettia.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: observers together received 1 packet in an average hour.": {
+    "value": "{name}: tarkkailijat vastaanottivat keskimääräisenä tuntina yhteensä 1 paketin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received 1 packet on an average day.": {
+    "value": "{name}: tarkkailijat vastaanottivat keskimääräisenä päivänä yhteensä 1 paketin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received 1 {word} packet a day than in {other}.": {
+    "value": "{name}: tarkkailijat vastaanottivat päivässä yhteensä 1 paketin {word} kuin kohteessa {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received 1 {word} packet an hour than in {other}.": {
+    "value": "{name}: tarkkailijat vastaanottivat tunnissa yhteensä 1 paketin {word} kuin kohteessa {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {d} {word} packets a day than in {other}.": {
+    "value": "{name}: tarkkailijat vastaanottivat päivässä yhteensä {d} pakettia {word} kuin kohteessa {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {d} {word} packets an hour than in {other}.": {
+    "value": "{name}: tarkkailijat vastaanottivat tunnissa yhteensä {d} pakettia {word} kuin kohteessa {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {n} packets in an average hour.": {
+    "value": "{name}: tarkkailijat vastaanottivat keskimääräisenä tuntina yhteensä {n} pakettia.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {n} packets on an average day.": {
+    "value": "{name}: tarkkailijat vastaanottivat keskimääräisenä päivänä yhteensä {n} pakettia.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, 1 new repeater was heard, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, kuultiin 1 uusi toistin, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, 1 node had ever been heard, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, koskaan kuultuja solmuja oli 1, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, 1 observer was active, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, aktiivisia tarkkailijoita oli 1, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers heard 1 packet a day, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, tarkkailijat kuulivat 1 paketin päivässä, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers heard {hi} packets a day, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, tarkkailijat kuulivat {hi} pakettia päivässä, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers together received 1 packet a day, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, tarkkailijat vastaanottivat yhteensä 1 paketin päivässä, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers together received {hi} packets a day, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, tarkkailijat vastaanottivat yhteensä {hi} pakettia päivässä, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, solmuja oli 1, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, there were {hi} nodes, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, solmuja oli {hi}, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} new repeaters were heard, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, kuultiin {hi} uutta toistinta, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} nodes had ever been heard, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, koskaan kuultuja solmuja oli {hi}, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} observers were active, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, aktiivisia tarkkailijoita oli {hi}, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} of the messages had a region, on the other days {lo}.": {
+    "value": "{name}: niinä {k} päivänä, joina oli {top}, {hi} viesteistä oli alue, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name}: showing first {fetched} of {total} packets.": {
     "value": "{name}: näytetään {total} paketista ensimmäiset {fetched}.",
@@ -44251,10 +46191,50 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: {d} {word} observers were active in an average hour than in {other}.": {
+    "value": "{name}: keskimääräisenä tuntina aktiivisia tarkkailijoita oli {d} {word} kuin kohteessa {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {d} {word} observers were active on an average day than in {other}.": {
+    "value": "{name}: keskimääräisenä päivänä aktiivisia tarkkailijoita oli {d} {word} kuin kohteessa {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: {k} of {n} days": {
     "value": "{name}: {k}/{n} päivää",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {n} new repeaters were heard on an average day.": {
+    "value": "{name}: keskimääräisenä päivänä kuultiin {n} uutta toistinta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {n} observers heard something in an average hour.": {
+    "value": "{name}: keskimääräisenä tuntina {n} tarkkailijaa kuuli jotain.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {n} observers heard something on an average day.": {
+    "value": "{name}: keskimääräisenä päivänä {n} tarkkailijaa kuuli jotain.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the adverts were flood, and repeaters pass those on.": {
+    "value": "{name}: ilmoituksista {p} oli flood-ilmoituksia, ja toistimet välittävät ne eteenpäin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the packets were heard by only 1 observer.": {
+    "value": "{name}: paketeista {p} kuuli vain 1 tarkkailija.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of this traffic is requests that got no answer.": {
+    "value": "{name}: tästä liikenteestä {p} on pyyntöjä, jotka eivät saaneet vastausta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name}: {shown} connections shown. Tap the repeater again, or the empty space, to hide them.": {
     "value": "{name}: {shown} yhteyttä näkyvissä. Piilota ne napauttamalla toistinta uudelleen tai tyhjää kohtaa.",
@@ -44265,6 +46245,31 @@
     "value": "{name}: {state}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
+    "value": "{name}: vilkkain kanava oli {top}, {n} viestiä {days} päivässä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {top} was the most heard type of node, {p} of all of them.": {
+    "value": "{name}: useimmin kuultu solmutyyppi oli {top}, {p} kaikista.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {top} was the most heard type of packet, {p} of all of them.": {
+    "value": "{name}: useimmin kuultu pakettityyppi oli {top}, {p} kaikista.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages had a region in an average hour.": {
+    "value": "{name}: keskimääräisenä tuntina {v} viesteistä oli alue.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages had a region on an average day.": {
+    "value": "{name}: keskimääräisenä päivänä {v} viesteistä oli alue.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{nodes} nodes heard in the last 24 hours": {
     "value": "{nodes} solmua kuultu viimeisten 24 tunnin aikana",
@@ -44410,6 +46415,11 @@
     "value": "{n} merkkiä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} checks now count on Ranking.": {
+    "value": "{n} tarkistusta lasketaan nyt Rankingiin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} clamp event(s) in the last 24h.": {
     "value": "{n} rajaustapahtumaa viimeisen 24 h aikana.",
@@ -44841,6 +46851,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} more types": {
+    "value": "{n} muuta tyyppiä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} more unique packets take it to {place}.": {
     "value": "{n} yksilöllistä pakettia lisää nostaa sen sijalle {place}.",
     "_ai": true,
@@ -45031,6 +47046,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers\u0004nx_dl_fld_who": {
+    "value": "{n} tarkkailijaa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers\u0004nx_node_quiet_observers": {
     "value": "{n} tarkkailijaa",
     "_ai": true,
@@ -45086,6 +47106,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers report free memory. Half of them have less than {mid} free.": {
+    "value": "{n} tarkkailijaa ilmoittaa vapaan muistin. Puolella niistä on vapaana alle {mid}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers report their battery voltage. Half of them are below {mid}.": {
+    "value": "{n} tarkkailijaa ilmoittaa akkujännitteensä. Puolella niistä se on alle {mid}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers report their noise floor. Half of them are below {mid}.": {
+    "value": "{n} tarkkailijaa ilmoittaa kohinatasonsa. Puolella niistä se on alle {mid}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers report this code": {
     "value": "{n} tarkkailijaa ilmoittaa tämän koodin",
     "_ai": true,
@@ -45096,10 +47131,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers that also repeat": {
+    "value": "{n} tarkkailijaa, jotka myös toistavat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers use these": {
     "value": "{n} tarkkailijaa käyttää näitä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers with DMC firmware": {
+    "value": "{n} tarkkailijaa, joilla on DMC-laiteohjelmisto",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} observers with a node only they hear in {level}": {
     "value": "{n} tarkkailijaa, joilla on vain niiden kuulema solmu, alueella {level}",
@@ -45281,10 +47326,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} per min": {
+    "value": "{n} minuutissa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} percentage points more than {name}": {
     "value": "{n} prosenttiyksikköä enemmän kuin {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} picked": {
+    "value": "{n} valittu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} places ahead of {name} on average": {
     "value": "Keskimäärin {n} sijaa edellä: {name}",
@@ -45395,6 +47450,16 @@
     "value": "{n} toistinta välittää tätä aluetta, viimeiset {days} päivää",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters checked": {
+    "value": "{n} toistinta tarkistettu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} repeaters checked in the last 24 hours": {
+    "value": "{n} toistinta tarkistettu viimeisten 24 tunnin aikana",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} toistimella on tiiviste {hash}. Vain tämä on {km} km:n sisällä edellisestä tai seuraavasta pysähdyksestä.",
@@ -45931,6 +47996,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{p} of {unit}": {
+    "value": "{p} / {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} vastaanottoa/tunti, {uniq} yksilöllistä pakettia/tunti (kattavuus {ratio}x)",
     "_ai": true,
@@ -46226,6 +48296,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{unit}, middle of {n} observers": {
+    "value": "{unit}, {n} tarkkailijan keskikohta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{unit}, the middle": {
+    "value": "{unit}, keskikohta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{unit}, {day}": {
+    "value": "{unit}, {day}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{up} of {total} broker links work": {
     "value": "{up}/{total} välittäjäyhteyttä toimii",
     "_ai": true,
@@ -46405,6 +48490,11 @@
     "value": "{where}: kuultu {readable} luettavaa kanavaa, niistä {active} sai viestin viimeisen tunnin aikana.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{who} ({group})": {
+    "value": "{who} ({group})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{who} announced itself": {
     "value": "{who} ilmoitti itsestään",

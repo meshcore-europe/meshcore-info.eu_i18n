@@ -109,6 +109,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "+ against another measure": {
+    "value": "+ față de altă măsură",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "+ against another node": {
     "value": "+ comparat cu alt nod",
     "_ai": true,
@@ -128,6 +133,11 @@
     "value": "+ comparat cu alt observator sau altă măsură",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "+ against another place or measure": {
+    "value": "+ față de alt loc sau altă măsură",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "+ your community here": {
     "value": "+ comunitatea ta aici",
@@ -258,6 +268,11 @@
     "value": "1 canal auzit în {country}.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "1 check now counts on Ranking.": {
+    "value": "1 verificare contează acum în Clasament.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "1 companion relayed traffic like a repeater in the last 24 h.": {
     "value": "1 companion a retransmis trafic ca un repetor în ultimele 24 h.",
@@ -514,6 +529,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater checked": {
+    "value": "1 repetor verificat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "1 repeater checked in the last 24 hours": {
+    "value": "1 repetor verificat în ultimele 24 de ore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 repeater is the only path for {min} or more nodes": {
     "value": "1 repetor este singura rută pentru {min} sau mai multe noduri",
     "_ai": true,
@@ -614,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1, a few or dozens": {
+    "value": "1, câțiva sau zeci",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1-byte hash, 256 buckets": {
     "value": "hash de 1 octet, 256 de grupuri",
     "_ai": true,
@@ -628,6 +658,11 @@
     "value": "1. Găsește un prefix liber",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "10 to 49 observers": {
+    "value": "10 până la 49 observatori",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "14 days": {
     "value": "14 zile",
@@ -658,6 +693,11 @@
     "value": "2 până la 1.000 ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "2 to 9 observers": {
+    "value": "2 până la 9 observatori",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "2, 4 or 6 hex chars, or a 64-char key": {
     "value": "2, 4 sau 6 caractere hex, ori o cheie de 64 de caractere",
@@ -749,6 +789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "50 or more observers": {
+    "value": "50 sau mai mulți observatori",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "64 bytes hex (128 chars)": {
     "value": "64 bytes hex (128 caractere)",
     "_ai": true,
@@ -815,9 +860,9 @@
     "_seeded": "2026-12-13"
   },
   "A Radio column with Add to my radio appears while a radio is connected (connect it on My radio).": {
-    "value": "O coloană Radio cu Add to my radio apare cât timp un radio e conectat (conectează-l în My radio).",
+    "value": "O coloană Radio cu Add to my radio apare cât timp un radio e conectat (conectează-l în „Radioul meu”).",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "A Raspberry Pi repeater on openHop Repeater (formerly pyMC Repeater), with a LoRa HAT or a WM1302 or WM1303 concentrator.": {
     "value": "Un repetor Raspberry Pi cu openHop Repeater (fost pyMC Repeater), cu un LoRa HAT sau un concentrator WM1302 ori WM1303.",
@@ -949,6 +994,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A computer made most of this translation. Do you see a mistake?": {
+    "value": "Un calculator a făcut cea mai mare parte a acestei traduceri. Vezi o greșeală?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A copy heard directly cannot be faked.": {
     "value": "O copie auzită direct nu poate fi falsificată.",
     "_ai": true,
@@ -983,6 +1033,11 @@
     "value": "O linie punctată sub un nume înseamnă cea mai bună potrivire: niciun nod cunoscut nu a semnat mesajul de stare.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A fall can be a leak, but also new firmware or another setting.": {
+    "value": "O scădere poate fi o scurgere de memorie, dar și firmware nou sau altă setare.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A feature, a graph you miss, or something else. Write down the one you want most.": {
     "value": "O funcție, un grafic care îți lipsește sau altceva. Scrie-o pe cea pe care o vrei cel mai mult.",
@@ -1088,6 +1143,11 @@
     "value": "Un avizier de mesaje pentru zona ta: cine a fost în afara razei primește postările pe care le-a ratat.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A message counts in every area where an observer heard it.": {
+    "value": "Un mesaj contează în fiecare zonă unde l-a auzit un observator.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A message on a region only travels through repeaters set to that region. Each coloured area joins the repeaters that carry that region.": {
     "value": "Un mesaj pe o regiune trece doar prin repetoarele setate pe acea regiune. Fiecare zonă colorată unește repetoarele care transmit acea regiune.",
@@ -1204,10 +1264,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
+    "value": "Un pachet contează o dată, oricâți observatori l-ar fi auzit. Pentru o țară sau o zonă numărăm recepțiile, pentru că un pachet se poate auzi în mai multe zone.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A packet counts once, however many observers heard it. More observers hear more packets.": {
     "value": "Un pachet contează o dată, oricâți observatori l-ar fi auzit. Mai mulți observatori aud mai multe pachete.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A packet counts once. For a country it counts once in each area that heard it, with the observers there. Kept 90 days.": {
+    "value": "Un pachet contează o dată. Pentru o țară contează o dată în fiecare zonă care l-a auzit, cu observatorii de acolo. Se păstrează 90 de zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A packet goes from the sender through 3 repeaters to you. The sender starts its path with 3 made-up IDs. Each repeater adds its own ID at the end, so the end of the path is real and the start is not.": {
     "value": "Un pachet merge de la expeditor prin 3 repetoare până la tine. Expeditorul începe ruta cu 3 ID-uri inventate. Fiecare repetor adaugă propriul ID la final, deci finalul rutei este real, iar începutul nu.",
@@ -1704,6 +1774,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Active observers": {
+    "value": "Observatori activi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Active observers / day": {
     "value": "Observatori activi / zi",
     "_ai": true,
@@ -2144,6 +2219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Adverts at least one observer heard, per day, {from} to {to}. Zero-hop goes no further than the range of the node itself.": {
+    "value": "Anunțuri auzite de cel puțin un observator, pe zi, de la {from} la {to}. Zero-hop nu ajunge mai departe decât raza nodului însuși.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Adverts heard": {
     "value": "Anunțuri auzite",
     "_ai": true,
@@ -2254,6 +2334,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Against time on": {
+    "value": "Față de timpul pornit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Against {name}": {
     "value": "Comparat cu {name}",
     "_ai": true,
@@ -2278,6 +2363,11 @@
     "value": "Aeroport",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Airport\u0004nx_dl_fl_g_iata": {
+    "value": "Aeroport",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Airport / Country": {
     "value": "Aeroport / Țară",
@@ -2434,6 +2524,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All adverts": {
+    "value": "Toate anunțurile",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All bands": {
     "value": "Toate benzile",
     "_ai": true,
@@ -2518,6 +2613,11 @@
     "value": "Toate nodurile anunță o dimensiune de hash constantă.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "All nodes observers ever heard, per day, {from} to {to}.": {
+    "value": "Toate nodurile auzite vreodată de observatori, pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "All observers": {
     "value": "Toți observatorii",
@@ -2639,6 +2739,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All {n}": {
+    "value": "Toți {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All {n} hops resolved": {
     "value": "Toate cele {n} salturi identificate",
     "_ai": true,
@@ -2694,6 +2799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Also repeater {n}": {
+    "value": "Și repetor {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Always on": {
     "value": "Mereu activ",
     "_ai": true,
@@ -2738,6 +2848,11 @@
     "value": "Un anunț contează timp de",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An advert counts once. For a country or area we count receptions.": {
+    "value": "Un anunț contează o dată. Pentru o țară sau o zonă numărăm recepțiile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An advert is the message a node sends to say it exists. This counts the adverts an observer heard, out of the ones it should have sent in the last {w}. It counts one kind, flood or zero hop, and the card names which.": {
     "value": "Un anunț este mesajul prin care un nod spune că există. Aici se numără anunțurile auzite de un observator, din cele pe care nodul trebuia să le trimită în ultimele {w}. Se numără un singur tip, flood sau zero-hop, iar cardul arată care.",
@@ -2999,6 +3114,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Another country or area": {
+    "value": "Altă țară sau zonă",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Another node": {
     "value": "Alt nod",
     "_ai": true,
@@ -3044,6 +3164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Answers": {
+    "value": "Răspunsuri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Antenna at {a} points": {
     "value": "Antena de la {a} e îndreptată spre",
     "_ai": true,
@@ -3073,6 +3198,11 @@
     "value": "Înălțimea antenei în metri",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Antenna height of {name} in metres": {
+    "value": "Înălțimea antenei lui {name}, în metri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Antenna height, if you know it": {
     "value": "Înălțimea antenei, dacă o știi",
@@ -3220,6 +3350,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Areas": {
+    "value": "Zone",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Areas from what neighbours hear, with a line to the reported position when it does not match": {
     "value": "Zone după ce aud vecinii, cu o linie spre poziția raportată când nu se potrivește",
     "_ai": true,
@@ -3316,7 +3451,7 @@
     "_seeded": "2026-12-23"
   },
   "Ask on": {
-    "value": "Întreabă despre",
+    "value": "Întreabă mai departe",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -3529,6 +3664,11 @@
     "value": "La {name}, singura legătură cu brokerul a funcționat {p} din timp.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "At {name}, {d} percentage points {word} arrived broken than at {other}.": {
+    "value": "La {name}, {d} puncte procentuale {word} au ajuns stricate decât la {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "At {name}, {v} of the {n} broker links worked on average.": {
     "value": "La {name}, {v} din cele {n} legături cu brokerul au funcționat în medie.",
@@ -4229,6 +4369,21 @@
     "value": "Difuzează anunțul acestui contact prin mesh-ul radio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Broken copies": {
+    "value": "Copii defecte",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Broken packets as a share of everything that arrived, per day, {from} to {to}.": {
+    "value": "Pachete stricate, ca parte din tot ce a ajuns, pe zi, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Broken packets as a share of everything that arrived, per hour, {from} to {to}.": {
+    "value": "Pachete stricate, ca parte din tot ce a ajuns, pe oră, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Broken pollers": {
     "value": "Interogări defecte",
@@ -5079,6 +5234,11 @@
     "value": "Verifică la fața locului",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Check repeaters on the way": {
+    "value": "Verifică repetoarele pe drum",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Check that it works": {
     "value": "Verifică dacă funcționează",
@@ -6145,6 +6305,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect your radio if you want these checks to count on Ranking.": {
+    "value": "Conectează-ți radioul dacă vrei ca aceste verificări să conteze în Clasament.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Connect your radio to add a channel.": {
     "value": "Conectează-ți radioul ca să adaugi un canal.",
     "_ai": true,
@@ -6464,6 +6629,11 @@
     "value": "Instanță CoreScope pentru rețeaua cehă, cu flux live de pachete, hartă de noduri și statistici per nod.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Correct it on GitHub": {
+    "value": "Corecteaz-o pe GitHub",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "Corectează poziția în setările nodului. Următorul lui anunț o transmite pe cea nouă.",
@@ -6820,6 +6990,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Count me on Ranking": {
+    "value": "Numără-mă în Clasament",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Count this check for {name}": {
     "value": "Contorizează această verificare pentru {name}",
     "_ai": true,
@@ -7114,6 +7289,11 @@
     "value": "Firmware DMC",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "DMC firmware {n}": {
+    "value": "Firmware DMC {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Danish guides on getting started, radio settings and hardware, with a solar repeater build log and a live analyser.": {
     "value": "Ghiduri în daneză despre primii pași, setări radio și hardware, cu un jurnal de construcție pentru un repetor solar și un analizor live.",
@@ -7555,6 +7735,31 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Difference is the last day minus the first. All lines have the same scale.": {
+    "value": "Diferența este ultima zi minus prima. Toate liniile au aceeași scară.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Difference is the middle of today minus that of the first day, of observers measured on both. All lines have the same scale.": {
+    "value": "Diferența este mijlocul de azi minus cel din prima zi, la observatorii măsurați în ambele. Toate liniile au aceeași scară.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Different nodes in an hour, the average per day, {from} to {to}.": {
+    "value": "Noduri diferite într-o oră, media pe zi, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Different nodes observers heard, per day, {from} to {to}.": {
+    "value": "Noduri diferite auzite de observatori, pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Different nodes the observer heard, per hour, {from} to {to}.": {
+    "value": "Noduri diferite auzite de observator, pe oră, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Different packets the observers there heard, per day, {from} to {to}.": {
     "value": "Pachete diferite auzite de observatorii de acolo, pe zi, de la {from} la {to}.",
     "_ai": true,
@@ -7830,6 +8035,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Do you know how high the antenna is above the ground? Fill it in, or leave it empty.": {
+    "value": "Știi la ce înălțime e antena față de sol? Complet-o sau lasă câmpul gol.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Do you run an MQTT broker? Offer it here, and the analyser shows what your observers send to it.": {
     "value": "Ai un broker MQTT? Oferă-l aici, iar analizorul arată ce îi trimit observatorii tăi.",
     "_ai": true,
@@ -7920,10 +8130,25 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Dots": {
+    "value": "Puncte",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Down 1 place on the 7 days before": {
     "value": "Coborât 1 loc față de cele 7 zile dinainte",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Down at least 0.1 V": {
+    "value": "Scădere de cel puțin 0.1 V",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Down at least 10 kB": {
+    "value": "Scădere de cel puțin 10 kB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Down from {place}": {
     "value": "Coborât de pe locul {place}",
@@ -8736,6 +8961,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Every dot is an observer: {x} to the right, {y} upwards.": {
+    "value": "Fiecare punct este un observator: {x} spre dreapta, {y} în sus.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Every firmware stores its settings in a new format.": {
     "value": "Fiecare firmware își stochează setările într-un format nou.",
     "_ai": true,
@@ -8845,6 +9075,16 @@
     "value": "Fiecare observator care aude un pachet îl numără, deci aici se adună ce au auzit toți observatorii. Compară proporțiile.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every packet counts at each observer that heard it, per day, {from} to {to}.": {
+    "value": "Fiecare pachet contează la fiecare observator care l-a auzit, pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every packet counts at each observer that heard it, per hour, {from} to {to}.": {
+    "value": "Fiecare pachet contează la fiecare observator care l-a auzit, pe oră, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Every packet shown was heard direct.": {
     "value": "Fiecare pachet afișat a fost auzit direct.",
@@ -9716,6 +9956,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "First day": {
+    "value": "Prima zi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "First heard": {
     "value": "Auzit prima dată",
     "_ai": true,
@@ -10291,6 +10536,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Free memory per day, the average of what the observer reports, {from} to {to}.": {
+    "value": "Memorie liberă pe zi, media raportată de observator, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Free memory per hour, the average of what the observer reports, {from} to {to}.": {
+    "value": "Memorie liberă pe oră, media raportată de observator, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Free memory, in bytes": {
     "value": "Memorie liberă, în octeți",
     "_ai": true,
@@ -10471,10 +10726,25 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "From the battery voltage observers report themselves. Kept 90 days, per hour 10.": {
+    "value": "Din tensiunea bateriei pe care observatorii o raportează singuri. Păstrat 90 de zile, pe oră 10.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the battery voltage {name} reports itself, on {radio}. Kept 90 days, per hour 10.": {
+    "value": "Din tensiunea bateriei pe care {name} o raportează singur, pe {radio}. Păstrat 90 de zile, pe oră 10.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the counters observers report themselves.": {
     "value": "Din contoarele pe care le raportează chiar observatorii.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the counters observers report themselves. Not every observer reports both received and broken packets.": {
+    "value": "Din contoarele pe care observatorii le raportează singuri. Nu toți observatorii raportează și pachetele primite, și cele stricate.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the counters observers report themselves. Not every observer reports broken packets.": {
     "value": "Din contoarele pe care le raportează chiar observatorii. Nu fiecare observator raportează pachetele stricate.",
@@ -10506,6 +10776,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the free memory the observer reports itself. About 1 in 3 observers report it.": {
+    "value": "Din memoria liberă pe care observatorul o raportează singur. Cam 1 din 3 observatori o raportează.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the latest report of every observer that sent something in the last 24 hours. {n} of the {total} report this.": {
+    "value": "Din ultimul raport al fiecărui observator care a trimis ceva în ultimele 24 de ore. {n} din {total} raportează asta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the mesh across Europe": {
     "value": "Din mesh-ul din toată Europa",
     "_ai": true,
@@ -10515,6 +10795,16 @@
     "value": "Din numele dat nodului de operator.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the neighbour list observers report themselves. Only what they heard directly. Not every observer reports one.": {
+    "value": "Din lista de vecini pe care observatorii o raportează singuri. Doar ce au auzit direct. Nu toți observatorii raportează una.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the neighbour list {name} reports itself, on {radio}. Only what it heard directly. Kept 90 days.": {
+    "value": "Din lista de vecini pe care {name} o raportează singur, pe {radio}. Doar ce a auzit direct. Păstrat 90 de zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the newest {n} packets of {window}:": {
     "value": "Din cele mai noi {n} pachete din {window}:",
@@ -10550,6 +10840,16 @@
     "value": "Din emoji-ul de alimentare din fiecare nume de nod. {m} repetoare nu declară niciuna și sunt excluse.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the send and receive time observers report themselves.": {
+    "value": "Din timpul de emisie și recepție pe care observatorii îl raportează singuri.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the send and receive time {name} reports itself, on {radio}.": {
+    "value": "Din timpul de emisie și recepție pe care {name} îl raportează singur, pe {radio}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the team behind this analyser": {
     "value": "De la echipa din spatele acestui analizor",
@@ -10591,10 +10891,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From what observers received themselves: directly and over repeaters. Kept 90 days.": {
+    "value": "Din ce au primit observatorii înșiși: direct și prin repetoare. Păstrat 90 de zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From what the observer reports itself. About 1 in 6 observers report this. It does not report which broker dropped out.": {
     "value": "Din ce raportează observatorul singur. Cam 1 din 6 observatori raportează asta. Nu raportează ce broker a căzut.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From what the observers report themselves, the average per day.": {
+    "value": "Din ce raportează observatorii singuri, media pe zi.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From what {name} itself received, on {radio}: directly and over repeaters. Kept 90 days.": {
+    "value": "Din ce a primit {name} însuși, pe {radio}: direct și prin repetoare. Păstrat 90 de zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From your browser": {
     "value": "Din browserul tău",
@@ -11091,6 +11406,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Groups with fewer than 5 observers are left out: {n}.": {
+    "value": "Grupurile cu mai puțin de 5 observatori sunt omise: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Guernsey": {
     "value": "Guernsey",
     "_ai": true,
@@ -11150,6 +11470,11 @@
     "value": "Jumătate din legături au sub {median} km; cea mai lungă ajunge la {max} km.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Half of the observers sit in between": {
+    "value": "Jumătate dintre observatori stau între ele",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Half of the traces pass this many repeaters or fewer. Traces without path data do not count.": {
     "value": "Jumătate dintre trace-uri trec prin cel mult atâtea repetoare. Trace-urile fără date de rută nu se iau în calcul.",
@@ -11696,6 +12021,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Highest\u0004nx_dl_fl_fig_high": {
+    "value": "Cel mai mare",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Highest build": {
     "value": "Cel mai înalt build",
     "_ai": true,
@@ -11706,10 +12036,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Highest first": {
+    "value": "Cele mai mari întâi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Highest hour": {
     "value": "Cea mai mare oră",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Highest noise": {
+    "value": "Cel mai mare zgomot",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Highest voltage": {
+    "value": "Cea mai mare tensiune",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Hillshade": {
     "value": "Umbrire relief",
@@ -12156,6 +12501,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many different names sent a message, per day, {from} to {to}.": {
+    "value": "Câte nume diferite au trimis un mesaj, pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Câte mesaje directe și cereri trecute prin el au primit un răspuns înapoi.",
     "_ai": true,
@@ -12170,6 +12520,11 @@
     "value": "Câți observatori l-au auzit",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How many observers sit at each value": {
+    "value": "Câți observatori stau la fiecare valoare",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "How many of each role do we have?": {
     "value": "Câte noduri avem din fiecare rol?",
@@ -12641,6 +12996,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the middle": {
+    "value": "La mijloc",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, 1 observer heard {name}, in the other hours {lo}.": {
     "value": "În cele {k} ore cu {top}, 1 observator l-a auzit pe {name}, în celelalte ore {lo}.",
     "_ai": true,
@@ -12650,6 +13010,11 @@
     "value": "În cele {k} ore cu {top}, bateria {name} a fost la {hi} V, în celelalte ore la {lo} V.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, the channel at {name} was busy {hi} of the time, in the other hours {lo}.": {
+    "value": "În cele {k} ore cu {top}, canalul la {name} a fost ocupat {hi} din timp, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, the filter of {name} stopped 1 packet an hour, in the other hours {lo}.": {
     "value": "În cele {k} ore cu {top}, filtrul {name} a oprit 1 pachet pe oră, în celelalte ore {lo}.",
@@ -12666,10 +13031,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the {k} hours with {top}, {hi} arrived broken at {name}, in the other hours {lo}.": {
+    "value": "În cele {k} ore cu {top}, {hi} a ajuns stricat la {name}, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, {hi} observers heard {name}, in the other hours {lo}.": {
     "value": "În cele {k} ore cu {top}, {hi} observatori l-au auzit pe {name}, în celelalte ore {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, {name} had {hi} kB of memory free, in the other hours {lo} kB.": {
+    "value": "În cele {k} ore cu {top}, {name} a avut {hi} kB de memorie liberă, în celelalte ore {lo} kB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, {name} heard 1 node, in the other hours {lo}.": {
+    "value": "În cele {k} ore cu {top}, {name} a auzit 1 nod, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, {name} heard {hi} nodes, in the other hours {lo}.": {
+    "value": "În cele {k} ore cu {top}, {name} a auzit {hi} noduri, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, {name} received 1 broken packet an hour, in the other hours {lo}.": {
     "value": "În cele {k} ore cu {top}, {name} a primit 1 pachet stricat pe oră, în celelalte ore {lo}.",
@@ -12691,6 +13076,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the {k} hours with {top}, {name} relayed 1 packet an hour, in the other hours {lo}.": {
+    "value": "În cele {k} ore cu {top}, {name} a retransmis 1 pachet pe oră, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, {name} relayed {hi} packets an hour, in the other hours {lo}.": {
+    "value": "În cele {k} ore cu {top}, {name} a retransmis {hi} pachete pe oră, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, {name} sent 1 packet an hour, in the other hours {lo}.": {
     "value": "În cele {k} ore cu {top}, {name} a trimis 1 pachet pe oră, în celelalte ore {lo}.",
     "_ai": true,
@@ -12700,6 +13095,11 @@
     "value": "În cele {k} ore cu {top}, {name} a trimis {hi} pachete pe oră, în celelalte ore {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, {name} was sending {hi} of the time, in the other hours {lo}.": {
+    "value": "În cele {k} ore cu {top}, {name} a emis {hi} din timp, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In this period, the first day with a count of sent packets is {date}.": {
     "value": "În această perioadă, prima zi cu un număr de pachete trimise este {date}.",
@@ -12730,6 +13130,26 @@
     "value": "În consolă îți setezi logoul, culorile și regiunea, apoi publici. Vrei propriul domeniu, de exemplu analyzer.yourdomain.xyz? Adaugă-l în ecranul Domeniu. Acolo vezi înregistrările DNS, dacă sunt corecte și ce lipsește. Apoi noi configurăm certificatul. Apreciem un link de pe site-ul tău către meshcore-analyzer.eu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In {name}, 1 sender wrote on an average day.": {
+    "value": "În {name}, 1 expeditor a scris într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In {name}, 1 {word} sender wrote a day than in {other}.": {
+    "value": "În {name}, a scris pe zi cu 1 expeditor {word} decât în {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In {name}, {d} {word} senders wrote a day than in {other}.": {
+    "value": "În {name}, au scris pe zi cu {d} expeditori {word} decât în {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In {name}, {n} senders wrote on an average day.": {
+    "value": "În {name}, {n} expeditori au scris într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In {n} languages.": {
     "value": "În {n} limbi.",
@@ -12990,6 +13410,16 @@
     "value": "Insula Man",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "It answered, but its position may be wrong. We saved nothing.": {
+    "value": "A răspuns, dar poziția lui poate fi greșită. Nu am salvat nimic.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "It answered, but the check was not saved.": {
+    "value": "A răspuns, dar verificarea nu s-a salvat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "It does not work through MeshMonitor's virtual node, because that does not pass the key on.": {
     "value": "Nu funcționează prin nodul virtual al MeshMonitor, pentru că acesta nu transmite cheia mai departe.",
@@ -13476,6 +13906,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Largest fall first": {
+    "value": "Cea mai mare scădere întâi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Largest rise first": {
+    "value": "Cea mai mare creștere întâi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Last": {
     "value": "Ultimul",
     "_ai": true,
@@ -13821,6 +14261,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Least memory": {
+    "value": "Cea mai puțină memorie",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Leave full screen": {
     "value": "Ieși din ecranul complet",
     "_ai": true,
@@ -14101,6 +14546,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link length": {
+    "value": "Lungimea legăturii",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Link margin": {
     "value": "Marjă de legătură",
     "_ai": true,
@@ -14180,6 +14630,11 @@
     "value": "Legături auzite în ultimele {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Links last seen in this period, between two nodes with a position.": {
+    "value": "Legături văzute ultima dată în această perioadă, între două noduri cu poziție.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Links on SF7": {
     "value": "Legături pe SF7",
@@ -14856,6 +15311,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Logins": {
+    "value": "Autentificări",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Logo, images, wallpapers and a text about the site": {
     "value": "Logo, imagini, fundaluri și un text despre site",
     "_ai": true,
@@ -14991,10 +15451,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Lowest\u0004nx_dl_fl_fig_low": {
+    "value": "Cel mai mic",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Lowest day": {
     "value": "Ziua cu cea mai mică valoare",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Lowest first": {
+    "value": "Cele mai mici întâi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Lowest free memory since start: {kb} kB": {
     "value": "Cea mai mică memorie liberă de la pornire: {kb} kB",
@@ -15006,6 +15476,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Lowest noise": {
+    "value": "Cel mai mic zgomot",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Lowest to highest": {
     "value": "De la minim la maxim",
     "_ai": true,
@@ -15015,6 +15490,11 @@
     "value": "Cel mai mic serial valid",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Lowest voltage": {
+    "value": "Cea mai mică tensiune",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Luxembourg": {
     "value": "Luxemburg",
@@ -16161,6 +16641,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Message length\u0004nx_dl_card_msglen": {
+    "value": "Lungimea mesajului",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Message length is in characters of decrypted text, so only readable channels count.": {
     "value": "Lungimea mesajelor se măsoară în caractere de text decriptat, așa că se numără doar canalele lizibile.",
     "_ai": true,
@@ -16252,9 +16737,9 @@
     "_seeded": "2026-12-23"
   },
   "Messages on readable channels, heard in this region in the period you picked. Replays count as messages of their own, as in Analytics. A dash means the count is not ready yet.": {
-    "value": "Mesaje pe canale lizibile, auzite în această regiune în perioada aleasă de tine. Reluările contează ca mesaje separate, ca în Analytics. O liniuță înseamnă că numărul nu e gata încă.",
+    "value": "Mesaje pe canale lizibile, auzite în această regiune în perioada aleasă de tine. Reluările contează ca mesaje separate, ca în Statistici. O liniuță înseamnă că numărul nu e gata încă.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "Messages on the open channels, refreshed every 30 seconds.": {
     "value": "Mesajele de pe canalele deschise, reîmprospătate la fiecare 30 de secunde.",
@@ -16275,6 +16760,11 @@
     "value": "Mesaje pe care repetorul nu le-a trimis ca să rămână sub limita de trimitere. Contorul vine din ultimul lui mesaj.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Messages with a region": {
+    "value": "Mesaje cu regiune",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Messages with “{q}”": {
     "value": "Mesaje cu „{q}”",
@@ -16310,6 +16800,21 @@
     "value": "Metrică: {metric}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Middle": {
+    "value": "Mijloc",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Middle of {beside}": {
+    "value": "Mijlocul pentru {beside}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Middle, {unit}": {
+    "value": "Mijloc, {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Min": {
     "value": "Min",
@@ -16481,6 +16986,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "More observers also hear more packets.": {
+    "value": "Mai mulți observatori aud și mai multe pachete.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "More packet types": {
     "value": "Mai multe tipuri de pachete",
     "_ai": true,
@@ -16570,6 +17080,11 @@
     "value": "Majoritatea orelor: {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Most memory": {
+    "value": "Cea mai multă memorie",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Most observed": {
     "value": "Cele mai observate",
@@ -17021,6 +17536,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Network and places": {
+    "value": "Rețea și locuri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Network overview": {
     "value": "Prezentare generală a rețelei",
     "_ai": true,
@@ -17112,9 +17632,9 @@
     "_seeded": "2026-12-23"
   },
   "New frames show up as soon as an observer uploads them. The server keeps its answer for at most 5 seconds. The page asks again every 10 seconds while Activity is open. Rollout and Traffic do not refresh, so reload the page to update them.": {
-    "value": "Cadrele noi apar imediat ce un observator le încarcă. Serverul își păstrează răspunsul cel mult 5 secunde. Pagina întreabă din nou la fiecare 10 secunde cât timp Activity e deschis. Rollout și Traffic nu se reîmprospătează, așa că reîncarcă pagina ca să le actualizezi.",
+    "value": "Cadrele noi apar imediat ce un observator le încarcă. Serverul își păstrează răspunsul cel mult 5 secunde. Pagina întreabă din nou la fiecare 10 secunde cât timp Activity e deschis. Rollout și Trafic nu se reîmprospătează, așa că reîncarcă pagina ca să le actualizezi.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "New here": {
     "value": "Ești nou aici",
@@ -17155,6 +17675,11 @@
     "value": "Profil nou…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "New repeaters": {
+    "value": "Repetoare noi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "New repeaters / month": {
     "value": "Repetoare noi / lună",
@@ -17636,6 +18161,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "No difference with fewer than {d} days measured.": {
+    "value": "Nicio diferență cu mai puțin de {d} zile măsurate.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No direct neighbours heard": {
     "value": "Niciun vecin direct auzit",
     "_ai": true,
@@ -18091,6 +18621,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No new repeaters to count. A repeater counts once for each radio.": {
+    "value": "Niciun repetor nou de numărat. Un repetor contează o dată pentru fiecare radio.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No node is heard without a signal.": {
     "value": "Niciun nod nu e auzit fără semnal.",
     "_ai": true,
@@ -18235,6 +18770,11 @@
     "value": "Niciun observator de aici nu se potrivește cu {q}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer in this choice reports this.": {
+    "value": "Niciun observator din această selecție nu raportează asta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No observer in this selection reports its radio settings, so we cannot estimate how long packets took on air. Pick Packets or Bytes.": {
     "value": "Niciun observator din această selecție nu își raportează setările radio, deci nu putem estima cât au durat pachetele în eter. Alege Pachete sau Bytes.",
@@ -19046,6 +19586,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Node types": {
+    "value": "Tipuri de noduri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Node types / day": {
     "value": "Tipuri de noduri / zi",
     "_ai": true,
@@ -19096,6 +19641,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes ever heard": {
+    "value": "Noduri auzite vreodată",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes heard": {
     "value": "Noduri auzite",
     "_ai": true,
@@ -19125,6 +19675,11 @@
     "value": "Noduri auzite în ultimele {range}. Setezi perioada în bara de sus.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nodes heard per hour": {
+    "value": "Noduri auzite pe oră",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Nodes heard there in the 30 days up to and including each day, {from} to {to}.": {
     "value": "Noduri auzite acolo în cele 30 de zile până la fiecare zi inclusiv, de la {from} la {to}.",
@@ -19416,6 +19971,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not all checks count yet. Turn the switch off and on to try again.": {
+    "value": "Nu toate verificările contează încă. Oprește și pornește comutatorul ca să încerci din nou.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Not asked yet": {
     "value": "Necerute încă",
     "_ai": true,
@@ -19676,6 +20236,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not saved. A height can be added up to 24 hours after the check.": {
+    "value": "Nu s-a salvat. Poți adăuga o înălțime cel mult 24 de ore după verificare.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Not saved. Try again.\u0004nx_mapper_auto_f": {
+    "value": "Nu s-a salvat. Încearcă din nou.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Not shared right now. Reload the page later to try again.": {
     "value": "Nepartajat acum. Reîncarcă pagina mai târziu ca să încerci din nou.",
     "_ai": true,
@@ -19875,6 +20445,11 @@
     "value": "Acum {v}. Atinge un punct.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Now, {unit}": {
+    "value": "Acum, {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Number": {
     "value": "Număr",
@@ -20166,6 +20741,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers that heard at least one packet, per day, {from} to {to}.": {
+    "value": "Observatori care au auzit cel puțin un pachet, pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Observers that heard at least one packet, per hour, {from} to {to}.": {
+    "value": "Observatori care au auzit cel puțin un pachet, pe oră, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Observers that heard its adverts with no repeater in between, in the last {w}.": {
     "value": "Observatori care i-au auzit anunțurile fără niciun repetor între ei, în ultimele {w}.",
     "_ai": true,
@@ -20226,6 +20811,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers with a value far from the rest are not in the picture: {n}.": {
+    "value": "Observatorii cu o valoare departe de rest nu apar în imagine: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Observers with at least one clock-skew detection in the last 24 h.": {
     "value": "Observatori cu cel puțin o detecție de decalaj de ceas în ultimele 24 h.",
     "_ai": true,
@@ -20265,6 +20855,16 @@
     "value": "Din ce au trimis vecinii, {name} a transmis mai departe cu {d} puncte procentuale {word} decât {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of what {name} received, {v} arrived broken in an average hour.": {
+    "value": "Din ce a primit {name}, {v} a ajuns stricat într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of what {name} received, {v} arrived broken on an average day.": {
+    "value": "Din ce a primit {name}, {v} a ajuns stricat într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Of {heard} floods from {from}, {node} sent {passed} on: {pct}": {
     "value": "Din {heard} flood-uri de la {from}, {node} a transmis mai departe {passed}: {pct}",
@@ -20481,6 +21081,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the longest": {
+    "value": "Porniți de cel mai mult",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the map": {
     "value": "Pe hartă",
     "_ai": true,
@@ -20490,6 +21095,11 @@
     "value": "Pe harta regiunilor",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the shortest": {
+    "value": "Porniți de cel mai puțin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the two-way share board, a share from few neighbours ranks lower: 19 of 20 (95 %) goes above 11 of 11 (100 %).": {
     "value": "În clasamentul proporției bidirecționale, o proporție din puțini vecini se clasează mai jos: 19 din 20 (95 %) trece înaintea lui 11 din 11 (100 %).",
@@ -20531,6 +21141,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, the channel at {name} was busy {hi} of the time, on the other days {lo}.": {
+    "value": "În cele {k} zile cu {top}, canalul la {name} a fost ocupat {hi} din timp, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, the clock of {name} was off by {hi}, on the other days by {lo}.": {
     "value": "În cele {k} zile cu {top}, ceasul lui {name} a fost decalat cu {hi}, în celelalte zile cu {lo}.",
     "_ai": true,
@@ -20555,6 +21170,11 @@
     "value": "În cele {k} zile cu {top}, puterea semnalului lui {name} a fost {hi} dBm, în celelalte zile {lo} dBm.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {hi} arrived broken at {name}, on the other days {lo}.": {
+    "value": "În cele {k} zile cu {top}, {hi} a ajuns stricat la {name}, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, {hi} observers heard {name}, on the other days {lo}.": {
     "value": "În cele {k} zile cu {top}, {hi} observatori l-au auzit pe {name}, în celelalte zile {lo}.",
@@ -20591,6 +21211,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, {name} heard 1 node an hour, on the other days {lo}.": {
+    "value": "În cele {k} zile cu {top}, {name} a auzit 1 nod pe oră, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, {name} heard 1 node directly, on the other days {lo}.": {
     "value": "În cele {k} zile cu {top}, {name} a auzit direct 1 nod, în celelalte zile {lo}.",
     "_ai": true,
@@ -20605,6 +21230,11 @@
     "value": "În cele {k} zile cu {top}, {name} a auzit 1 pachet unic pe zi, în celelalte zile {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {name} heard {hi} nodes an hour, on the other days {lo}.": {
+    "value": "În cele {k} zile cu {top}, {name} a auzit {hi} noduri pe oră, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, {name} heard {hi} nodes directly, on the other days {lo}.": {
     "value": "În cele {k} zile cu {top}, {name} a auzit direct {hi} noduri, în celelalte zile {lo}.",
@@ -20675,6 +21305,11 @@
     "value": "În cele {k} zile cu {top}, {name} a vizitat {hi} celule hexagonale pe zi, în celelalte zile {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {name} was sending {hi} of the time, on the other days {lo}.": {
+    "value": "În cele {k} zile cu {top}, {name} a emis {hi} din timp, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On this page": {
     "value": "Pe această pagină",
@@ -20771,6 +21406,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One column per day, one colour per number of observers that heard the packet, {from} to {to}.": {
+    "value": "O coloană pe zi, o culoare pentru fiecare număr de observatori care au auzit pachetul, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One column per day, one colour per type of packet, {from} to {to}.": {
+    "value": "O coloană pe zi, o culoare pe tip de pachet, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One date": {
     "value": "O singură dată",
     "_ai": true,
@@ -20836,6 +21481,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One observer reports this: {mid}.": {
+    "value": "Un observator raportează asta: {mid}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One of {count} repeaters with this 1 byte ID.": {
     "value": "Unul din {count} repetoare cu acest ID de 1 byte.",
     "_ai": true,
@@ -20861,10 +21511,30 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "One packet that 5 observers hear counts 5 times here. Under Traffic it counts once.": {
+    "value": "Un pachet auzit de 5 observatori contează aici de 5 ori. La Trafic contează o dată.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One per visitor. Make it count.": {
     "value": "Una de vizitator. Alege-o bine.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per area, one cell per day, {from} to {to}.": {
+    "value": "Un rând pe zonă, o celulă pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per channel, one cell per day, {from} to {to}.": {
+    "value": "Un rând pe canal, o celulă pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Un rând pe vecin, o celulă pe zi cu SNR-ul mediu, {from} – {to}. O culoare mai puternică înseamnă un semnal mai bun.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One row per neighbour, one cell per day, {from} to {to}.": {
     "value": "Un rând pentru fiecare vecin, o celulă pentru fiecare zi, de la {from} la {to}.",
@@ -20890,6 +21560,11 @@
     "value": "O secundă arată {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One value of every observer, side by side": {
+    "value": "O valoare a fiecărui observator, alăturat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One way": {
     "value": "Într-o direcție",
@@ -20951,6 +21626,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only a number, no names. Who changes name counts twice.": {
+    "value": "Doar un număr, fără nume. Cine își schimbă numele contează de două ori.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only cells inside the rectangle in the Area field above count.": {
     "value": "Contează doar celulele din dreptunghiul din câmpul Zonă de mai sus.",
     "_ai": true,
@@ -20961,15 +21641,60 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only channels we have the key of. Each message counts once.": {
+    "value": "Doar canalele a căror cheie o avem. Fiecare mesaj contează o dată.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Doar pentru repetoarele care sunt și observator. Contorul propriu include propriile anunțuri. Contează doar orele în care s-a raportat singur. Păstrat 30 de zile.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only for the whole mesh. A country or area opens the list of measures.": {
+    "value": "Doar pentru tot mesh-ul. O țară sau o zonă deschide lista de măsuri.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
+    "value": "Doar pentru tot mesh-ul. Un pachet contează la fiecare observator care l-a auzit. Doar cererile care trec prin tot mesh-ul și răspunsurile la ele.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Doar pentru tot mesh-ul. Contează fiecare recepție a unui observator, direct și prin repetoare.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Every reception by an observer counts.": {
+    "value": "Doar pentru tot mesh-ul. Contează fiecare recepție a unui observator.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Doar pentru tot mesh-ul. Nou înseamnă nou pentru observatorii noștri: repetorul poate funcționa de mai mult timp.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Nodes that are silent now count too.": {
+    "value": "Doar pentru tot mesh-ul. Contează și nodurile care tac acum.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Only messages in channels, also the ones we cannot read.": {
+    "value": "Doar pentru tot mesh-ul. Doar mesajele din canale, inclusiv cele pe care nu le putem citi.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only frames that observers in {where} heard count here. Change the filter or pick a longer window.": {
     "value": "Aici se numără doar cadrele auzite de observatorii din {where}. Schimbă filtrul sau alege un interval mai lung.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
+    "value": "Doar din anunțuri, pentru tot mesh-ul. Contează fiecare recepție a unui observator.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Doar din anunțuri.",
@@ -21466,6 +22191,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Open the node": {
+    "value": "Deschide nodul",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Open the node page": {
     "value": "Deschide pagina nodului",
     "_ai": true,
@@ -21570,6 +22300,11 @@
     "value": "Deschide distribuția salturilor.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Opens the map with every observer path of the most-received request of this pair that day. Paths are kept for about 14 days.": {
+    "value": "Deschide harta cu toate rutele observatorilor pentru cererea cea mai recepționată a acestei perechi în acea zi. Rutele se păstrează aproximativ 14 zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Opens the requests that named no provider, newest first.": {
     "value": "Deschide cererile care nu au numit niciun furnizor, cele mai noi primele.",
@@ -21991,6 +22726,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packet size\u0004nx_rrf_size": {
+    "value": "Mărimea pachetului",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Packet sources": {
     "value": "Surse de pachete",
     "_ai": true,
@@ -22010,6 +22750,11 @@
     "value": "Tipuri de pachete",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packet types\u0004nx_dl_fig_rows_ntypes": {
+    "value": "Tipuri de pachete",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Packet types\u0004nx_pkts_types": {
     "value": "Tipuri de pachete",
@@ -22130,6 +22875,11 @@
     "value": "Pachete retransmise de el, pe zi, de la {from} la {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets it relayed, per hour, {from} to {to}.": {
+    "value": "Pachete retransmise, pe oră, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Packets per country": {
     "value": "Pachete pe țară",
@@ -22751,6 +23501,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Per day, last 30 days": {
+    "value": "Pe zi, ultimele 30 de zile",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Per hour": {
     "value": "Pe oră",
     "_ai": true,
@@ -22760,6 +23515,11 @@
     "value": "Pe ora din zi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Per hour works for reach, noise floor, packets received and sent, receive errors, packets filtered, battery, free memory, messages, traffic, active observers, receptions, packets relayed, channel busy, time on air, share received broken, messages with a region and nodes heard, up to 7 days.": {
+    "value": "Pe oră merge pentru acoperire, zgomot de fond, pachete primite și trimise, erori de recepție, pachete filtrate, baterie, memorie liberă, mesaje, trafic, observatori activi, recepții, pachete retransmise, canal ocupat, timp de emisie, parte primită stricată, mesaje cu regiune și noduri auzite, până la 7 zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Per hour, from the counters in the status reports. The bars show the frames heard in that hour.": {
     "value": "Pe oră, din contoarele din rapoartele de stare. Barele arată cadrele auzite în acea oră.",
@@ -22981,10 +23741,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Pick a second measure. Every observer then becomes one dot.": {
+    "value": "Alege o a doua măsură. Fiecare observator devine atunci un punct.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Pick a second node. Its bars stand beside the first ones.": {
     "value": "Alege un al doilea nod. Barele lui stau lângă primele.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a second node. You get one grid with the difference between the two.": {
+    "value": "Alege un al doilea nod. Primești o grilă cu diferența dintre cele două.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a second observer. You get one grid with the difference between the two.": {
     "value": "Alege un al doilea observator. Primești o grilă cu diferența dintre cei doi.",
@@ -23005,6 +23775,16 @@
     "value": "Alege alt filtru",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick another group, or set the filter to all observers.": {
+    "value": "Alege alt grup sau setează filtrul la toți observatorii.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick another measure of this place, or a second country or area.": {
+    "value": "Alege altă măsură a acestui loc sau o a doua țară sau zonă.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick another measure of this radio, or a second node.": {
     "value": "Alege altă măsură a acestui radio sau un al doilea nod.",
@@ -23075,6 +23855,11 @@
     "value": "Alege-ți regiunea ca să vezi cum merge azi și ce parte din mesh are.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick {name} to compare": {
+    "value": "Alege {name} ca să compari",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Dacă alegi mai multe aeroporturi deodată, un pachet auzit la două dintre ele contează de două ori. De aceea totalul de pachete distincte apare doar pentru un singur aeroport, o țară întreagă sau toată rețeaua.",
@@ -23481,6 +24266,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Press Home: the readout stays above your other app.": {
+    "value": "Apasă Home: afișajul rămâne peste cealaltă aplicație.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Press Play to watch this window in 24 seconds.": {
     "value": "Apasă Play ca să urmărești acest interval în 24 de secunde.",
     "_ai": true,
@@ -23751,6 +24541,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Put them against each other in one chart": {
+    "value": "Pune-i unul față de altul într-un grafic",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Put these lines in the env file of the ingestor. The other steps are in docs/deploying.md, under \"A broker somebody offered\".": {
     "value": "Pune aceste linii în fișierul env al ingestorului. Ceilalți pași sunt în docs/deploying.md, la \"A broker somebody offered\".",
     "_ai": true,
@@ -23930,6 +24725,11 @@
     "value": "Distribuția RSSI, ultimul salt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "RSSI in dBm": {
+    "value": "RSSI în dBm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "RSSI over time": {
     "value": "RSSI în timp",
@@ -24666,6 +25466,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Receptions per day, one colour per kind, {from} to {to}.": {
+    "value": "Recepții pe zi, o culoare pe tip, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Receptions per hour in {where}, by packet type.": {
     "value": "Recepții pe oră în {where}, pe tip de pachet.",
     "_ai": true,
@@ -25236,6 +26041,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Repeater checked: {name}": {
+    "value": "Repetor verificat: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeater checklist": {
     "value": "Listă de verificare pentru repetor",
     "_ai": true,
@@ -25310,6 +26120,11 @@
     "value": "Repetoare ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Repeaters an observer heard for the first time, per day, {from} to {to}.": {
+    "value": "Repetoare auzite de un observator pentru prima dată, pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Repeaters and all nodes heard in the last 7 days.": {
     "value": "Repetoare și toate nodurile auzite în ultimele 7 zile.",
@@ -25507,9 +26322,9 @@
     "_seeded": "2026-12-23"
   },
   "Replays count as messages of their own, as in Analytics. The chat folds them into the original, so it can show fewer.": {
-    "value": "Reluările contează ca mesaje separate, ca în Analytics. Chatul le include în mesajul original, deci poate arăta mai puține.",
+    "value": "Reluările contează ca mesaje separate, ca în Statistici. Chatul le include în mesajul original, deci poate arăta mai puține.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "Reply": {
     "value": "Răspuns",
@@ -25530,6 +26345,11 @@
     "value": "Setările raportului",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Report this": {
+    "value": "Raportează asta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Report what your node hears": {
     "value": "Raportează ce aude nodul tău",
@@ -25630,6 +26450,11 @@
     "value": "Cererile au mai planificat {n} alte rute.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Requests and answers": {
+    "value": "Cereri și răspunsuri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Requests by provider": {
     "value": "Cereri pe furnizor",
@@ -26012,9 +26837,9 @@
     "_seeded": "2026-12-23"
   },
   "Rollout and Traffic show the rest of the report.": {
-    "value": "Restul raportului e în Rollout și Traffic.",
+    "value": "Restul raportului e în Rollout și Trafic.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "Romania": {
     "value": "România",
@@ -26321,6 +27146,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SNR in dB": {
+    "value": "SNR în dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR now": {
     "value": "SNR acum",
     "_ai": true,
@@ -26330,6 +27160,11 @@
     "value": "SNR pe salt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR per neighbour": {
+    "value": "SNR pe vecin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR per neighbour over time": {
     "value": "SNR per vecin în timp",
@@ -26370,6 +27205,11 @@
     "value": "SV",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Same place": {
+    "value": "Același loc",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Same place as the 7 days before": {
     "value": "Același loc ca în cele 7 zile dinainte",
@@ -26426,6 +27266,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Save height": {
+    "value": "Salvează înălțimea",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Save history on this device": {
     "value": "Salvează istoricul pe acest dispozitiv",
     "_ai": true,
@@ -26445,6 +27290,11 @@
     "value": "Salvate",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Saved\u0004nx_mapper_auto_saved": {
+    "value": "Salvat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Saved.": {
     "value": "Salvat.",
@@ -26785,6 +27635,11 @@
     "value": "Vezi rețeaua",
     "_ai": true,
     "_seeded": "2026-10-21"
+  },
+  "See the noise": {
+    "value": "Vezi zgomotul",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "See the spot": {
     "value": "Vezi locul",
@@ -27791,6 +28646,56 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Share of the links per length, {from} to {to}.": {
+    "value": "Proporția legăturilor pe lungime, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the messages in channels that is meant for a region, per day, {from} to {to}.": {
+    "value": "Proporția mesajelor din canale destinate unei regiuni, pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the messages in channels that is meant for a region, per hour, {from} to {to}.": {
+    "value": "Proporția mesajelor din canale destinate unei regiuni, pe oră, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the receptions per RSSI, {from} to {to}.": {
+    "value": "Proporția recepțiilor pe RSSI, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the receptions per SNR, {from} to {to}.": {
+    "value": "Proporția recepțiilor pe SNR, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the receptions per size, {from} to {to}.": {
+    "value": "Proporția recepțiilor pe mărime, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio itself was sending, per day, {from} to {to}.": {
+    "value": "Partea din timp în care radioul însuși emitea, pe zi, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio itself was sending, per hour, {from} to {to}.": {
+    "value": "Partea din timp în care radioul însuși emitea, pe oră, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio was receiving a packet, per day, {from} to {to}.": {
+    "value": "Partea din timp în care radioul primea un pachet, pe zi, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio was receiving a packet, per hour, {from} to {to}.": {
+    "value": "Partea din timp în care radioul primea un pachet, pe oră, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the {n} channel messages it relayed, counted in whole UTC days.": {
     "value": "Ponderea din cele {n} mesaje de canal pe care le-a retransmis, numărate în zile UTC întregi.",
     "_ai": true,
@@ -27835,6 +28740,11 @@
     "value": "Proporție transmisă mai departe",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Share received broken": {
+    "value": "Proporția recepționată defectă",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Share the Wrapped": {
     "value": "Distribuie Wrapped",
@@ -28326,6 +29236,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show the readout above other apps": {
+    "value": "Arată afișajul peste alte aplicații",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Show the repeaters of one scope": {
     "value": "Arată repetoarele unei arii",
     "_ai": true,
@@ -28410,6 +29325,11 @@
     "value": "Arată încă {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show {n} more of {total}": {
+    "value": "Arată încă {n} din {total}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Show {n} more rows ({left} left)": {
     "value": "Arată încă {n} rânduri (mai rămân {left})",
@@ -28690,6 +29610,11 @@
     "value": "Arată {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Side by side works for two measures of the same radio or the same place, not for who hears it, messages or regions.": {
+    "value": "Alăturat merge pentru două măsuri ale aceluiași radio sau aceluiași loc, nu pentru cine îl aude, mesaje sau regiuni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Sightings": {
     "value": "Observări",
@@ -29236,6 +30161,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sorted by what each observer reports now.": {
+    "value": "Sortat după ce raportează fiecare observator acum.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Sound": {
     "value": "Sunet",
     "_ai": true,
@@ -29351,6 +30281,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Split by": {
+    "value": "Împarte după",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Spoken": {
     "value": "Limbi vorbite",
     "_ai": true,
@@ -29375,6 +30310,16 @@
     "value": "Interval",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Spread of RSSI": {
+    "value": "Distribuția RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Spread of SNR": {
+    "value": "Distribuția SNR",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Spread of hops": {
     "value": "Distribuția salturilor",
@@ -29861,6 +30806,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Strongest": {
+    "value": "Cel mai puternic",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Strongest neighbours": {
     "value": "Cei mai puternici vecini",
     "_ai": true,
@@ -29925,6 +30875,11 @@
     "value": "Suspectat",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Swap the axes": {
+    "value": "Inversează axele",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Sweden": {
     "value": "Suedia",
@@ -30641,6 +31596,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The USB port did not open. Another program or tab may be using it. Close that program or tab, then try again.": {
+    "value": "Portul USB nu s-a deschis. Poate îl folosește alt program sau altă filă. Închide acel program sau acea filă, apoi încearcă din nou.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The V3 without a screen. A bare board: add a case, an antenna and a battery.": {
     "value": "V3 fără ecran. O placă goală: adaugă o carcasă, o antenă și o baterie.",
     "_ai": true,
@@ -30871,6 +31831,26 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The channel at {name} is busiest between {from} and {to}: {v} of the time, against {low} at {lowAt}.": {
+    "value": "Canalul la {name} e cel mai ocupat între {from} și {to}: {v} din timp, față de {low} la {lowAt}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The channel at {name} was busy {v} of the time in an average hour.": {
+    "value": "Canalul la {name} a fost ocupat {v} din timp într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The channel at {name} was busy {v} of the time on an average day.": {
+    "value": "Canalul la {name} a fost ocupat {v} din timp într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The channel at {name} was {d} percentage points {word} busy than at {other}.": {
+    "value": "Canalul la {name} a fost cu {d} puncte procentuale {word} ocupat decât la {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The channel hash is a 1-byte code made from the channel's key. Packets on the same channel have the same hash. Different channels can share a hash too, so a match is not proof. We use the message authentication code (MAC) to check whether a key fits.": {
     "value": "Hash-ul canalului este un cod de 1 byte făcut din cheia canalului. Pachetele de pe același canal au același hash. Și canale diferite pot avea același hash, deci o potrivire nu este o dovadă. Folosim codul de autentificare a mesajului (MAC) ca să verificăm dacă o cheie se potrivește.",
     "_ai": true,
@@ -31046,10 +32026,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The difference is largest between {from} and {to}: the channel at {hi} is then busy for {v} of the time more than at {lo}.": {
+    "value": "Diferența e cea mai mare între {from} și {to}: canalul la {hi} e atunci ocupat cu {v} din timp mai mult decât la {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The difference is largest between {from} and {to}: {hi} then receives {v} an hour more than {lo}.": {
     "value": "Diferența este cea mai mare între {from} și {to}: atunci {hi} primește cu {v} pe oră mai mult decât {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The difference is largest between {from} and {to}: {hi} then relays {v} an hour more than {lo}.": {
+    "value": "Diferența e cea mai mare între {from} și {to}: {hi} retransmite atunci cu {v} pe oră mai mult decât {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The difference is largest between {from} and {to}: {hi} then sends for {v} of the time more than {lo}.": {
+    "value": "Diferența e cea mai mare între {from} și {to}: {hi} emite atunci cu {v} din timp mai mult decât {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The e-paper screen stays readable in sunlight. No battery included.": {
     "value": "Ecranul e-paper rămâne lizibil în soare. Fără baterie inclusă.",
@@ -31196,6 +32191,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The floating readout did not open in this browser.": {
+    "value": "Afișajul flotant nu s-a deschis în acest browser.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The flood packets this observer heard in the last 30 days. A packet that reached it twice counts once.": {
     "value": "Pachetele flood auzite de acest observator în ultimele 30 de zile. Un pachet ajuns de două ori contează o dată.",
     "_ai": true,
@@ -31311,6 +32311,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The latest report of every observer": {
+    "value": "Ultimul raport al fiecărui observator",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The latest report per observer, from high to low.": {
+    "value": "Ultimul raport pe observator, de la mare la mic.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The latest report per observer, from low to high.": {
+    "value": "Ultimul raport pe observator, de la mic la mare.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The latest transmissions attributed to this node.": {
     "value": "Cele mai recente transmisii atribuite acestui nod.",
     "_ai": true,
@@ -31320,6 +32335,11 @@
     "value": "Graful mesh învățat: cine retransmite pentru cine. Trage ca să muți, derulează sau ciupește ca să mărești, selectează un nod pentru detalii.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The line joins the middle of six equal groups of observers, from left to right.": {
+    "value": "Linia unește mijlocul a șase grupuri egale de observatori, de la stânga la dreapta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The links did not load. Retrying in a minute.": {
     "value": "Legăturile nu s-au încărcat. Reîncercăm peste un minut.",
@@ -31471,15 +32491,65 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The middle battery voltage of {who} stayed at {b}.": {
+    "value": "Tensiunea de mijloc a bateriei pentru {who} a rămas la {b}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle battery voltage of {who} went from {a} to {b}.": {
+    "value": "Tensiunea de mijloc a bateriei pentru {who} a trecut de la {a} la {b}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle noise floor of {who} stayed at {b}.": {
+    "value": "Zgomotul de fond de mijloc pentru {who} a rămas la {b}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle noise floor of {who} went from {a} to {b}.": {
+    "value": "Zgomotul de fond de mijloc pentru {who} a trecut de la {a} la {b}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle of {who} stayed at {b} of free memory.": {
+    "value": "Mijlocul pentru {who} a rămas la {b} memorie liberă.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle of {who} went from {a} to {b} of free memory.": {
+    "value": "Mijlocul pentru {who} a trecut de la {a} la {b} memorie liberă.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The middle value of the SNR of all receptions in the period, to the nearest half dB. Each value comes from the last radio that sent the packet. Over hops that is a repeater.": {
     "value": "Valoarea din mijloc a SNR-ului tuturor recepțiilor din perioadă, rotunjită la jumătate de dB. Fiecare valoare vine de la ultimul radio care a trimis pachetul. Peste salturi, acela e un repetor.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The middle value {group}, from high to low.": {
+    "value": "Valoarea de mijloc {group}, de la mare la mic.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle value {group}, from low to high.": {
+    "value": "Valoarea de mijloc {group}, de la mic la mare.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle, {unit}": {
+    "value": "Mijlocul, {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The minute Play starts from, 10 minutes ago at the latest. The map shows the nodes at that moment.": {
     "value": "Minutul de la care pornește Play, cel târziu acum 10 minute. Harta arată nodurile din acel moment.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The name of your radio then shows on Repeaters checked.": {
+    "value": "Numele radioului tău apare atunci la Repetoare verificate.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Numele pe care îl vezi aici este cel pe care nodul tău îl trimite în anunț. Îl alegi tu, așa că alege un nume pe care îl poate citi oricine.",
@@ -31622,9 +32692,9 @@
     "_seeded": "2026-12-23"
   },
   "The noise floor of {name} is highest between {from} and {to}: {v} dBm, against {low} dBm at {lowAt}.": {
-    "value": "Nivelul de zgomot al {name} e cel mai mare între {from} și {to}: {v} dBm, față de {low} dBm la {lowAt}.",
+    "value": "Nivelul de zgomot al lui {name} e cel mai mare între {from} și {to}: {v} dBm, față de {low} dBm la {lowAt}.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "The noise floor of {name} was {d} dB {word} than at {other}.": {
     "value": "Nivelul de zgomot la {name} a fost cu {d} dB {word} decât la {other}.",
@@ -31637,9 +32707,9 @@
     "_seeded": "2026-12-23"
   },
   "The noise floor of {name} was {v} dBm on an average day.": {
-    "value": "Nivelul de zgomot al {name} a fost {v} dBm într-o zi obișnuită.",
+    "value": "Nivelul de zgomot al lui {name} a fost {v} dBm într-o zi obișnuită.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "The noise floors differ most between {from} and {to}: at {hi} it is then {v} higher than at {lo}.": {
     "value": "Nivelurile de zgomot diferă cel mai mult între {from} și {to}: la {hi} e atunci cu {v} mai mare decât la {lo}.",
@@ -31865,6 +32935,11 @@
     "value": "Portul e în uz. Închide celălalt program sau filă care îl folosește, apoi încearcă din nou.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "The position is right, within {m} m. Repeater {n} of this session.": {
+    "value": "Poziția este corectă, cu o abatere de cel mult {m} m. Repetorul {n} din această sesiune.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The position of this node does not match what is heard, so there are no distances.": {
     "value": "Poziția acestui nod nu se potrivește cu ce se aude, așa că nu există distanțe.",
@@ -32181,6 +33256,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The series starts on {date}.": {
+    "value": "Seria începe pe {date}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The server caps the number of cells per request, so this is not every cell in view.": {
     "value": "Serverul limitează numărul de celule per cerere, deci nu sunt toate celulele din vizualizare.",
     "_ai": true,
@@ -32416,6 +33496,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The type is what the node is now, also for the days before.": {
+    "value": "Tipul este ce e nodul acum, și pentru zilele de dinainte.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The typical reception has an SNR of {snr} dB and an RSSI of {rssi} dBm at the last hop, which is excellent.": {
     "value": "Recepția tipică are un SNR de {snr} dB și un RSSI de {rssi} dBm la ultimul salt, adică excelentă.",
     "_ai": true,
@@ -32505,6 +33590,26 @@
     "value": "Cele mai noi {n} schimbări.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The {n} observers that have been on the shortest": {
+    "value": "Cei {n} observatori porniți de cel mai puțin timp",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {n} observers with the least free memory": {
+    "value": "Cei {n} observatori cu cea mai puțină memorie liberă",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {n} observers with the lowest battery voltage": {
+    "value": "Cei {n} observatori cu cea mai mică tensiune a bateriei",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {n} observers with the lowest noise floor": {
+    "value": "Cei {n} observatori cu cel mai mic zgomot de fond",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The {n} with the most days, of {total}.": {
     "value": "Cei {n} cu cele mai multe zile, din {total}.",
@@ -32741,6 +33846,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This card reaches back 7 days at most. Paths of received packets are kept 14 days, so a month is not available.": {
+    "value": "Această fișă merge înapoi cel mult 7 zile. Rutele pachetelor primite se păstrează 14 zile, așa că o lună nu e disponibilă.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "This card shows the last 7 d at most. Paths of received packets are kept 14 days, so a month is not available.": {
+    "value": "Această fișă arată cel mult ultimele 7 zile. Rutele pachetelor primite se păstrează 14 zile, așa că o lună nu e disponibilă.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This channel is encrypted and its key is not known.": {
     "value": "Acest canal este criptat, iar cheia lui nu este cunoscută.",
     "_ai": true,
@@ -32895,6 +34010,11 @@
     "value": "Acest minut are {cap} pachete sau mai multe. Se redau doar {cap}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This minute is older than 14 days, so it shows fewer routes.": {
+    "value": "Acest minut e mai vechi de 14 zile, așa că arată mai puține rute.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "Acest nod se anunță ca companion, dar retransmite traficul altor noduri ca un repetor ({n} retransmiteri / 24 h). În MeshCore, companionii nu retransmit implicit. Asta păstrează rutarea curată și previne buclele de flood. Singurul caz acceptat este Off-Grid Repeat: transformi temporar un companion în repetor ca să acoperi goluri unde nu există un repetor dedicat. Pe un nod permanent, doar inundă rețeaua mesh.",
@@ -33311,10 +34431,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Time on": {
+    "value": "Timp pornit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Time on air": {
     "value": "Timp de emisie",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Time on air\u0004nx_rrfc_toa": {
+    "value": "Timp de emisie",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Time range": {
     "value": "Interval de timp",
@@ -33456,6 +34586,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Today is the average so far.": {
+    "value": "Azi este media de până acum.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Toggle attribution": {
     "value": "Comută atribuirea",
     "_ai": true,
@@ -33475,6 +34610,16 @@
     "value": "Prea puține mesaje în această perioadă pentru a desena o linie",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Too few observers report both to say anything: {n}.": {
+    "value": "Prea puțini observatori raportează ambele ca să spunem ceva: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Too few observers reported on both the first and the last day to say anything: {n}.": {
+    "value": "Prea puțini observatori au raportat și în prima, și în ultima zi ca să spunem ceva: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Too few readings in this period.": {
     "value": "Prea puține citiri în această perioadă.",
@@ -33981,6 +35126,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Turn it on now, and the checks above count too.": {
+    "value": "Pornește-o acum, și verificările de mai sus contează și ele.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Dezactivează anunțul pe care îl aud doar vecinii tăi direcți.",
     "_ai": true,
@@ -34440,6 +35590,11 @@
     "value": "Urcat 1 loc față de cele 7 zile dinainte",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Up at least 3 dB": {
+    "value": "Creștere de cel puțin 3 dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Up from {place}": {
     "value": "Urcat de pe locul {place}",
@@ -35386,6 +36541,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+    "value": "Trimitem celula de hartă în care ești, nu punctul tău GPS. Trimitem și numele, modelul, firmware-ul și setările radio ale radioului tău. O celulă este un hexagon cu laturi de circa 460 m. Arată unde erai când ai auzit un nod, nu unde este nodul. Cu verificarea pornită, radioul tău cere un răspuns repetoarelor pe lângă care treci, iar noi salvăm care poziții sunt corecte.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Îți trimitem un cod ca să pornești site-ul. Te conectezi tot cu această adresă, fără parolă.",
     "_ai": true,
@@ -35445,6 +36605,11 @@
     "value": "Legături slabe",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Weakest": {
+    "value": "Cel mai slab",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Wearable": {
     "value": "Purtabil",
@@ -35921,6 +37086,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
+    "value": "Când treci pe lângă un repetor, radioul tău îi cere un răspuns. Dacă poziția lui e corectă, o salvăm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Unde se aude un repetor, în culoarea setărilor lui radio",
     "_ai": true,
@@ -35935,6 +37105,11 @@
     "value": "Unde se aude fiecare repetor, din ce au măsurat radiourile",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where heard": {
+    "value": "Unde s-a auzit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Where is coverage thin?": {
     "value": "Unde e acoperirea slabă?",
@@ -36195,6 +37370,11 @@
     "value": "Ce noduri trimit cele mai multe anunțuri (mesajul prin care un nod spune că există).",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which observers": {
+    "value": "Care observatori",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Which packets a repeater can drop, and how that keeps the mesh quiet.": {
     "value": "Ce pachete poate bloca un repetor și cum asta menține mesh-ul liniștit.",
@@ -36586,6 +37766,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "With an answer": {
+    "value": "Cu răspuns",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "With several airports picked, the distinct-packet total is replaced by receptions: a packet heard at two airports counts twice.": {
     "value": "Când alegi mai multe aeroporturi, totalul de pachete distincte este înlocuit de recepții: un pachet auzit la două aeroporturi contează de două ori.",
     "_ai": true,
@@ -36695,6 +37880,11 @@
     "value": "Fără repetor",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "Without an answer": {
+    "value": "Fără răspuns",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Wong charts": {
     "value": "Grafice Wong",
@@ -37541,6 +38731,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio also measured the noise, in 1 place. The lower, the quieter the band.": {
+    "value": "Radioul tău a măsurat și zgomotul, în 1 loc. Cu cât e mai mic, cu atât banda e mai liniștită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Your radio also measured the noise, in {n} places. The lower, the quieter the band.": {
+    "value": "Radioul tău a măsurat și zgomotul, în {n} locuri. Cu cât e mai mic, cu atât banda e mai liniștită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your radio choice hides {n} nodes": {
     "value": "Alegerea ta radio ascunde {n} noduri",
     "_ai": true,
@@ -37596,6 +38796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is signing the checks.": {
+    "value": "Radioul tău semnează verificările.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your radio preset": {
     "value": "Presetarea radioului tău",
     "_ai": true,
@@ -37627,9 +38832,9 @@
     "_seeded": "2026-12-23"
   },
   "Your receptions, when you send them to an MQTT server we read. They show in Packets and Observers.": {
-    "value": "Recepțiile tale, când le trimiți la un server MQTT pe care îl citim. Apar în Packets și Observers.",
+    "value": "Recepțiile tale, când le trimiți la un server MQTT pe care îl citim. Apar în Pachete și Observatori.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-24"
   },
   "Your region\u0004nx_home_block_title": {
     "value": "Regiunea ta",
@@ -37866,6 +39071,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "active observers": {
+    "value": "observatori activi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "add your area": {
     "value": "adaugă zona ta",
     "_ai": true,
@@ -37916,6 +39126,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "adverts, messages, requests and more": {
+    "value": "anunțuri, mesaje, cereri și altele",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "after 1 hop": {
     "value": "după 1 salt",
     "_ai": true,
@@ -37961,6 +39176,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "all observers": {
+    "value": "toți observatorii",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "all time": {
     "value": "de la început",
     "_ai": true,
@@ -37980,6 +39200,11 @@
     "value": "și observator",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "also repeater": {
+    "value": "și repetor",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "also {n} other": {
     "value": "și încă {n}",
@@ -38306,6 +39531,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "bytes\u0004nx_dl_axis_sizes": {
+    "value": "octeți",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "can take 2 minutes, optional": {
     "value": "poate dura 2 minute, opțional",
     "_ai": true,
@@ -38380,6 +39610,11 @@
     "value": "canal",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "channel busy": {
+    "value": "canal ocupat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "channel messages": {
     "value": "mesaje pe canal",
@@ -38556,6 +39791,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "dB": {
+    "value": "dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "dBm": {
+    "value": "dBm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "dBm per status report": {
     "value": "dBm per raport de stare",
     "_ai": true,
@@ -38610,6 +39855,11 @@
     "value": "dispozitive",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "different nodes in an hour": {
+    "value": "noduri diferite într-o oră",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "direct": {
     "value": "direct",
@@ -38745,6 +39995,11 @@
     "value": "toate nodurile cunoscute, nu doar repetoarele",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "every observer counts": {
+    "value": "contează fiecare observator",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "every repeater in the directory; use the filter above to narrow it": {
     "value": "fiecare repetor din director; folosește filtrul de mai sus ca să restrângi",
@@ -39106,6 +40361,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "heard for the first time": {
+    "value": "auzite prima dată",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "heard in the last {window}": {
     "value": "auzite în ultimele {window}",
     "_ai": true,
@@ -39246,6 +40506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how far adverts travel": {
+    "value": "cât de departe ajung anunțurile",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how far its adverts came": {
     "value": "cât de departe au ajuns anunțurile lui",
     "_ai": true,
@@ -39291,10 +40556,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how many heard something": {
+    "value": "câți au auzit ceva",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how many work": {
     "value": "câte funcționează",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "how many wrote in a channel": {
+    "value": "câți au scris într-un canal",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "how much its signal moves at each direct hearer, {w}": {
     "value": "cât variază semnalul lui la fiecare receptor direct, {w}",
@@ -39325,6 +40600,11 @@
     "value": "cum se calculează rolul în rețea",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "how well it hears each neighbour": {
+    "value": "cât de bine aude fiecare vecin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "iOS or Android": {
     "value": "iOS sau Android",
@@ -39501,6 +40781,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "in bytes": {
+    "value": "în octeți",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "in characters": {
+    "value": "în caractere",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "in kilometres": {
+    "value": "în kilometri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "in sync": {
     "value": "sincronizat",
     "_ai": true,
@@ -39660,6 +40955,11 @@
     "value": "tipul 0x{kind} nu se trimite ca flood",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "km": {
+    "value": "km",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "languages": {
     "value": "limbi",
@@ -40046,6 +41346,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages with a region": {
+    "value": "mesaje cu regiune",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "metres above the ground": {
     "value": "metri deasupra solului",
     "_ai": true,
@@ -40150,6 +41455,11 @@
     "value": "nou",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "new repeaters": {
+    "value": "repetoare noi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "newest value": {
     "value": "cea mai nouă valoare",
@@ -40301,6 +41611,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "node count": {
+    "value": "număr de noduri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "node no other observer heard": {
     "value": "nod neauzit de alt observator",
     "_ai": true,
@@ -40316,10 +41631,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "nodes ever heard": {
+    "value": "noduri auzite vreodată",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "nodes heard directly": {
     "value": "noduri auzite direct",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard per hour": {
+    "value": "noduri auzite pe oră",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "nodes in view": {
     "value": "noduri în zona vizibilă",
@@ -40370,6 +41695,11 @@
     "value": "noduri ale căror anunțuri acest observator le-a auzit fără repetor între ele, {range}. Bara este cel mai bun SNR.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "noise dBm": {
+    "value": "zgomot dBm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "noise floor": {
     "value": "nivel de zgomot",
@@ -40616,15 +41946,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of all nodes together": {
+    "value": "de la toate nodurile împreună",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of all repeaters are at a confirmed spot": {
     "value": "dintre toate repetoarele sunt într-un loc confirmat",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of every reception": {
+    "value": "din fiecare recepție",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of every reception in {range}": {
     "value": "din toate recepțiile în {range}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of everything that comes in": {
+    "value": "din tot ce primește",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of packets": {
     "value": "din pachete",
@@ -40650,6 +41995,16 @@
     "value": "din cele {n} zile măsurate",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of the {n} that report this": {
+    "value": "din cei {n} care raportează asta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of the {n} with {d} days or more": {
+    "value": "din cei {n} cu {d} zile sau mai mult",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of {country} measured": {
     "value": "din {country} măsurat",
@@ -40701,6 +42056,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of {n}, measured on both days": {
+    "value": "din {n}, măsurați în ambele zile",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of {total} mappers in {level}, with 1 cell": {
     "value": "din {total} mapperi în {level}, cu 1 celulă",
     "_ai": true,
@@ -40715,6 +42075,11 @@
     "value": "din {total} noduri afișate",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of {total} observers": {
+    "value": "din {total} observatori",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of {total} observers in {level}, with 1 node only it hears": {
     "value": "din {total} observatori în {level}, cu 1 nod auzit doar de el",
@@ -40810,6 +42175,11 @@
     "value": "o dată",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "one channel per area": {
+    "value": "un canal pe zonă",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "one moment": {
     "value": "un moment",
@@ -41081,10 +42451,35 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "per airport code": {
+    "value": "pe cod de aeroport",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per channel": {
     "value": "pe canal",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "per channel, per day": {
+    "value": "pe canal, pe zi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per country": {
+    "value": "pe țară",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per day or hour": {
+    "value": "pe zi sau pe oră",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per firmware": {
+    "value": "pe firmware",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "per hour": {
     "value": "pe oră",
@@ -41096,6 +42491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "per model": {
+    "value": "pe model",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per observer, per day": {
     "value": "pe observator, pe zi",
     "_ai": true,
@@ -41105,6 +42505,11 @@
     "value": "per pachet, în medie. Fiecare salt îl trimite din nou și folosește timp de emisie.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "per radio setting": {
+    "value": "pe setare radio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "per repeater, per day": {
     "value": "pe repetor, pe zi",
@@ -41125,6 +42530,11 @@
     "value": "per interval de stare, diferențe între contoare",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "per version": {
+    "value": "pe versiune",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "percentage points": {
     "value": "puncte procentuale",
@@ -41486,6 +42896,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "repeater, companion and more": {
+    "value": "repetor, companion și altele",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "repeaters": {
     "value": "repetoare",
     "_ai": true,
@@ -41550,6 +42965,11 @@
     "value": "repetoare le folosesc",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "report both": {
+    "value": "raportează ambele",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "reported by the device itself, {ago}": {
     "value": "raportat de dispozitivul însuși, {ago}",
@@ -41856,6 +43276,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "share of the time it sends itself": {
+    "value": "partea din timp în care emite el însuși",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "share of the time something comes in": {
+    "value": "partea din timp în care primește ceva",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "share of this node’s heard transmissions": {
     "value": "partea din transmisiile auzite ale acestui nod",
     "_ai": true,
@@ -41870,6 +43300,11 @@
     "value": "proporție pe zi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "share received broken": {
+    "value": "parte primită stricată",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "shares a 3-byte short ID with another radio heard here, so a path can point at the wrong one.": {
     "value": "are același ID scurt de 3 octeți ca alt radio auzit aici, deci o rută poate indica radioul greșit.",
@@ -42081,6 +43516,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the busiest channel": {
+    "value": "canalul cel mai ocupat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the decoder library did not load": {
     "value": "biblioteca decodorului nu s-a încărcat",
     "_ai": true,
@@ -42101,6 +43541,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the highest share broken": {
+    "value": "cea mai mare parte stricată",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest share passed on": {
     "value": "cea mai mare parte transmisă mai departe",
     "_ai": true,
@@ -42110,6 +43555,11 @@
     "value": "cea mai mare parte văzută",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the highest share with a region": {
+    "value": "cea mai mare proporție cu regiune",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the highest signal strength": {
     "value": "cea mai mare putere a semnalului",
@@ -42166,6 +43616,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the most active observers": {
+    "value": "cei mai mulți observatori activi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the most adverts heard": {
     "value": "cele mai multe anunțuri auzite",
     "_ai": true,
@@ -42190,6 +43645,26 @@
     "value": "cei mai mulți vecini",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most new repeaters": {
+    "value": "cele mai multe repetoare noi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most nodes": {
+    "value": "cele mai multe noduri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most nodes an hour": {
+    "value": "cele mai multe noduri pe oră",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most nodes ever heard": {
+    "value": "cele mai multe noduri auzite vreodată",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the most nodes heard directly": {
     "value": "cele mai multe noduri auzite direct",
@@ -42230,6 +43705,21 @@
     "value": "cele mai multe erori de recepție",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most receptions": {
+    "value": "cele mai multe recepții",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most time on air": {
+    "value": "cel mai mult timp de emisie",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most traffic": {
+    "value": "cel mai mult trafic",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the most two-way neighbours": {
     "value": "cei mai mulți vecini bidirecționali",
@@ -42281,6 +43771,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the total since the start": {
+    "value": "totalul de la început",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the two hops before this observer": {
     "value": "cele două salturi dinaintea acestui observator",
     "_ai": true,
@@ -42300,6 +43795,26 @@
     "value": "cele mai aglomerate {n} noduri, ultimele {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the {n} that have been on the longest": {
+    "value": "cei {n} porniți de cel mai mult timp",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the {n} with the highest": {
+    "value": "cei {n} cu cel mai mare",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the {n} with the highest\u0004nx_dl_fl_half_high_battery": {
+    "value": "cei {n} cu cea mai mare",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the {n} with the most": {
+    "value": "cei {n} cu cea mai multă",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "thicker = present more of the time": {
     "value": "mai groasă = prezentă mai mult timp",
@@ -42346,10 +43861,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "time on": {
+    "value": "timp pornit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "time on air": {
+    "value": "timp de emisie",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "timeout": {
     "value": "timp expirat",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "to\u0004nx_dl_range_to": {
+    "value": "până la",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "to the furthest observer": {
     "value": "până la cel mai îndepărtat observator",
@@ -42400,6 +43930,11 @@
     "value": "trackere",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "traffic": {
+    "value": "trafic",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "transport-routed": {
     "value": "rutat prin transport",
@@ -42666,6 +44201,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "what gets an answer and what does not": {
+    "value": "ce primește răspuns și ce nu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "what its neighbours hear does not settle it yet": {
     "value": "ce aud vecinii lui nu o stabilește încă",
     "_ai": true,
@@ -42901,6 +44441,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{a} and {b} of the same place, per day, {from} to {to}.": {
+    "value": "{a} și {b} ale aceluiași loc, pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} of the same place, per hour, {from} to {to}.": {
+    "value": "{a} și {b} ale aceluiași loc, pe oră, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{a} and {b} of the same radio, per day, {from} to {to}.": {
     "value": "{a} și {b} pentru același radio, pe zi, de la {from} la {to}.",
     "_ai": true,
@@ -42970,6 +44520,11 @@
     "value": "{a} la sută doar A, {both} la sută amândoi, {b} la sută doar B",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{a} sit at {low} in the middle, {b} at {high}.": {
+    "value": "{a} stau la {low} la mijloc, {b} la {high}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{a} to spot {n}": {
     "value": "{a} – locul {n}",
@@ -43181,6 +44736,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{day}: middle {mid}, half between {low} and {high}": {
+    "value": "{day}: mijloc {mid}, jumătate între {low} și {high}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{deg}° {dir}": {
     "value": "{deg}° {dir}",
     "_ai": true,
@@ -43226,6 +44786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{from} to today": {
+    "value": "De la {from} până azi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{from} to {to}": {
     "value": "{from} – {to}",
     "_ai": true,
@@ -43240,6 +44805,11 @@
     "value": "de la {from} la {to} dB: la limită",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{from} to {to} {unit}, observers: {n}": {
+    "value": "{from} – {to} {unit}, observatori: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{from} to {to}.": {
     "value": "{from} – {to}.",
@@ -43400,6 +44970,16 @@
     "value": "{measure} merge înapoi până la {since}. Răspunsul începe acolo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{measure} of all observers": {
+    "value": "{measure} la toți observatorii",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{measure} per day, {from} to today.": {
+    "value": "{measure} pe zi, de la {from} până azi.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{measure}, other days": {
     "value": "{measure}, în celelalte zile",
@@ -43596,6 +45176,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} checked": {
+    "value": "{name} verificat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} did not map in this period.": {
     "value": "{name} nu a cartografiat în această perioadă.",
     "_ai": true,
@@ -43631,6 +45216,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} had {d} kB {word} memory free than {other}.": {
+    "value": "{name} a avut cu {d} kB memorie liberă {word} decât {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} had {d} {word} neighbours a day than {other}.": {
     "value": "{name} a avut cu {d} vecini pe zi {word} decât {other}.",
     "_ai": true,
@@ -43655,6 +45245,16 @@
     "value": "{name} a avut {n} vecini bidirecționali într-o zi medie.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had {v} kB of memory free in an average hour.": {
+    "value": "{name} a avut {v} kB de memorie liberă într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} had {v} kB of memory free on an average day.": {
+    "value": "{name} a avut {v} kB de memorie liberă într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} has 1 neighbour in these 7 days. A repeater needs 10 or more to be on this board.": {
     "value": "{name} are 1 vecin în aceste 7 zile. Un repetor are nevoie de 10 sau mai mulți ca să apară în acest clasament.",
@@ -43681,6 +45281,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard 1 node in an average hour.": {
+    "value": "{name} a auzit 1 nod într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard 1 node on an average day that nobody else heard.": {
     "value": "{name} a auzit într-o zi medie 1 nod pe care nu l-a auzit nimeni altcineva.",
     "_ai": true,
@@ -43695,6 +45300,11 @@
     "value": "{name} a auzit pe zi cu 1 nod {word} decât {other} pe care nu l-a auzit nimeni altcineva.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} heard 1 {word} node an hour than {other}.": {
+    "value": "{name} a auzit cu 1 nod {word} pe oră decât {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} heard 1 {word} node directly a day than {other}.": {
     "value": "{name} a auzit direct cu 1 nod pe zi {word} decât {other}.",
@@ -43716,6 +45326,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard {d} {word} nodes an hour than {other}.": {
+    "value": "{name} a auzit cu {d} noduri {word} pe oră decât {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {d} {word} nodes directly a day than {other}.": {
     "value": "{name} a auzit direct cu {d} noduri pe zi {word} decât {other}.",
     "_ai": true,
@@ -43731,6 +45346,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard {n} nodes in an average hour.": {
+    "value": "{name} a auzit {n} noduri într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {n} nodes on an average day that nobody else heard.": {
     "value": "{name} a auzit într-o zi medie {n} noduri pe care nu le-a auzit nimeni altcineva.",
     "_ai": true,
@@ -43740,6 +45360,16 @@
     "value": "{name} a auzit {n} pachete unice într-o zi medie.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} hears {top} at {v} dB on average, the only neighbour it reported.": {
+    "value": "{name} îl aude pe {top} cu {v} dB în medie, singurul vecin raportat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} hears {top} best: {v} dB on average.": {
+    "value": "{name} îl aude cel mai bine pe {top}: {v} dB în medie.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} hidden": {
     "value": "{name} ascuns",
@@ -43986,6 +45616,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} relayed 1 packet in an average hour.": {
+    "value": "{name} a retransmis 1 pachet într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed 1 packet on an average day.": {
     "value": "{name} a retransmis 1 pachet într-o zi medie.",
     "_ai": true,
@@ -44001,6 +45636,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} relayed 1 {word} packet an hour than {other}.": {
+    "value": "{name} a retransmis cu 1 pachet {word} pe oră decât {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed no packets in these {days} days.": {
     "value": "{name} nu a retransmis niciun pachet în aceste {days} zile.",
     "_ai": true,
@@ -44010,6 +45650,16 @@
     "value": "{name} a retransmis cu {d} pachete pe zi {word} decât {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} relayed {d} {word} packets an hour than {other}.": {
+    "value": "{name} a retransmis cu {d} pachete {word} pe oră decât {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed {n} packets in an average hour.": {
+    "value": "{name} a retransmis {n} pachete într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} relayed {n} packets on an average day.": {
     "value": "{name} a retransmis {n} pachete într-o zi medie.",
@@ -44021,10 +45671,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} relays the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
+    "value": "{name} retransmite cele mai multe pachete între {from} și {to}: {v} pe oră, față de {low} la {lowAt}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relays {forwarded} of {seen} requests, and a target does not relay, so it is not the target.": {
     "value": "{name} retransmite {forwarded} din {seen} cereri, iar o țintă nu retransmite, deci nu este ținta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} reported no neighbours in these {days} days.": {
+    "value": "{name} n-a raportat niciun vecin în aceste {days} zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} restarted once, after a crash or a hang.": {
     "value": "{name} a repornit o dată, după o cădere sau un blocaj.",
@@ -44050,6 +45710,11 @@
     "value": "{name} a repornit de {n} ori.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} sends most between {from} and {to}: {v} of the time, against {low} at {lowAt}.": {
+    "value": "{name} emite cel mai mult între {from} și {to}: {v} din timp, față de {low} la {lowAt}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} sent 1 packet in an average hour.": {
     "value": "{name} a trimis 1 pachet într-o oră medie.",
@@ -44091,6 +45756,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} stayed at {n} nodes ever heard.": {
+    "value": "{name} a rămas la {n} noduri auzite vreodată.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} stayed at {n} nodes.": {
     "value": "{name} a rămas la {n} noduri.",
     "_ai": true,
@@ -44115,6 +45785,36 @@
     "value": "{name} a vizitat pe drum {n} celule hexagonale într-o zi medie.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} was heard most in {top}: {n} messages in {days} days.": {
+    "value": "{name} s-a auzit cel mai mult în {top}: {n} mesaje în {days} zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was heard nowhere in these {days} days.": {
+    "value": "{name} nu s-a auzit nicăieri în aceste {days} zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was sending {d} percentage points {word} of the time than {other}.": {
+    "value": "{name} a emis cu {d} puncte procentuale {word} din timp decât {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was sending {v} of the time in an average hour.": {
+    "value": "{name} a emis {v} din timp într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was sending {v} of the time on an average day.": {
+    "value": "{name} a emis {v} din timp într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} went from {first} to {n} nodes ever heard.": {
+    "value": "{name} a crescut de la {first} la {n} noduri auzite vreodată.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} went from {first} to {n} nodes.": {
     "value": "{name} a trecut de la {first} la {n} noduri.",
@@ -44176,10 +45876,140 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: 1 new repeater was heard on an average day.": {
+    "value": "{name}: 1 repetor nou s-a auzit într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 observer heard something in an average hour.": {
+    "value": "{name}: 1 observator a auzit ceva într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 observer heard something on an average day.": {
+    "value": "{name}: 1 observator a auzit ceva într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 {word} observer was active in an average hour than in {other}.": {
+    "value": "{name}: într-o oră obișnuită a fost activ cu 1 observator {word} decât în {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 {word} observer was active on an average day than in {other}.": {
+    "value": "{name}: într-o zi obișnuită a fost activ cu 1 observator {word} decât în {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: adverts most often arrived after {v}.": {
+    "value": "{name}: anunțurile au sosit cel mai des după {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: adverts most often arrived directly.": {
+    "value": "{name}: anunțurile au sosit cel mai des direct.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: connection lost. Reconnect": {
     "value": "{name}: conexiune pierdută. Reconectează",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
+    "value": "{name}: jumătate dintre legături sunt mai scurte de {half} km, 9 din 10 mai scurte de {most} km.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the links are shorter than {half} km, in {other} shorter than {d} km.": {
+    "value": "{name}: jumătate dintre legături sunt mai scurte de {half} km, în {other} mai scurte de {d} km.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the links are shorter than {half} km.": {
+    "value": "{name}: jumătate dintre legături sunt mai scurte de {half} km.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
+    "value": "{name}: jumătate dintre pachetele primite sunt mai mici de {half} octeți, 9 din 10 mai mici de {most}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the packets received are smaller than {half} bytes.": {
+    "value": "{name}: jumătate dintre pachetele primite sunt mai mici de {half} octeți.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the receptions had an SNR below {half} dB, 9 in 10 below {most} dB.": {
+    "value": "{name}: jumătate dintre recepții au avut un SNR sub {half} dB, 9 din 10 sub {most} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the receptions had an SNR below {half} dB.": {
+    "value": "{name}: jumătate dintre recepții au avut un SNR sub {half} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the receptions were weaker than {half} dBm.": {
+    "value": "{name}: jumătate dintre recepții au fost mai slabe de {half} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, 1 observer was active, in the other hours {lo}.": {
+    "value": "{name}: în cele {k} ore cu {top}, 1 observator a fost activ, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers heard 1 packet an hour, in the other hours {lo}.": {
+    "value": "{name}: în cele {k} ore cu {top}, observatorii au auzit 1 pachet pe oră, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers heard {hi} packets an hour, in the other hours {lo}.": {
+    "value": "{name}: în cele {k} ore cu {top}, observatorii au auzit {hi} pachete pe oră, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers together received 1 packet an hour, in the other hours {lo}.": {
+    "value": "{name}: în cele {k} ore cu {top}, observatorii au primit împreună 1 pachet pe oră, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers together received {hi} packets an hour, in the other hours {lo}.": {
+    "value": "{name}: în cele {k} ore cu {top}, observatorii au primit împreună {hi} pachete pe oră, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
+    "value": "{name}: în cele {k} ore cu {top}, {hi} observatori au fost activi, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, {hi} of the messages had a region, in the other hours {lo}.": {
+    "value": "{name}: în cele {k} ore cu {top}, {hi} dintre mesaje au avut o regiune, în celelalte ore {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the links are {v} km or longer.": {
+    "value": "{name}: peste jumătate dintre legături au {v} km sau mai mult.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the packets received have {v} bytes or more.": {
+    "value": "{name}: peste jumătate dintre pachetele primite au {v} octeți sau mai mult.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the receptions had an SNR of {v} dB or more.": {
+    "value": "{name}: peste jumătate dintre recepții au avut un SNR de {v} dB sau mai mult.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the receptions were {v} dBm or stronger.": {
+    "value": "{name}: peste jumătate dintre recepții au avut {v} dBm sau mai puternic.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: niciun fragment cerut în listă. Arată {name}.",
@@ -44211,6 +46041,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: observers heard no messages in these {days} days.": {
+    "value": "{name}: observatorii nu au auzit niciun mesaj în aceste {days} zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: observers heard {d} {word} packets a day than in {other}.": {
     "value": "{name}: observatorii au auzit cu {d} pachete pe zi {word} decât în {other}.",
     "_ai": true,
@@ -44230,6 +46065,111 @@
     "value": "{name}: observatorii au auzit {n} pachete într-o zi medie.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: observers together received 1 packet in an average hour.": {
+    "value": "{name}: observatorii au primit împreună 1 pachet într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received 1 packet on an average day.": {
+    "value": "{name}: observatorii au primit împreună 1 pachet într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received 1 {word} packet a day than in {other}.": {
+    "value": "{name}: observatorii au primit împreună cu 1 pachet {word} pe zi decât în {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received 1 {word} packet an hour than in {other}.": {
+    "value": "{name}: observatorii au primit împreună cu 1 pachet {word} pe oră decât în {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {d} {word} packets a day than in {other}.": {
+    "value": "{name}: observatorii au primit împreună cu {d} pachete {word} pe zi decât în {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {d} {word} packets an hour than in {other}.": {
+    "value": "{name}: observatorii au primit împreună cu {d} pachete {word} pe oră decât în {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {n} packets in an average hour.": {
+    "value": "{name}: observatorii au primit împreună {n} pachete într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {n} packets on an average day.": {
+    "value": "{name}: observatorii au primit împreună {n} pachete într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, 1 new repeater was heard, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, s-a auzit 1 repetor nou, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, 1 node had ever been heard, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, fusese auzit vreodată 1 nod, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, 1 observer was active, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, 1 observator a fost activ, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers heard 1 packet a day, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, observatorii au auzit 1 pachet pe zi, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers heard {hi} packets a day, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, observatorii au auzit {hi} pachete pe zi, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers together received 1 packet a day, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, observatorii au primit împreună 1 pachet pe zi, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers together received {hi} packets a day, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, observatorii au primit împreună {hi} pachete pe zi, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, a fost 1 nod, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, there were {hi} nodes, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, au fost {hi} noduri, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} new repeaters were heard, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, s-au auzit {hi} repetoare noi, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} nodes had ever been heard, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, fuseseră auzite vreodată {hi} noduri, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} observers were active, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, {hi} observatori au fost activi, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} of the messages had a region, on the other days {lo}.": {
+    "value": "{name}: în cele {k} zile cu {top}, {hi} dintre mesaje au avut o regiune, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name}: showing first {fetched} of {total} packets.": {
     "value": "{name}: se afișează primele {fetched} din {total} pachete.",
@@ -44251,10 +46191,50 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: {d} {word} observers were active in an average hour than in {other}.": {
+    "value": "{name}: într-o oră obișnuită au fost activi cu {d} observatori {word} decât în {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {d} {word} observers were active on an average day than in {other}.": {
+    "value": "{name}: într-o zi obișnuită au fost activi cu {d} observatori {word} decât în {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: {k} of {n} days": {
     "value": "{name}: {k} din {n} zile",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {n} new repeaters were heard on an average day.": {
+    "value": "{name}: {n} repetoare noi s-au auzit într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {n} observers heard something in an average hour.": {
+    "value": "{name}: {n} observatori au auzit ceva într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {n} observers heard something on an average day.": {
+    "value": "{name}: {n} observatori au auzit ceva într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the adverts were flood, and repeaters pass those on.": {
+    "value": "{name}: {p} dintre anunțuri au fost flood, iar repetoarele le transmit mai departe.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the packets were heard by only 1 observer.": {
+    "value": "{name}: {p} dintre pachete au fost auzite de doar 1 observator.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of this traffic is requests that got no answer.": {
+    "value": "{name}: {p} din acest trafic sunt cereri care nu au primit răspuns.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name}: {shown} connections shown. Tap the repeater again, or the empty space, to hide them.": {
     "value": "{name}: {shown} conexiuni afișate. Atinge din nou repetorul sau spațiul gol ca să le ascunzi.",
@@ -44265,6 +46245,31 @@
     "value": "{name}: {state}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
+    "value": "{name}: {top} a fost cel mai aglomerat canal, cu {n} mesaje în {days} zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {top} was the most heard type of node, {p} of all of them.": {
+    "value": "{name}: {top} a fost tipul de nod cel mai auzit, {p} din total.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {top} was the most heard type of packet, {p} of all of them.": {
+    "value": "{name}: {top} a fost tipul de pachet cel mai auzit, {p} din total.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages had a region in an average hour.": {
+    "value": "{name}: {v} dintre mesaje au avut o regiune într-o oră obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages had a region on an average day.": {
+    "value": "{name}: {v} dintre mesaje au avut o regiune într-o zi obișnuită.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{nodes} nodes heard in the last 24 hours": {
     "value": "{nodes} noduri auzite în ultimele 24 de ore",
@@ -44410,6 +46415,11 @@
     "value": "{n} caractere",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} checks now count on Ranking.": {
+    "value": "{n} verificări contează acum în Clasament.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} clamp event(s) in the last 24h.": {
     "value": "{n} corecții de limită în ultimele 24h.",
@@ -44841,6 +46851,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} more types": {
+    "value": "încă {n} tipuri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} more unique packets take it to {place}.": {
     "value": "Încă {n} pachete unice îl duc pe locul {place}.",
     "_ai": true,
@@ -45031,6 +47046,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers\u0004nx_dl_fld_who": {
+    "value": "{n} observatori",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers\u0004nx_node_quiet_observers": {
     "value": "{n} observatori",
     "_ai": true,
@@ -45086,6 +47106,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers report free memory. Half of them have less than {mid} free.": {
+    "value": "{n} observatori raportează memoria liberă. Jumătate dintre ei au sub {mid} liberi.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers report their battery voltage. Half of them are below {mid}.": {
+    "value": "{n} observatori își raportează tensiunea bateriei. Jumătate dintre ei sunt sub {mid}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers report their noise floor. Half of them are below {mid}.": {
+    "value": "{n} observatori își raportează zgomotul de fond. Jumătate dintre ei sunt sub {mid}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers report this code": {
     "value": "{n} observatori raportează acest cod",
     "_ai": true,
@@ -45096,10 +47131,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers that also repeat": {
+    "value": "{n} observatori care sunt și repetoare",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers use these": {
     "value": "{n} observatori le folosesc",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers with DMC firmware": {
+    "value": "{n} observatori cu firmware DMC",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} observers with a node only they hear in {level}": {
     "value": "{n} observatori cu un nod auzit doar de ei în {level}",
@@ -45281,10 +47326,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} per min": {
+    "value": "{n} pe minut",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} percentage points more than {name}": {
     "value": "cu {n} puncte procentuale mai mult decât {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} picked": {
+    "value": "{n} aleși",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} places ahead of {name} on average": {
     "value": "în medie cu {n} locuri înaintea lui {name}",
@@ -45395,6 +47450,16 @@
     "value": "{n} repetoare transmit această regiune, ultimele {days} zile",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters checked": {
+    "value": "{n} repetoare verificate",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} repeaters checked in the last 24 hours": {
+    "value": "{n} repetoare verificate în ultimele 24 de ore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} repetoare au hash-ul {hash}. Doar acesta e la cel mult {km} km de oprirea dinainte sau de după el.",
@@ -45931,6 +47996,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{p} of {unit}": {
+    "value": "{p} din {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} recepții/oră, {uniq} pachete unice/oră (acoperire {ratio}x)",
     "_ai": true,
@@ -46226,6 +48296,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{unit}, middle of {n} observers": {
+    "value": "{unit}, mijlocul a {n} observatori",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{unit}, the middle": {
+    "value": "{unit}, mijlocul",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{unit}, {day}": {
+    "value": "{unit}, {day}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{up} of {total} broker links work": {
     "value": "{up} din {total} legături cu brokerii funcționează",
     "_ai": true,
@@ -46405,6 +48490,11 @@
     "value": "{where}: {readable} canale lizibile auzite, {active} dintre ele cu un mesaj în ultima oră.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{who} ({group})": {
+    "value": "{who} ({group})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{who} announced itself": {
     "value": "{who} s-a anunțat",
