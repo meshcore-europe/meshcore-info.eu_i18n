@@ -5793,6 +5793,7 @@
   "Made {name} a system admin": "{name} zum Systemadministrator gemacht",
   "Made {name} an editor": "{name} zum Bearbeiter gemacht",
   "Made {name} an owner": "{name} zum Eigentümer gemacht",
+  "Made-up path via": "Erfundener Pfad über",
   "Mail a new code": "Neuen Code schicken",
   "Mail me a code instead": "Schick mir lieber einen Code",
   "Main": {
@@ -11763,6 +11764,7 @@
   "The generation of the root key the certificate names. A higher number is a later root key.": "Die Generation des Root-Schlüssels, den das Zertifikat nennt. Eine höhere Nummer ist ein späterer Root-Schlüssel.",
   "The graph draws only nodes with a stable link; the map draws only links with a position at both ends.": "Der Graph zeichnet nur Nodes mit stabilem Link; die Karte zeichnet nur Links mit Position an beiden Enden.",
   "The groups are scopes: the MeshCore setting that limits how far a flood travels. The Filter menu picks observers by airport code or country, not by scope.": "Die Gruppen sind Scopes: die MeshCore-Einstellung, die begrenzt, wie weit ein Flood reicht. Das Menü Filter wählt Observer nach Flughafencode oder Land, nicht nach Scope.",
+  "The hash of the repeater the sender really uses, 2 or 3 bytes in hex, such as c337. Matches a message whose path starts with hops that do not fit the network and then begins at that repeater. The analyser reads this about a minute after a message arrives, for the last 7 days.": "Der Hash des Repeaters, den der Absender wirklich nutzt, 2 oder 3 Bytes in Hex, zum Beispiel c337. Trifft eine Nachricht, deren Pfad mit Hops beginnt, die nicht ins Netz passen, und danach bei diesem Repeater anfängt. Der Analyzer liest das etwa eine Minute nach Eingang einer Nachricht, für die letzten 7 Tage.",
   "The hash usage matrix counts repeaters only, since path hops resolve against relaying nodes. In the 1-byte view every repeater sits under its first byte, including those configured for 2 or 3 bytes, because a 1-byte hop collides on that byte whatever the repeater uses. The 2- and 3-byte views only hold repeaters configured that wide.": "Die Hash-Nutzungsmatrix zählt nur Repeater, da Pfad-Hops auf weiterleitende Nodes verweisen. In der 1-Byte-Ansicht steht jeder Repeater unter seinem ersten Byte, auch solche mit 2 oder 3 Bytes, denn ein 1-Byte-Hop kollidiert bei diesem Byte, egal was der Repeater nutzt. Die 2- und 3-Byte-Ansichten enthalten nur Repeater, die so breit konfiguriert sind.",
   "The high-power version transmits up to 28 dBm, above the European limit with most antennas: the repeater guide shows how to stay within it. The basic version costs under 25 euros, the high-power version more. The R8 version has more memory and needs its own firmware build.": {
     "value": "Die High-Power-Version sendet mit bis zu 28 dBm, mit den meisten Antennen über dem europäischen Grenzwert: der Repeater-Leitfaden zeigt, wie du darunter bleibst. Die Basisversion kostet unter 25 Euro, die High-Power-Version mehr. Die R8-Version hat mehr Speicher und braucht einen eigenen Firmware-Build.",
@@ -14889,6 +14891,7 @@
   "lowest": "niedrigster",
   "mV per status report": "mV pro Statusbericht",
   "made for you": "für dich erstellt",
+  "made-up path via {hop}": "erfundener Pfad über {hop}",
   "mains": "Netzstrom",
   "malformed": "fehlerhaft",
   "mapping": "unterwegs",
@@ -15717,6 +15720,7 @@
   "{event}, {change}": "{event}, {change}",
   "{field} anywhere in the path needs an entry for any hop; a repeater can match the first hop": "{field} irgendwo im Pfad braucht einen Eintrag für jeden Hop; ein Repeater kann den ersten Hop prüfen",
   "{field} changed": "{field} geändert",
+  "{field} is read by the analyser only; a repeater cannot check it": "{field} liest nur der Analyzer; ein Repeater kann es nicht prüfen",
   "{field} is too long": "{field} ist zu lang",
   "{field} needs an entry for the first hop": "{field} braucht einen Eintrag für den ersten Hop",
   "{field} needs one entry with several conditions": "{field} braucht einen Eintrag mit mehreren Bedingungen",

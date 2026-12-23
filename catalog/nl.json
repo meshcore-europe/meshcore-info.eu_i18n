@@ -5797,6 +5797,7 @@
   "Made {name} a system admin": "{name} systeembeheerder gemaakt",
   "Made {name} an editor": "{name} bewerker gemaakt",
   "Made {name} an owner": "{name} eigenaar gemaakt",
+  "Made-up path via": "Verzonnen pad via",
   "Mail a new code": "Mail een nieuwe code",
   "Mail me a code instead": "Mail me liever een code",
   "Main": {
@@ -11767,6 +11768,7 @@
   "The generation of the root key the certificate names. A higher number is a later root key.": "De generatie van de rootsleutel die het certificaat noemt. Een hoger getal is een latere rootsleutel.",
   "The graph draws only nodes with a stable link; the map draws only links with a position at both ends.": "De graaf tekent alleen nodes met een stabiele link; de kaart tekent alleen links met een positie aan beide uiteinden.",
   "The groups are scopes: the MeshCore setting that limits how far a flood travels. The Filter menu picks observers by airport code or country, not by scope.": "De groepen zijn scopes: de MeshCore-instelling die bepaalt hoe ver een flood reikt. Het menu Filter kiest observers op luchthavencode of land, niet op scope.",
+  "The hash of the repeater the sender really uses, 2 or 3 bytes in hex, such as c337. Matches a message whose path starts with hops that do not fit the network and then begins at that repeater. The analyser reads this about a minute after a message arrives, for the last 7 days.": "De hash van de repeater die de afzender echt gebruikt, 2 of 3 bytes in hex, zoals c337. Vangt een bericht waarvan het pad begint met hops die niet in het netwerk passen en daarna bij die repeater begint. De analyzer leest dit ongeveer een minuut nadat een bericht binnenkomt, voor de laatste 7 dagen.",
   "The hash usage matrix counts repeaters only, since path hops resolve against relaying nodes. In the 1-byte view every repeater sits under its first byte, including those configured for 2 or 3 bytes, because a 1-byte hop collides on that byte whatever the repeater uses. The 2- and 3-byte views only hold repeaters configured that wide.": "De hash-gebruiksmatrix telt alleen repeaters, omdat pad-hops naar doorsturende nodes verwijzen. In de 1-byte weergave staat elke repeater onder zijn eerste byte, ook die voor 2 of 3 bytes zijn ingesteld, want een 1-byte hop botst op die byte wat de repeater ook gebruikt. De 2- en 3-byte weergaven bevatten alleen repeaters die zo breed zijn ingesteld.",
   "The high-power version transmits up to 28 dBm, above the European limit with most antennas: the repeater guide shows how to stay within it. The basic version costs under 25 euros, the high-power version more. The R8 version has more memory and needs its own firmware build.": {
     "value": "De high-power versie zendt tot 28 dBm, boven de Europese limiet met de meeste antennes: de repeaterhandleiding laat zien hoe je eronder blijft. De basisversie kost minder dan 25 euro, de high-power versie meer. De R8-versie heeft meer geheugen en heeft een eigen firmwarebuild nodig.",
@@ -14893,6 +14895,7 @@
   "lowest": "laagste",
   "mV per status report": "mV per statusbericht",
   "made for you": "voor je gemaakt",
+  "made-up path via {hop}": "verzonnen pad via {hop}",
   "mains": "netstroom",
   "malformed": "misvormd",
   "mapping": "onderweg",
@@ -15721,6 +15724,7 @@
   "{event}, {change}": "{event}, {change}",
   "{field} anywhere in the path needs an entry for any hop; a repeater can match the first hop": "{field} overal in het pad vraagt een regel voor elke hop; een repeater kan de eerste hop matchen",
   "{field} changed": "{field} gewijzigd",
+  "{field} is read by the analyser only; a repeater cannot check it": "{field} leest alleen de analyzer; een repeater kan het niet controleren",
   "{field} is too long": "{field} is te lang",
   "{field} needs an entry for the first hop": "{field} vraagt een regel voor de eerste hop",
   "{field} needs one entry with several conditions": "{field} vraagt één regel met meerdere voorwaarden",
