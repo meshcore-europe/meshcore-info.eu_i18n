@@ -109,6 +109,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "+ against another measure": {
+    "value": "+ egy másik mérőszámmal szemben",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "+ against another node": {
     "value": "+ összevetés másik csomóponttal",
     "_ai": true,
@@ -128,6 +133,11 @@
     "value": "+ összevetés másik megfigyelővel vagy mérőszámmal",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "+ against another place or measure": {
+    "value": "+ összevetés más hellyel vagy mérőszámmal",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "+ your community here": {
     "value": "+ a te közösséged itt",
@@ -258,6 +268,11 @@
     "value": "1 csatornát hallottak itt: {country}.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "1 check now counts on Ranking.": {
+    "value": "1 ellenőrzés most beszámít a Rangsorba.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "1 companion relayed traffic like a repeater in the last 24 h.": {
     "value": "1 companion továbbított forgalmat átjátszóként az elmúlt 24 h-ban.",
@@ -514,6 +529,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater checked": {
+    "value": "1 átjátszó ellenőrizve",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "1 repeater checked in the last 24 hours": {
+    "value": "1 átjátszó ellenőrizve az elmúlt 24 órában",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 repeater is the only path for {min} or more nodes": {
     "value": "1 átjátszó az egyetlen útvonal legalább {min} csomópont számára",
     "_ai": true,
@@ -614,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1, a few or dozens": {
+    "value": "1, néhány vagy több tucat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1-byte hash, 256 buckets": {
     "value": "1 bájtos hash, 256 csoport",
     "_ai": true,
@@ -628,6 +658,11 @@
     "value": "1. Keress egy szabad prefixet",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "10 to 49 observers": {
+    "value": "10–49 megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "14 days": {
     "value": "14 nap",
@@ -658,6 +693,11 @@
     "value": "2–1000 ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "2 to 9 observers": {
+    "value": "2–9 megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "2, 4 or 6 hex chars, or a 64-char key": {
     "value": "2, 4 vagy 6 hex karakter, vagy 64 karakteres kulcs",
@@ -748,6 +788,11 @@
     "value": "443, WebSocket TLS-sel. Bármilyen útvonal működik.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "50 or more observers": {
+    "value": "50 vagy több megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "64 bytes hex (128 chars)": {
     "value": "64 bájt hex (128 karakter)",
@@ -949,6 +994,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A computer made most of this translation. Do you see a mistake?": {
+    "value": "Ennek a fordításnak a nagy részét gép készítette. Hibát látsz?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A copy heard directly cannot be faked.": {
     "value": "Egy közvetlenül hallott másolat nem hamisítható.",
     "_ai": true,
@@ -983,6 +1033,11 @@
     "value": "A név alatti pontozott vonal legjobb egyezést jelent: egy ismert csomópont sem írta alá az állapotüzenetet.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A fall can be a leak, but also new firmware or another setting.": {
+    "value": "A csökkenés lehet szivárgás, de új firmware vagy más beállítás is.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A feature, a graph you miss, or something else. Write down the one you want most.": {
     "value": "Egy funkció, egy hiányzó grafikon vagy valami más. Írd le azt, amit a legjobban szeretnél.",
@@ -1088,6 +1143,11 @@
     "value": "Üzenőfal a környékednek: aki hatótávon kívül volt, megkapja a lemaradt bejegyzéseket.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A message counts in every area where an observer heard it.": {
+    "value": "Egy üzenet minden olyan területen számít, ahol egy megfigyelő hallotta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A message on a region only travels through repeaters set to that region. Each coloured area joins the repeaters that carry that region.": {
     "value": "Egy régióra küldött üzenet csak az arra a régióra beállított átjátszókon halad át. Minden színes terület összeköti az adott régiót továbbító átjátszókat.",
@@ -1204,10 +1264,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
+    "value": "Egy csomag egyszer számít, akárhány megfigyelő hallotta. Egy országnál vagy területnél vételeket számolunk, mert egy csomagot több területen is hallhatnak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A packet counts once, however many observers heard it. More observers hear more packets.": {
     "value": "Egy csomag egyszer számít, akárhány megfigyelő hallotta. Több megfigyelő több csomagot hall.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A packet counts once. For a country it counts once in each area that heard it, with the observers there. Kept 90 days.": {
+    "value": "Egy csomag egyszer számít. Egy országnál minden őt halló területen egyszer számít, az ottani megfigyelőkkel. 90 napig őrizzük.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A packet goes from the sender through 3 repeaters to you. The sender starts its path with 3 made-up IDs. Each repeater adds its own ID at the end, so the end of the path is real and the start is not.": {
     "value": "Egy csomag a feladótól 3 átjátszón keresztül jut el hozzád. A feladó 3 kitalált azonosítóval kezdi az útvonalát. Minden átjátszó a végére fűzi a saját azonosítóját. Így az útvonal vége valódi, az eleje nem.",
@@ -1704,6 +1774,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Active observers": {
+    "value": "Aktív megfigyelők",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Active observers / day": {
     "value": "Aktív megfigyelők / nap",
     "_ai": true,
@@ -2144,6 +2219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Adverts at least one observer heard, per day, {from} to {to}. Zero-hop goes no further than the range of the node itself.": {
+    "value": "Legalább egy megfigyelő által hallott advertek, naponta, {from} – {to}. A zéró ugrás nem jut tovább a csomópont saját hatótávolságánál.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Adverts heard": {
     "value": "Hallott advertek",
     "_ai": true,
@@ -2254,6 +2334,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Against time on": {
+    "value": "A bekapcsolt idővel szemben",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Against {name}": {
     "value": "Összevetés ezzel: {name}",
     "_ai": true,
@@ -2278,6 +2363,11 @@
     "value": "Repülőtér",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Airport\u0004nx_dl_fl_g_iata": {
+    "value": "Repülőtér",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Airport / Country": {
     "value": "Repülőtér / ország",
@@ -2434,6 +2524,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All adverts": {
+    "value": "Összes advert",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All bands": {
     "value": "Minden sáv",
     "_ai": true,
@@ -2518,6 +2613,11 @@
     "value": "Minden csomópont következetes hash-méretet hirdet.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "All nodes observers ever heard, per day, {from} to {to}.": {
+    "value": "A megfigyelők által valaha hallott összes csomópont, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "All observers": {
     "value": "Minden megfigyelő",
@@ -2639,6 +2739,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All {n}": {
+    "value": "Mind ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All {n} hops resolved": {
     "value": "Mind a(z) {n} ugrás azonosítva",
     "_ai": true,
@@ -2694,6 +2799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Also repeater {n}": {
+    "value": "Átjátszó is ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Always on": {
     "value": "Mindig bekapcsolva",
     "_ai": true,
@@ -2738,6 +2848,11 @@
     "value": "Egy advert érvényessége",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An advert counts once. For a country or area we count receptions.": {
+    "value": "Egy advert egyszer számít. Egy országnál vagy területnél vételeket számolunk.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An advert is the message a node sends to say it exists. This counts the adverts an observer heard, out of the ones it should have sent in the last {w}. It counts one kind, flood or zero hop, and the card names which.": {
     "value": "Az advert az az üzenet, amellyel egy csomópont jelzi, hogy létezik. Ez azt számolja, hány advertet hallott egy megfigyelő azokból, amelyeket az utolsó {w} alatt el kellett volna küldenie. Egy fajtát számol, flood vagy zéró ugrás, és a kártya megnevezi, melyiket.",
@@ -2999,6 +3114,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Another country or area": {
+    "value": "Másik ország vagy terület",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Another node": {
     "value": "Másik csomópont",
     "_ai": true,
@@ -3044,6 +3164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Answers": {
+    "value": "Válaszok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Antenna at {a} points": {
     "value": "Az antenna {a} helyén erre mutat:",
     "_ai": true,
@@ -3073,6 +3198,11 @@
     "value": "Antennamagasság méterben",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Antenna height of {name} in metres": {
+    "value": "{name} antennamagassága méterben",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Antenna height, if you know it": {
     "value": "Antennamagasság, ha tudod",
@@ -3219,6 +3349,11 @@
     "value": "A terület: {area}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Areas": {
+    "value": "Területek",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Areas from what neighbours hear, with a line to the reported position when it does not match": {
     "value": "Területek abból, amit a szomszédok hallanak, vonallal a jelentett pozícióhoz, ha nem egyezik",
@@ -3529,6 +3664,11 @@
     "value": "{name} esetében az egyetlen broker-kapcsolat az idő {p} részében működött.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "At {name}, {d} percentage points {word} arrived broken than at {other}.": {
+    "value": "{name} esetében {d} százalékponttal {word} érkezett sérülten, mint {other} esetében.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "At {name}, {v} of the {n} broker links worked on average.": {
     "value": "{name} esetében a(z) {n} broker-kapcsolatból átlagosan {v} működött.",
@@ -4229,6 +4369,21 @@
     "value": "A kapcsolat advertjének szórása a rádiós mesh-en",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Broken copies": {
+    "value": "Sérült másolatok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Broken packets as a share of everything that arrived, per day, {from} to {to}.": {
+    "value": "A sérült csomagok aránya mindabból, ami beérkezett, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Broken packets as a share of everything that arrived, per hour, {from} to {to}.": {
+    "value": "A sérült csomagok aránya mindabból, ami beérkezett, óránként, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Broken pollers": {
     "value": "Hibás lekérdezők",
@@ -5079,6 +5234,11 @@
     "value": "Ellenőrzés a helyszínen",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Check repeaters on the way": {
+    "value": "Átjátszók ellenőrzése útközben",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Check that it works": {
     "value": "Ellenőrizd, hogy működik",
@@ -6145,6 +6305,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect your radio if you want these checks to count on Ranking.": {
+    "value": "Csatlakoztasd a rádiódat, ha azt szeretnéd, hogy ezek az ellenőrzések beszámítsanak a Rangsorba.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Connect your radio to add a channel.": {
     "value": "Csatlakoztasd a rádiódat a csatorna hozzáadásához.",
     "_ai": true,
@@ -6464,6 +6629,11 @@
     "value": "CoreScope-példány a cseh hálózathoz élő csomagfolyammal, csomóponttérképpel és csomópontonkénti statisztikával.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Correct it on GitHub": {
+    "value": "Javítsd ki a GitHubon",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "Javítsd a pozíciót a csomópont beállításaiban, a következő advertje már az újat viszi.",
@@ -6820,6 +6990,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Count me on Ranking": {
+    "value": "Számíts be a Rangsorba",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Count this check for {name}": {
     "value": "Számítsd be ezt az ellenőrzést {name} számára",
     "_ai": true,
@@ -7114,6 +7289,11 @@
     "value": "DMC firmware",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "DMC firmware {n}": {
+    "value": "DMC firmware ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Danish guides on getting started, radio settings and hardware, with a solar repeater build log and a live analyser.": {
     "value": "Dán útmutatók a kezdéshez, a rádióbeállításokhoz és a hardverhez, egy napelemes átjátszó építési naplójával és egy élő elemzővel.",
@@ -7555,6 +7735,31 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Difference is the last day minus the first. All lines have the same scale.": {
+    "value": "A különbség az utolsó nap mínusz az első. Minden vonal skálája azonos.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Difference is the middle of today minus that of the first day, of observers measured on both. All lines have the same scale.": {
+    "value": "A különbség a mai középérték mínusz az első napé, a mindkét napon mért megfigyelőknél. Minden vonal skálája azonos.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Different nodes in an hour, the average per day, {from} to {to}.": {
+    "value": "Különböző csomópontok egy órában, napi átlag, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Different nodes observers heard, per day, {from} to {to}.": {
+    "value": "A megfigyelők által hallott különböző csomópontok, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Different nodes the observer heard, per hour, {from} to {to}.": {
+    "value": "A megfigyelő által hallott különböző csomópontok, óránként, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Different packets the observers there heard, per day, {from} to {to}.": {
     "value": "Az ottani megfigyelők által hallott különböző csomagok naponta, {from} és {to} között.",
     "_ai": true,
@@ -7830,6 +8035,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Do you know how high the antenna is above the ground? Fill it in, or leave it empty.": {
+    "value": "Tudod, milyen magasan van az antenna a talaj felett? Írd be, vagy hagyd üresen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Do you run an MQTT broker? Offer it here, and the analyser shows what your observers send to it.": {
     "value": "Üzemeltetsz MQTT brokert? Ajánld fel itt, és az analizátor megmutatja, mit küldenek neki a megfigyelőid.",
     "_ai": true,
@@ -7920,10 +8130,25 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Dots": {
+    "value": "Pontok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Down 1 place on the 7 days before": {
     "value": "1 hellyel lejjebb az előző 7 naphoz képest",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Down at least 0.1 V": {
+    "value": "Legalább 0.1 V csökkenés",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Down at least 10 kB": {
+    "value": "Legalább 10 kB csökkenés",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Down from {place}": {
     "value": "Lejjebb a(z) {place}. helyről",
@@ -8736,6 +8961,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Every dot is an observer: {x} to the right, {y} upwards.": {
+    "value": "Minden pont egy megfigyelő: {x} jobbra, {y} felfelé.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Every firmware stores its settings in a new format.": {
     "value": "Minden firmware új formátumban tárolja a beállításait.",
     "_ai": true,
@@ -8845,6 +9075,16 @@
     "value": "Minden megfigyelő, amely hall egy csomagot, számolja azt, így ez összeadja, amit az összes megfigyelő hallott. Az arányokat hasonlítsd össze.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every packet counts at each observer that heard it, per day, {from} to {to}.": {
+    "value": "Minden csomag minden őt halló megfigyelőnél számít, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every packet counts at each observer that heard it, per hour, {from} to {to}.": {
+    "value": "Minden csomag minden őt halló megfigyelőnél számít, óránként, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Every packet shown was heard direct.": {
     "value": "Minden látható csomag közvetlenül érkezett.",
@@ -9716,6 +9956,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "First day": {
+    "value": "Első nap",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "First heard": {
     "value": "Először hallva",
     "_ai": true,
@@ -10291,6 +10536,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Free memory per day, the average of what the observer reports, {from} to {to}.": {
+    "value": "Szabad memória naponta, a megfigyelő jelentéseinek átlaga, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Free memory per hour, the average of what the observer reports, {from} to {to}.": {
+    "value": "Szabad memória óránként, a megfigyelő jelentéseinek átlaga, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Free memory, in bytes": {
     "value": "Szabad memória, bájtban",
     "_ai": true,
@@ -10471,10 +10726,25 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "From the battery voltage observers report themselves. Kept 90 days, per hour 10.": {
+    "value": "Az akkumulátorfeszültségből, amit a megfigyelők maguk jelentenek. 90 napig tároljuk, óránként 10.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the battery voltage {name} reports itself, on {radio}. Kept 90 days, per hour 10.": {
+    "value": "Az akkumulátorfeszültségből, amit {name} maga jelent, ezen: {radio}. 90 napig tároljuk, óránként 10.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the counters observers report themselves.": {
     "value": "A számlálókból, amelyeket a megfigyelők maguk jelentenek.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the counters observers report themselves. Not every observer reports both received and broken packets.": {
+    "value": "A számlálókból, amiket a megfigyelők maguk jelentenek. Nem minden megfigyelő jelenti a vett és a sérült csomagokat is.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the counters observers report themselves. Not every observer reports broken packets.": {
     "value": "A számlálókból, amelyeket a megfigyelők maguk jelentenek. Nem minden megfigyelő jelenti a sérült csomagokat.",
@@ -10506,6 +10776,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the free memory the observer reports itself. About 1 in 3 observers report it.": {
+    "value": "A szabad memóriából, amit a megfigyelő maga jelent. Nagyjából minden 3. megfigyelő jelenti.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the latest report of every observer that sent something in the last 24 hours. {n} of the {total} report this.": {
+    "value": "Minden olyan megfigyelő legutóbbi jelentéséből, amely az elmúlt 24 órában küldött valamit. {total} közül {n} jelenti ezt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the mesh across Europe": {
     "value": "A meshről, Európa-szerte",
     "_ai": true,
@@ -10515,6 +10795,16 @@
     "value": "A név alapján, amelyet az üzemeltető a csomópontnak adott.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the neighbour list observers report themselves. Only what they heard directly. Not every observer reports one.": {
+    "value": "A szomszédlistából, amit a megfigyelők maguk jelentenek. Csak amit közvetlenül hallottak. Nem minden megfigyelő jelent ilyet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the neighbour list {name} reports itself, on {radio}. Only what it heard directly. Kept 90 days.": {
+    "value": "A szomszédlistából, amit {name} maga jelent, ezen: {radio}. Csak amit közvetlenül hallott. 90 napig tároljuk.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the newest {n} packets of {window}:": {
     "value": "{window} legújabb {n} csomagja alapján:",
@@ -10550,6 +10840,16 @@
     "value": "Minden csomópont nevében lévő áram-emoji alapján. {m} átjátszó nem ad meg ilyet, ezeket kihagyjuk.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the send and receive time observers report themselves.": {
+    "value": "Az adási és vételi időből, amit a megfigyelők maguk jelentenek.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the send and receive time {name} reports itself, on {radio}.": {
+    "value": "Az adási és vételi időből, amit {name} maga jelent, ezen: {radio}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the team behind this analyser": {
     "value": "Az analizátor mögötti csapattól",
@@ -10591,10 +10891,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From what observers received themselves: directly and over repeaters. Kept 90 days.": {
+    "value": "Abból, amit a megfigyelők maguk vettek: közvetlenül és átjátszókon át. 90 napig tároljuk.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From what the observer reports itself. About 1 in 6 observers report this. It does not report which broker dropped out.": {
     "value": "Abból, amit a megfigyelő maga jelent. Körülbelül 6-ból 1 megfigyelő jelenti ezt. Azt nem jelenti, melyik broker esett ki.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From what the observers report themselves, the average per day.": {
+    "value": "Abból, amit a megfigyelők maguk jelentenek, napi átlag.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From what {name} itself received, on {radio}: directly and over repeaters. Kept 90 days.": {
+    "value": "Abból, amit {name} maga vett, ezen: {radio}: közvetlenül és átjátszókon át. 90 napig tároljuk.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From your browser": {
     "value": "A böngésződből",
@@ -11091,6 +11406,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Groups with fewer than 5 observers are left out: {n}.": {
+    "value": "Az 5-nél kevesebb megfigyelőből álló csoportokat kihagyjuk: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Guernsey": {
     "value": "Guernsey",
     "_ai": true,
@@ -11150,6 +11470,11 @@
     "value": "A kapcsolatok fele {median} km-nél rövidebb; a leghosszabb {max} km.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Half of the observers sit in between": {
+    "value": "A megfigyelők fele esik közéjük",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Half of the traces pass this many repeaters or fewer. Traces without path data do not count.": {
     "value": "A trace-ek fele ennyi vagy kevesebb átjátszón halad át. Az útvonaladat nélküli trace-ek nem számítanak bele.",
@@ -11696,6 +12021,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Highest\u0004nx_dl_fl_fig_high": {
+    "value": "Legmagasabb",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Highest build": {
     "value": "Legmagasabb build",
     "_ai": true,
@@ -11706,10 +12036,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Highest first": {
+    "value": "Legmagasabb elöl",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Highest hour": {
     "value": "Legmagasabb óra",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Highest noise": {
+    "value": "Legnagyobb zaj",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Highest voltage": {
+    "value": "Legmagasabb feszültség",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Hillshade": {
     "value": "Domborzatárnyékolás",
@@ -12156,6 +12501,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many different names sent a message, per day, {from} to {to}.": {
+    "value": "Hány különböző név küldött üzenetet, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Hány rajta átmenő közvetlen üzenet és kérés kapott választ.",
     "_ai": true,
@@ -12170,6 +12520,11 @@
     "value": "Hány megfigyelő hallotta",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How many observers sit at each value": {
+    "value": "Hány megfigyelő van az egyes értékeknél",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "How many of each role do we have?": {
     "value": "Hány van az egyes szerepkörökből?",
@@ -12641,6 +12996,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the middle": {
+    "value": "Középen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, 1 observer heard {name}, in the other hours {lo}.": {
     "value": "Abban a {k} órában, amikor {top}, 1 megfigyelő hallotta ezt: {name}. A többi órában {lo}.",
     "_ai": true,
@@ -12650,6 +13010,11 @@
     "value": "Abban a {k} órában, amikor {top}, {name} akkumulátora {hi} V-on állt, a többi órában {lo} V-on.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, the channel at {name} was busy {hi} of the time, in the other hours {lo}.": {
+    "value": "Abban a(z) {k} órában, amikor {top} volt, a csatorna {name} helyén az idő {hi} részében volt foglalt, a többi órában {lo} részében.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, the filter of {name} stopped 1 packet an hour, in the other hours {lo}.": {
     "value": "Abban a {k} órában, amikor {top}, {name} szűrője óránként 1 csomagot állított meg, a többi órában {lo} csomagot.",
@@ -12666,10 +13031,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the {k} hours with {top}, {hi} arrived broken at {name}, in the other hours {lo}.": {
+    "value": "Abban a(z) {k} órában, amikor {top} volt, {name} helyén {hi} érkezett sérülten, a többi órában {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, {hi} observers heard {name}, in the other hours {lo}.": {
     "value": "Abban a {k} órában, amikor {top}, {hi} megfigyelő hallotta ezt: {name}. A többi órában {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, {name} had {hi} kB of memory free, in the other hours {lo} kB.": {
+    "value": "Abban a(z) {k} órában, amikor {top} volt, {name} {hi} kB szabad memóriával rendelkezett, a többi órában {lo} kB-tal.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, {name} heard 1 node, in the other hours {lo}.": {
+    "value": "Abban a(z) {k} órában, amikor {top} volt, {name} 1 csomópontot hallott, a többi órában {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, {name} heard {hi} nodes, in the other hours {lo}.": {
+    "value": "Abban a(z) {k} órában, amikor {top} volt, {name} {hi} csomópontot hallott, a többi órában {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, {name} received 1 broken packet an hour, in the other hours {lo}.": {
     "value": "Abban a {k} órában, amikor {top}, {name} óránként 1 hibás csomagot fogadott, a többi órában {lo} csomagot.",
@@ -12691,6 +13076,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the {k} hours with {top}, {name} relayed 1 packet an hour, in the other hours {lo}.": {
+    "value": "Abban a(z) {k} órában, amikor {top} volt, {name} óránként 1 csomagot továbbított, a többi órában {lo} csomagot.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, {name} relayed {hi} packets an hour, in the other hours {lo}.": {
+    "value": "Abban a(z) {k} órában, amikor {top} volt, {name} óránként {hi} csomagot továbbított, a többi órában {lo} csomagot.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, {name} sent 1 packet an hour, in the other hours {lo}.": {
     "value": "Abban a {k} órában, amikor {top}, {name} óránként 1 csomagot küldött, a többi órában {lo} csomagot.",
     "_ai": true,
@@ -12700,6 +13095,11 @@
     "value": "Abban a {k} órában, amikor {top}, {name} óránként {hi} csomagot küldött, a többi órában {lo} csomagot.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, {name} was sending {hi} of the time, in the other hours {lo}.": {
+    "value": "Abban a(z) {k} órában, amikor {top} volt, {name} az idő {hi} részében adott, a többi órában {lo} részében.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In this period, the first day with a count of sent packets is {date}.": {
     "value": "Ebben az időszakban az első nap, amikor van adat a küldött csomagokról: {date}.",
@@ -12730,6 +13130,26 @@
     "value": "A konzolodban beállítod a logódat, színeidet és régiódat, aztán közzéteszed. Saját domaint szeretnél, például analyzer.yourdomain.xyz? Add hozzá a Domain képernyőn. Ott látod a DNS-rekordokat, hogy jók-e, és mi hiányzik. Ezután mi beállítjuk a tanúsítványt. Örülünk, ha az oldalad linkel a meshcore-analyzer.eu-ra.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In {name}, 1 sender wrote on an average day.": {
+    "value": "{name} csatornán egy átlagos napon 1 küldő írt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In {name}, 1 {word} sender wrote a day than in {other}.": {
+    "value": "{name} csatornán naponta 1 küldővel {word} írt, mint itt: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In {name}, {d} {word} senders wrote a day than in {other}.": {
+    "value": "{name} csatornán naponta {d} küldővel {word} írt, mint itt: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In {name}, {n} senders wrote on an average day.": {
+    "value": "{name} csatornán egy átlagos napon {n} küldő írt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In {n} languages.": {
     "value": "{n} nyelven.",
@@ -12990,6 +13410,16 @@
     "value": "Man-sziget",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "It answered, but its position may be wrong. We saved nothing.": {
+    "value": "Válaszolt, de a helyzete hibás lehet. Semmit nem mentettünk.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "It answered, but the check was not saved.": {
+    "value": "Válaszolt, de az ellenőrzés nem lett mentve.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "It does not work through MeshMonitor's virtual node, because that does not pass the key on.": {
     "value": "A MeshMonitor virtuális csomópontján keresztül nem működik, mert az nem adja tovább a kulcsot.",
@@ -13476,6 +13906,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Largest fall first": {
+    "value": "Legnagyobb csökkenés elöl",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Largest rise first": {
+    "value": "Legnagyobb emelkedés elöl",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Last": {
     "value": "Utolsó",
     "_ai": true,
@@ -13821,6 +14261,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Least memory": {
+    "value": "Legkevesebb memória",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Leave full screen": {
     "value": "Kilépés a teljes képernyőből",
     "_ai": true,
@@ -14101,6 +14546,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link length": {
+    "value": "Kapcsolat hossza",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Link margin": {
     "value": "Tartalék",
     "_ai": true,
@@ -14180,6 +14630,11 @@
     "value": "Az elmúlt {window} során hallott kapcsolatok",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Links last seen in this period, between two nodes with a position.": {
+    "value": "Ebben az időszakban utoljára látott kapcsolatok két pozícióval rendelkező csomópont között.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Links on SF7": {
     "value": "Kapcsolatok SF7-en",
@@ -14856,6 +15311,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Logins": {
+    "value": "Bejelentkezések",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Logo, images, wallpapers and a text about the site": {
     "value": "Logó, képek, háttérképek és egy szöveg az oldalról",
     "_ai": true,
@@ -14991,10 +15451,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Lowest\u0004nx_dl_fl_fig_low": {
+    "value": "Legalacsonyabb",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Lowest day": {
     "value": "Legalacsonyabb nap",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Lowest first": {
+    "value": "Legalacsonyabb elöl",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Lowest free memory since start: {kb} kB": {
     "value": "Legkevesebb szabad memória indulás óta: {kb} kB",
@@ -15006,6 +15476,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Lowest noise": {
+    "value": "Legkisebb zaj",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Lowest to highest": {
     "value": "Legalacsonyabbtól a legmagasabbig",
     "_ai": true,
@@ -15015,6 +15490,11 @@
     "value": "Legalacsonyabb érvényes sorozatszám",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Lowest voltage": {
+    "value": "Legalacsonyabb feszültség",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Luxembourg": {
     "value": "Luxemburg",
@@ -16161,6 +16641,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Message length\u0004nx_dl_card_msglen": {
+    "value": "Üzenethossz",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Message length is in characters of decrypted text, so only readable channels count.": {
     "value": "Az üzenethossz a visszafejtett szöveg karaktereiben értendő, ezért csak az olvasható csatornák számítanak.",
     "_ai": true,
@@ -16276,6 +16761,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages with a region": {
+    "value": "Régióval ellátott üzenetek",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Messages with “{q}”": {
     "value": "Üzenetek ezzel: „{q}”",
     "_ai": true,
@@ -16310,6 +16800,21 @@
     "value": "Mérőszám: {metric}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Middle": {
+    "value": "Középérték",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Middle of {beside}": {
+    "value": "Középérték: {beside}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Middle, {unit}": {
+    "value": "Középérték, {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Min": {
     "value": "Min.",
@@ -16481,6 +16986,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "More observers also hear more packets.": {
+    "value": "Több megfigyelő több csomagot is hall.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "More packet types": {
     "value": "További csomagtípusok",
     "_ai": true,
@@ -16570,6 +17080,11 @@
     "value": "A legtöbb óra: {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Most memory": {
+    "value": "Legtöbb memória",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Most observed": {
     "value": "Legtöbbet megfigyelt",
@@ -17021,6 +17536,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Network and places": {
+    "value": "Hálózat és helyek",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Network overview": {
     "value": "Hálózati áttekintés",
     "_ai": true,
@@ -17155,6 +17675,11 @@
     "value": "Új profil…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "New repeaters": {
+    "value": "Új átjátszók",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "New repeaters / month": {
     "value": "Új átjátszók / hónap",
@@ -17636,6 +18161,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "No difference with fewer than {d} days measured.": {
+    "value": "{d} napnál kevesebb mérésnél nincs különbség.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No direct neighbours heard": {
     "value": "Nem hallott közvetlen szomszédot",
     "_ai": true,
@@ -18091,6 +18621,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No new repeaters to count. A repeater counts once for each radio.": {
+    "value": "Nincs új beszámítható átjátszó. Egy átjátszó rádiónként egyszer számít.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No node is heard without a signal.": {
     "value": "Egyetlen csomópont sem hallható jel nélkül.",
     "_ai": true,
@@ -18235,6 +18770,11 @@
     "value": "Itt egy megfigyelő sem felel meg ennek: {q}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer in this choice reports this.": {
+    "value": "Ebben a választásban egy megfigyelő sem jelenti ezt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No observer in this selection reports its radio settings, so we cannot estimate how long packets took on air. Pick Packets or Bytes.": {
     "value": "Ebben a kiválasztásban egy megfigyelő sem jelenti a rádióbeállításait, így nem tudjuk megbecsülni, mennyi ideig voltak a csomagok az éterben. Válaszd a Csomagok vagy a Bájtok nézetet.",
@@ -19046,6 +19586,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Node types": {
+    "value": "Csomóponttípusok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Node types / day": {
     "value": "Csomóponttípusok / nap",
     "_ai": true,
@@ -19096,6 +19641,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes ever heard": {
+    "value": "Valaha hallott csomópontok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes heard": {
     "value": "Hallott csomópontok",
     "_ai": true,
@@ -19125,6 +19675,11 @@
     "value": "Az elmúlt {range} alatt hallott csomópontok. Az időszakot a felső sávban állíthatod be.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nodes heard per hour": {
+    "value": "Óránként hallott csomópontok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Nodes heard there in the 30 days up to and including each day, {from} to {to}.": {
     "value": "Ott hallott csomópontok az adott nappal záruló 30 napban, {from} és {to} között.",
@@ -19416,6 +19971,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not all checks count yet. Turn the switch off and on to try again.": {
+    "value": "Még nem számít be minden ellenőrzés. Kapcsold ki és be a kapcsolót az újrapróbáláshoz.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Not asked yet": {
     "value": "Még nincs kérve",
     "_ai": true,
@@ -19676,6 +20236,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not saved. A height can be added up to 24 hours after the check.": {
+    "value": "Nincs mentve. Magasságot az ellenőrzés után legfeljebb 24 óráig adhatsz meg.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Not saved. Try again.\u0004nx_mapper_auto_f": {
+    "value": "Nincs mentve. Próbáld újra.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Not shared right now. Reload the page later to try again.": {
     "value": "Most nem sikerült megosztani. Töltsd újra az oldalt később, és próbáld újra.",
     "_ai": true,
@@ -19875,6 +20445,11 @@
     "value": "Most {v}. Koppints egy pontra.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Now, {unit}": {
+    "value": "Most, {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Number": {
     "value": "Sorszám",
@@ -20166,6 +20741,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers that heard at least one packet, per day, {from} to {to}.": {
+    "value": "Legalább egy csomagot hallott megfigyelők, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Observers that heard at least one packet, per hour, {from} to {to}.": {
+    "value": "Legalább egy csomagot hallott megfigyelők, óránként, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Observers that heard its adverts with no repeater in between, in the last {w}.": {
     "value": "Megfigyelők, amelyek átjátszó nélkül hallották az advertjeit az utolsó {w} alatt.",
     "_ai": true,
@@ -20226,6 +20811,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers with a value far from the rest are not in the picture: {n}.": {
+    "value": "A többitől messze eső értékű megfigyelők nincsenek a képen: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Observers with at least one clock-skew detection in the last 24 h.": {
     "value": "Megfigyelők legalább egy óraeltérés-észleléssel az elmúlt 24 h-ban.",
     "_ai": true,
@@ -20265,6 +20855,16 @@
     "value": "A szomszédai által küldöttekből {name} {d} százalékponttal {word} adott tovább, mint {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of what {name} received, {v} arrived broken in an average hour.": {
+    "value": "Abból, amit {name} vett, egy átlagos órában {v} sérülten érkezett.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of what {name} received, {v} arrived broken on an average day.": {
+    "value": "Abból, amit {name} vett, egy átlagos napon {v} sérülten érkezett.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Of {heard} floods from {from}, {node} sent {passed} on: {pct}": {
     "value": "{from} {heard} floodjából {node} {passed} darabot adott tovább: {pct}",
@@ -20481,6 +21081,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the longest": {
+    "value": "Leghosszabb ideje be",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the map": {
     "value": "A térképen",
     "_ai": true,
@@ -20490,6 +21095,11 @@
     "value": "A régiótérképen",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the shortest": {
+    "value": "Legrövidebb ideje be",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the two-way share board, a share from few neighbours ranks lower: 19 of 20 (95 %) goes above 11 of 11 (100 %).": {
     "value": "A kétirányú arány tábláján a kevés szomszédból adódó arány hátrébb kerül: a 20-ból 19 (95 %) megelőzi a 11-ből 11-et (100 %).",
@@ -20531,6 +21141,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, the channel at {name} was busy {hi} of the time, on the other days {lo}.": {
+    "value": "Azon a(z) {k} napon, amikor {top} volt, a csatorna {name} helyén az idő {hi} részében volt foglalt, a többi napon {lo} részében.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, the clock of {name} was off by {hi}, on the other days by {lo}.": {
     "value": "Azon a {k} napon, amikor {top} volt, {name} órája {hi} eltérést mutatott, a többi napon {lo} eltérést.",
     "_ai": true,
@@ -20555,6 +21170,11 @@
     "value": "Azon a {k} napon, amikor {top} volt, {name} jelerőssége {hi} dBm volt, a többi napon {lo} dBm.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {hi} arrived broken at {name}, on the other days {lo}.": {
+    "value": "Azon a(z) {k} napon, amikor {top} volt, {name} helyén {hi} érkezett sérülten, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, {hi} observers heard {name}, on the other days {lo}.": {
     "value": "Azon a {k} napon, amikor {top} volt, {hi} megfigyelő hallotta {name} csomópontot, a többi napon {lo}.",
@@ -20591,6 +21211,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, {name} heard 1 node an hour, on the other days {lo}.": {
+    "value": "Azon a(z) {k} napon, amikor {top} volt, {name} óránként 1 csomópontot hallott, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, {name} heard 1 node directly, on the other days {lo}.": {
     "value": "Azon a {k} napon, amikor {top} volt, {name} 1 csomópontot hallott közvetlenül, a többi napon {lo} csomópontot.",
     "_ai": true,
@@ -20605,6 +21230,11 @@
     "value": "Azon a {k} napon, amikor {top} volt, {name} naponta 1 egyedi csomagot hallott, a többi napon {lo} csomagot.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {name} heard {hi} nodes an hour, on the other days {lo}.": {
+    "value": "Azon a(z) {k} napon, amikor {top} volt, {name} óránként {hi} csomópontot hallott, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, {name} heard {hi} nodes directly, on the other days {lo}.": {
     "value": "Azon a {k} napon, amikor {top} volt, {name} {hi} csomópontot hallott közvetlenül, a többi napon {lo} csomópontot.",
@@ -20675,6 +21305,11 @@
     "value": "Azon a {k} napon, amikor {top} volt, {name} naponta {hi} hexacellát járt be, a többi napon {lo} hexacellát.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {name} was sending {hi} of the time, on the other days {lo}.": {
+    "value": "Azon a(z) {k} napon, amikor {top} volt, {name} az idő {hi} részében adott, a többi napon {lo} részében.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On this page": {
     "value": "Ezen az oldalon",
@@ -20771,6 +21406,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One column per day, one colour per number of observers that heard the packet, {from} to {to}.": {
+    "value": "Naponta egy oszlop, egy szín aszerint, hány megfigyelő hallotta a csomagot, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One column per day, one colour per type of packet, {from} to {to}.": {
+    "value": "Naponta egy oszlop, csomagtípusonként egy szín, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One date": {
     "value": "Egy alkalom",
     "_ai": true,
@@ -20836,6 +21481,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One observer reports this: {mid}.": {
+    "value": "Egy megfigyelő jelenti ezt: {mid}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One of {count} repeaters with this 1 byte ID.": {
     "value": "{count} átjátszó egyike ezzel az 1 bájtos azonosítóval.",
     "_ai": true,
@@ -20861,10 +21511,30 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "One packet that 5 observers hear counts 5 times here. Under Traffic it counts once.": {
+    "value": "Egy csomag, amelyet 5 megfigyelő hall, itt 5-ször számít. A Forgalom alatt egyszer számít.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One per visitor. Make it count.": {
     "value": "Látogatónként egy. Használd ki jól.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per area, one cell per day, {from} to {to}.": {
+    "value": "Területenként egy sor, naponta egy cella, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per channel, one cell per day, {from} to {to}.": {
+    "value": "Csatornánként egy sor, naponta egy cella, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Szomszédonként egy sor, naponként egy cella az átlagos SNR-rel, {from} – {to}. Az erősebb szín jobb jelet jelent.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One row per neighbour, one cell per day, {from} to {to}.": {
     "value": "Szomszédonként egy sor, naponta egy cella, {from} és {to} között.",
@@ -20890,6 +21560,11 @@
     "value": "Egy másodperc {amount} időt mutat.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One value of every observer, side by side": {
+    "value": "Minden megfigyelő egy értéke, egymás mellett",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One way": {
     "value": "Egy irányban",
@@ -20951,6 +21626,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only a number, no names. Who changes name counts twice.": {
+    "value": "Csak egy szám, nevek nélkül. Aki nevet vált, kétszer számít.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only cells inside the rectangle in the Area field above count.": {
     "value": "Csak a fenti Terület mezőben megadott téglalapon belüli cellák számítanak.",
     "_ai": true,
@@ -20961,15 +21641,60 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only channels we have the key of. Each message counts once.": {
+    "value": "Csak olyan csatornák, amelyek kulcsa megvan nekünk. Minden üzenet egyszer számít.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Csak olyan átjátszóknál, amelyek megfigyelők is. A saját számlálója a saját advertjeit is tartalmazza. Csak azok az órák számítanak, amelyekben jelentett. 30 napig őrizzük meg.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only for the whole mesh. A country or area opens the list of measures.": {
+    "value": "Csak a teljes meshre. Egy ország vagy terület megnyitja a mérőszámok listáját.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
+    "value": "Csak a teljes meshre. Egy csomag minden őt halló megfigyelőnél számít. Csak a teljes meshen áthaladó kérések és az ezekre adott válaszok.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Csak a teljes meshre. Egy megfigyelő minden vétele számít, közvetlenül és átjátszókon át is.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Every reception by an observer counts.": {
+    "value": "Csak a teljes meshre. Egy megfigyelő minden vétele számít.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Csak a teljes meshre. Az új azt jelenti, hogy új a megfigyelőinknek: az átjátszó lehet, hogy régebb óta be van kapcsolva.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Nodes that are silent now count too.": {
+    "value": "Csak a teljes meshre. A most hallgató csomópontok is számítanak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole mesh. Only messages in channels, also the ones we cannot read.": {
+    "value": "Csak a teljes meshre. Csak csatornaüzenetek, azok is, amelyeket nem tudunk elolvasni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only frames that observers in {where} heard count here. Change the filter or pick a longer window.": {
     "value": "Itt csak a {where} megfigyelői által hallott keretek számítanak. Módosítsd a szűrőt, vagy válassz hosszabb időablakot.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
+    "value": "Csak advertekből, a teljes meshre. Egy megfigyelő minden vétele számít.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Csak advertekből.",
@@ -21466,6 +22191,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Open the node": {
+    "value": "Csomópont megnyitása",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Open the node page": {
     "value": "A csomópont oldalának megnyitása",
     "_ai": true,
@@ -21570,6 +22300,11 @@
     "value": "Megnyitja az ugráseloszlást.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Opens the map with every observer path of the most-received request of this pair that day. Paths are kept for about 14 days.": {
+    "value": "Megnyitja a térképet ennek a párnak az aznap legtöbbször vett kérésével, minden megfigyelő útvonalával. Az útvonalakat nagyjából 14 napig őrizzük.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Opens the requests that named no provider, newest first.": {
     "value": "Megnyitja a szolgáltatót meg nem nevező kéréseket, a legújabbal kezdve.",
@@ -21991,6 +22726,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packet size\u0004nx_rrf_size": {
+    "value": "Csomagméret",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Packet sources": {
     "value": "Csomagforrások",
     "_ai": true,
@@ -22010,6 +22750,11 @@
     "value": "Csomagtípusok",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packet types\u0004nx_dl_fig_rows_ntypes": {
+    "value": "Csomagtípusok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Packet types\u0004nx_pkts_types": {
     "value": "Csomagtípusok",
@@ -22130,6 +22875,11 @@
     "value": "Az általa továbbított csomagok naponta, {from} és {to} között.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets it relayed, per hour, {from} to {to}.": {
+    "value": "Az általa továbbított csomagok, óránként, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Packets per country": {
     "value": "Csomagok országonként",
@@ -22751,6 +23501,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Per day, last 30 days": {
+    "value": "Naponta, az elmúlt 30 nap",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Per hour": {
     "value": "Óránként",
     "_ai": true,
@@ -22760,6 +23515,11 @@
     "value": "A nap óráira bontva",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Per hour works for reach, noise floor, packets received and sent, receive errors, packets filtered, battery, free memory, messages, traffic, active observers, receptions, packets relayed, channel busy, time on air, share received broken, messages with a region and nodes heard, up to 7 days.": {
+    "value": "Az óránkénti nézet ezekhez működik: elérés, zajszint, vett és küldött csomagok, vételi hibák, szűrt csomagok, akkumulátor, szabad memória, üzenetek, forgalom, aktív megfigyelők, vételek, továbbított csomagok, foglalt csatorna, adásidő, sérülten vett arány, régióval küldött üzenetek és hallott csomópontok, legfeljebb 7 napra.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Per hour, from the counters in the status reports. The bars show the frames heard in that hour.": {
     "value": "Óránként, az állapotjelentések számlálóiból. Az oszlopok az adott órában hallott kereteket mutatják.",
@@ -22981,10 +23741,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Pick a second measure. Every observer then becomes one dot.": {
+    "value": "Válassz egy második mérőszámot. Ekkor minden megfigyelő egy pont lesz.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Pick a second node. Its bars stand beside the first ones.": {
     "value": "Válassz egy második csomópontot. Az oszlopai az elsők mellett állnak.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a second node. You get one grid with the difference between the two.": {
+    "value": "Válassz egy második csomópontot. Egy rácsot kapsz a kettő különbségével.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a second observer. You get one grid with the difference between the two.": {
     "value": "Válassz egy második megfigyelőt. Egy rácsot kapsz a kettő különbségével.",
@@ -23005,6 +23775,16 @@
     "value": "Válassz másik szűrőt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick another group, or set the filter to all observers.": {
+    "value": "Válassz másik csoportot, vagy állítsd a szűrőt minden megfigyelőre.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick another measure of this place, or a second country or area.": {
+    "value": "Válassz e hely egy másik mérőszámát, vagy egy második országot vagy területet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick another measure of this radio, or a second node.": {
     "value": "Válassz egy másik mérőszámot ennél a rádiónál, vagy egy második csomópontot.",
@@ -23075,6 +23855,11 @@
     "value": "Válaszd ki a régiódat, hogy lásd, hogy áll ma, és mekkora része a mesh-nek.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick {name} to compare": {
+    "value": "{name} kiválasztása összehasonlításhoz",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Ha egyszerre több repülőteret választasz, a kettőn hallott csomag kétszer számít. Ezért a különböző csomagok összesét csak egy repülőtérre, egy egész országra vagy az egész hálózatra mutatjuk.",
@@ -23481,6 +24266,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Press Home: the readout stays above your other app.": {
+    "value": "Nyomd meg a Home gombot: a kijelzés a másik appod felett marad.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Press Play to watch this window in 24 seconds.": {
     "value": "Nyomd meg a Lejátszás gombot, és nézd meg ezt az ablakot 24 másodperc alatt.",
     "_ai": true,
@@ -23751,6 +24541,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Put them against each other in one chart": {
+    "value": "Állítsd szembe őket egy diagramon",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Put these lines in the env file of the ingestor. The other steps are in docs/deploying.md, under \"A broker somebody offered\".": {
     "value": "Tedd ezeket a sorokat az ingestor env fájljába. A többi lépés a docs/deploying.md fájlban van, az \"A broker somebody offered\" résznél.",
     "_ai": true,
@@ -23930,6 +24725,11 @@
     "value": "RSSI-eloszlás, utolsó ugrás",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "RSSI in dBm": {
+    "value": "RSSI dBm-ben",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "RSSI over time": {
     "value": "RSSI időben",
@@ -24666,6 +25466,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Receptions per day, one colour per kind, {from} to {to}.": {
+    "value": "Vételek naponta, fajtánként egy szín, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Receptions per hour in {where}, by packet type.": {
     "value": "Vételek óránként itt: {where}, csomagtípus szerint.",
     "_ai": true,
@@ -25236,6 +26041,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Repeater checked: {name}": {
+    "value": "Ellenőrzött átjátszó: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeater checklist": {
     "value": "Átjátszó-ellenőrzőlista",
     "_ai": true,
@@ -25310,6 +26120,11 @@
     "value": "Átjátszók ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Repeaters an observer heard for the first time, per day, {from} to {to}.": {
+    "value": "Egy megfigyelő által először hallott átjátszók, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Repeaters and all nodes heard in the last 7 days.": {
     "value": "Az elmúlt 7 napban hallott átjátszók és összes csomópont.",
@@ -25531,6 +26346,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Report this": {
+    "value": "Jelenti ezt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Report what your node hears": {
     "value": "Jelentsd, mit hall a csomópontod",
     "_ai": true,
@@ -25630,6 +26450,11 @@
     "value": "A kérések {n} másik útvonalat is terveztek.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Requests and answers": {
+    "value": "Kérések és válaszok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Requests by provider": {
     "value": "Kérések szolgáltatónként",
@@ -26321,6 +27146,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SNR in dB": {
+    "value": "SNR dB-ben",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR now": {
     "value": "Mostani SNR",
     "_ai": true,
@@ -26330,6 +27160,11 @@
     "value": "SNR ugrásonként",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR per neighbour": {
+    "value": "SNR szomszédonként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR per neighbour over time": {
     "value": "SNR szomszédonként az idő függvényében",
@@ -26370,6 +27205,11 @@
     "value": "DNy",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Same place": {
+    "value": "Ugyanaz a hely",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Same place as the 7 days before": {
     "value": "Ugyanaz a hely, mint az előző 7 napban",
@@ -26426,6 +27266,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Save height": {
+    "value": "Magasság mentése",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Save history on this device": {
     "value": "Előzmények mentése ezen az eszközön",
     "_ai": true,
@@ -26445,6 +27290,11 @@
     "value": "Mentve",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Saved\u0004nx_mapper_auto_saved": {
+    "value": "Mentve",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Saved.": {
     "value": "Mentve.",
@@ -26785,6 +27635,11 @@
     "value": "Nézd meg a hálózatot",
     "_ai": true,
     "_seeded": "2026-10-21"
+  },
+  "See the noise": {
+    "value": "Zaj megtekintése",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "See the spot": {
     "value": "Nézd meg a helyet",
@@ -27791,6 +28646,56 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Share of the links per length, {from} to {to}.": {
+    "value": "A kapcsolatok aránya hossz szerint, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the messages in channels that is meant for a region, per day, {from} to {to}.": {
+    "value": "A csatornaüzenetek régiónak szánt aránya, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the messages in channels that is meant for a region, per hour, {from} to {to}.": {
+    "value": "A csatornaüzenetek régiónak szánt aránya, óránként, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the receptions per RSSI, {from} to {to}.": {
+    "value": "A vételek aránya RSSI szerint, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the receptions per SNR, {from} to {to}.": {
+    "value": "A vételek aránya SNR szerint, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the receptions per size, {from} to {to}.": {
+    "value": "A vételek aránya méret szerint, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio itself was sending, per day, {from} to {to}.": {
+    "value": "Az idő aránya, amíg maga a rádió adott, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio itself was sending, per hour, {from} to {to}.": {
+    "value": "Az idő aránya, amíg maga a rádió adott, óránként, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio was receiving a packet, per day, {from} to {to}.": {
+    "value": "Az idő aránya, amíg a rádió csomagot vett, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the time the radio was receiving a packet, per hour, {from} to {to}.": {
+    "value": "Az idő aránya, amíg a rádió csomagot vett, óránként, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the {n} channel messages it relayed, counted in whole UTC days.": {
     "value": "Arány az általa továbbított {n} csatornaüzenetből, teljes UTC-napokban számolva.",
     "_ai": true,
@@ -27835,6 +28740,11 @@
     "value": "Továbbadott arány",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Share received broken": {
+    "value": "Sérülten vett arány",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Share the Wrapped": {
     "value": "Oszd meg a Wrappedet",
@@ -28326,6 +29236,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show the readout above other apps": {
+    "value": "Kijelzés megjelenítése más appok felett",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Show the repeaters of one scope": {
     "value": "Egy hatókör átjátszóinak megjelenítése",
     "_ai": true,
@@ -28410,6 +29325,11 @@
     "value": "Még {n} mutatása",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show {n} more of {total}": {
+    "value": "Még {n} megjelenítése, összesen {total}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Show {n} more rows ({left} left)": {
     "value": "Mutass még {n} sort (még {left} van hátra)",
@@ -28690,6 +29610,11 @@
     "value": "Időszak: {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Side by side works for two measures of the same radio or the same place, not for who hears it, messages or regions.": {
+    "value": "Az egymás melletti nézet ugyanannak a rádiónak vagy helynek két mérőszámához működik. A hallókhoz, az üzenetekhez és a régiókhoz nem.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Sightings": {
     "value": "Észlelések",
@@ -29236,6 +30161,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sorted by what each observer reports now.": {
+    "value": "Aszerint rendezve, amit az egyes megfigyelők most jelentenek.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Sound": {
     "value": "Hang",
     "_ai": true,
@@ -29351,6 +30281,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Split by": {
+    "value": "Bontás",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Spoken": {
     "value": "Nyelv",
     "_ai": true,
@@ -29375,6 +30310,16 @@
     "value": "Időbeli szórás",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Spread of RSSI": {
+    "value": "Az RSSI eloszlása",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Spread of SNR": {
+    "value": "Az SNR eloszlása",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Spread of hops": {
     "value": "Ugrások eloszlása",
@@ -29861,6 +30806,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Strongest": {
+    "value": "Legerősebb",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Strongest neighbours": {
     "value": "Legerősebb szomszédok",
     "_ai": true,
@@ -29925,6 +30875,11 @@
     "value": "Feltételezett",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Swap the axes": {
+    "value": "Tengelyek cseréje",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Sweden": {
     "value": "Svédország",
@@ -30641,6 +31596,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The USB port did not open. Another program or tab may be using it. Close that program or tab, then try again.": {
+    "value": "Az USB-port nem nyílt meg. Lehet, hogy egy másik program vagy lap használja. Zárd be azt a programot vagy lapot, aztán próbáld újra.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The V3 without a screen. A bare board: add a case, an antenna and a battery.": {
     "value": "A V3 képernyő nélkül. Csupasz panel: tegyél hozzá házat, antennát és akkumulátort.",
     "_ai": true,
@@ -30871,6 +31831,26 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The channel at {name} is busiest between {from} and {to}: {v} of the time, against {low} at {lowAt}.": {
+    "value": "A csatorna {name} helyen {from} és {to} között a legforgalmasabb: az idő {v} részében, szemben a(z) {lowAt} időpontbeli {low} értékkel.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The channel at {name} was busy {v} of the time in an average hour.": {
+    "value": "A csatorna {name} helyén egy átlagos órában az idő {v} részében volt foglalt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The channel at {name} was busy {v} of the time on an average day.": {
+    "value": "A csatorna {name} helyen egy átlagos napon az idő {v} részében volt foglalt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The channel at {name} was {d} percentage points {word} busy than at {other}.": {
+    "value": "A csatorna {name} helyen {d} százalékponttal {word} volt foglalt, mint {other} helyen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The channel hash is a 1-byte code made from the channel's key. Packets on the same channel have the same hash. Different channels can share a hash too, so a match is not proof. We use the message authentication code (MAC) to check whether a key fits.": {
     "value": "A csatorna hash egy 1 bájtos kód, amely a csatorna kulcsából készül. Az azonos csatornán lévő csomagoknak ugyanaz a hash-e. Különböző csatornáknak is lehet közös hash-e, így az egyezés nem bizonyíték. Az üzenethitelesítő kóddal (MAC) ellenőrizzük, hogy egy kulcs illik-e.",
     "_ai": true,
@@ -31046,10 +32026,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The difference is largest between {from} and {to}: the channel at {hi} is then busy for {v} of the time more than at {lo}.": {
+    "value": "A különbség {from} és {to} között a legnagyobb: a csatorna {hi} helyen ekkor az idő {v} részével tovább foglalt, mint {lo} helyen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The difference is largest between {from} and {to}: {hi} then receives {v} an hour more than {lo}.": {
     "value": "A különbség {from} és {to} között a legnagyobb: ekkor {hi} óránként {v} csomaggal többet fogad, mint {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The difference is largest between {from} and {to}: {hi} then relays {v} an hour more than {lo}.": {
+    "value": "A különbség {from} és {to} között a legnagyobb: {hi} ekkor óránként {v} csomaggal többet továbbít, mint {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The difference is largest between {from} and {to}: {hi} then sends for {v} of the time more than {lo}.": {
+    "value": "A különbség {from} és {to} között a legnagyobb: {hi} ekkor az idő {v} részével többet ad, mint {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The e-paper screen stays readable in sunlight. No battery included.": {
     "value": "Az e-papír kijelző napfényben is olvasható marad. Akkumulátor nincs mellékelve.",
@@ -31196,6 +32191,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The floating readout did not open in this browser.": {
+    "value": "A lebegő kijelzés nem nyílt meg ebben a böngészőben.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The flood packets this observer heard in the last 30 days. A packet that reached it twice counts once.": {
     "value": "A flood csomagok, amelyeket ez a megfigyelő az elmúlt 30 napban hallott. A kétszer beérkezett csomag egyszer számít.",
     "_ai": true,
@@ -31311,6 +32311,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The latest report of every observer": {
+    "value": "Minden megfigyelő legutóbbi jelentése",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The latest report per observer, from high to low.": {
+    "value": "Megfigyelőnként a legutóbbi jelentés, magastól alacsonyig.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The latest report per observer, from low to high.": {
+    "value": "Megfigyelőnként a legutóbbi jelentés, alacsonytól magasig.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The latest transmissions attributed to this node.": {
     "value": "A legutóbbi adások, amelyeket ennek a csomópontnak tulajdonítunk.",
     "_ai": true,
@@ -31320,6 +32335,11 @@
     "value": "A tanult mesh-gráf: ki kinek továbbít. Húzd a mozgatáshoz, görgess vagy csippents a nagyításhoz, válassz egy csomópontot a részletekhez.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The line joins the middle of six equal groups of observers, from left to right.": {
+    "value": "A vonal hat egyenlő megfigyelőcsoport középértékét köti össze, balról jobbra.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The links did not load. Retrying in a minute.": {
     "value": "A kapcsolatok nem töltődtek be. Egy perc múlva újrapróbáljuk.",
@@ -31471,15 +32491,65 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The middle battery voltage of {who} stayed at {b}.": {
+    "value": "{who} középső akkumulátorfeszültsége {b} maradt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle battery voltage of {who} went from {a} to {b}.": {
+    "value": "{who} középső akkumulátorfeszültsége {a} értékről {b} értékre változott.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle noise floor of {who} stayed at {b}.": {
+    "value": "{who} középső zajszintje {b} maradt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle noise floor of {who} went from {a} to {b}.": {
+    "value": "{who} középső zajszintje {a} értékről {b} értékre változott.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle of {who} stayed at {b} of free memory.": {
+    "value": "{who} középértéke {b} szabad memórián maradt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle of {who} went from {a} to {b} of free memory.": {
+    "value": "{who} középértéke {a} szabad memóriáról {b} értékre változott.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The middle value of the SNR of all receptions in the period, to the nearest half dB. Each value comes from the last radio that sent the packet. Over hops that is a repeater.": {
     "value": "Az időszak összes vételének középső SNR-értéke, fél dB-re kerekítve. Minden érték a csomagot utoljára küldő rádiótól származik. Több ugrásnál ez egy átjátszó.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The middle value {group}, from high to low.": {
+    "value": "A középérték {group}, magastól alacsonyig.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle value {group}, from low to high.": {
+    "value": "A középérték {group}, alacsonytól magasig.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The middle, {unit}": {
+    "value": "A középérték, {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The minute Play starts from, 10 minutes ago at the latest. The map shows the nodes at that moment.": {
     "value": "A perc, ahonnan a Play indul, legkésőbb 10 perccel ezelőtt. A térkép az akkori csomópontokat mutatja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The name of your radio then shows on Repeaters checked.": {
+    "value": "A rádiód neve ekkor megjelenik az Ellenőrzött átjátszók között.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Az itt látott név az, amelyet a csomópontod az advertjében küld. Te magad választod, ezért olyan nevet válassz, amelyet bárki olvashat.",
@@ -31866,6 +32936,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The position is right, within {m} m. Repeater {n} of this session.": {
+    "value": "A pozíció helyes, {m} m-en belül. Ez a munkamenet {n}. átjátszója.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The position of this node does not match what is heard, so there are no distances.": {
     "value": "Ennek a csomópontnak a pozíciója nem egyezik azzal, amit hallunk, ezért nincsenek távolságok.",
     "_ai": true,
@@ -32181,6 +33256,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The series starts on {date}.": {
+    "value": "A sorozat ekkor kezdődik: {date}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The server caps the number of cells per request, so this is not every cell in view.": {
     "value": "A szerver korlátozza a cellák számát kérésenként, így ez nem minden látható cella.",
     "_ai": true,
@@ -32416,6 +33496,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The type is what the node is now, also for the days before.": {
+    "value": "A típus az, ami a csomópont most, a korábbi napokra is.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The typical reception has an SNR of {snr} dB and an RSSI of {rssi} dBm at the last hop, which is excellent.": {
     "value": "Az utolsó ugrásnál a jellemző vétel SNR-je {snr} dB, RSSI-je {rssi} dBm, ez kiváló.",
     "_ai": true,
@@ -32505,6 +33590,26 @@
     "value": "A {n} legújabb változás.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The {n} observers that have been on the shortest": {
+    "value": "A(z) {n} legrövidebb ideje bekapcsolt megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {n} observers with the least free memory": {
+    "value": "A(z) {n} legkevesebb szabad memóriájú megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {n} observers with the lowest battery voltage": {
+    "value": "A(z) {n} legalacsonyabb akkumulátorfeszültségű megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {n} observers with the lowest noise floor": {
+    "value": "A(z) {n} legalacsonyabb zajszintű megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The {n} with the most days, of {total}.": {
     "value": "A {n} legtöbb nappal rendelkező, {total} közül.",
@@ -32741,6 +33846,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This card reaches back 7 days at most. Paths of received packets are kept 14 days, so a month is not available.": {
+    "value": "Ez a kártya legfeljebb 7 napra nyúlik vissza. A vett csomagok útvonalait 14 napig őrizzük, ezért egy hónap nem érhető el.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "This card shows the last 7 d at most. Paths of received packets are kept 14 days, so a month is not available.": {
+    "value": "Ez a kártya legfeljebb az utolsó 7 napot mutatja. A vett csomagok útvonalait 14 napig őrizzük, ezért egy hónap nem érhető el.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This channel is encrypted and its key is not known.": {
     "value": "Ez a csatorna titkosított, és a kulcsa nem ismert.",
     "_ai": true,
@@ -32895,6 +34010,11 @@
     "value": "Ebben a percben {cap} vagy több csomag van. Csak {cap} kerül lejátszásra.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This minute is older than 14 days, so it shows fewer routes.": {
+    "value": "Ez a perc régebbi 14 napnál, ezért kevesebb útvonalat mutat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "Ez a csomópont Companionként hirdeti magát, de átjátszóként továbbítja más csomópontok forgalmát ({n} továbbítás / 24 óra). A MeshCore-ban a companionok alapból nem ismételnek, így tiszta marad az útválasztás, és nem alakulnak ki flood hurkok. Az egyetlen elfogadott eset az Off-Grid Repeat: egy companion ideiglenesen átjátszóvá válik, hogy lefedettségi rést töltsön be, ahol nincs külön átjátszó. Állandó csomóponton csak elárasztja a mesh-t.",
@@ -33311,10 +34431,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Time on": {
+    "value": "Bekapcsolt idő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Time on air": {
     "value": "Adásidő",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Time on air\u0004nx_rrfc_toa": {
+    "value": "Adásidő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Time range": {
     "value": "Időtartam",
@@ -33456,6 +34586,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Today is the average so far.": {
+    "value": "A mai nap az eddigi átlag.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Toggle attribution": {
     "value": "Forrásmegjelölés be/ki",
     "_ai": true,
@@ -33475,6 +34610,16 @@
     "value": "Túl kevés üzenet ebben az időszakban a vonal megrajzolásához",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Too few observers report both to say anything: {n}.": {
+    "value": "Túl kevés megfigyelő jelenti mindkettőt ahhoz, hogy bármit mondjunk: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Too few observers reported on both the first and the last day to say anything: {n}.": {
+    "value": "Túl kevés megfigyelő jelentett az első és az utolsó napon is ahhoz, hogy bármit mondjunk: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Too few readings in this period.": {
     "value": "Túl kevés mérés ebben az időszakban.",
@@ -33981,6 +35126,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Turn it on now, and the checks above count too.": {
+    "value": "Kapcsold be most, és a fenti ellenőrzések is beszámítanak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Kapcsold ki az advertet, amelyet csak a közvetlen szomszédaid hallanak.",
     "_ai": true,
@@ -34440,6 +35590,11 @@
     "value": "1 hellyel feljebb az előző 7 naphoz képest",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Up at least 3 dB": {
+    "value": "Legalább 3 dB emelkedés",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Up from {place}": {
     "value": "Feljebb a(z) {place}. helyről",
@@ -35386,6 +36541,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+    "value": "A térképcellát küldjük el, amelyben vagy, nem a GPS-pontodat. Elküldjük a rádiód nevét, modelljét, firmware-ét és rádióbeállításait is. Egy cella egy hatszög, oldalai nagyjából 460 m-esek. Azt mutatja, hol voltál, amikor egy csomópontot hallottál, nem azt, hol van a csomópont. Bekapcsolt ellenőrzéssel a rádiód választ kér az átjátszóktól, amelyek mellett elhaladsz, és elmentjük, mely pozíciók helyesek.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Küldünk egy kódot az oldalad indításához. Ezzel a címmel jelszó nélkül be is jelentkezel.",
     "_ai": true,
@@ -35445,6 +36605,11 @@
     "value": "Gyenge kapcsolatok",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Weakest": {
+    "value": "Leggyengébb",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Wearable": {
     "value": "Viselhető",
@@ -35921,6 +37086,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
+    "value": "Amikor elhaladsz egy átjátszó mellett, a rádiód választ kér tőle. Ha a pozíciója helyes, elmentjük.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Ahol egy átjátszót hallanak, a rádióbeállításai színével",
     "_ai": true,
@@ -35935,6 +37105,11 @@
     "value": "Hol hallják az egyes átjátszókat, a rádiók mérései alapján",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where heard": {
+    "value": "Hol hallották",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Where is coverage thin?": {
     "value": "Hol gyenge a lefedettség?",
@@ -36195,6 +37370,11 @@
     "value": "Mely csomópontok küldik a legtöbb advertet (az üzenetet, amellyel egy csomópont jelzi, hogy létezik).",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which observers": {
+    "value": "Melyik megfigyelők",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Which packets a repeater can drop, and how that keeps the mesh quiet.": {
     "value": "Mely csomagokat dobhat el egy átjátszó, és ez hogyan tartja csendben a mesh-t.",
@@ -36586,6 +37766,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "With an answer": {
+    "value": "Válasszal",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "With several airports picked, the distinct-packet total is replaced by receptions: a packet heard at two airports counts twice.": {
     "value": "Ha több repülőteret választasz, a különböző csomagok összesét a vételek váltják fel: a két repülőtéren hallott csomag kétszer számít.",
     "_ai": true,
@@ -36695,6 +37880,11 @@
     "value": "Átjátszó nélkül",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "Without an answer": {
+    "value": "Válasz nélkül",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Wong charts": {
     "value": "Wong diagramok",
@@ -37541,6 +38731,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio also measured the noise, in 1 place. The lower, the quieter the band.": {
+    "value": "A rádiód a zajt is megmérte, 1 helyen. Minél alacsonyabb, annál csendesebb a sáv.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Your radio also measured the noise, in {n} places. The lower, the quieter the band.": {
+    "value": "A rádiód a zajt is megmérte, {n} helyen. Minél alacsonyabb, annál csendesebb a sáv.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your radio choice hides {n} nodes": {
     "value": "A rádióválasztásod {n} csomópontot rejt el",
     "_ai": true,
@@ -37595,6 +38795,11 @@
     "value": "A rádiód megtelt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio is signing the checks.": {
+    "value": "A rádiód aláírja az ellenőrzéseket.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Your radio preset": {
     "value": "A rádiós előbeállításod",
@@ -37866,6 +39071,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "active observers": {
+    "value": "aktív megfigyelők",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "add your area": {
     "value": "add hozzá a környékedet",
     "_ai": true,
@@ -37916,6 +39126,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "adverts, messages, requests and more": {
+    "value": "advertek, üzenetek, kérések és mások",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "after 1 hop": {
     "value": "1 ugrás után",
     "_ai": true,
@@ -37961,6 +39176,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "all observers": {
+    "value": "minden megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "all time": {
     "value": "teljes időszak",
     "_ai": true,
@@ -37980,6 +39200,11 @@
     "value": "megfigyelő is",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "also repeater": {
+    "value": "átjátszó is",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "also {n} other": {
     "value": "még {n} másik",
@@ -38306,6 +39531,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "bytes\u0004nx_dl_axis_sizes": {
+    "value": "bájt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "can take 2 minutes, optional": {
     "value": "2 percig is tarthat, opcionális",
     "_ai": true,
@@ -38380,6 +39610,11 @@
     "value": "csatorna",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "channel busy": {
+    "value": "foglalt csatorna",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "channel messages": {
     "value": "csatornaüzenetek",
@@ -38556,6 +39791,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "dB": {
+    "value": "dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "dBm": {
+    "value": "dBm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "dBm per status report": {
     "value": "dBm állapotjelentésenként",
     "_ai": true,
@@ -38610,6 +39855,11 @@
     "value": "eszköz",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "different nodes in an hour": {
+    "value": "különböző csomópontok egy órában",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "direct": {
     "value": "közvetlen",
@@ -38745,6 +39995,11 @@
     "value": "minden ismert csomópont, nem csak átjátszók",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "every observer counts": {
+    "value": "minden megfigyelő számít",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "every repeater in the directory; use the filter above to narrow it": {
     "value": "minden átjátszó a jegyzékben; a fenti szűrővel szűkítheted",
@@ -39106,6 +40361,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "heard for the first time": {
+    "value": "először hallott",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "heard in the last {window}": {
     "value": "az elmúlt {window} alatt hallva",
     "_ai": true,
@@ -39246,6 +40506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how far adverts travel": {
+    "value": "milyen messzire jutnak az advertek",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how far its adverts came": {
     "value": "milyen messzire jutottak az advertjei",
     "_ai": true,
@@ -39291,10 +40556,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how many heard something": {
+    "value": "hányan hallottak valamit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how many work": {
     "value": "hány működik",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "how many wrote in a channel": {
+    "value": "hányan írtak egy csatornán",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "how much its signal moves at each direct hearer, {w}": {
     "value": "mennyit ingadozik a jele az egyes közvetlen hallgatóknál, {w}",
@@ -39325,6 +40600,11 @@
     "value": "így számoljuk a hálózati szerepet",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "how well it hears each neighbour": {
+    "value": "milyen jól hallja az egyes szomszédokat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "iOS or Android": {
     "value": "iOS vagy Android",
@@ -39501,6 +40781,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "in bytes": {
+    "value": "bájtban",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "in characters": {
+    "value": "karakterben",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "in kilometres": {
+    "value": "kilométerben",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "in sync": {
     "value": "szinkronban",
     "_ai": true,
@@ -39660,6 +40955,11 @@
     "value": "a 0x{kind} típust nem floodként küldik",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "km": {
+    "value": "km",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "languages": {
     "value": "nyelv",
@@ -40046,6 +41346,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages with a region": {
+    "value": "régióval ellátott üzenetek",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "metres above the ground": {
     "value": "méter a talaj felett",
     "_ai": true,
@@ -40150,6 +41455,11 @@
     "value": "új",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "new repeaters": {
+    "value": "új átjátszók",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "newest value": {
     "value": "legújabb érték",
@@ -40301,6 +41611,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "node count": {
+    "value": "csomópontszám",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "node no other observer heard": {
     "value": "más megfigyelő által nem hallott csomópont",
     "_ai": true,
@@ -40316,10 +41631,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "nodes ever heard": {
+    "value": "valaha hallott csomópontok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "nodes heard directly": {
     "value": "közvetlenül hallott csomópontok",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard per hour": {
+    "value": "óránként hallott csomópontok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "nodes in view": {
     "value": "csomópont a látható területen",
@@ -40370,6 +41695,11 @@
     "value": "csomópontok, amelyek advertjeit ez a megfigyelő átjátszó nélkül hallotta, {range}. A sáv a legjobb SNR.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "noise dBm": {
+    "value": "zaj dBm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "noise floor": {
     "value": "zajszint",
@@ -40616,15 +41946,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of all nodes together": {
+    "value": "az összes csomóponté együtt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of all repeaters are at a confirmed spot": {
     "value": "az összes átjátszóból megerősített helyen van",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of every reception": {
+    "value": "minden vételből",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of every reception in {range}": {
     "value": "minden vételből, időszak: {range}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of everything that comes in": {
+    "value": "mindabból, ami beérkezik",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of packets": {
     "value": "csomag",
@@ -40650,6 +41995,16 @@
     "value": "a(z) {n} mért napból",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of the {n} that report this": {
+    "value": "a(z) {n} közül, amely ezt jelenti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of the {n} with {d} days or more": {
+    "value": "a(z) {n} közül, amelynek {d} vagy több napja van",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of {country} measured": {
     "value": "{country} mért része",
@@ -40701,6 +42056,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of {n}, measured on both days": {
+    "value": "{n} közül, mindkét napon mérve",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of {total} mappers in {level}, with 1 cell": {
     "value": "a(z) {level} {total} térképezője közül, 1 cellával",
     "_ai": true,
@@ -40715,6 +42075,11 @@
     "value": "/ {total} csomópont látható",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of {total} observers": {
+    "value": "{total} megfigyelőből",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of {total} observers in {level}, with 1 node only it hears": {
     "value": "a(z) {level} {total} megfigyelője közül, 1 csak általa hallott csomóponttal",
@@ -40810,6 +42175,11 @@
     "value": "egyszer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "one channel per area": {
+    "value": "egy csatorna területenként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "one moment": {
     "value": "egy pillanat",
@@ -41081,10 +42451,35 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "per airport code": {
+    "value": "repülőtérkódonként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per channel": {
     "value": "csatornánként",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "per channel, per day": {
+    "value": "csatornánként, naponta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per country": {
+    "value": "országonként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per day or hour": {
+    "value": "naponta vagy óránként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per firmware": {
+    "value": "firmware-enként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "per hour": {
     "value": "óránként",
@@ -41096,6 +42491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "per model": {
+    "value": "modellenként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per observer, per day": {
     "value": "megfigyelőnként, naponta",
     "_ai": true,
@@ -41105,6 +42505,11 @@
     "value": "csomagonként átlagosan. Minden ugrás újra elküldi, és adásidőt használ.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "per radio setting": {
+    "value": "rádióbeállításonként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "per repeater, per day": {
     "value": "átjátszónként, naponta",
@@ -41125,6 +42530,11 @@
     "value": "állapotintervallumonként, számlálók különbsége",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "per version": {
+    "value": "verziónként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "percentage points": {
     "value": "százalékpont",
@@ -41486,6 +42896,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "repeater, companion and more": {
+    "value": "átjátszó, companion és mások",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "repeaters": {
     "value": "átjátszó",
     "_ai": true,
@@ -41550,6 +42965,11 @@
     "value": "átjátszó használja",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "report both": {
+    "value": "mindkettőt jelenti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "reported by the device itself, {ago}": {
     "value": "maga az eszköz jelentette, {ago}",
@@ -41856,6 +43276,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "share of the time it sends itself": {
+    "value": "az idő aránya, amíg maga ad",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "share of the time something comes in": {
+    "value": "az idő aránya, amíg valami beérkezik",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "share of this node’s heard transmissions": {
     "value": "a csomópont hallott adásainak aránya",
     "_ai": true,
@@ -41870,6 +43300,11 @@
     "value": "napi arány",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "share received broken": {
+    "value": "sérülten vett arány",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "shares a 3-byte short ID with another radio heard here, so a path can point at the wrong one.": {
     "value": "3 bájtos rövid azonosítón osztozik egy másik, itt hallott rádióval, így egy útvonal a rosszra mutathat.",
@@ -42081,6 +43516,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the busiest channel": {
+    "value": "a legforgalmasabb csatorna",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the decoder library did not load": {
     "value": "a dekóder könyvtár nem töltődött be",
     "_ai": true,
@@ -42101,6 +43541,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the highest share broken": {
+    "value": "a legnagyobb sérült arány",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest share passed on": {
     "value": "a legnagyobb továbbadott arány",
     "_ai": true,
@@ -42110,6 +43555,11 @@
     "value": "a legnagyobb látott arány",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the highest share with a region": {
+    "value": "a legmagasabb régióval ellátott arány",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the highest signal strength": {
     "value": "a legnagyobb jelerősség",
@@ -42166,6 +43616,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the most active observers": {
+    "value": "a legtöbb aktív megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the most adverts heard": {
     "value": "a legtöbb hallott advert",
     "_ai": true,
@@ -42190,6 +43645,26 @@
     "value": "a legtöbb szomszéd",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most new repeaters": {
+    "value": "a legtöbb új átjátszó",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most nodes": {
+    "value": "a legtöbb csomópont",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most nodes an hour": {
+    "value": "a legtöbb csomópont óránként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most nodes ever heard": {
+    "value": "a legtöbb valaha hallott csomópont",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the most nodes heard directly": {
     "value": "a legtöbb közvetlenül hallott csomópont",
@@ -42230,6 +43705,21 @@
     "value": "a legtöbb vételi hiba",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most receptions": {
+    "value": "a legtöbb vétel",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most time on air": {
+    "value": "a legtöbb adásidő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the most traffic": {
+    "value": "a legtöbb forgalom",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the most two-way neighbours": {
     "value": "a legtöbb kétirányú szomszéd",
@@ -42281,6 +43771,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the total since the start": {
+    "value": "az összes a kezdet óta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the two hops before this observer": {
     "value": "a két ugrás e megfigyelő előtt",
     "_ai": true,
@@ -42300,6 +43795,26 @@
     "value": "a(z) {n} legforgalmasabb csomópont, utolsó {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the {n} that have been on the longest": {
+    "value": "a(z) {n} leghosszabb ideje bekapcsolt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the {n} with the highest": {
+    "value": "a(z) {n} legmagasabb zajszintű",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the {n} with the highest\u0004nx_dl_fl_half_high_battery": {
+    "value": "a(z) {n} legmagasabb feszültségű",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the {n} with the most": {
+    "value": "a(z) {n} legtöbb memóriájú",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "thicker = present more of the time": {
     "value": "vastagabb = több ideig van jelen",
@@ -42346,10 +43861,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "time on": {
+    "value": "bekapcsolt idő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "time on air": {
+    "value": "adásidő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "timeout": {
     "value": "időtúllépés",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "to\u0004nx_dl_range_to": {
+    "value": "–",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "to the furthest observer": {
     "value": "a legtávolabbi megfigyelőig",
@@ -42400,6 +43930,11 @@
     "value": "nyomkövető",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "traffic": {
+    "value": "forgalom",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "transport-routed": {
     "value": "transport útvonalú",
@@ -42666,6 +44201,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "what gets an answer and what does not": {
+    "value": "mi kap választ és mi nem",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "what its neighbours hear does not settle it yet": {
     "value": "amit a szomszédai hallanak, az még nem dönti el",
     "_ai": true,
@@ -42901,6 +44441,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{a} and {b} of the same place, per day, {from} to {to}.": {
+    "value": "{a} és {b} ugyanazon a helyen, naponta, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} of the same place, per hour, {from} to {to}.": {
+    "value": "{a} és {b} ugyanazon a helyen, óránként, {from} – {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{a} and {b} of the same radio, per day, {from} to {to}.": {
     "value": "Ugyanannak a rádiónak a(z) {a} és {b} értéke naponta, {from} és {to} között.",
     "_ai": true,
@@ -42970,6 +44520,11 @@
     "value": "{a} százalék csak A, {both} százalék mindkettő, {b} százalék csak B",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{a} sit at {low} in the middle, {b} at {high}.": {
+    "value": "{a} középértéke {low}, {b} középértéke {high}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{a} to spot {n}": {
     "value": "{a} – {n}. pont",
@@ -43181,6 +44736,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{day}: middle {mid}, half between {low} and {high}": {
+    "value": "{day}: középérték {mid}, a fele {low} és {high} között",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{deg}° {dir}": {
     "value": "{deg}° {dir}",
     "_ai": true,
@@ -43226,6 +44786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{from} to today": {
+    "value": "{from} – ma",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{from} to {to}": {
     "value": "{from} – {to}",
     "_ai": true,
@@ -43240,6 +44805,11 @@
     "value": "{from}–{to} dB: szoros",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{from} to {to} {unit}, observers: {n}": {
+    "value": "{from} – {to} {unit}, megfigyelők: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{from} to {to}.": {
     "value": "{from} – {to}.",
@@ -43400,6 +44970,16 @@
     "value": "A(z) {measure} adatai {since} óta érhetők el. A válasz ott kezdődik.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{measure} of all observers": {
+    "value": "{measure}, minden megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{measure} per day, {from} to today.": {
+    "value": "{measure} naponta, {from} – ma.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{measure}, other days": {
     "value": "{measure}, a többi napon",
@@ -43596,6 +45176,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} checked": {
+    "value": "{name} ellenőrizve",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} did not map in this period.": {
     "value": "{name} ebben az időszakban nem térképezett.",
     "_ai": true,
@@ -43631,6 +45216,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} had {d} kB {word} memory free than {other}.": {
+    "value": "{name} {d} kB-tal {word} szabad memóriával rendelkezett, mint {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} had {d} {word} neighbours a day than {other}.": {
     "value": "{name} csomópontnak naponta {d} szomszéddal {word} volt, mint {other} csomópontnak.",
     "_ai": true,
@@ -43655,6 +45245,16 @@
     "value": "{name} csomópontnak egy átlagos napon {n} kétirányú szomszédja volt.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had {v} kB of memory free in an average hour.": {
+    "value": "{name} egy átlagos órában {v} kB szabad memóriával rendelkezett.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} had {v} kB of memory free on an average day.": {
+    "value": "{name} egy átlagos napon {v} kB szabad memóriával rendelkezett.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} has 1 neighbour in these 7 days. A repeater needs 10 or more to be on this board.": {
     "value": "{name} csomópontnak 1 szomszédja van ebben a 7 napban. Egy átjátszónak 10 vagy több kell ahhoz, hogy ezen a táblán legyen.",
@@ -43681,6 +45281,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard 1 node in an average hour.": {
+    "value": "{name} egy átlagos órában 1 csomópontot hallott.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard 1 node on an average day that nobody else heard.": {
     "value": "{name} egy átlagos napon 1 olyan csomópontot hallott, amelyet senki más nem hallott.",
     "_ai": true,
@@ -43695,6 +45300,11 @@
     "value": "{name} naponta 1 olyan csomóponttal {word} hallott, mint {other}, amelyet senki más nem hallott.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} heard 1 {word} node an hour than {other}.": {
+    "value": "{name} óránként 1 csomóponttal {word} hallott, mint {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} heard 1 {word} node directly a day than {other}.": {
     "value": "{name} naponta 1 csomóponttal {word} hallott közvetlenül, mint {other}.",
@@ -43716,6 +45326,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard {d} {word} nodes an hour than {other}.": {
+    "value": "{name} óránként {d} csomóponttal {word} hallott, mint {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {d} {word} nodes directly a day than {other}.": {
     "value": "{name} naponta {d} csomóponttal {word} hallott közvetlenül, mint {other}.",
     "_ai": true,
@@ -43731,6 +45346,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard {n} nodes in an average hour.": {
+    "value": "{name} egy átlagos órában {n} csomópontot hallott.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {n} nodes on an average day that nobody else heard.": {
     "value": "{name} egy átlagos napon {n} olyan csomópontot hallott, amelyet senki más nem hallott.",
     "_ai": true,
@@ -43740,6 +45360,16 @@
     "value": "{name} egy átlagos napon {n} egyedi csomagot hallott.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} hears {top} at {v} dB on average, the only neighbour it reported.": {
+    "value": "{name} {top} jeleit átlagosan {v} dB-lel hallja. Csak ezt a szomszédot jelentette.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} hears {top} best: {v} dB on average.": {
+    "value": "{name} {top} jeleit hallja a legjobban: átlagosan {v} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} hidden": {
     "value": "{name} rejtve",
@@ -43986,6 +45616,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} relayed 1 packet in an average hour.": {
+    "value": "{name} egy átlagos órában 1 csomagot továbbított.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed 1 packet on an average day.": {
     "value": "{name} egy átlagos napon 1 csomagot továbbított.",
     "_ai": true,
@@ -44001,6 +45636,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} relayed 1 {word} packet an hour than {other}.": {
+    "value": "{name} óránként 1 csomaggal {word} továbbított, mint {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed no packets in these {days} days.": {
     "value": "{name} ebben a {days} napban nem továbbított csomagot.",
     "_ai": true,
@@ -44010,6 +45650,16 @@
     "value": "{name} naponta {d} csomaggal {word} továbbított, mint {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} relayed {d} {word} packets an hour than {other}.": {
+    "value": "{name} óránként {d} csomaggal {word} továbbított, mint {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed {n} packets in an average hour.": {
+    "value": "{name} egy átlagos órában {n} csomagot továbbított.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} relayed {n} packets on an average day.": {
     "value": "{name} egy átlagos napon {n} csomagot továbbított.",
@@ -44021,10 +45671,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} relays the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
+    "value": "{name} {from} és {to} között továbbítja a legtöbb csomagot: óránként {v}, szemben a(z) {lowAt} időpontbeli {low} értékkel.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relays {forwarded} of {seen} requests, and a target does not relay, so it is not the target.": {
     "value": "{name} {seen} kérésből {forwarded} kérést továbbít, a cél pedig nem továbbít, tehát nem ez a cél.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} reported no neighbours in these {days} days.": {
+    "value": "{name} ebben a(z) {days} napban nem jelentett szomszédot.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} restarted once, after a crash or a hang.": {
     "value": "{name} egyszer indult újra, összeomlás vagy lefagyás után.",
@@ -44050,6 +45710,11 @@
     "value": "{name} {n} alkalommal indult újra.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} sends most between {from} and {to}: {v} of the time, against {low} at {lowAt}.": {
+    "value": "{name} {from} és {to} között ad a legtöbbet: az idő {v} részében, szemben a(z) {lowAt} időpontbeli {low} értékkel.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} sent 1 packet in an average hour.": {
     "value": "{name} egy átlagos órában 1 csomagot küldött.",
@@ -44091,6 +45756,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} stayed at {n} nodes ever heard.": {
+    "value": "{name}: a valaha hallott csomópontok száma {n} maradt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} stayed at {n} nodes.": {
     "value": "{name} {n} csomóponton maradt.",
     "_ai": true,
@@ -44115,6 +45785,36 @@
     "value": "{name} egy átlagos napon {n} hexacellát járt be útközben.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} was heard most in {top}: {n} messages in {days} days.": {
+    "value": "{name} csatornát leginkább itt hallották: {top}, {n} üzenet {days} nap alatt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was heard nowhere in these {days} days.": {
+    "value": "{name} csatornát sehol sem hallották ebben a(z) {days} napban.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was sending {d} percentage points {word} of the time than {other}.": {
+    "value": "{name} az idő {d} százalékponttal {word} részében adott, mint {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was sending {v} of the time in an average hour.": {
+    "value": "{name} egy átlagos órában az idő {v} részében adott.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} was sending {v} of the time on an average day.": {
+    "value": "{name} egy átlagos napon az idő {v} részében adott.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} went from {first} to {n} nodes ever heard.": {
+    "value": "{name}: a valaha hallott csomópontok száma {first}-ról {n}-re nőtt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} went from {first} to {n} nodes.": {
     "value": "{name} {first} csomópontról {n} csomópontra változott.",
@@ -44176,10 +45876,140 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: 1 new repeater was heard on an average day.": {
+    "value": "{name}: egy átlagos napon 1 új átjátszót hallottak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 observer heard something in an average hour.": {
+    "value": "{name}: egy átlagos órában 1 megfigyelő hallott valamit.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 observer heard something on an average day.": {
+    "value": "{name}: egy átlagos napon 1 megfigyelő hallott valamit.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 {word} observer was active in an average hour than in {other}.": {
+    "value": "{name}: egy átlagos órában 1 megfigyelővel {word} volt aktív, mint itt: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: 1 {word} observer was active on an average day than in {other}.": {
+    "value": "{name}: egy átlagos napon 1 megfigyelővel {word} volt aktív, mint itt: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: adverts most often arrived after {v}.": {
+    "value": "{name}: az advertek leggyakrabban ennyi után érkeztek: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: adverts most often arrived directly.": {
+    "value": "{name}: az advertek leggyakrabban közvetlenül érkeztek.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: connection lost. Reconnect": {
     "value": "{name}: a kapcsolat megszakadt. Újracsatlakozás",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
+    "value": "{name}: a kapcsolatok fele rövidebb {half} km-nél, 10-ből 9 rövidebb {most} km-nél.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the links are shorter than {half} km, in {other} shorter than {d} km.": {
+    "value": "{name}: a kapcsolatok fele rövidebb {half} km-nél, itt: {other} rövidebb {d} km-nél.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the links are shorter than {half} km.": {
+    "value": "{name}: a kapcsolatok fele rövidebb {half} km-nél.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
+    "value": "{name}: a vett csomagok fele kisebb {half} bájtnál, 10-ből 9 kisebb {most} bájtnál.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the packets received are smaller than {half} bytes.": {
+    "value": "{name}: a vett csomagok fele kisebb {half} bájtnál.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the receptions had an SNR below {half} dB, 9 in 10 below {most} dB.": {
+    "value": "{name}: a vételek felénél az SNR {half} dB alatt volt, 10-ből 9-nél {most} dB alatt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the receptions had an SNR below {half} dB.": {
+    "value": "{name}: a vételek felénél az SNR {half} dB alatt volt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the receptions were weaker than {half} dBm.": {
+    "value": "{name}: a vételek fele gyengébb volt {half} dBm-nél.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, 1 observer was active, in the other hours {lo}.": {
+    "value": "{name}: azon a(z) {k} órában, amikor {top} volt, 1 megfigyelő volt aktív, a többi órában {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers heard 1 packet an hour, in the other hours {lo}.": {
+    "value": "{name}: azon a(z) {k} órában, amikor {top} volt, a megfigyelők óránként 1 csomagot hallottak, a többi órában {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers heard {hi} packets an hour, in the other hours {lo}.": {
+    "value": "{name}: azon a(z) {k} órában, amikor {top} volt, a megfigyelők óránként {hi} csomagot hallottak, a többi órában {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers together received 1 packet an hour, in the other hours {lo}.": {
+    "value": "{name}: azon a(z) {k} órában, amikor {top} volt, a megfigyelők együtt óránként 1 csomagot vettek, a többi órában {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, observers together received {hi} packets an hour, in the other hours {lo}.": {
+    "value": "{name}: azon a(z) {k} órában, amikor {top} volt, a megfigyelők együtt óránként {hi} csomagot vettek, a többi órában {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
+    "value": "{name}: azon a(z) {k} órában, amikor {top} volt, {hi} megfigyelő volt aktív, a többi órában {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: in the {k} hours with {top}, {hi} of the messages had a region, in the other hours {lo}.": {
+    "value": "{name}: azon a(z) {k} órában, amikor {top} volt, az üzenetek {hi} része volt régióval ellátva, a többi órában {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the links are {v} km or longer.": {
+    "value": "{name}: a kapcsolatok több mint fele {v} km vagy hosszabb.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the packets received have {v} bytes or more.": {
+    "value": "{name}: a vett csomagok több mint fele {v} bájtos vagy nagyobb.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the receptions had an SNR of {v} dB or more.": {
+    "value": "{name}: a vételek több mint felénél az SNR {v} dB vagy több volt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the receptions were {v} dBm or stronger.": {
+    "value": "{name}: a vételek több mint fele {v} dBm vagy erősebb volt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: nincs kért töredék a listában. {name} mutatása.",
@@ -44211,6 +46041,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: observers heard no messages in these {days} days.": {
+    "value": "{name}: a megfigyelők nem hallottak üzenetet ebben a(z) {days} napban.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: observers heard {d} {word} packets a day than in {other}.": {
     "value": "{name}: a megfigyelők naponta {d} csomaggal {word} hallottak, mint itt: {other}.",
     "_ai": true,
@@ -44230,6 +46065,111 @@
     "value": "{name}: a megfigyelők egy átlagos napon {n} csomagot hallottak.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: observers together received 1 packet in an average hour.": {
+    "value": "{name}: a megfigyelők egy átlagos órában együtt 1 csomagot vettek.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received 1 packet on an average day.": {
+    "value": "{name}: a megfigyelők egy átlagos napon együtt 1 csomagot vettek.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received 1 {word} packet a day than in {other}.": {
+    "value": "{name}: a megfigyelők naponta együtt 1 csomaggal {word} vettek, mint itt: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received 1 {word} packet an hour than in {other}.": {
+    "value": "{name}: a megfigyelők óránként együtt 1 csomaggal {word} vettek, mint itt: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {d} {word} packets a day than in {other}.": {
+    "value": "{name}: a megfigyelők naponta együtt {d} csomaggal {word} vettek, mint itt: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {d} {word} packets an hour than in {other}.": {
+    "value": "{name}: a megfigyelők óránként együtt {d} csomaggal {word} vettek, mint itt: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {n} packets in an average hour.": {
+    "value": "{name}: a megfigyelők egy átlagos órában együtt {n} csomagot vettek.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: observers together received {n} packets on an average day.": {
+    "value": "{name}: a megfigyelők egy átlagos napon együtt {n} csomagot vettek.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, 1 new repeater was heard, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, 1 új átjátszót hallottak, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, 1 node had ever been heard, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, 1 csomópontot hallottak már valaha, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, 1 observer was active, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, 1 megfigyelő volt aktív, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers heard 1 packet a day, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, a megfigyelők naponta 1 csomagot hallottak, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers heard {hi} packets a day, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, a megfigyelők naponta {hi} csomagot hallottak, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers together received 1 packet a day, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, a megfigyelők együtt naponta 1 csomagot vettek, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, observers together received {hi} packets a day, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, a megfigyelők együtt naponta {hi} csomagot vettek, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, 1 csomópont volt, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, there were {hi} nodes, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, {hi} csomópont volt, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} new repeaters were heard, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, {hi} új átjátszót hallottak, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} nodes had ever been heard, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, {hi} csomópontot hallottak már valaha, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} observers were active, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, {hi} megfigyelő volt aktív, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: on the {k} days with {top}, {hi} of the messages had a region, on the other days {lo}.": {
+    "value": "{name}: azon a(z) {k} napon, amikor {top} volt, az üzenetek {hi} része volt régióval ellátva, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name}: showing first {fetched} of {total} packets.": {
     "value": "{name}: az első {fetched} csomag látható a(z) {total} közül.",
@@ -44251,10 +46191,50 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: {d} {word} observers were active in an average hour than in {other}.": {
+    "value": "{name}: egy átlagos órában {d} megfigyelővel {word} volt aktív, mint itt: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {d} {word} observers were active on an average day than in {other}.": {
+    "value": "{name}: egy átlagos napon {d} megfigyelővel {word} volt aktív, mint itt: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: {k} of {n} days": {
     "value": "{name}: {n} napból {k}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {n} new repeaters were heard on an average day.": {
+    "value": "{name}: egy átlagos napon {n} új átjátszót hallottak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {n} observers heard something in an average hour.": {
+    "value": "{name}: egy átlagos órában {n} megfigyelő hallott valamit.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {n} observers heard something on an average day.": {
+    "value": "{name}: egy átlagos napon {n} megfigyelő hallott valamit.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the adverts were flood, and repeaters pass those on.": {
+    "value": "{name}: az advertek {p} része flood volt, és ezeket az átjátszók továbbadják.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the packets were heard by only 1 observer.": {
+    "value": "{name}: a csomagok {p} részét csak 1 megfigyelő hallotta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of this traffic is requests that got no answer.": {
+    "value": "{name}: ennek a forgalomnak {p} része olyan kérés, amely nem kapott választ.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name}: {shown} connections shown. Tap the repeater again, or the empty space, to hide them.": {
     "value": "{name}: {shown} kapcsolat látható. Koppints újra az átjátszóra vagy az üres területre az elrejtésükhöz.",
@@ -44265,6 +46245,31 @@
     "value": "{name}: {state}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
+    "value": "{name}: {top} volt a legforgalmasabb csatorna, {n} üzenettel {days} nap alatt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {top} was the most heard type of node, {p} of all of them.": {
+    "value": "{name}: {top} volt a leggyakrabban hallott csomóponttípus, az összes {p} része.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {top} was the most heard type of packet, {p} of all of them.": {
+    "value": "{name}: {top} volt a leggyakrabban hallott csomagtípus, az összes {p} része.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages had a region in an average hour.": {
+    "value": "{name}: egy átlagos órában az üzenetek {v} része volt régióval ellátva.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages had a region on an average day.": {
+    "value": "{name}: egy átlagos napon az üzenetek {v} része volt régióval ellátva.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{nodes} nodes heard in the last 24 hours": {
     "value": "{nodes} csomópont hallva az elmúlt 24 órában",
@@ -44410,6 +46415,11 @@
     "value": "{n} karakter",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} checks now count on Ranking.": {
+    "value": "{n} ellenőrzés most beszámít a Rangsorba.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} clamp event(s) in the last 24h.": {
     "value": "{n} levágás az elmúlt 24 órában.",
@@ -44841,6 +46851,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} more types": {
+    "value": "további {n} típus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} more unique packets take it to {place}.": {
     "value": "{n} további egyedi csomaggal a(z) {place}. helyre kerül.",
     "_ai": true,
@@ -45031,6 +47046,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers\u0004nx_dl_fld_who": {
+    "value": "{n} megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers\u0004nx_node_quiet_observers": {
     "value": "{n} megfigyelő",
     "_ai": true,
@@ -45086,6 +47106,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers report free memory. Half of them have less than {mid} free.": {
+    "value": "{n} megfigyelő jelenti a szabad memóriáját. Felüknél kevesebb mint {mid} szabad.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers report their battery voltage. Half of them are below {mid}.": {
+    "value": "{n} megfigyelő jelenti az akkumulátorfeszültségét. Felüknél ez {mid} alatt van.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers report their noise floor. Half of them are below {mid}.": {
+    "value": "{n} megfigyelő jelenti a zajszintjét. Felüknél ez {mid} alatt van.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers report this code": {
     "value": "{n} megfigyelő jelenti ezt a kódot",
     "_ai": true,
@@ -45096,10 +47131,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers that also repeat": {
+    "value": "{n} megfigyelő, amely átjátszó is",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers use these": {
     "value": "{n} megfigyelő használja ezeket",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers with DMC firmware": {
+    "value": "{n} megfigyelő DMC firmware-rel",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} observers with a node only they hear in {level}": {
     "value": "{n} megfigyelő csak általa hallott csomóponttal itt: {level}",
@@ -45281,10 +47326,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} per min": {
+    "value": "{n} percenként",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} percentage points more than {name}": {
     "value": "{n} százalékponttal több, mint {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} picked": {
+    "value": "{n} kiválasztva",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} places ahead of {name} on average": {
     "value": "Átlagosan {n} hellyel {name} előtt",
@@ -45395,6 +47450,16 @@
     "value": "{n} átjátszó továbbítja ezt a régiót, utolsó {days} nap",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters checked": {
+    "value": "{n} átjátszó ellenőrizve",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} repeaters checked in the last 24 hours": {
+    "value": "{n} átjátszó ellenőrizve az elmúlt 24 órában",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} átjátszónak {hash} a hash-e. Csak ez van {km} km-en belül az előtte vagy utána lévő állomástól.",
@@ -45931,6 +47996,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{p} of {unit}": {
+    "value": "{p} ebből: {unit}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} vétel/óra, {uniq} egyedi csomag/óra (lefedettség {ratio}x)",
     "_ai": true,
@@ -46226,6 +48296,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{unit}, middle of {n} observers": {
+    "value": "{unit}, {n} megfigyelő középértéke",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{unit}, the middle": {
+    "value": "{unit}, a középérték",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{unit}, {day}": {
+    "value": "{unit}, {day}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{up} of {total} broker links work": {
     "value": "{total} broker-kapcsolatból {up} működik",
     "_ai": true,
@@ -46405,6 +48490,11 @@
     "value": "{where}: {readable} olvasható csatorna hallva, ebből {active} csatornán volt üzenet az elmúlt órában.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{who} ({group})": {
+    "value": "{who} ({group})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{who} announced itself": {
     "value": "{who} bejelentkezett",
