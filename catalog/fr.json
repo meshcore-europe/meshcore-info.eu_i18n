@@ -10501,16 +10501,6 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "From the battery voltage observers report themselves. Kept 10 days.": {
-    "value": "D'après la tension de batterie que les observateurs transmettent eux-mêmes. Conservé 10 jours.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "From the battery voltage {name} reports itself, on {radio}. Kept 10 days.": {
-    "value": "D'après la tension de batterie que {name} transmet lui-même, sur {radio}. Conservé 10 jours.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "From the counters observers report themselves.": {
     "value": "D'après les compteurs que les observateurs signalent eux-mêmes.",
     "_ai": true,
@@ -10628,11 +10618,6 @@
   },
   "From this node's own adverts. What it relays for others does not count here.": {
     "value": "D'après les annonces propres à ce nœud. Ce qu'il relaie pour les autres ne compte pas ici.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "From what the observer reports itself. About 1 in 10 observers report this. After a restart the memory starts again.": {
-    "value": "D'après ce que l'observateur transmet lui-même. Environ 1 observateur sur 10 le transmet. Après un redémarrage, la mémoire repart de zéro.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -15491,11 +15476,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Map views": {
-    "value": "Vues de carte",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Map where it reaches": {
     "value": "Cartographier la portée",
     "_ai": true,
@@ -15560,11 +15540,6 @@
     "value": "Cartes",
     "_ai": true,
     "_seeded": "2026-10-27"
-  },
-  "Maps (beta)": {
-    "value": "Cartes (bêta)",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "Maps run by communities across Europe, from the MeshCore Analyzer to local projects.": {
     "value": "Des cartes tenues par des communautés partout en Europe, du MeshCore Analyzer aux projets locaux.",
@@ -21651,11 +21626,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Opens the map with every observer path of the most-received request of this pair that day. Paths are kept for about 8 days.": {
-    "value": "Ouvre la carte avec tous les chemins d'observateurs de la requête la plus reçue de cette paire ce jour-là. Les chemins sont conservés environ 8 jours.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Opens the requests that named no provider, newest first.": {
     "value": "Ouvre les requêtes qui ne nommaient aucun fournisseur, la plus récente en premier.",
     "_ai": true,
@@ -22706,16 +22676,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Paths of received packets are kept 8 days, so this card reaches back 7 days.": {
-    "value": "Les chemins des paquets reçus sont conservés 8 jours : cette carte remonte donc à 7 jours.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Paths of received packets are kept 8 days, so this card shows the last 7 d.": {
-    "value": "Les chemins des paquets reçus sont conservés 8 jours : cette carte affiche donc les 7 derniers j.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Paths taken ({n})": {
     "value": "Chemins empruntés ({n})",
     "_ai": true,
@@ -22853,11 +22813,6 @@
   },
   "Per hour of the day": {
     "value": "Par heure de la journée",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Per hour works for reach, noise floor, packets received and sent, receive errors, packets filtered, battery, messages and traffic, up to 7 days.": {
-    "value": "Le mode par heure marche pour la portée, le bruit de fond, les paquets reçus et envoyés, les erreurs de réception, les paquets filtrés, la batterie, les messages et le trafic, jusqu'à 7 jours.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -23220,11 +23175,6 @@
     "value": "Emplacement, puissance et limites légales",
     "_ai": true,
     "_seeded": "2026-10-27"
-  },
-  "Places and channels": {
-    "value": "Lieux et canaux",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "Places where it was heard": {
     "value": "Lieux où il a été entendu",
@@ -28801,11 +28751,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Side by side works for two measures of the same radio, not for who hears it, messages, regions or countries.": {
-    "value": "Le mode côte à côte marche pour deux mesures de la même radio, pas pour qui la reçoit, les messages, les régions ou les pays.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Sightings": {
     "value": "Observations",
     "_ai": true,
@@ -31521,11 +31466,6 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "The lowest free memory of each day, {from} to {to}.": {
-    "value": "La mémoire libre la plus basse de chaque jour, du {from} au {to}.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "The map cannot show this yet. The data only records what was received.": {
     "value": "La carte ne peut pas encore afficher cela. Les données n'enregistrent que ce qui a été reçu.",
     "_ai": true,
@@ -33043,11 +32983,6 @@
   },
   "This minute has {cap} packets or more. Only {cap} play.": {
     "value": "Cette minute compte {cap} paquets ou plus. Seuls {cap} sont joués.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "This minute is older than 8 days, so it shows fewer routes.": {
-    "value": "Cette minute date de plus de 8 jours, elle montre donc moins de routes.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -35538,11 +35473,6 @@
   },
   "We see that there was a packet and which observers heard it, and we store that. Beyond that we see only a channel hash of 1 byte for a private channel. For a direct message it is 1 byte of the public key of sender and receiver. We cannot read the text.": {
     "value": "On voit qu'il y a eu un paquet et quels observateurs l'ont entendu, et on le stocke. Au-delà, on ne voit qu'un hash de canal de 1 octet pour un canal privé. Pour un message direct, c'est 1 octet de la clé publique de l'expéditeur et du destinataire. On ne peut pas lire le texte.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is.": {
-    "value": "On envoie la cellule de carte où tu te trouves, pas ton point GPS. On envoie aussi le nom, le modèle, le micrologiciel et les réglages radio de ta radio. Une cellule est un hexagone d'environ 460 m de côté. Elle montre où tu étais quand tu as reçu un nœud, pas où se trouve le nœud.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -41256,11 +41186,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "per min": {
-    "value": "par min",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "per observer, per day": {
     "value": "par observateur, par jour",
     "_ai": true,
@@ -42323,11 +42248,6 @@
   },
   "the last {n} minutes": {
     "value": "les {n} dernières minutes",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "the lowest per day": {
-    "value": "la plus basse par jour",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43801,11 +43721,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "{name} had {d} kB {word} memory free a day than {other}.": {
-    "value": "{name} avait {d} kB de mémoire libre {word} par jour que {other}.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "{name} had {d} {word} neighbours a day than {other}.": {
     "value": "{name} avait {d} voisins {word} par jour que {other}.",
     "_ai": true,
@@ -43828,11 +43743,6 @@
   },
   "{name} had {n} two-way neighbours on an average day.": {
     "value": "{name} avait {n} voisins réciproques par jour en moyenne.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "{name} had {v} kB of memory free at its lowest.": {
-    "value": "{name} avait {v} kB de mémoire libre au plus bas.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

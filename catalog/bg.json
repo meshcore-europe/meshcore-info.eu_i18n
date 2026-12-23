@@ -10471,16 +10471,6 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "From the battery voltage observers report themselves. Kept 10 days.": {
-    "value": "От напрежението на батерията, което наблюдателите отчитат сами. Пази се 10 дни.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "From the battery voltage {name} reports itself, on {radio}. Kept 10 days.": {
-    "value": "От напрежението на батерията, което {name} отчита сам, на {radio}. Пази се 10 дни.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "From the counters observers report themselves.": {
     "value": "От броячите, които наблюдателите отчитат сами.",
     "_ai": true,
@@ -10598,11 +10588,6 @@
   },
   "From this node's own adverts. What it relays for others does not count here.": {
     "value": "От собствените обявления на този възел. Това, което препредава за други, не се брои тук.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "From what the observer reports itself. About 1 in 10 observers report this. After a restart the memory starts again.": {
-    "value": "От това, което наблюдателят сам отчита. Около 1 от 10 наблюдатели отчита това. След рестарт паметта започва отначало.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -15436,11 +15421,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Map views": {
-    "value": "Изгледи на картата",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Map where it reaches": {
     "value": "Картографирай докъде стига",
     "_ai": true,
@@ -15505,11 +15485,6 @@
     "value": "Карти",
     "_ai": true,
     "_seeded": "2026-11-02"
-  },
-  "Maps (beta)": {
-    "value": "Карти (бета)",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "Maps run by communities across Europe, from the MeshCore Analyzer to local projects.": {
     "value": "Общности в цяла Европа поддържат карти, от MeshCore Analyzer до местни проекти.",
@@ -21596,11 +21571,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Opens the map with every observer path of the most-received request of this pair that day. Paths are kept for about 8 days.": {
-    "value": "Отваря картата с всеки път до наблюдател на най-често приеманата заявка на тази двойка за този ден. Пътищата се пазят около 8 дни.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Opens the requests that named no provider, newest first.": {
     "value": "Отваря заявките без посочен доставчик, най-новите първи.",
     "_ai": true,
@@ -22651,16 +22621,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Paths of received packets are kept 8 days, so this card reaches back 7 days.": {
-    "value": "Пътищата на получените пакети се пазят 8 дни, затова тази карта стига 7 дни назад.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Paths of received packets are kept 8 days, so this card shows the last 7 d.": {
-    "value": "Пътищата на получените пакети се пазят 8 дни, затова тази карта показва последните 7 d.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Paths taken ({n})": {
     "value": "Изминати пътища ({n})",
     "_ai": true,
@@ -22798,11 +22758,6 @@
   },
   "Per hour of the day": {
     "value": "По час от деня",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Per hour works for reach, noise floor, packets received and sent, receive errors, packets filtered, battery, messages and traffic, up to 7 days.": {
-    "value": "По часове работи за обхват на чуване, ниво на шума, приети и изпратени пакети, грешки при приемане, филтрирани пакети, батерия, съобщения и трафик, до 7 дни.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -23160,11 +23115,6 @@
     "value": "Разположение, мощност и законовите ограничения",
     "_ai": true,
     "_seeded": "2026-11-02"
-  },
-  "Places and channels": {
-    "value": "Места и канали",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "Places where it was heard": {
     "value": "Места, където е чут",
@@ -28741,11 +28691,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Side by side works for two measures of the same radio, not for who hears it, messages, regions or countries.": {
-    "value": "Едно до друго работи за две мерки на едно и също радио. Не работи за това кой го чува, съобщения, региони или държави.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Sightings": {
     "value": "Засичания",
     "_ai": true,
@@ -31431,11 +31376,6 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "The lowest free memory of each day, {from} to {to}.": {
-    "value": "Най-ниската свободна памет за всеки ден, от {from} до {to}.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "The map cannot show this yet. The data only records what was received.": {
     "value": "Картата още не може да покаже това. Данните записват само какво е прието.",
     "_ai": true,
@@ -32953,11 +32893,6 @@
   },
   "This minute has {cap} packets or more. Only {cap} play.": {
     "value": "Тази минута има {cap} пакета или повече. Възпроизвеждат се само {cap}.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "This minute is older than 8 days, so it shows fewer routes.": {
-    "value": "Тази минута е по-стара от 8 дни, затова показва по-малко маршрути.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -35448,11 +35383,6 @@
   },
   "We see that there was a packet and which observers heard it, and we store that. Beyond that we see only a channel hash of 1 byte for a private channel. For a direct message it is 1 byte of the public key of sender and receiver. We cannot read the text.": {
     "value": "Виждаме, че е имало пакет и кои наблюдатели са го чули, и съхраняваме това. Освен това виждаме само хеш на канала от 1 байт за частен канал. За директно съобщение това е 1 байт от публичния ключ на подателя и получателя. Не можем да прочетем текста.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is.": {
-    "value": "Изпращаме клетката от картата, в която си, а не GPS точката ти. Изпращаме и името, модела, фърмуера и радионастройките на радиото ти. Клетката е шестоъгълник със страни около 460 m. Тя показва къде си бил, когато си чул възел, а не къде е възелът.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -41166,11 +41096,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "per min": {
-    "value": "на мин",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "per observer, per day": {
     "value": "по наблюдател, по дни",
     "_ai": true,
@@ -42233,11 +42158,6 @@
   },
   "the last {n} minutes": {
     "value": "последните {n} минути",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "the lowest per day": {
-    "value": "най-ниското за деня",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43711,11 +43631,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "{name} had {d} kB {word} memory free a day than {other}.": {
-    "value": "{name} имаше с {d} kB на ден {word} свободна памет от {other}.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "{name} had {d} {word} neighbours a day than {other}.": {
     "value": "{name} имаше с {d} съседа на ден {word} от {other}.",
     "_ai": true,
@@ -43738,11 +43653,6 @@
   },
   "{name} had {n} two-way neighbours on an average day.": {
     "value": "{name} имаше средно {n} двупосочни съседа на ден.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "{name} had {v} kB of memory free at its lowest.": {
-    "value": "{name} имаше най-малко {v} kB свободна памет.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
