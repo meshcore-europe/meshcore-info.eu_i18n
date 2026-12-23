@@ -17282,7 +17282,7 @@
     "_seeded": "2026-11-02"
   },
   "No 3-byte prefix collisions.": {
-    "value": "Nema kolizija trobajtnih prefiksa.",
+    "value": "Nema kolizija 3-bajtnih prefiksa.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -30447,17 +30447,17 @@
     "_seeded": "2026-12-23"
   },
   "The 1 repeater that states a power source would keep running in a power cut.": {
-    "value": "Jedini repetitor koji navodi izvor napajanja radio bi i tokom nestanka struje.",
+    "value": "1 repetitor navodi izvor napajanja. Radio bi i tokom nestanka struje.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "The 1 repeater that states a power source would stop in a power cut.": {
-    "value": "Jedini repetitor koji navodi izvor napajanja prestao bi da radi tokom nestanka struje.",
+    "value": "1 repetitor navodi izvor napajanja. Prestao bi da radi tokom nestanka struje.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "The 3-byte space (16.7 million prefixes) is too large to draw. Repeaters sharing a full 3-byte prefix:": {
-    "value": "Prostor od 3 bajta (16.7 miliona prefiksa) je prevelik za crtanje. Repetitori koji dele ceo trobajtni prefiks:",
+    "value": "Prostor od 3 bajta (16.7 miliona prefiksa) je prevelik za crtanje. Repetitori koji dele ceo 3-bajtni prefiks:",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -33622,7 +33622,7 @@
     "_seeded": "2026-12-23"
   },
   "Top shared 2-byte prefixes": {
-    "value": "Najčešći deljeni dvobajtni prefiksi",
+    "value": "Najčešći deljeni 2-bajtni prefiksi",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43062,7 +43062,7 @@
     "_seeded": "2026-12-23"
   },
   "{byte}: {n} repeaters over {groups} 2-byte prefixes, largest group {worst}": {
-    "value": "{byte}: {n} repetitora na {groups} dvobajtnih prefiksa, najveća grupa {worst}",
+    "value": "{byte}: {n} repetitora na {groups} 2-bajtnih prefiksa, najveća grupa {worst}",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -45442,7 +45442,7 @@
     "_seeded": "2026-12-23"
   },
   "{n} repeaters over {groups} 2-byte prefixes, {hits} of them shared.": {
-    "value": "{n} repetitora na {groups} dvobajtnih prefiksa, od toga {hits} deljenih.",
+    "value": "{n} repetitora na {groups} 2-bajtnih prefiksa, od toga {hits} deljenih.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

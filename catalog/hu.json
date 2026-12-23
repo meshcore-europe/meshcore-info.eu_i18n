@@ -7626,7 +7626,7 @@
     "_seeded": "2026-10-26"
   },
   "Direct messages, requests, responses, returned paths and anonymous requests name their sender and receiver with 1 byte each. Adverts, group messages and acknowledgements do not, so they never match. A byte can belong to other nodes too: add an observer near you to narrow it down.": {
-    "value": "A közvetlen üzenetek, kérések, válaszok, visszaküldött útvonalak és névtelen kérések 1-1 bájttal nevezik meg a küldőt és a fogadót. Az advertek, csoportüzenetek és nyugták nem, így ezek sosem egyeznek. Egy bájt más csomópontoké is lehet: adj hozzá egy közeli megfigyelőt a szűkítéshez.",
+    "value": "A közvetlen üzenetek, kérések, válaszok, visszaküldött útvonalak és névtelen kérések 1 bájttal nevezik meg a küldőt és a fogadót. Az advertek, csoportüzenetek és nyugták nem, így ezek sosem egyeznek. Egy bájt más csomópontoké is lehet: adj hozzá egy közeli megfigyelőt a szűkítéshez.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -10562,7 +10562,7 @@
     "_seeded": "2026-12-23"
   },
   "From the time since the last start, which the observer reports itself. About 1 in 10 observers report the cause; without one the bar is grey.": {
-    "value": "Az utolsó indítás óta eltelt időből, amelyet a megfigyelő maga jelent. Körülbelül minden 10. megfigyelő jelenti az okot is. Ok nélkül a sáv szürke.",
+    "value": "Az utolsó indítás óta eltelt időből, amelyet a megfigyelő maga jelent. Körülbelül 10-ből 1 megfigyelő jelenti az okot is. Ok nélkül a sáv szürke.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -10592,7 +10592,7 @@
     "_seeded": "2026-12-23"
   },
   "From what the observer reports itself. About 1 in 6 observers report this. It does not report which broker dropped out.": {
-    "value": "Abból, amit a megfigyelő maga jelent. Körülbelül minden 6. megfigyelő jelenti ezt. Azt nem jelenti, melyik broker esett ki.",
+    "value": "Abból, amit a megfigyelő maga jelent. Körülbelül 6-ból 1 megfigyelő jelenti ezt. Azt nem jelenti, melyik broker esett ki.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -13727,7 +13727,7 @@
     "_seeded": "2026-12-23"
   },
   "Last-2-hop pairs": {
-    "value": "Utolsó két ugrás párjai",
+    "value": "Utolsó 2 ugrás párjai",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -26212,7 +26212,7 @@
     "_seeded": "2026-12-23"
   },
   "Runs 24/7": {
-    "value": "Éjjel-nappal működik",
+    "value": "24/7 működik",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -31157,7 +31157,7 @@
     "_seeded": "2026-12-23"
   },
   "The first byte of each node's key, as hex, for example d1. About 1 in 256 nodes share a byte.": {
-    "value": "Minden csomópont kulcsának első bájtja hexben, például d1. Kb. minden 256. csomópontnak ugyanaz a bájtja.",
+    "value": "Minden csomópont kulcsának első bájtja hexben, például d1. Kb. 256-ból 1 csomópontnak ugyanaz a bájtja.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -32197,7 +32197,7 @@
     "_seeded": "2026-12-23"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
-    "value": "Az arány a kétirányú szomszédok része az összes szomszédból, egész százalékra kerekítve. Egy átjátszónak 10 vagy több szomszéd kell ahhoz, hogy ezen a táblán legyen, mert ez alatt a 2-ből 2 100 %-nak látszik. Kevés szomszédnál 1 kapcsolat több vagy kevesebb sokat mozdít az arányon. Ezért a tábla az ilyen arányt hátrébb sorolja: a 20-ból 19 (95 %) megelőzi a 11-ből 11-et (100 %). Az azonos számú átjátszók osztoznak egy helyen. Minden kapcsolatot egy olyan csomag útvonalában találunk meg, amelyet egy megfigyelő (olyan csomópont, amely MQTT-n továbbítja, amit hall) hallott. Ahol egy ugrás 1-nél több csomópontra illik, egy kapcsolat rossz csomóponthoz kerülhet.",
+    "value": "Az arány a kétirányú szomszédok része az összes szomszédból, egész százalékra kerekítve. Egy átjátszónak 10 vagy több szomszéd kell ahhoz, hogy ezen a táblán legyen, mert ez alatt a 2-ből 2 már 100 %-nak látszik. Kevés szomszédnál 1 kapcsolat több vagy kevesebb sokat mozdít az arányon. Ezért a tábla az ilyen arányt hátrébb sorolja: a 20-ból 19 (95 %) megelőzi a 11-ből 11-et (100 %). Az azonos számú átjátszók osztoznak egy helyen. Minden kapcsolatot egy olyan csomag útvonalában találunk meg, amelyet egy megfigyelő (olyan csomópont, amely MQTT-n továbbítja, amit hall) hallott. Ahol egy ugrás 1-nél több csomópontra illik, egy kapcsolat rossz csomóponthoz kerülhet.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

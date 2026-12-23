@@ -3501,7 +3501,7 @@
     "_seeded": "2026-12-23"
   },
   "At most 60 lookups an hour; a question takes two or more. You can also send us feedback through your assistant: it shows you the text first. More on {join}.": {
-    "value": "Enintään 60 hakua tunnissa. Yksi kysymys vie 2 tai enemmän. Voit myös lähettää meille palautetta avustajasi kautta: se näyttää tekstin sinulle ensin. Lisää: {join}.",
+    "value": "Enintään 60 hakua tunnissa. Yksi kysymys vie kaksi tai enemmän. Voit myös lähettää meille palautetta avustajasi kautta: se näyttää tekstin sinulle ensin. Lisää: {join}.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -5296,7 +5296,7 @@
     "_seeded": "2026-12-23"
   },
   "Christmas on the mesh runs from Christmas Eve 18:30 to Boxing Day. New Year on the mesh runs on 31 December and 1 January.": {
-    "value": "Joulu meshissä kestää jouluaaton klo 18.30:stä tapaninpäivään. Uusivuosi meshissä on 31. joulukuuta ja 1. tammikuuta.",
+    "value": "Joulu meshissä kestää jouluaaton klo 18:30 alkaen tapaninpäivään. Uusivuosi meshissä on 31. joulukuuta ja 1. tammikuuta.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -10057,7 +10057,7 @@
     "_seeded": "2026-12-23"
   },
   "For a chat with 1 person, send a direct message. Your radio encrypts it for the other radio, and only that one can open it. You do need to have added each other as contacts, or it will not work.": {
-    "value": "Kun haluat keskustella 1 henkilön kanssa, lähetä yksityisviesti. Radiosi salaa sen toiselle radiolle, ja vain se voi avata viestin. Teidän täytyy kuitenkin olla lisänneet toisenne yhteystiedoiksi, muuten se ei toimi.",
+    "value": "Kun haluat keskustella 1 henkilön kanssa, lähetä yksityisviesti. Radiosi salaa sen toiselle radiolle, ja vain se voi avata viestin. Kummankin täytyy kuitenkin olla lisännyt toinen yhteystietoihin, muuten se ei toimi.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -13727,7 +13727,7 @@
     "_seeded": "2026-12-23"
   },
   "Last-2-hop pairs": {
-    "value": "Kahden viimeisen hypyn parit",
+    "value": "2 viimeisen hypyn parit",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -14707,7 +14707,7 @@
     "_seeded": "2026-12-23"
   },
   "Loads a ~2 MB module on first use and scans large batches on your graphics card. Needs a WebGPU browser (Chrome or Edge 113+).": {
-    "value": "Lataa ensimmäisellä käyttökerralla noin 2 MB:n moduulin ja käy läpi suuria eriä näytönohjaimellasi. Vaatii WebGPU-selaimen (Chrome tai Edge 113+).",
+    "value": "Lataa ensimmäisellä käyttökerralla ~2 MB:n moduulin ja käy läpi suuria eriä näytönohjaimellasi. Vaatii WebGPU-selaimen (Chrome tai Edge 113+).",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -19882,7 +19882,7 @@
     "_seeded": "2026-12-23"
   },
   "Number 1 on every board": {
-    "value": "Ykkönen jokaisella taululla",
+    "value": "Sijalla 1 jokaisella taululla",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -30447,12 +30447,12 @@
     "_seeded": "2026-12-23"
   },
   "The 1 repeater that states a power source would keep running in a power cut.": {
-    "value": "Ainoa toistin, joka ilmoittaa virtalähteen, pysyisi käynnissä sähkökatkossa.",
+    "value": "1 toistin ilmoittaa virtalähteen. Se pysyisi käynnissä sähkökatkossa.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "The 1 repeater that states a power source would stop in a power cut.": {
-    "value": "Ainoa toistin, joka ilmoittaa virtalähteen, pysähtyisi sähkökatkossa.",
+    "value": "1 toistin ilmoittaa virtalähteen. Se pysähtyisi sähkökatkossa.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -31247,7 +31247,7 @@
     "_seeded": "2026-12-23"
   },
   "The hash usage matrix counts repeaters only, since path hops resolve against relaying nodes. In the 1-byte view every repeater sits under its first byte, including those configured for 2 or 3 bytes, because a 1-byte hop collides on that byte whatever the repeater uses. The 2- and 3-byte views only hold repeaters configured that wide.": {
-    "value": "Hash-käyttömatriisi laskee vain toistimet, koska reitin hypyt tunnistetaan välittävien solmujen perusteella. Yhden tavun näkymässä jokainen toistin on ensimmäisen tavunsa kohdalla, myös 2 tai 3 tavulle asetetut, koska yhden tavun hyppy törmää siinä tavussa toistimen asetuksesta riippumatta. 2 ja 3 tavun näkymissä ovat vain niin leveiksi asetetut toistimet.",
+    "value": "Hash-käyttömatriisi laskee vain toistimet, koska reitin hypyt tunnistetaan välittävien solmujen perusteella. 1 tavun näkymässä jokainen toistin on ensimmäisen tavunsa kohdalla, myös 2 tai 3 tavulle asetetut, koska 1 tavun hyppy törmää siinä tavussa toistimen asetuksesta riippumatta. 2 ja 3 tavun näkymissä ovat vain niin leveiksi asetetut toistimet.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -32402,7 +32402,7 @@
     "_seeded": "2026-12-23"
   },
   "The top 5": {
-    "value": "Kärkiviisikko",
+    "value": "5 parasta",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -33622,7 +33622,7 @@
     "_seeded": "2026-12-23"
   },
   "Top shared 2-byte prefixes": {
-    "value": "Yleisimmät jaetut kahden tavun etuliitteet",
+    "value": "Yleisimmät jaetut 2 tavun etuliitteet",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -41897,7 +41897,7 @@
     "_seeded": "2026-12-23"
   },
   "since Christmas Eve 18:30": {
-    "value": "jouluaaton klo 18.30 jälkeen",
+    "value": "jouluaaton klo 18:30 jälkeen",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43062,7 +43062,7 @@
     "_seeded": "2026-12-23"
   },
   "{byte}: {n} repeaters over {groups} 2-byte prefixes, largest group {worst}": {
-    "value": "{byte}: {n} toistinta {groups} kahden tavun etuliitteessä, suurin ryhmä {worst}",
+    "value": "{byte}: {n} toistinta {groups} 2 tavun etuliitteessä, suurin ryhmä {worst}",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -45442,7 +45442,7 @@
     "_seeded": "2026-12-23"
   },
   "{n} repeaters over {groups} 2-byte prefixes, {hits} of them shared.": {
-    "value": "{n} toistinta {groups} kahden tavun etuliitteessä, joista {hits} jaettuja.",
+    "value": "{n} toistinta {groups} 2 tavun etuliitteessä, joista {hits} jaettuja.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

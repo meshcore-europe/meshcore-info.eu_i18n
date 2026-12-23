@@ -1005,7 +1005,7 @@
     "_seeded": "2026-12-23"
   },
   "A hash is one byte, so several channels can share one. A message without a known name counts with its hash, not with a channel.": {
-    "value": "Хеш — це один байт, тому кілька каналів можуть мати спільний хеш. Повідомлення без відомої назви рахується за хешем, а не за каналом.",
+    "value": "Хеш – це один байт, тому кілька каналів можуть мати спільний хеш. Повідомлення без відомої назви рахується за хешем, а не за каналом.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -1700,7 +1700,7 @@
     "_seeded": "2026-12-23"
   },
   "Active means heard in the last hour, degraded 1 to 24 hours ago, silent longer than that.": {
-    "value": "Активні означає почуті за останню годину, погіршені — 1–24 години тому, мовчазні — давніше.",
+    "value": "Активні означає почуті за останню годину, погіршені – 1–24 години тому, мовчазні – давніше.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -2815,7 +2815,7 @@
     "_seeded": "2026-12-23"
   },
   "An observer has a page as soon as it uploads, but its node page appears only after we hear an advert it sent. An advert is the message a node sends to say it exists. Send a flood advert from the node and check back in a few minutes.": {
-    "value": "Спостерігач отримує сторінку, щойно надсилає дані, але сторінка його вузла з'являється лише після того, як ми почуємо його анонс. Анонс — це повідомлення, яким вузол повідомляє, що він існує. Надішли flood-анонс із вузла і перевір за кілька хвилин.",
+    "value": "Спостерігач отримує сторінку, щойно надсилає дані, але сторінка його вузла з'являється лише після того, як ми почуємо його анонс. Анонс – це повідомлення, яким вузол повідомляє, що він існує. Надішли flood-анонс із вузла і перевір за кілька хвилин.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -2835,12 +2835,12 @@
     "_seeded": "2026-12-23"
   },
   "An observer is a node that forwards what it hears over MQTT. A node gets a page once an observer hears an advert it sent. An advert is the message a node sends to say it exists. Send a flood advert from the node, so repeaters pass it on, and check back in a few minutes. Typed the key yourself? Check it.": {
-    "value": "Спостерігач — це вузол, який пересилає почуте через MQTT. Вузол отримує сторінку, коли спостерігач почує його анонс. Анонс — це повідомлення, яким вузол повідомляє, що він існує. Надішли flood-анонс із вузла, щоб ретранслятори передали його далі, і перевір за кілька хвилин. Вводив ключ сам? Перевір його.",
+    "value": "Спостерігач – це вузол, який пересилає почуте через MQTT. Вузол отримує сторінку, коли спостерігач почує його анонс. Анонс – це повідомлення, яким вузол повідомляє, що він існує. Надішли flood-анонс із вузла, щоб ретранслятори передали його далі, і перевір за кілька хвилин. Вводив ключ сам? Перевір його.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "An observer is a node that forwards what it hears over MQTT. Every observer makes the map sharper, also for you. Pick the way that fits your setup.": {
-    "value": "Спостерігач — це вузол, що пересилає почуте через MQTT. Кожен спостерігач робить карту точнішою, також для тебе. Обери спосіб, що підходить до твого обладнання.",
+    "value": "Спостерігач – це вузол, що пересилає почуте через MQTT. Кожен спостерігач робить карту точнішою, також для тебе. Обери спосіб, що підходить до твого обладнання.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -4171,7 +4171,7 @@
     "_seeded": "2026-12-23"
   },
   "Boxing Day, live on the mesh": {
-    "value": "26 грудня в мережі наживо",
+    "value": "Другий день Різдва в мережі наживо",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -5296,7 +5296,7 @@
     "_seeded": "2026-12-23"
   },
   "Christmas on the mesh runs from Christmas Eve 18:30 to Boxing Day. New Year on the mesh runs on 31 December and 1 January.": {
-    "value": "Різдво в мережі триває від Святвечора 18:30 до 26 грудня. Новий рік у мережі триває 31 грудня та 1 січня.",
+    "value": "Різдво в мережі триває від Святвечора 18:30 до другого дня Різдва. Новий рік у мережі триває 31 грудня та 1 січня.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -8147,7 +8147,7 @@
     "_source": "00d1b44c"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
-    "value": "Кожна вісь вимірюється відносно найсильнішого вузла в групі, тож 100% — це той вузол. Вісь трафіку також показує сиру частку від загального обсягу для його коду аеропорту, це менше число.",
+    "value": "Кожна вісь вимірюється відносно найсильнішого вузла в групі, тож 100% – це той вузол. Вісь трафіку також показує сиру частку від загального обсягу для його коду аеропорту, це менше число.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -8262,7 +8262,7 @@
     "_seeded": "2026-12-23"
   },
   "Each row reads observer ← dB ← last hop. The last hop is the radio that passed the message on, and dB is how well the observer heard it (SNR). Heard directly means the observer heard the sender itself.": {
-    "value": "Кожен рядок читається так: спостерігач ← dB ← останній hop. Останній hop — це радіо, що передало повідомлення далі, а dB показує, як добре спостерігач його почув (SNR). «Почуто напряму» означає, що спостерігач почув самого відправника.",
+    "value": "Кожен рядок читається так: спостерігач ← dB ← останній hop. Останній hop – це радіо, що передало повідомлення далі, а dB показує, як добре спостерігач його почув (SNR). «Почуто напряму» означає, що спостерігач почув самого відправника.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -8767,22 +8767,22 @@
     "_seeded": "2026-11-04"
   },
   "Every light is a Christmas message, at the place where the mesh heard it.": {
-    "value": "Кожен вогник — різдвяне повідомлення там, де його почула мережа.",
+    "value": "Кожен вогник – різдвяне повідомлення там, де його почула мережа.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "Every light is a New Year wish, at the place where the mesh heard it.": {
-    "value": "Кожен вогник — новорічне побажання там, де його почула мережа.",
+    "value": "Кожен вогник – новорічне побажання там, де його почула мережа.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "Every light is a message, where it was heard. An observer that heard it becomes a Christmas tree.": {
-    "value": "Кожен вогник — повідомлення там, де його почули. Спостерігач, що його почув, стає ялинкою.",
+    "value": "Кожен вогник – повідомлення там, де його почули. Спостерігач, що його почув, стає ялинкою.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "Every light is a wish, where it was heard. An observer that heard it lights a sparkler.": {
-    "value": "Кожен вогник — побажання там, де його почули. Спостерігач, що його почув, запалює бенгальський вогонь.",
+    "value": "Кожен вогник – побажання там, де його почули. Спостерігач, що його почув, запалює бенгальський вогонь.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -10057,7 +10057,7 @@
     "_seeded": "2026-12-23"
   },
   "For a chat with 1 person, send a direct message. Your radio encrypts it for the other radio, and only that one can open it. You do need to have added each other as contacts, or it will not work.": {
-    "value": "Для розмови з 1 людиною надішли особисте повідомлення. Твоє радіо шифрує його для іншого радіо, і відкрити його може лише воно. Ви маєте додати одне одного в контакти, інакше це не спрацює.",
+    "value": "Для розмови з 1 людиною надішли особисте повідомлення. Твоє радіо шифрує його для іншого радіо, і відкрити його може лише воно. Кожен має додати іншого в контакти, інакше це не спрацює.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -11562,7 +11562,7 @@
     "_seeded": "2026-12-23"
   },
   "Hex needs an even number of characters: one byte is two.": {
-    "value": "Hex потребує парної кількості символів: один байт — це два символи.",
+    "value": "Hex потребує парної кількості символів: один байт – це два символи.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -14862,7 +14862,7 @@
     "_seeded": "2026-11-02"
   },
   "Logs every packet your radio hears, at your phone's position. Mesh-Hunter is a free web app that pairs with your companion over Bluetooth, in the browser.": {
-    "value": "Записує кожен пакет, який чує твоє радіо, з позицією твого телефона. Mesh-Hunter — безкоштовний вебзастосунок, що сполучається з твоїм компаньйоном через Bluetooth у браузері.",
+    "value": "Записує кожен пакет, який чує твоє радіо, з позицією твого телефона. Mesh-Hunter – безкоштовний вебзастосунок, що сполучається з твоїм компаньйоном через Bluetooth у браузері.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -15282,7 +15282,7 @@
     "_seeded": "2026-12-23"
   },
   "Map coverage with your phone while you move. KiekR is a free app for iOS and Android that pairs with your MeshCore radio over Bluetooth.": {
-    "value": "Наноси покриття на мапу телефоном, поки рухаєшся. KiekR — безкоштовний застосунок для iOS і Android, що сполучається з твоїм радіо MeshCore через Bluetooth.",
+    "value": "Наноси покриття на мапу телефоном, поки рухаєшся. KiekR – безкоштовний застосунок для iOS і Android, що сполучається з твоїм радіо MeshCore через Bluetooth.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -16137,7 +16137,7 @@
     "_seeded": "2026-12-23"
   },
   "Message counts in the table are all-time; the charts cover the window.": {
-    "value": "Кількість повідомлень у таблиці — за весь час, графіки охоплюють вікно.",
+    "value": "Кількість повідомлень у таблиці – за весь час, графіки охоплюють вікно.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -18997,7 +18997,7 @@
     "_seeded": "2026-12-23"
   },
   "Node advertisements are large packets, so a high advert rate from one node adds congestion and hurts message reliability in busy meshes. For established repeaters, even the default 12 hour interval is often more frequent than needed.": {
-    "value": "Анонси вузлів — великі пакети, тож часті анонси одного вузла перевантажують ефір і знижують надійність повідомлень у завантажених мережах. Для сталих ретрансляторів навіть типовий інтервал 12 годин часто частіший, ніж треба.",
+    "value": "Анонси вузлів – великі пакети, тож часті анонси одного вузла перевантажують ефір і знижують надійність повідомлень у завантажених мережах. Для сталих ретрансляторів навіть типовий інтервал 12 годин часто частіший, ніж треба.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -19087,7 +19087,7 @@
     "_seeded": "2026-12-23"
   },
   "Nodes are ranked by flood adverts. Every repeater that hears flood adverts passes them on, so they cross the mesh. No repeater passes on zero hop adverts, so only radios in range of the node hear them. Zero hop adverts have their own column. Only adverts heard in the window and filter you set count, each once however many observers heard it. Observations is the reception-weighted total: a frame heard at several observers counts several times.": {
-    "value": "Вузли впорядковано за flood-анонсами. Кожен ретранслятор, що чує flood-анонси, передає їх далі, тож вони проходять усю мережу. Zero-hop анонси не передає жоден ретранслятор, тож їх чують лише радіо в зоні дії вузла. Zero-hop анонси мають окремий стовпець. Рахуються лише анонси, почуті у вибраному тобою вікні й фільтрі, кожен один раз, скільки б спостерігачів його не почули. Спостереження — це сума з вагою прийомів: кадр, почутий кількома спостерігачами, рахується кілька разів.",
+    "value": "Вузли впорядковано за flood-анонсами. Кожен ретранслятор, що чує flood-анонси, передає їх далі, тож вони проходять усю мережу. Zero-hop анонси не передає жоден ретранслятор, тож їх чують лише радіо в зоні дії вузла. Zero-hop анонси мають окремий стовпець. Рахуються лише анонси, почуті у вибраному тобою вікні й фільтрі, кожен один раз, скільки б спостерігачів його не почули. Спостереження – це сума з вагою прийомів: кадр, почутий кількома спостерігачами, рахується кілька разів.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -24412,7 +24412,7 @@
     "_seeded": "2026-12-23"
   },
   "Readers are people the team has approved, for example for their own analyser. They get the packets, status and neighbours your observers send. They never get your broker's address or login.": {
-    "value": "Читачі — це люди, яких схвалила команда, наприклад для власного аналізатора. Вони отримують пакети, статус і сусідів, які надсилають твої спостерігачі. Адресу й логін твого брокера вони не отримують ніколи.",
+    "value": "Читачі – це люди, яких схвалила команда, наприклад для власного аналізатора. Вони отримують пакети, статус і сусідів, які надсилають твої спостерігачі. Адресу й логін твого брокера вони не отримують ніколи.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -29017,7 +29017,7 @@
     "_seeded": "2026-12-23"
   },
   "Skew is how far the observer's clock is off; under 5 minutes is OK, 5 minutes to an hour a warning, an hour or more critical.": {
-    "value": "Зміщення показує, наскільки збитий годинник спостерігача. Менше 5 хвилин — норма, від 5 хвилин до години — попередження, година чи більше — критично.",
+    "value": "Зміщення показує, наскільки збитий годинник спостерігача. Менше 5 хвилин – норма, від 5 хвилин до години – попередження, година чи більше – критично.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -30227,7 +30227,7 @@
     "_seeded": "2026-12-23"
   },
   "Teal dot: filled confirmed, ring suspected": {
-    "value": "Бірюзова точка: суцільна — підтверджено, кільце — імовірно",
+    "value": "Бірюзова точка: суцільна – підтверджено, кільце – імовірно",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -30447,12 +30447,12 @@
     "_seeded": "2026-12-23"
   },
   "The 1 repeater that states a power source would keep running in a power cut.": {
-    "value": "Єдиний ретранслятор, що вказує джерело живлення, працював би далі під час відключення світла.",
+    "value": "1 ретранслятор вказує джерело живлення. Він працював би далі під час відключення світла.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "The 1 repeater that states a power source would stop in a power cut.": {
-    "value": "Єдиний ретранслятор, що вказує джерело живлення, зупинився б під час відключення світла.",
+    "value": "1 ретранслятор вказує джерело живлення. Він зупинився б під час відключення світла.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -32382,7 +32382,7 @@
     "_seeded": "2026-12-23"
   },
   "The three rankings cover the 1,000 busiest nodes of the window; SNR is the average over every reception, measured at the last hop.": {
-    "value": "Три рейтинги охоплюють 1,000 найзавантаженіших вузлів вікна. SNR — це середнє за всіма прийомами, виміряне на останньому hop.",
+    "value": "Три рейтинги охоплюють 1,000 найзавантаженіших вузлів вікна. SNR – це середнє за всіма прийомами, виміряне на останньому hop.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -32847,7 +32847,7 @@
     "_seeded": "2026-11-02"
   },
   "This key is a radio-corrupted copy of an advert from {name}: {bits} of its 256 bits are flipped and the signature no longer verifies. No radio carries this key; the page exists only because one observer uploaded the corrupt frame.": {
-    "value": "Цей ключ — пошкоджена радіоефіром копія анонсу від {name}: {bits} з його 256 біт змінено, і підпис більше не проходить перевірку. Жодне радіо не має цього ключа. Сторінка існує лише тому, що один спостерігач надіслав пошкоджений кадр.",
+    "value": "Цей ключ – пошкоджена радіоефіром копія анонсу від {name}: {bits} з його 256 біт змінено, і підпис більше не проходить перевірку. Жодне радіо не має цього ключа. Сторінка існує лише тому, що один спостерігач надіслав пошкоджений кадр.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -35187,7 +35187,7 @@
     "_seeded": "2026-12-23"
   },
   "We count each packet once per hour, like the Ranking. \"Packets received\" is the observer's own counter, with every copy.": {
-    "value": "Ми рахуємо кожен пакет один раз на годину, як у Рейтингу. «Отримані пакети» — це власний лічильник спостерігача, з кожною копією.",
+    "value": "Ми рахуємо кожен пакет один раз на годину, як у Рейтингу. «Отримані пакети» – це власний лічильник спостерігача, з кожною копією.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -37122,7 +37122,7 @@
     "_seeded": "2026-11-24"
   },
   "Your MeshCore radio, in your pocket. KiekR is a free app for iPhone and Android. It pairs with your radio over Bluetooth.": {
-    "value": "Твоє радіо MeshCore у твоїй кишені. KiekR — безплатний застосунок для iPhone і Android. Він сполучається з твоїм радіо через Bluetooth.",
+    "value": "Твоє радіо MeshCore у твоїй кишені. KiekR – безплатний застосунок для iPhone і Android. Він сполучається з твоїм радіо через Bluetooth.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -38052,12 +38052,12 @@
     "_seeded": "2026-12-23"
   },
   "are the only path for other radios. If one goes down, their radios are cut off.": {
-    "value": "— єдиний шлях для інших радіо. Якщо один вимкнеться, його радіо буде відрізано.",
+    "value": "– єдиний шлях для інших радіо. Якщо один вимкнеться, його радіо буде відрізано.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "are the only path for up to {extra} radios in total. If one goes down, its radios are cut off.": {
-    "value": "— єдиний шлях для до {extra} радіо загалом. Якщо один вимкнеться, його радіо буде відрізано.",
+    "value": "– єдиний шлях для до {extra} радіо загалом. Якщо один вимкнеться, його радіо буде відрізано.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -39582,12 +39582,12 @@
     "_seeded": "2026-12-23"
   },
   "is the only path for other radios. If it goes down, they are cut off.": {
-    "value": "— єдиний шлях для інших радіо. Якщо він вимкнеться, їх буде відрізано.",
+    "value": "– єдиний шлях для інших радіо. Якщо він вимкнеться, їх буде відрізано.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "is the only path for up to {extra} radios. If it goes down, they are cut off.": {
-    "value": "— єдиний шлях для до {extra} радіо. Якщо він вимкнеться, їх буде відрізано.",
+    "value": "– єдиний шлях для до {extra} радіо. Якщо він вимкнеться, їх буде відрізано.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -40262,7 +40262,7 @@
     "_seeded": "2026-12-23"
   },
   "no repeater in between": {
-    "value": "без ретранслятора між вами",
+    "value": "без ретранслятора посередині",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -42772,7 +42772,7 @@
     "_seeded": "2026-12-23"
   },
   "with no repeater in between": {
-    "value": "без ретранслятора між вами",
+    "value": "без ретранслятора посередині",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43802,12 +43802,12 @@
     "_seeded": "2026-12-23"
   },
   "{name} is the busiest channel in {where}, with {n} messages.": {
-    "value": "{name} — найактивніший канал у {where}, {n} повідомлень.",
+    "value": "{name} – найактивніший канал у {where}, {n} повідомлень.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "{name} is the busiest channel, with {n} messages.": {
-    "value": "{name} — найактивніший канал, {n} повідомлень.",
+    "value": "{name} – найактивніший канал, {n} повідомлень.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

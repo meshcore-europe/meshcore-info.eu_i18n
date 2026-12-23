@@ -4171,7 +4171,7 @@
     "_seeded": "2026-12-23"
   },
   "Boxing Day, live on the mesh": {
-    "value": "26. december, v živo na mreži",
+    "value": "Dan po božiču, v živo na mreži",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -5296,7 +5296,7 @@
     "_seeded": "2026-12-23"
   },
   "Christmas on the mesh runs from Christmas Eve 18:30 to Boxing Day. New Year on the mesh runs on 31 December and 1 January.": {
-    "value": "Božič na mreži traja od božičnega večera ob 18:30 do dneva samostojnosti in enotnosti (26. decembra). Novo leto na mreži traja 31. decembra in 1. januarja.",
+    "value": "Božič na mreži traja od božičnega večera ob 18:30 do dneva po božiču. Novo leto na mreži traja 31. decembra in 1. januarja.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -17282,7 +17282,7 @@
     "_seeded": "2026-11-02"
   },
   "No 3-byte prefix collisions.": {
-    "value": "Ni trkov tribajtnih predpon.",
+    "value": "Ni trkov 3-bajtnih predpon.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -30447,17 +30447,17 @@
     "_seeded": "2026-12-23"
   },
   "The 1 repeater that states a power source would keep running in a power cut.": {
-    "value": "Edini repetitor, ki navaja vir napajanja, bi ob izpadu elektrike deloval naprej.",
+    "value": "1 repetitor navaja vir napajanja. Ob izpadu elektrike bi deloval naprej.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "The 1 repeater that states a power source would stop in a power cut.": {
-    "value": "Edini repetitor, ki navaja vir napajanja, bi ob izpadu elektrike prenehal delovati.",
+    "value": "1 repetitor navaja vir napajanja. Ob izpadu elektrike bi prenehal delovati.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "The 3-byte space (16.7 million prefixes) is too large to draw. Repeaters sharing a full 3-byte prefix:": {
-    "value": "Prostor 3 bajtov (16.7 milijona predpon) je prevelik za prikaz. Repetitorji, ki si delijo celotno tribajtno predpono:",
+    "value": "Prostor 3 bajtov (16.7 milijona predpon) je prevelik za prikaz. Repetitorji, ki si delijo celotno 3-bajtno predpono:",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -31247,7 +31247,7 @@
     "_seeded": "2026-12-23"
   },
   "The hash usage matrix counts repeaters only, since path hops resolve against relaying nodes. In the 1-byte view every repeater sits under its first byte, including those configured for 2 or 3 bytes, because a 1-byte hop collides on that byte whatever the repeater uses. The 2- and 3-byte views only hold repeaters configured that wide.": {
-    "value": "Matrika uporabe zgoščevanja šteje le repetitorje, ker se skoki poti razrešijo na vozlišča, ki posredujejo. V pogledu 1 bajta je vsak repetitor pod svojim prvim bajtom, tudi tisti, nastavljeni na 2 ali 3 bajte, saj enobajtni skok trči na tem bajtu ne glede na nastavitev repetitorja. Pogleda 2 in 3 bajtov vsebujeta le repetitorje s tako širino.",
+    "value": "Matrika uporabe zgoščevanja šteje le repetitorje, ker se skoki poti razrešijo na vozlišča, ki posredujejo. V pogledu 1 bajta je vsak repetitor pod svojim prvim bajtom, tudi tisti, nastavljeni na 2 ali 3 bajte, saj 1-bajtni skok trči na tem bajtu ne glede na nastavitev repetitorja. Pogleda 2 in 3 bajtov vsebujeta le repetitorje s tako širino.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -31827,7 +31827,7 @@
     "_seeded": "2026-12-23"
   },
   "The path stays on one radio setting. It changes only at a bridge: two nodes side by side on different settings.": {
-    "value": "Pot ostane na eni radijski nastavitvi. Spremeni se le na mostu: to sta 2 vozlišči drug ob drugem z različnima nastavitvama.",
+    "value": "Pot ostane na eni radijski nastavitvi. Spremeni se le na mostu: to sta dve vozlišči drug ob drugem z različnima nastavitvama.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -33622,7 +33622,7 @@
     "_seeded": "2026-12-23"
   },
   "Top shared 2-byte prefixes": {
-    "value": "Najpogostejše deljene dvobajtne predpone",
+    "value": "Najpogostejše deljene 2-bajtne predpone",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -40327,7 +40327,7 @@
     "_seeded": "2026-12-23"
   },
   "nodes it heard at 0 hops, {w}": {
-    "value": "vozlišča, ki jih je slišal brez skokov, {w}",
+    "value": "vozlišča, ki jih je slišal na 0 skokih, {w}",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43062,7 +43062,7 @@
     "_seeded": "2026-12-23"
   },
   "{byte}: {n} repeaters over {groups} 2-byte prefixes, largest group {worst}": {
-    "value": "{byte}: repetitorji: {n} v {groups} dvobajtnih predponah, največja skupina {worst}",
+    "value": "{byte}: repetitorji: {n} v {groups} 2-bajtnih predponah, največja skupina {worst}",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -45442,7 +45442,7 @@
     "_seeded": "2026-12-23"
   },
   "{n} repeaters over {groups} 2-byte prefixes, {hits} of them shared.": {
-    "value": "Repetitorji: {n} v {groups} dvobajtnih predponah, od tega deljenih: {hits}.",
+    "value": "Repetitorji: {n} v {groups} 2-bajtnih predponah, od tega deljenih: {hits}.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

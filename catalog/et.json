@@ -775,7 +775,7 @@
     "_seeded": "2026-11-02"
   },
   "9 in 10 arrived within {most}.": {
-    "value": "9 kümnest jõudsid kohale {most} jooksul.",
+    "value": "9 10-st jõudsid kohale {most} jooksul.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -11137,7 +11137,7 @@
     "_seeded": "2026-11-02"
   },
   "Half arrived within {half}, 9 in 10 within {most}.": {
-    "value": "Pooled jõudsid kohale {half} jooksul, 9 kümnest {most} jooksul.",
+    "value": "Pooled jõudsid kohale {half} jooksul, 9 10-st {most} jooksul.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -20492,7 +20492,7 @@
     "_seeded": "2026-12-23"
   },
   "On the two-way share board, a share from few neighbours ranks lower: 19 of 20 (95 %) goes above 11 of 11 (100 %).": {
-    "value": "Kahesuunalise osakaalu tabelis paigutub vähestest naabritest tulev osakaal madalamale: 19 kahekümnest (95 %) läheb ette 11 üheteistkümnest (100 %).",
+    "value": "Kahesuunalise osakaalu tabelis paigutub vähestest naabritest tulev osakaal madalamale: 19 20-st (95 %) läheb ette 11 11-st (100 %).",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -30447,12 +30447,12 @@
     "_seeded": "2026-12-23"
   },
   "The 1 repeater that states a power source would keep running in a power cut.": {
-    "value": "Ainus repiiter, mis toiteallika märgib, töötaks voolukatkestuse ajal edasi.",
+    "value": "1 repiiter märgib toiteallika. Voolukatkestuse ajal töötaks see edasi.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "The 1 repeater that states a power source would stop in a power cut.": {
-    "value": "Ainus repiiter, mis toiteallika märgib, lakkaks voolukatkestuse ajal töötamast.",
+    "value": "1 repiiter märgib toiteallika. Voolukatkestuse ajal lakkaks see töötamast.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -31282,7 +31282,7 @@
     "_seeded": "2026-12-23"
   },
   "The image shows the top 5 or one repeater's place. The link opens this board.": {
-    "value": "Pilt näitab esiviisikut või ühe repiitri kohta. Link avab selle tabeli.",
+    "value": "Pilt näitab 5 parimat või ühe repiitri kohta. Link avab selle tabeli.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -32197,7 +32197,7 @@
     "_seeded": "2026-12-23"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
-    "value": "Osakaal on kahesuunalised naabrid kõigist naabritest, ümardatud täisprotsendini. Repiiter vajab sellele tabelile pääsemiseks 10 või rohkem naabrit, sest vähemaga näitab 2 kahest 100 %. Vähese naabriga muudab 1 ühendus rohkem või vähem osakaalu palju. Seepärast paigutab tabel sellise osakaalu madalamale: 19 kahekümnest (95 %) läheb ette 11 üheteistkümnest (100 %). Samade loendustega repiiterid jagavad kohta. Leiame iga ühenduse paketi teekonnast, mida kuulis vaatleja (sõlm, mis saadab kuuldu MQTT kaudu edasi). Kui hüpe sobib rohkem kui 1 sõlmele, võib ühendus sattuda valele sõlmele.",
+    "value": "Osakaal on kahesuunalised naabrid kõigist naabritest, ümardatud täisprotsendini. Repiiter vajab sellele tabelile pääsemiseks 10 või rohkem naabrit, sest vähemaga näitab 2 2-st 100 %. Vähese naabriga muudab 1 ühendus rohkem või vähem osakaalu palju. Seepärast paigutab tabel sellise osakaalu madalamale: 19 20-st (95 %) läheb ette 11 11-st (100 %). Samade loendustega repiiterid jagavad kohta. Leiame iga ühenduse paketi teekonnast, mida kuulis vaatleja (sõlm, mis saadab kuuldu MQTT kaudu edasi). Kui hüpe sobib rohkem kui 1 sõlmele, võib ühendus sattuda valele sõlmele.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -32402,7 +32402,7 @@
     "_seeded": "2026-12-23"
   },
   "The top 5": {
-    "value": "Esiviisik",
+    "value": "5 parimat",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -39122,7 +39122,7 @@
     "_seeded": "2026-12-23"
   },
   "heard it first once · reaches about {km} km": {
-    "value": "kuulis esimesena 1 kord · ulatub umbes {km} km",
+    "value": "kuulis esimesena ühe korra · ulatub umbes {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43017,7 +43017,7 @@
     "_seeded": "2026-12-23"
   },
   "{board}: top 5 in {level}": {
-    "value": "{board}: esiviisik, {level}",
+    "value": "{board}: 5 parimat, {level}",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
