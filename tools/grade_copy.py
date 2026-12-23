@@ -426,15 +426,16 @@ def interface(root: Path, lang: str) -> list[tuple[str, str, object]]:
 
 
 def units(root: Path, lang: str, kind: str | None = None, only_ai: bool = False,
-          pages: set[str] | None = None, keys: list[str] | None = None) -> list[Unit]:
-    """Strings and pages of one language; pages and keys (shell globs) limit them."""
+          pages: set[str] | None = None, keys: list[str] | set[str] | None = None) -> list[Unit]:
+    """Strings and pages of one language; pages and keys limit them: a list of keys holds shell
+    globs, a set holds the keys themselves."""
     out = []
     if kind in (None, "strings"):
         for id_, source, entry in interface(root, lang):
             key, text = id_.split(":", 1)[1], string_value(entry)
             if text is None:
                 continue
-            if keys and not any(fnmatch.fnmatchcase(key, p) for p in keys):
+            if keys and not (key in keys if isinstance(keys, set) else any(fnmatch.fnmatchcase(key, p) for p in keys)):
                 continue
             if only_ai and lang != "en" and not is_ai(entry):
                 continue
@@ -456,7 +457,7 @@ def units(root: Path, lang: str, kind: str | None = None, only_ai: bool = False,
 
 
 def grade(root: Path, lang: str, kind: str | None = None, only_ai: bool = False,
-          pages: set[str] | None = None, keys: list[str] | None = None) -> Grade:
+          pages: set[str] | None = None, keys: list[str] | set[str] | None = None) -> Grade:
     terms = protected.load_terms(root)
     gloss = glossary_rows(lang, root)
     g = Grade(lang)
@@ -502,7 +503,7 @@ def main(argv: list[str] | None = None) -> int:
             pages, changed = changed_since(ROOT, args.since, lang)
             g = grade(ROOT, lang, "pages", args.ai, pages) if pages else Grade(lang)
             if changed:
-                s = grade(ROOT, lang, "strings", args.ai, None, sorted(changed))
+                s = grade(ROOT, lang, "strings", args.ai, None, changed)
                 g.units, g.words, g.sentences = g.units + s.units, g.words + s.words, g.sentences + s.sentences
                 g.counts.update(s.counts)
                 g.findings += s.findings
