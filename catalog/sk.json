@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Test bez odpovede mohol aj tak doraziť: žiadny observer nezachytil jeho návrat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Hrubšia čiara znamená viac príjmov.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Nástroj pre Windows a Linux, ktorý sa pripojí k tvojmu companion rádiu. Ukáže, ktoré repeatery okolo teba prenášajú koľko prevádzky, podľa regiónu, typu správy a kanála. Nájde aj pakety, ktoré sa točia v slučke, a kreslí trasy na mapu. Dáta paketov zostávajú v tvojom počítači. Zadarmo na súkromné, nekomerčné použitie.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Trace je testovací paket. Každý repeater na trase zapíše, ako silno počul ten predchádzajúci.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Naladená anténa a krátky kábel prinesú väčší dosah než vyšší výkon. Skontroluj anténu na svojom companione a vyber, pripoj a namontuj anténu pre opakovač.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "Všetky trace tohto uzla →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Všetky typy",
     "_ai": true,
@@ -2939,6 +2954,11 @@
     "value": "Observer má stránku hneď, ako začne odosielať, ale stránka jeho uzla sa objaví, až keď zachytíme advert, ktorý vyslal. Advert je správa, ktorou uzol oznamuje, že existuje. Pošli z uzla flood advert a o pár minút sa pozri znova.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Observer zachytil trace za posledným repeaterom trasy.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "Observer zachytí paket v rádiu.",
@@ -8388,6 +8408,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Každý blok je jeden test, od starého po nový.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Každý blok je jeden test, od starého po nový: posledných {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Každý rebríček počíta jednu mieru. Celkové miesto repeatera je priemer jeho miest na ostatných rebríčkoch repeaterov. Riadky s rovnakým číslom sa delia o miesto.",
     "_ai": true,
@@ -12593,6 +12623,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Ako silno {to} počul odosielateľa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Ako silno {to} počul {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Ako paket označuje odosielateľa. 1 bajt je prvý bajt kľúča odosielateľa, Kľúč je celý verejný kľúč. Kombinuj ľubovoľne.",
     "_ai": true,
@@ -16124,6 +16164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "Zmerané pomocou trace",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Namerané, nepočuté",
     "_ai": true,
@@ -18880,10 +18925,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "V tomto okne nie sú pre tento trace žiadne pakety",
+    "value": "Žiadne pakety pre tento trace za posledných 14 dní",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "V tomto okne nie sú pakety počuté bez cesty",
@@ -19419,6 +19463,11 @@
     "value": "V tomto okne nie je časová os.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "V tomto období žiadne trace",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "V tomto okne nie sú žiadne správy s transportným smerovaním.",
@@ -21611,10 +21660,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Jeden riadok na trace, obnovuje sa každých 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Jedna sekunda ukáže {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Jeden trace z posledných 90 dní.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "Jedna hodnota každého observera, vedľa seba",
@@ -23740,6 +23799,11 @@
     "value": "Vyber väčšiu oblasť v časti Ďalšie filtre alebo inú metriku.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Vyber dlhšie obdobie alebo iné miesto v hornej lište.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "Vyber názov a adresu. Začneš vo svojej konzole a návštevníci uvidia stránku až po jej zverejnení.",
@@ -31326,6 +31390,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "Otestované spojenia",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Testujeme. Trvá to najviac 15 sekúnd.",
     "_ai": true,
@@ -32501,6 +32570,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "Medián z {n} hodnôt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Mesh",
     "_ai": true,
@@ -32636,6 +32710,11 @@
     "value": "Najnovšie rámce v tomto okne, zoskupené do sérií: rámce jedného druhu, jedného odosielateľa a jedného bloku. Otvor sériu a uvidíš jej rámce. Otvor rámec a uvidíš, kto ho počul.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Najnovšia hodnota. Od 3 hodnôt sa ukazuje medián.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "Ďalšie stretnutie je {date}: {name}.",
@@ -33427,6 +33506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Začiatok kľúča. Nezodpovedá mu práve jeden repeater, preto nemá meno.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Stav sa riadi tvojím filtrom, ak to report dovolí, inak počíta celý mesh. Niektoré reporty majú vlastné obdobie. „prehľad“ znamená, že tento report nič nepočíta. „málo dát“ znamená, že sa tu zachytilo príliš málo na posúdenie.",
     "_ai": true,
@@ -33526,6 +33610,11 @@
     "value": "Top 5",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Trace mohol aj tak doraziť: žiadny observer nezachytil jeho návrat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Obojsmerný podiel {name} bol o {d} percentuálnych bodov {word} ako podiel {other}.",
@@ -33781,6 +33870,11 @@
     "value": "Tieto žiadosti neuvádzali poskytovateľa, preto nepatria k žiadnemu spojeniu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Tieto trace pokračovali cez iný repeater, takže sa nevrátili priamo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "Nesú celú produkčnú stránku. A ďakujeme aj tebe, pilovali, za hosting servera, na ktorom všetko najprv testujeme. Bez týchto dvoch by táto stránka nebola.",
@@ -34397,6 +34491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "Tento trace tu nie je",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Tento pohľad je v pláne a ešte nie je hotový.",
     "_ai": true,
@@ -34947,10 +35046,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Trasovanie",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Trace zostávajú 90 dní. Zruš filter a uvidíš najnovšie.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "Trasujem cestu...",
@@ -39442,6 +39551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "späť",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "späť {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "batéria",
     "_ai": true,
@@ -39594,6 +39713,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "bajty",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "vrátil sa",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40662,6 +40786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "ako silno sa navzájom počujú, zmerané pomocou trace, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "ako sieť rastie",
     "_ai": true,
@@ -41561,6 +41690,11 @@
     "value": "bez odpovede",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "no answer heard": {
+    "value": "žiadna odpoveď",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "bez vlastnej oblasti",
@@ -43198,6 +43332,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "trasa sa nedá prečítať",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "trasy",
     "_ai": true,
@@ -43613,6 +43752,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "otestované jedným smerom",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "textové pravidlo",
     "_ai": true,
@@ -43940,6 +44084,21 @@
   },
   "the {n} with the most": {
     "value": "{n} s najviac",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "tam",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "tam {there} · späť {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "tam {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47377,6 +47536,11 @@
     "value": "{n} z {m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "vrátilo sa {n} z {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} z {total}",

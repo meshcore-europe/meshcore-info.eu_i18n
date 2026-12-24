@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Тест без відповіді усе ж міг дійти: жоден спостерігач не почув, як він повертається.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Товща лінія означає більше прийомів.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Інструмент для Windows і Linux, який під'єднується до твого радіо-компаньйона. Він показує, скільки трафіку несуть ретранслятори поруч, за регіоном, типом повідомлення і каналом. Також він знаходить пакети, що ходять по колу, і малює маршрути на карті. Дані пакетів залишаються на твоєму комп'ютері. Безкоштовно для приватного некомерційного використання.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Trace це тестовий пакет. Кожен ретранслятор на маршруті записує, наскільки сильно він почув попередній.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Налаштована антена й короткий кабель дають більше дальності, ніж додаткова потужність. Перевір антену свого компаньйона, а для ретранслятора обери, під'єднай і встанови антену.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "Усі trace цього вузла →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Усі типи",
     "_ai": true,
@@ -2939,6 +2954,11 @@
     "value": "Спостерігач отримує сторінку, щойно надсилає дані, але сторінка його вузла з'являється лише після того, як ми почуємо його анонс. Анонс – це повідомлення, яким вузол повідомляє, що він існує. Надішли flood-анонс із вузла і перевір за кілька хвилин.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Спостерігач почув trace після останнього ретранслятора маршруту.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "Спостерігач чує пакет у радіоефірі.",
@@ -8388,6 +8408,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Кожен блок це один тест, від старого до нового.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Кожен блок це один тест, від старого до нового: останні {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Кожна дошка рахує одну міру. Загальне місце ретранслятора: середнє його місць на інших дошках ретрансляторів. Рядки з однаковим номером ділять місце.",
     "_ai": true,
@@ -12593,6 +12623,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Наскільки сильно {to} почув відправника.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Наскільки сильно {to} почув {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Як пакет називає свого відправника. 1 byte означає перший байт ключа відправника, Key означає весь публічний ключ. Можна поєднувати будь-які.",
     "_ai": true,
@@ -16124,6 +16164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "Виміряно за допомогою trace",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Виміряно, не почуто",
     "_ai": true,
@@ -18880,10 +18925,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "У цьому вікні немає пакетів для цього trace",
+    "value": "Немає пакетів для цього trace за останні 14 днів",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "У цьому проміжку немає пакетів, почутих без шляху",
@@ -19419,6 +19463,11 @@
     "value": "Немає часової шкали в цьому вікні.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "Немає trace за цей період",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "Немає повідомлень з транспортною маршрутизацією в цьому вікні.",
@@ -21611,10 +21660,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Один рядок на trace, оновлюється кожні 30 с.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Одна секунда показує {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Один trace за останні 90 днів.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "Одне значення кожного спостерігача, поруч",
@@ -23740,6 +23799,11 @@
     "value": "Вибери більшу область у «Більше фільтрів» або іншу метрику.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Вибери довший період або інше місце у верхній панелі.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "Вибери назву й адресу. Ти починаєш у своїй консолі, а відвідувачі побачать сайт лише після того, як ти його опублікуєш.",
@@ -31326,6 +31390,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "Перевірені зв'язки",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Перевіряємо. Це триває щонайбільше 15 секунд.",
     "_ai": true,
@@ -32501,6 +32570,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "Медіана {n} значень.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Мережа",
     "_ai": true,
@@ -32636,6 +32710,11 @@
     "value": "Найновіші кадри в цьому вікні, згорнуті в серії: кадри одного типу, одного відправника й одного блоку. Відкрий серію, щоб побачити її кадри. Відкрий кадр, щоб побачити, хто його почув.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Найновіше значення. Від 3 значень показуємо медіану.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "Наступна зустріч {date}: {name}.",
@@ -33427,6 +33506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Початок ключа. Йому не відповідає рівно один ретранслятор, тому назви немає.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Статус враховує твій фільтр, де звіт це вміє. Інакше він рахує всю мережу. Деякі звіти мають власний період. «перегляд» означає, що цей звіт не дає підрахунку. «замало даних» означає, що тут почули замало, щоб оцінити.",
     "_ai": true,
@@ -33526,6 +33610,11 @@
     "value": "Топ-5",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Trace усе ж міг дійти: жоден спостерігач не почув, як він повертається.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Двостороння частка {name} була на {d} процентних пунктів {word}, ніж у {other}.",
@@ -33781,6 +33870,11 @@
     "value": "Ці запити не називали постачальника, тому не належать жодному з'єднанню.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Ці trace пішли далі через інший ретранслятор, тому не повернулися напряму.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "Вони тримають увесь робочий сайт. І дякуємо тобі, pilovali, за хостинг сервера, на якому ми спершу все тестуємо. Без цих двох цього сайту не було б.",
@@ -34397,6 +34491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "Цього trace тут немає",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Цей перегляд заплановано, але ще не створено.",
     "_ai": true,
@@ -34947,10 +35046,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Трасування",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Trace зберігаються 90 днів. Скинь фільтр, щоб побачити найновіші.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "Трасую маршрут...",
@@ -39442,6 +39551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "назад",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "назад {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "батарея",
     "_ai": true,
@@ -39594,6 +39713,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "байти",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "повернувся",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40662,6 +40786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "наскільки сильно вони чують один одного, виміряно за допомогою trace, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "як росте мережа",
     "_ai": true,
@@ -41561,6 +41690,11 @@
     "value": "немає відповіді",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "no answer heard": {
+    "value": "відповіді не чути",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "немає власної області",
@@ -43198,6 +43332,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "маршрут не прочитати",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "маршрути",
     "_ai": true,
@@ -43613,6 +43752,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "перевірено в один бік",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "правило тексту",
     "_ai": true,
@@ -43940,6 +44084,21 @@
   },
   "the {n} with the most": {
     "value": "{n} із найбільшою",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "туди",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "туди {there} · назад {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "туди {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47377,6 +47536,11 @@
     "value": "{n} з {m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "повернулося {n} з {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} з {total}",

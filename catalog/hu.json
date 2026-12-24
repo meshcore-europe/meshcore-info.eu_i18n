@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Egy válasz nélküli teszt is megérkezhetett: egyetlen megfigyelő sem hallotta visszaérni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "A vastagabb vonal több vételt jelent.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Windowsos és linuxos eszköz, amely a companion rádiódhoz csatlakozik. Megmutatja, melyik közeli átjátszó mekkora forgalmat visz, régió, üzenettípus és csatorna szerint. Megtalálja a körbe járó csomagokat is, és térképre rajzolja az útvonalakat. A csomagadatok a gépeden maradnak. Magáncélra, nem kereskedelmi használatra ingyenes.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "A trace egy tesztcsomag. Az útvonal minden átjátszója felírja, milyen erősen hallotta az előzőt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Egy hangolt antenna és egy rövid kábel több hatótávot ad, mint a nagyobb teljesítmény. Ellenőrizd a companion eszközöd antennáját, és válassz, csatlakoztass és szerelj fel egyet egy átjátszóhoz.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "A csomópont összes trace-e →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Minden típus",
     "_ai": true,
@@ -2939,6 +2954,11 @@
     "value": "Egy megfigyelőnek az első feltöltéskor lesz oldala, de a csomópont-oldala csak akkor jelenik meg, ha hallunk egy általa küldött advertet. Az advert az az üzenet, amellyel egy csomópont jelzi, hogy létezik. Küldj flood advertet a csomópontról, és nézz vissza pár perc múlva.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Egy megfigyelő hallotta a trace-t az útvonal utolsó átjátszója után.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "Egy megfigyelő meghall egy csomagot a rádión.",
@@ -8388,6 +8408,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Minden kocka egy teszt, a régitől az újig.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Minden kocka egy teszt, a régitől az újig: az utolsó {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Minden tábla egy mérőszámot számol. Egy átjátszó összesített helye a többi átjátszótáblán elért helyeinek átlaga. Az azonos számú sorok osztoznak egy helyen.",
     "_ai": true,
@@ -12593,6 +12623,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Milyen erősen hallotta {to} a küldőt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Milyen erősen hallotta {to} ezt: {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Így nevezi meg a csomag a küldőjét. Az 1 bájt a küldő kulcsának első bájtja, a Kulcs a teljes nyilvános kulcs. Bármelyik kombinálható.",
     "_ai": true,
@@ -16124,6 +16164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "Trace-ekkel mérve",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Mérve, nem hallották",
     "_ai": true,
@@ -18880,10 +18925,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Ebben az időablakban nincs csomag ehhez a trace-hez",
+    "value": "Nincs csomag ehhez a trace-hez az elmúlt 14 napból",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Ebben az időablakban nem hallottak útvonal nélküli csomagot",
@@ -19419,6 +19463,11 @@
     "value": "Ebben az ablakban nincs idővonal.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "Nincs trace ebben az időszakban",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "Ebben az ablakban nincs transport-útvonalú üzenet.",
@@ -21611,10 +21660,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Trace-enként egy sor, 30 s-onként frissül.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Egy másodperc {amount} időt mutat.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Egyetlen trace az elmúlt 90 napból.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "Minden megfigyelő egy értéke, egymás mellett",
@@ -23740,6 +23799,11 @@
     "value": "Válassz nagyobb területet a További szűrők alatt, vagy másik mérőszámot.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Válassz hosszabb időszakot vagy másik helyet a felső sávban.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "Válassz nevet és címet. A konzolodban kezdesz, és a látogatók csak a közzététel után látják az oldaladat.",
@@ -31326,6 +31390,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "Tesztelt kapcsolatok",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Tesztelés. Ez legfeljebb 15 másodpercig tart.",
     "_ai": true,
@@ -32501,6 +32570,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "{n} érték mediánja.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "A mesh",
     "_ai": true,
@@ -32636,6 +32710,11 @@
     "value": "Az ebben az időablakban érkezett legújabb keretek, sorozatokba vonva: egy sorozat azonos fajtájú, azonos küldőtől és azonos blokkból érkező keretekből áll. Nyiss meg egy sorozatot a keretei megtekintéséhez, és nyiss meg egy keretet, hogy lásd, ki hallotta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "A legújabb érték. 3 értéktől a mediánt mutatja.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "A következő találkozó: {date}, {name}.",
@@ -33427,6 +33506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Egy kulcs eleje. Nem pontosan egy átjátszó illik rá, ezért nincs neve.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Az állapot követi a szűrődet, ahol a jelentés tudja, különben a teljes mesht számolja. Néhány jelentésnek saját időszaka van. A „nézet” azt jelenti, hogy ez a jelentés nem ad számot. A „kevés adat” azt jelenti, hogy itt túl kevés hallatszott az értékeléshez.",
     "_ai": true,
@@ -33526,6 +33610,11 @@
     "value": "Az első 5",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "A trace ettől még megérkezhetett: egyetlen megfigyelő sem hallotta visszaérni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "{name} kétirányú aránya {d} százalékponttal {word} volt, mint {other} kétirányú aránya.",
@@ -33781,6 +33870,11 @@
     "value": "Ezek a kérések nem neveztek meg szolgáltatót, ezért egyik kapcsolathoz sem tartoznak.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Ezek a trace-ek egy másik átjátszón mentek tovább, így nem közvetlenül értek vissza.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "Ők viszik az egész éles oldalt. És köszönjük, pilovali, hogy te hosztolod a szervert, amelyen először mindent tesztelünk. E kettő nélkül ez az oldal nem létezne.",
@@ -34397,6 +34491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "Ez a trace nincs itt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Ez a nézet tervben van, de még nem készült el.",
     "_ai": true,
@@ -34947,10 +35046,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Nyomkövetések",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "A trace-ek 90 napig maradnak meg. Töröld a szűrőt, hogy a legújabbakat lásd.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "Útvonal nyomkövetése...",
@@ -39442,6 +39551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "vissza",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "vissza {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "akkumulátor",
     "_ai": true,
@@ -39594,6 +39713,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "bájt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "visszaért",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40662,6 +40786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "milyen erősen hallják egymást, trace-ekkel mérve, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "hogyan nő a hálózat",
     "_ai": true,
@@ -41561,6 +41690,11 @@
     "value": "nincs válasz",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "no answer heard": {
+    "value": "nem hallatszott válasz",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "nincs saját területe",
@@ -43198,6 +43332,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "az útvonal nem olvasható",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "útvonal",
     "_ai": true,
@@ -43613,6 +43752,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "egy irányban tesztelve",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "szövegszabály",
     "_ai": true,
@@ -43940,6 +44084,21 @@
   },
   "the {n} with the most": {
     "value": "a(z) {n} legtöbb memóriájú",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "oda",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "oda {there} · vissza {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "oda {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47377,6 +47536,11 @@
     "value": "{n} / {m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "{m} közül {n} visszaért",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} / {total}",

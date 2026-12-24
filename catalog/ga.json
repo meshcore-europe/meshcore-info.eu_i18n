@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "B'fhéidir gur shroich tástáil gan freagra mar sin féin: níor chuala aon bhreathnóir ag teacht ar ais í.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Ciallaíonn líne níos tiubha níos mó glacthaí.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Uirlis do Windows agus Linux a cheanglaíonn le do raidió compánach. Taispeánann sí cé mhéad tráchta a iompraíonn gach athsheoltóir in aice leat, de réir réigiúin, cineál teachtaireachta agus cainéil. Aimsíonn sí freisin paicéid a théann i lúb agus tarraingíonn sí bealaí ar léarscáil. Fanann sonraí na bpaicéad ar do ríomhaire. Saor in aisce d'úsáid phríobháideach neamhthráchtála.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Is paicéad tástála é rian. Scríobhann gach athsheoltóir ar a bhealach cé chomh láidir agus a chuala sé an ceann roimhe.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Faigheann aeróg thiúnta agus cábla gearr níos mó raoin ná cumhacht bhreise. Seiceáil an aeróg ar do companion, agus roghnaigh, ceangail agus feistigh ceann d'athsheoltóir.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All traces of this node →": {
+    "value": "Gach rian don nód seo →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Gach cineál",
     "_ai": true,
@@ -2937,6 +2952,11 @@
   },
   "An observer has a page as soon as it uploads, but its node page appears only after we hear an advert it sent. An advert is the message a node sends to say it exists. Send a flood advert from the node and check back in a few minutes.": {
     "value": "Bíonn leathanach ag breathnóir chomh luath agus a uaslódálann sé, ach ní thagann leathanach a nóid ach nuair a chloisimid fógra a sheol sé. Is é fógra an teachtaireacht a sheolann nód chun a rá go bhfuil sé ann. Seol fógra tuile ón nód agus féach arís i gceann cúpla nóiméad.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Chuala breathnóir an rian tar éis an athsheoltóra dheireanaigh ar a bhealach.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -8383,6 +8403,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Is tástáil é gach bloc, ón sean go dtí an nua.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Is tástáil é gach bloc, ón sean go dtí an nua: na {n} is déanaí.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Comhairíonn gach clár tomhas amháin. Is é áit iomlán athsheoltóra meán a áiteanna ar na cláir athsheoltóra eile. Tá an áit chéanna ag sraitheanna leis an uimhir chéanna.",
     "_ai": true,
@@ -12588,6 +12618,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Cé chomh láidir agus a chuala {to} an seoltóir.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Cé chomh láidir agus a chuala {to} {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Conas a ainmníonn an paicéad a sheoltóir. Is é 1 bheart an chéad bheart d'eochair an tseoltóra, is é Eochair an eochair phoiblí ar fad. Is féidir aon cheann a chomhcheangal.",
     "_ai": true,
@@ -16119,6 +16159,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured with traces": {
+    "value": "Tomhaiste le rianta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Tomhaiste, gan cloisteáil",
     "_ai": true,
@@ -18875,10 +18920,9 @@
     "_seeded": "2026-12-24"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Níl aon phaicéid don rian seo san fhuinneog",
+    "value": "Níl aon phaicéad don rian seo sna 14 lá seo caite",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Níor chualathas aon phaicéad gan conair san fhuinneog seo",
@@ -19412,6 +19456,11 @@
   },
   "No timeline in this window.": {
     "value": "Gan amlíne san fhuinneog seo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No traces in this period": {
+    "value": "Níl aon rian sa tréimhse seo",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21606,8 +21655,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Ró amháin do gach rian, athnuaite gach 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Taispeánann soicind amháin {amount}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Rian amháin, ó na 90 lá seo caite.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23733,6 +23792,11 @@
   },
   "Pick a larger area under More filters, or another metric.": {
     "value": "Roghnaigh limistéar níos mó faoi Tuilleadh scagairí, nó méadrach eile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Roghnaigh tréimhse níos faide nó áit eile sa bharra barr.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -31321,6 +31385,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Tested links": {
+    "value": "Naisc thástáilte",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Ag tástáil. Tógann sé seo 15 soicind ar a mhéad.",
     "_ai": true,
@@ -32496,6 +32565,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The median of {n} values.": {
+    "value": "Airmheán {n} luach.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "An mogalra",
     "_ai": true,
@@ -32629,6 +32703,11 @@
   },
   "The newest frames in this window, folded into runs: frames of one kind, one sender and one block. Open a run to see its frames, and open a frame to see who heard it.": {
     "value": "Na frámaí is nuaí san fhuinneog seo, fillte ina sraitheanna: frámaí den chineál céanna, ón seoltóir céanna agus ón mbloc céanna. Oscail sraith chun a frámaí a fheiceáil, agus oscail fráma chun a fheiceáil cé a chuala é.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "An luach is nuaí. Ó 3 luach ar aghaidh, taispeántar an t-airmheán.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33422,6 +33501,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Tús eochrach. Ní hionann é agus athsheoltóir amháin ar leith, mar sin níl ainm air.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Leanann an stádas do scagaire nuair is féidir leis an tuarascáil. Mura féidir, comhaireann sé an mogalra ar fad. Coinníonn roinnt tuarascálacha a dtréimhse féin. Ciallaíonn “féach” nach dtugann an tuarascáil seo aon chomhaireamh. Ciallaíonn “ró-bheagán sonraí” gur chualathas ró-bheagán anseo le breith a thabhairt.",
     "_ai": true,
@@ -33519,6 +33603,11 @@
   },
   "The top 5": {
     "value": "An 5 is fearr",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "B'fhéidir gur shroich an rian mar sin féin: níor chuala aon bhreathnóir ag teacht ar ais é.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33774,6 +33863,11 @@
   },
   "These requests named no provider, so they belong to no connection.": {
     "value": "Níor luaigh na hiarratais seo aon soláthraí, mar sin ní bhaineann siad le ceangal ar bith.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Chuaigh na rianta seo ar aghaidh trí athsheoltóir eile, mar sin níor tháinig siad díreach ar ais.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -34392,6 +34486,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This trace is not here": {
+    "value": "Níl an rian seo anseo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Tá an t-amharc seo beartaithe agus níl sé tógtha fós.",
     "_ai": true,
@@ -34942,8 +35041,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Trace {tag}": {
+    "value": "Rian {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Rianta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Fanann rianta ar feadh 90 lá. Glan an scagaire chun na cinn is nuaí a fheiceáil.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39437,6 +39546,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back": {
+    "value": "ar ais",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "ar ais {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "ceallra",
     "_ai": true,
@@ -39589,6 +39708,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "bearta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "tháinig ar ais",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40657,6 +40781,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "cé chomh láidir agus a chloiseann siad a chéile, tomhaiste le rianta, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "conas a fhásann an líonra",
     "_ai": true,
@@ -41556,6 +41685,11 @@
     "value": "gan freagra",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "no answer heard": {
+    "value": "níor chualathas freagra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "gan ceantar dá chuid féin",
@@ -43193,6 +43327,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "route cannot be read": {
+    "value": "ní féidir an bealach a léamh",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "bealaí",
     "_ai": true,
@@ -43608,6 +43747,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "tástáilte i dtreo amháin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "riail téacs",
     "_ai": true,
@@ -43935,6 +44079,21 @@
   },
   "the {n} with the most": {
     "value": "na {n} is mó",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "anonn",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "anonn {there} · ar ais {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "anonn {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47370,6 +47529,11 @@
   },
   "{n} of {m}": {
     "value": "{n} as {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} of {m} came back": {
+    "value": "tháinig {n} as {m} ar ais",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

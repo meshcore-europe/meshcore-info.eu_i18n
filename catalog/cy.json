@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Efallai fod prawf heb ateb wedi cyrraedd er hynny: ni chlywodd unrhyw arsylwr hwn yn dod yn ôl.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Mae llinell fwy trwchus yn golygu mwy o dderbyniadau.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Teclyn ar gyfer Windows a Linux sy'n cysylltu â dy radio cydymaith ac yn dangos faint o draffig mae'r ailadroddyddion yn agos atat yn ei gario, fesul rhanbarth, math o neges a sianel. Mae hefyd yn dod o hyd i becynnau sy'n mynd mewn cylch ac yn llunio llwybrau ar fap. Mae data'r pecynnau yn aros ar dy gyfrifiadur. Am ddim at ddefnydd preifat, anfasnachol.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Pecyn prawf yw olrhain. Mae pob ailadroddydd ar ei lwybr yn nodi pa mor gryf y clywodd yr un o'i flaen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Mae erial wedi'i thiwnio a chebl byr yn rhoi mwy o gyrhaeddiad na phŵer ychwanegol. Gwiria'r erial ar dy gydymaith, a dewisa, cysyllta a gosoda un ar gyfer ailadroddydd.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All traces of this node →": {
+    "value": "Pob olrhain ar gyfer y nod hwn →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Pob math",
     "_ai": true,
@@ -2937,6 +2952,11 @@
   },
   "An observer has a page as soon as it uploads, but its node page appears only after we hear an advert it sent. An advert is the message a node sends to say it exists. Send a flood advert from the node and check back in a few minutes.": {
     "value": "Mae gan arsylwr dudalen cyn gynted ag y mae'n uwchlwytho, ond dim ond ar ôl i ni glywed advert a anfonodd y mae tudalen ei nod yn ymddangos. Advert yw'r neges mae nod yn ei hanfon i ddweud ei fod yn bodoli. Anfona advert gorlif o'r nod a gwiria eto ymhen ychydig funudau.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Clywodd arsylwr yr olrhain ar ôl ailadroddydd olaf ei lwybr.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -8383,6 +8403,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Prawf yw pob bloc, o'r hen i'r newydd.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Prawf yw pob bloc, o'r hen i'r newydd: y {n} diwethaf.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Mae pob bwrdd yn cyfrif un mesur. Safle cyffredinol ailadroddydd yw cyfartaledd ei safleoedd ar y byrddau ailadroddydd eraill. Mae rhesi gyda'r un rhif yn rhannu safle.",
     "_ai": true,
@@ -12588,6 +12618,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Pa mor gryf y clywodd {to} yr anfonwr.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Pa mor gryf y clywodd {to} {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Sut mae'r pecyn yn enwi ei anfonwr. 1 beit yw beit cyntaf allwedd yr anfonwr, Allwedd yw'r allwedd gyhoeddus gyfan. Cyfuna unrhyw rai.",
     "_ai": true,
@@ -16119,6 +16159,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured with traces": {
+    "value": "Wedi'i fesur ag olrheiniadau",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Wedi'i fesur, heb ei glywed",
     "_ai": true,
@@ -18875,10 +18920,9 @@
     "_seeded": "2026-12-24"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Dim pecynnau ar gyfer yr olrhain hwn yn y cyfnod",
+    "value": "Dim pecynnau ar gyfer yr olrhain hwn yn y 14 diwrnod diwethaf",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Dim pecynnau wedi'u clywed heb lwybr yn y ffenestr hon",
@@ -19412,6 +19456,11 @@
   },
   "No timeline in this window.": {
     "value": "Dim llinell amser yn y cyfnod hwn.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No traces in this period": {
+    "value": "Dim olrheiniadau yn y cyfnod hwn",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21606,8 +21655,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Un rhes i bob olrhain, wedi'i hadnewyddu bob 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Mae un eiliad yn dangos {amount}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Un olrhain, o'r 90 diwrnod diwethaf.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23733,6 +23792,11 @@
   },
   "Pick a larger area under More filters, or another metric.": {
     "value": "Dewisa ardal fwy o dan Mwy o hidlyddion, neu fetrig arall.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Dewis gyfnod hirach neu le arall yn y bar uchaf.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -31321,6 +31385,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Tested links": {
+    "value": "Cysylltiadau wedi'u profi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Yn profi. Mae hyn yn cymryd 15 eiliad ar y mwyaf.",
     "_ai": true,
@@ -32496,6 +32565,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The median of {n} values.": {
+    "value": "Canolrif {n} gwerth.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Y rhwyll",
     "_ai": true,
@@ -32629,6 +32703,11 @@
   },
   "The newest frames in this window, folded into runs: frames of one kind, one sender and one block. Open a run to see its frames, and open a frame to see who heard it.": {
     "value": "Y fframiau diweddaraf yn y cyfnod hwn, wedi'u plygu'n rhediadau: fframiau o un math, un anfonwr ac un bloc. Agor rediad i weld ei fframiau, ac agor ffrâm i weld pwy a'i clywodd.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Y gwerth diweddaraf. O 3 gwerth ymlaen, dyma'r canolrif.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33422,6 +33501,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Dechrau allwedd. Does dim un ailadroddydd yn unig yn cyfateb, felly does dim enw.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Mae'r statws yn dilyn dy hidlydd lle gall yr adroddiad, fel arall mae'n cyfrif y rhwyll gyfan. Mae gan rai adroddiadau eu cyfnod eu hunain. Mae “gweld” yn golygu nad yw'r adroddiad hwn yn rhoi cyfrif. Mae “rhy ychydig o ddata” yn golygu bod rhy ychydig wedi'i glywed yma i farnu.",
     "_ai": true,
@@ -33519,6 +33603,11 @@
   },
   "The top 5": {
     "value": "Y 5 uchaf",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Efallai fod yr olrhain wedi cyrraedd er hynny: ni chlywodd unrhyw arsylwr hwn yn dod yn ôl.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33774,6 +33863,11 @@
   },
   "These requests named no provider, so they belong to no connection.": {
     "value": "Nid enwodd y ceisiadau hyn ddarparwr, felly nid ydynt yn perthyn i unrhyw gysylltiad.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Aeth yr olrheiniadau hyn ymlaen drwy ailadroddydd arall, felly ddaethon nhw ddim yn syth yn ôl.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -34392,6 +34486,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This trace is not here": {
+    "value": "Dydy'r olrhain hwn ddim yma",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Mae'r olwg hon wedi'i chynllunio ond heb ei hadeiladu eto.",
     "_ai": true,
@@ -34942,8 +35041,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Trace {tag}": {
+    "value": "Olrhain {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Olrheiniau",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Mae olrheiniadau'n aros am 90 diwrnod. Clirio'r hidlydd i weld y rhai diweddaraf.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39437,6 +39546,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back": {
+    "value": "yn ôl",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "yn ôl {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "batri",
     "_ai": true,
@@ -39589,6 +39708,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "beitiau",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "daeth yn ôl",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40657,6 +40781,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "pa mor gryf maen nhw'n clywed ei gilydd, wedi'i fesur ag olrheiniadau, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "sut mae'r rhwydwaith yn tyfu",
     "_ai": true,
@@ -41556,6 +41685,11 @@
     "value": "dim ateb",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "no answer heard": {
+    "value": "dim ateb wedi'i glywed",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "dim ardal ei hun",
@@ -43193,6 +43327,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "route cannot be read": {
+    "value": "does dim modd darllen y llwybr",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "llwybrau",
     "_ai": true,
@@ -43608,6 +43747,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "wedi'i brofi un ffordd",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "rheol testun",
     "_ai": true,
@@ -43935,6 +44079,21 @@
   },
   "the {n} with the most": {
     "value": "y {n} gyda'r mwyaf",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "yno",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "yno {there} · yn ôl {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "yno {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47370,6 +47529,11 @@
   },
   "{n} of {m}": {
     "value": "{n} o {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} of {m} came back": {
+    "value": "daeth {n} o {m} yn ôl",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

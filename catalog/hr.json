@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Test bez odgovora ipak je mogao stići: nijedan observer nije čuo da se vraća.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Deblja linija znači više prijema.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Alat za Windows i Linux koji se spaja na tvoj companion radio. Pokazuje koliko prometa nose repetitori u tvojoj blizini, po regiji, vrsti poruke i kanalu. Također pronalazi pakete koji kruže u petlji i crta rute na karti. Podaci o paketima ostaju na tvom računalu. Besplatno za privatnu, nekomercijalnu upotrebu.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Trace je testni paket. Svaki repetitor na ruti zapisuje koliko je jako čuo prethodnog.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Podešena antena i kratak kabel daju veći domet od dodatne snage. Provjeri antenu na svom companionu, a za repetitor je odaberi, spoji i montiraj.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "Svi traceovi ovog čvora →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Sve vrste",
     "_ai": true,
@@ -2939,6 +2954,11 @@
     "value": "Observer ima stranicu čim nešto pošalje, ali stranica njegovog čvora pojavi se tek kad čujemo advert koji je poslao. Advert je poruka kojom čvor javlja da postoji. Pošalji flood advert s čvora i provjeri ponovno za nekoliko minuta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Observer je čuo trace nakon zadnjeg repetitora na ruti.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "Observer čuje paket na radiju.",
@@ -8388,6 +8408,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Svaki blok je jedan test, od starog prema novom.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Svaki blok je jedan test, od starog prema novom: zadnjih {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Svaka ploča broji jednu mjeru. Ukupno mjesto repetitora je prosjek njegovih mjesta na ostalim pločama repetitora. Redovi s istim brojem dijele mjesto.",
     "_ai": true,
@@ -12593,6 +12623,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Koliko je jako {to} čuo pošiljatelja.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Koliko je jako {to} čuo {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Kako paket imenuje svog pošiljatelja. 1 bajt je prvi bajt pošiljateljeva ključa, Ključ je cijeli javni ključ. Kombiniraj po želji.",
     "_ai": true,
@@ -16124,6 +16164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "Izmjereno traceovima",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Izmjereno, nije čut",
     "_ai": true,
@@ -18880,10 +18925,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Nema paketa za ovaj trace u razdoblju",
+    "value": "Nema paketa za ovaj trace u zadnjih 14 dana",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Nema paketa čuvenih bez puta u ovom razdoblju",
@@ -19419,6 +19463,11 @@
     "value": "Nema vremenske crte u ovom prozoru.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "Nema traceova u ovom razdoblju",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "Nema poruka s transportnim usmjeravanjem u ovom prozoru.",
@@ -21611,10 +21660,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Jedan redak po traceu, osvježava se svakih 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Jedna sekunda prikazuje {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Jedan trace, iz zadnjih 90 dana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "Jedna vrijednost svakog observera, jedna uz drugu",
@@ -23740,6 +23799,11 @@
     "value": "Odaberi veće područje pod Više filtera ili drugu metriku.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Odaberi dulje razdoblje ili drugo mjesto u gornjoj traci.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "Odaberi ime i adresu. Počinješ u svojoj konzoli, a posjetitelji vide tvoju stranicu tek kad je objaviš.",
@@ -31326,6 +31390,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "Testirane veze",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Testiramo. To traje najviše 15 sekundi.",
     "_ai": true,
@@ -32501,6 +32570,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "Medijan od {n} vrijednosti.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Mesh",
     "_ai": true,
@@ -32636,6 +32710,11 @@
     "value": "Najnoviji okviri u ovom razdoblju, složeni u nizove: okviri iste vrste, istog pošiljatelja i istog bloka. Otvori niz da vidiš njegove okvire, a otvori okvir da vidiš tko ga je čuo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Najnovija vrijednost. Od 3 vrijednosti nadalje prikazuje se medijan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "Sljedeći susret je {date}: {name}.",
@@ -33427,6 +33506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Početak ključa. Ne odgovara mu točno jedan repetitor, pa nema ime.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Status prati tvoj filtar gdje izvještaj to može, inače broji cijeli mesh. Neki izvještaji imaju vlastito razdoblje. „pregled” znači da ovaj izvještaj ne daje broj. „premalo podataka” znači da se ovdje čulo premalo za procjenu.",
     "_ai": true,
@@ -33526,6 +33610,11 @@
     "value": "Prvih 5",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Trace je ipak mogao stići: nijedan observer nije čuo da se vraća.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Dvosmjerni udio od {name} bio je {d} postotnih bodova {word} nego od {other}.",
@@ -33781,6 +33870,11 @@
     "value": "Ovi zahtjevi nisu naveli pružatelja, pa ne pripadaju nijednoj vezi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Ovi traceovi nastavili su preko drugog repetitora, pa se nisu vratili izravno.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "Oni nose cijelu produkcijsku stranicu. I hvala ti, pilovali, što hostaš poslužitelj na kojem sve prvo testiramo. Bez ovih dvoje ove stranice ne bi bilo.",
@@ -34397,6 +34491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "Ovaj trace nije ovdje",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Ovaj pregled je planiran i još nije izrađen.",
     "_ai": true,
@@ -34947,10 +35046,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Trace",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Traceovi ostaju 90 dana. Očisti filtar da vidiš najnovije.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "Pratim put...",
@@ -39442,6 +39551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "natrag",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "natrag {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "baterija",
     "_ai": true,
@@ -39594,6 +39713,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "bajtovi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "vratio se",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40662,6 +40786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "koliko se jako međusobno čuju, izmjereno traceovima, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "kako mreža raste",
     "_ai": true,
@@ -41561,6 +41690,11 @@
     "value": "nema odgovora",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "no answer heard": {
+    "value": "nije se čuo odgovor",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "nema vlastito područje",
@@ -43198,6 +43332,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "rutu nije moguće pročitati",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "rute",
     "_ai": true,
@@ -43613,6 +43752,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "testirano u jednom smjeru",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "pravilo teksta",
     "_ai": true,
@@ -43940,6 +44084,21 @@
   },
   "the {n} with the most": {
     "value": "{n} s najviše",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "tamo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "tamo {there} · natrag {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "tamo {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47377,6 +47536,11 @@
     "value": "{n} od {m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "vratilo se {n} od {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} od {total}",

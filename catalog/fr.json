@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Un test sans réponse est peut-être quand même arrivé : aucun observateur ne l'a entendu revenir.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Une ligne plus épaisse indique plus de réceptions.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Un outil pour Windows et Linux qui se connecte à ta radio companion. Il montre quels répéteurs près de toi transportent combien de trafic, par région, type de message et canal. Il repère aussi les paquets qui tournent en boucle et trace les routes sur une carte. Les données des paquets restent sur ton ordinateur. Gratuit pour un usage privé et non commercial.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Une trace est un paquet de test. Chaque répéteur de sa route note avec quelle force il a entendu le précédent.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Une antenne bien accordée et un câble court t'apportent plus de portée qu'un surplus de puissance. Vérifie l'antenne de ton compagnon. Pour un répéteur, choisis-en une, branche-la et installe-la.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "Toutes les traces de ce nœud →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Tous les types",
     "_ai": true,
@@ -2944,6 +2959,11 @@
     "value": "Un observateur a une page dès son premier envoi, mais sa page de nœud n'apparaît qu'une fois que nous avons entendu une annonce de sa part. Une annonce est le message qu'un nœud envoie pour signaler qu'il existe. Envoie une annonce en diffusion depuis le nœud et reviens dans quelques minutes.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Un observateur a entendu la trace après le dernier répéteur de sa route.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "Un observateur entend un paquet à la radio.",
@@ -8418,6 +8438,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Chaque bloc est un test, du plus ancien au plus récent.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Chaque bloc est un test, du plus ancien au plus récent : les {n} derniers.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Chaque classement compte une mesure. La place globale d'un répéteur est la moyenne de ses places dans les autres classements de répéteurs. Les lignes au même nombre partagent une place.",
     "_ai": true,
@@ -12623,6 +12653,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Avec quelle force {to} a entendu l'expéditeur.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Avec quelle force {to} a entendu {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Comment le paquet désigne son expéditeur. 1 octet est le premier octet de la clé de l'expéditeur, Clé est la clé publique entière. Combine librement.",
     "_ai": true,
@@ -16179,6 +16219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "Mesuré avec des traces",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Mesuré, pas entendu",
     "_ai": true,
@@ -18935,10 +18980,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Aucun paquet pour cette trace dans la période",
+    "value": "Aucun paquet pour cette trace ces 14 derniers jours",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Aucun paquet entendu sans chemin dans cette fenêtre",
@@ -19474,6 +19518,11 @@
     "value": "Aucune chronologie sur cette période.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "Aucune trace dans cette période",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "Aucun message en routage transport sur cette période.",
@@ -21666,10 +21715,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Une ligne par trace, actualisée toutes les 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Une seconde montre {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Une seule trace, sur les 90 derniers jours.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "Une valeur de chaque observateur, côte à côte",
@@ -23800,6 +23859,11 @@
     "value": "Choisis une zone plus grande sous Plus de filtres, ou une autre mesure.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Choisis une période plus longue ou un autre lieu dans la barre du haut.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "Choisis un nom et une adresse. Tu commences dans ta console, et les visiteurs ne voient ton site qu'après sa publication.",
@@ -31411,6 +31475,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "Liaisons testées",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Test en cours. Cela prend 15 secondes au maximum.",
     "_ai": true,
@@ -32591,6 +32660,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "La médiane de {n} valeurs.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Le maillage",
     "_ai": true,
@@ -32726,6 +32800,11 @@
     "value": "Les trames les plus récentes de cette période, regroupées en séries : trames d'un même type, d'un même expéditeur et d'un même bloc. Ouvre une série pour voir ses trames, et ouvre une trame pour voir qui l'a entendue.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "La valeur la plus récente. À partir de 3 valeurs, c'est la médiane.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "La prochaine rencontre a lieu le {date} : {name}.",
@@ -33517,6 +33596,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Le début d'une clé. Aucun répéteur ne lui correspond à lui seul, donc pas de nom.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Le statut suit ton filtre quand le rapport le permet, sinon il compte tout le maillage. Certains rapports gardent leur propre période. « vue » signifie que ce rapport ne donne aucun total. « trop peu de données » signifie que trop peu a été capté ici pour juger.",
     "_ai": true,
@@ -33616,6 +33700,11 @@
     "value": "Le top 5",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "La trace est peut-être quand même arrivée : aucun observateur ne l'a entendue revenir.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "La part réciproque de {name} était de {d} points de pourcentage {word} que celle de {other}.",
@@ -33871,6 +33960,11 @@
     "value": "Ces requêtes ne nommaient aucun fournisseur, elles n'appartiennent donc à aucune connexion.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Ces traces ont continué par un autre répéteur : elles ne sont pas revenues directement.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "Ils portent tout le site de production. Et merci, pilovali, d'héberger le serveur sur lequel nous testons tout d'abord. Sans eux deux, ce site n'existerait pas.",
@@ -34487,6 +34581,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "Cette trace n'est pas ici",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Cette vue est prévue mais pas encore construite.",
     "_ai": true,
@@ -35037,10 +35136,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Traces",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Les traces restent 90 jours. Efface le filtre pour voir les plus récentes.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "Traçage de la route...",
@@ -39532,6 +39641,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "retour",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "retour {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "batterie",
     "_ai": true,
@@ -39684,6 +39803,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "octets",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "revenue",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40752,6 +40876,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "la force avec laquelle ils s'entendent, mesurée avec des traces, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "comment le réseau grandit",
     "_ai": true,
@@ -41651,6 +41780,11 @@
     "value": "pas de réponse",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "no answer heard": {
+    "value": "aucune réponse entendue",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "pas de zone propre",
@@ -43288,6 +43422,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "route illisible",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "routes",
     "_ai": true,
@@ -43703,6 +43842,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "testée dans un seul sens",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "règle de texte",
     "_ai": true,
@@ -44030,6 +44174,21 @@
   },
   "the {n} with the most": {
     "value": "les {n} avec le plus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "aller",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "aller {there} · retour {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "aller {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47467,6 +47626,11 @@
     "value": "{n} sur {m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "{n} sur {m} revenues",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} sur {total}",

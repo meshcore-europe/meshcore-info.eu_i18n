@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Μια δοκιμή χωρίς απάντηση μπορεί και πάλι να έφτασε: κανένας παρατηρητής δεν την άκουσε να επιστρέφει.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Πιο παχιά γραμμή σημαίνει περισσότερες λήψεις.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Ένα εργαλείο για Windows και Linux που συνδέεται στο companion ραδιόφωνό σου. Δείχνει πόση κίνηση μεταφέρει κάθε αναμεταδότης κοντά σου, ανά περιοχή, τύπο μηνύματος και κανάλι. Βρίσκει επίσης πακέτα που κάνουν κύκλους και σχεδιάζει διαδρομές σε χάρτη. Τα δεδομένα των πακέτων μένουν στον υπολογιστή σου. Δωρεάν για ιδιωτική, μη εμπορική χρήση.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Ένα trace είναι ένα πακέτο δοκιμής. Κάθε αναμεταδότης στη διαδρομή σημειώνει πόσο δυνατά άκουσε τον προηγούμενο.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Μια συντονισμένη κεραία και ένα κοντό καλώδιο δίνουν περισσότερη εμβέλεια από την επιπλέον ισχύ. Έλεγξε την κεραία στο companion σου. Διάλεξε, σύνδεσε και τοποθέτησε μία για αναμεταδότη.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "Όλα τα traces αυτού του κόμβου →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Όλοι οι τύποι",
     "_ai": true,
@@ -2939,6 +2954,11 @@
     "value": "Ένας παρατηρητής έχει σελίδα μόλις ανεβάσει δεδομένα, αλλά η σελίδα του κόμβου του εμφανίζεται μόνο αφού ακούσουμε ένα advert που έστειλε. Ένα advert είναι το μήνυμα που στέλνει ένας κόμβος για να πει ότι υπάρχει. Στείλε ένα flood advert από τον κόμβο και έλεγξε ξανά σε λίγα λεπτά.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Ένας παρατηρητής άκουσε το trace μετά τον τελευταίο αναμεταδότη της διαδρομής του.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "Ένας παρατηρητής ακούει ένα πακέτο στον ασύρματο.",
@@ -8388,6 +8408,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Κάθε μπλοκ είναι μία δοκιμή, από την παλιά στη νέα.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Κάθε μπλοκ είναι μία δοκιμή, από την παλιά στη νέα: οι τελευταίες {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Κάθε πίνακας μετράει ένα μέγεθος. Η συνολική θέση ενός αναμεταδότη είναι ο μέσος όρος των θέσεών του στους άλλους πίνακες αναμεταδοτών. Γραμμές με τον ίδιο αριθμό μοιράζονται μια θέση.",
     "_ai": true,
@@ -12593,6 +12623,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Πόσο δυνατά άκουσε {to} τον αποστολέα.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Πόσο δυνατά άκουσε {to} τον {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Πώς ονομάζει το πακέτο τον αποστολέα του. 1 byte είναι το πρώτο byte του κλειδιού του αποστολέα, Key είναι ολόκληρο το δημόσιο κλειδί. Συνδύασε όσα θέλεις.",
     "_ai": true,
@@ -16124,6 +16164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "Μετρημένο με traces",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Μετρήθηκε, δεν ακούστηκε",
     "_ai": true,
@@ -18880,10 +18925,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Κανένα πακέτο για αυτό το trace σε αυτό το διάστημα",
+    "value": "Κανένα πακέτο για αυτό το trace τις τελευταίες 14 ημέρες",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Κανένα πακέτο που ακούστηκε χωρίς διαδρομή σε αυτό το παράθυρο",
@@ -19419,6 +19463,11 @@
     "value": "Καμία χρονογραμμή σε αυτό το παράθυρο.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "Κανένα trace σε αυτό το διάστημα",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "Κανένα μήνυμα με transport routing σε αυτό το παράθυρο.",
@@ -21611,10 +21660,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Μία γραμμή ανά trace, ανανεώνεται κάθε 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Ένα δευτερόλεπτο δείχνει {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Ένα μόνο trace, από τις τελευταίες 90 ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "Μία τιμή κάθε παρατηρητή, δίπλα δίπλα",
@@ -23740,6 +23799,11 @@
     "value": "Διάλεξε μεγαλύτερη περιοχή στα Περισσότερα φίλτρα ή άλλη μέτρηση.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Διάλεξε μεγαλύτερο διάστημα ή άλλο μέρος στην πάνω μπάρα.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "Διάλεξε όνομα και διεύθυνση. Ξεκινάς στην κονσόλα σου, και οι επισκέπτες βλέπουν τον ιστότοπό σου μόνο αφού τον δημοσιεύσεις.",
@@ -31326,6 +31390,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "Δοκιμασμένες συνδέσεις",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Δοκιμή σε εξέλιξη. Διαρκεί 15 δευτερόλεπτα το πολύ.",
     "_ai": true,
@@ -32501,6 +32570,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "Η διάμεσος από {n} τιμές.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Το mesh",
     "_ai": true,
@@ -32636,6 +32710,11 @@
     "value": "Τα νεότερα πλαίσια σε αυτό το διάστημα, ομαδοποιημένα σε σειρές: πλαίσια ενός είδους, ενός αποστολέα και ενός μπλοκ. Άνοιξε μια σειρά για να δεις τα πλαίσιά της. Άνοιξε ένα πλαίσιο για να δεις ποιος το άκουσε.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Η νεότερη τιμή. Από 3 τιμές και πάνω δείχνει τη διάμεσο.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "Η επόμενη συνάντηση είναι στις {date}: {name}.",
@@ -33427,6 +33506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Η αρχή ενός κλειδιού. Κανένας αναμεταδότης δεν ταιριάζει μόνος του, οπότε δεν έχει όνομα.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Η κατάσταση ακολουθεί το φίλτρο σου όπου η αναφορά μπορεί, αλλιώς μετράει όλο το mesh. Κάποιες αναφορές κρατούν δική τους περίοδο. Το «προβολή» σημαίνει ότι η αναφορά δεν δίνει μέτρηση. Το «λίγα δεδομένα» σημαίνει ότι ακούστηκαν πολύ λίγα εδώ για να κρίνουμε.",
     "_ai": true,
@@ -33526,6 +33610,11 @@
     "value": "Οι 5 πρώτοι",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Το trace μπορεί και πάλι να έφτασε: κανένας παρατηρητής δεν το άκουσε να επιστρέφει.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Το αμφίδρομο ποσοστό του {name} ήταν {d} ποσοστιαίες μονάδες {word} από εκείνο του {other}.",
@@ -33781,6 +33870,11 @@
     "value": "Αυτά τα αιτήματα δεν ονόμασαν πάροχο, γι’ αυτό δεν ανήκουν σε καμία σύνδεση.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Αυτά τα traces συνέχισαν από άλλον αναμεταδότη, οπότε δεν επέστρεψαν απευθείας.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "Φέρουν ολόκληρη την παραγωγική σελίδα. Και ευχαριστούμε, pilovali, που φιλοξενείς τον διακομιστή όπου δοκιμάζουμε πρώτα τα πάντα. Χωρίς αυτούς τους δύο, αυτή η σελίδα δεν θα υπήρχε.",
@@ -34397,6 +34491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "Αυτό το trace δεν είναι εδώ",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Αυτή η προβολή είναι σχεδιασμένη αλλά δεν έχει φτιαχτεί ακόμα.",
     "_ai": true,
@@ -34947,10 +35046,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Ιχνηλατήσεις",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Τα traces μένουν 90 ημέρες. Καθάρισε το φίλτρο για να δεις τα νεότερα.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "Ιχνηλάτηση διαδρομής...",
@@ -39442,6 +39551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "πίσω",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "πίσω {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "μπαταρία",
     "_ai": true,
@@ -39594,6 +39713,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "bytes",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "επέστρεψε",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40662,6 +40786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "πόσο δυνατά ακούνε ο ένας τον άλλον, μετρημένο με traces, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "πώς μεγαλώνει το δίκτυο",
     "_ai": true,
@@ -41561,6 +41690,11 @@
     "value": "καμία απάντηση",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "no answer heard": {
+    "value": "δεν ακούστηκε απάντηση",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "χωρίς δική του περιοχή",
@@ -43198,6 +43332,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "η διαδρομή δεν διαβάζεται",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "διαδρομές",
     "_ai": true,
@@ -43613,6 +43752,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "δοκιμή προς μία κατεύθυνση",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "κανόνας κειμένου",
     "_ai": true,
@@ -43940,6 +44084,21 @@
   },
   "the {n} with the most": {
     "value": "οι {n} με την περισσότερη",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "εκεί",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "εκεί {there} · πίσω {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "εκεί {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47377,6 +47536,11 @@
     "value": "{n} από {m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "επέστρεψαν {n} από {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} από {total}",

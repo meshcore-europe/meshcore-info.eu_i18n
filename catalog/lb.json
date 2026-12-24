@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "En Test ouni Äntwert kann trotzdem ukomm sinn: keen Observer huet en zeréckkomme gehéiert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Eng méi déck Linn heescht méi Empfäng.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "En Tool fir Windows a Linux, dat sech mat dengem Companion-Radio verbënnt a weist, wéi vill Traffic d'Repeater no bei dir droen, no Regioun, Messagentyp a Kanal. Et fënnt och Paketen, déi an der Schleef lafen, a weist Routen op enger Kaart. D'Paketdaten bleiwen op dengem Computer. Gratis fir privat, net-kommerziell Notzung.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "En Trace ass en Test-Paket. All Repeater um Wee schreift op, wéi staark en dee virdrun héieren huet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Eng ofgestëmmten Antenn an e kuerze Kabel bréngen dir méi Reechwäit wéi extra Leeschtung. Préif d'Antenn op dengem Companion, a wiel, verbann a montéier eng fir e Repeater.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All traces of this node →": {
+    "value": "All Traces vun dësem Node →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "All Typen",
     "_ai": true,
@@ -2937,6 +2952,11 @@
   },
   "An observer has a page as soon as it uploads, but its node page appears only after we hear an advert it sent. An advert is the message a node sends to say it exists. Send a flood advert from the node and check back in a few minutes.": {
     "value": "En Observer kritt eng Säit, soubal en eropluet, mee seng Node-Säit erschéngt eréischt, wa mir en Advert héieren, deen en geschéckt huet. En Advert ass de Message, mat deem en Node seet, datt en existéiert. Schéck e Flood-Advert vum Node a kuck an e puer Minutten nach eng Kéier.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "En Observer huet den Trace nom leschte Repeater vu sengem Wee héieren.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -8383,6 +8403,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Each block is a test, from old to new.": {
+    "value": "All Block ass en Test, vun al op nei.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "All Block ass en Test, vun al op nei: déi lescht {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "All Tabell zielt eng Moossgréisst. D'Gesamtplaz vun engem Repeater ass den Duerchschnëtt vu senge Plazen op den anere Repeater-Tabellen. Reien mat der selwechter Zuel deelen eng Plaz.",
     "_ai": true,
@@ -12588,6 +12618,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Wéi staark {to} de Sender héieren huet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Wéi staark {to} {from} héieren huet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Wéi de Paket säi Sender nennt. 1 byte ass den éischte Byte vum Schlëssel vum Sender, Key ass de ganzen ëffentleche Schlëssel. Kombinéier, wéi s de wëlls.",
     "_ai": true,
@@ -16119,6 +16159,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured with traces": {
+    "value": "Mat Traces gemooss",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Gemooss, net héieren",
     "_ai": true,
@@ -18875,10 +18920,9 @@
     "_seeded": "2026-12-24"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Keng Paketen fir dësen Trace an der Zäitspan",
+    "value": "Keng Paketen fir dësen Trace an de leschten 14 Deeg",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Keng Paketen ouni Wee an dëser Zäitspan héieren",
@@ -19412,6 +19456,11 @@
   },
   "No timeline in this window.": {
     "value": "Keng Zäitlinn an dëser Zäitspan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No traces in this period": {
+    "value": "Keng Traces an dëser Zäitspan",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21606,8 +21655,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Eng Zeil pro Trace, all 30 s aktualiséiert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Eng Sekonn weist {amount}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Een eenzegen Trace, aus de leschten 90 Deeg.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23733,6 +23792,11 @@
   },
   "Pick a larger area under More filters, or another metric.": {
     "value": "Wiel e méi grousst Gebitt ënner Méi Filteren, oder eng aner Metrik.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Wiel eng méi laang Zäitspan oder eng aner Plaz uewen an der Leescht.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -31321,6 +31385,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Tested links": {
+    "value": "Getest Verbindungen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Test leeft. Dat dauert héchstens 15 Sekonnen.",
     "_ai": true,
@@ -32496,6 +32565,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The median of {n} values.": {
+    "value": "De Median vun {n} Wäerter.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "De Mesh",
     "_ai": true,
@@ -32629,6 +32703,11 @@
   },
   "The newest frames in this window, folded into runs: frames of one kind, one sender and one block. Open a run to see its frames, and open a frame to see who heard it.": {
     "value": "Déi neist Frames an dëser Zäitspan, zu Serien zesummegefaasst: Frames vun enger Aart, engem Sender an engem Block. Maach eng Serie op fir hir Frames ze gesinn, a maach e Frame op fir ze gesinn, wien en héieren huet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Dee neiste Wäert. Vun 3 Wäerter u steet hei de Median.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33422,6 +33501,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Den Ufank vun engem Schlëssel. Kee Repeater passt eleng, dofir huet en keen Numm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "De Status follegt dengem Filter, wou de Bericht dat kann, soss zielt en de ganze Mesh. E puer Berichter hunn eng eegen Zäitspan. „kucken“ heescht, datt dëse Bericht keng Zuel gëtt. „ze wéineg Donnéeën“ heescht, datt hei ze wéineg héieren gouf, fir et ze beurteelen.",
     "_ai": true,
@@ -33519,6 +33603,11 @@
   },
   "The top 5": {
     "value": "Déi bescht 5",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Den Trace kann trotzdem ukomm sinn: keen Observer huet en zeréckkomme gehéiert.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33774,6 +33863,11 @@
   },
   "These requests named no provider, so they belong to no connection.": {
     "value": "Dës Ufroen hunn kee Provider genannt, dofir gehéieren se zu keng Verbindung.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Dës Traces sinn iwwer en anere Repeater weidergaangen, si koumen also net direkt zeréck.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -34392,6 +34486,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This trace is not here": {
+    "value": "Dësen Trace ass net hei",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Dës Usiicht ass geplangt an nach net gebaut.",
     "_ai": true,
@@ -34942,8 +35041,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Traces",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Traces bleiwen 90 Deeg. Setz de Filter zréck, fir déi neist ze gesinn.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39437,6 +39546,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back": {
+    "value": "zeréck",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "zeréck {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "Batterie",
     "_ai": true,
@@ -39589,6 +39708,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "Bytes",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "zeréckkomm",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40657,6 +40781,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "wéi staark se sech géigesäiteg héieren, mat Traces gemooss, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "wéi d'Netz wiisst",
     "_ai": true,
@@ -41556,6 +41685,11 @@
     "value": "keng Äntwert",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "no answer heard": {
+    "value": "keng Äntwert héieren",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "keen eegent Gebitt",
@@ -43193,6 +43327,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "route cannot be read": {
+    "value": "Wee net liesbar",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "Routen",
     "_ai": true,
@@ -43608,6 +43747,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "an eng Richtung getest",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "Text-Regel",
     "_ai": true,
@@ -43935,6 +44079,21 @@
   },
   "the {n} with the most": {
     "value": "déi {n} mam meeschten",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "hin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "hin {there} · zeréck {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "hin {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47370,6 +47529,11 @@
   },
   "{n} of {m}": {
     "value": "{n} vu {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} of {m} came back": {
+    "value": "{n} vun {m} zeréckkomm",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

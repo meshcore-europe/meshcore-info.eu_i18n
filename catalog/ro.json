@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Un test fără răspuns poate să fi ajuns totuși: niciun observator nu l-a auzit întorcându-se.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "O linie mai groasă înseamnă mai multe recepții.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Un instrument pentru Windows și Linux care se conectează la radioul tău companion și arată cât trafic transportă repetoarele din apropiere, pe regiune, tip de mesaj și canal. Găsește și pachetele care circulă în buclă și desenează rutele pe o hartă. Datele pachetelor rămân pe computerul tău. Gratuit pentru uz privat, necomercial.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Un trace este un pachet de test. Fiecare repetor din rută notează cât de puternic l-a auzit pe cel dinainte.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "O antenă acordată și un cablu scurt îți aduc mai multă rază decât puterea în plus. Verifică antena de pe companionul tău și alege, conectează și montează una pentru un repetor.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "Toate trace-urile acestui nod →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Toate tipurile",
     "_ai": true,
@@ -2939,6 +2954,11 @@
     "value": "Un observator are o pagină imediat ce încarcă date, dar pagina lui de nod apare abia după ce auzim un anunț trimis de el. Un anunț este mesajul prin care un nod spune că există. Trimite un anunț flood de pe nod și revino peste câteva minute.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Un observator a auzit trace-ul după ultimul repetor din rută.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "Un observator aude un pachet prin radio.",
@@ -8388,6 +8408,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Fiecare bloc este un test, de la vechi la nou.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Fiecare bloc este un test, de la vechi la nou: ultimele {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Fiecare clasament numără o singură măsură. Locul general al unui repetor este media locurilor sale din celelalte clasamente de repetoare. Rândurile cu același număr împart un loc.",
     "_ai": true,
@@ -12593,6 +12623,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Cât de puternic a auzit {to} expeditorul.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Cât de puternic a auzit {to} pe {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Cum își numește pachetul expeditorul. 1 byte este primul byte al cheii expeditorului, Key este întreaga cheie publică. Poți combina oricare.",
     "_ai": true,
@@ -16124,6 +16164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "Măsurat cu trace-uri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Măsurat, neauzit",
     "_ai": true,
@@ -18880,10 +18925,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Niciun pachet pentru acest trace în interval",
+    "value": "Niciun pachet pentru acest trace în ultimele 14 zile",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Niciun pachet auzit fără rută în acest interval",
@@ -19419,6 +19463,11 @@
     "value": "Nicio cronologie în această fereastră.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "Niciun trace în această perioadă",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "Niciun mesaj cu rutare transport în această fereastră.",
@@ -21611,10 +21660,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Un rând pentru fiecare trace, actualizat la fiecare 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "O secundă arată {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Un singur trace, din ultimele 90 de zile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "O valoare a fiecărui observator, alăturat",
@@ -23740,6 +23799,11 @@
     "value": "Alege o zonă mai mare la Mai multe filtre sau altă metrică.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Alege o perioadă mai lungă sau alt loc în bara de sus.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "Alege un nume și o adresă. Începi în consola ta, iar vizitatorii îți văd site-ul doar după ce îl publici.",
@@ -31326,6 +31390,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "Legături testate",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Se testează. Durează cel mult 15 secunde.",
     "_ai": true,
@@ -32501,6 +32570,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "Mediana a {n} valori.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Mesh-ul",
     "_ai": true,
@@ -32636,6 +32710,11 @@
     "value": "Cele mai noi cadre din această fereastră, grupate în serii: cadre de același tip, de la același expeditor și din același bloc. Deschide o serie ca să-i vezi cadrele. Deschide un cadru ca să vezi cine l-a auzit.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Cea mai nouă valoare. De la 3 valori în sus arată mediana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "Următoarea întâlnire este pe {date}: {name}.",
@@ -33427,6 +33506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Începutul unei chei. Niciun repetor nu se potrivește singur, așa că nu are nume.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Starea urmează filtrul tău acolo unde raportul poate, altfel numără tot mesh-ul. Unele rapoarte au propria perioadă. „vezi” înseamnă că raportul nu dă un număr. „prea puține date” înseamnă că aici s-a auzit prea puțin pentru o evaluare.",
     "_ai": true,
@@ -33526,6 +33610,11 @@
     "value": "Primii 5",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Trace-ul poate să fi ajuns totuși: niciun observator nu l-a auzit întorcându-se.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Procentul bidirecțional al lui {name} a fost cu {d} puncte procentuale {word} decât cel al lui {other}.",
@@ -33781,6 +33870,11 @@
     "value": "Aceste cereri nu au numit niciun furnizor, deci nu aparțin niciunei conexiuni.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Aceste trace-uri au mers mai departe prin alt repetor, deci nu s-au întors direct.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "Ei susțin întregul site de producție. Și mulțumim, pilovali, că găzduiești serverul pe care testăm totul mai întâi. Fără ei doi, acest site n-ar exista.",
@@ -34397,6 +34491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "Acest trace nu este aici",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Această vedere e planificată și încă nu e construită.",
     "_ai": true,
@@ -34947,10 +35046,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Trasee",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Trace-urile rămân 90 de zile. Șterge filtrul ca să le vezi pe cele mai noi.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "Se urmărește ruta...",
@@ -39442,6 +39551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "întors",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "întors {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "baterie",
     "_ai": true,
@@ -39594,6 +39713,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "octeți",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "s-a întors",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40662,6 +40786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "cât de puternic se aud între ele, măsurat cu trace-uri, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "cum crește rețeaua",
     "_ai": true,
@@ -41561,6 +41690,11 @@
     "value": "fără răspuns",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "no answer heard": {
+    "value": "niciun răspuns auzit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "nicio zonă proprie",
@@ -43198,6 +43332,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "ruta nu poate fi citită",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "rute",
     "_ai": true,
@@ -43613,6 +43752,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "testată într-un singur sens",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "regulă de text",
     "_ai": true,
@@ -43940,6 +44084,21 @@
   },
   "the {n} with the most": {
     "value": "cei {n} cu cea mai multă",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "dus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "dus {there} · întors {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "dus {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47377,6 +47536,11 @@
     "value": "{n} din {m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "{n} din {m} s-au întors",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} din {total}",

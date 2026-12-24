@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Test mingħajr risposta seta' wasal xorta: l-ebda observer ma semgħu ġej lura.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Linja eħxen tfisser aktar riċezzjonijiet.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Għodda għal Windows u Linux li tikkonnettja mar-radju companion tiegħek u turik liema repeaters qrib tiegħek iġorru kemm traffiku, skont ir-reġjun, it-tip ta' messaġġ u l-kanal. Issib ukoll pakketti li jduru f'ċirku u tpinġi r-rotot fuq mappa. Id-data tal-pakketti tibqa' fuq il-kompjuter tiegħek. B'xejn għal użu privat u mhux kummerċjali.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Trace huwa pakkett tat-test. Kull repeater fir-rotta jikteb kemm sema' b'saħħa lil ta' qablu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Antenna ttjunjata u kejbil qasir jagħtuk aktar firxa minn qawwa żejda. Iċċekkja l-antenna fuq il-companion tiegħek, u agħżel, qabbad u waħħal waħda għal repeater.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All traces of this node →": {
+    "value": "It-traces kollha ta' dan in-node →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "It-tipi kollha",
     "_ai": true,
@@ -2937,6 +2952,11 @@
   },
   "An observer has a page as soon as it uploads, but its node page appears only after we hear an advert it sent. An advert is the message a node sends to say it exists. Send a flood advert from the node and check back in a few minutes.": {
     "value": "Observer ikollu paġna malli jtella', iżda l-paġna tan-node tiegħu tidher biss wara li nisimgħu advert li bagħat. Advert huwa l-messaġġ li node jibgħat biex jgħid li jeżisti. Ibgħat flood advert min-node u erġa' ċċekkja fi ftit minuti.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Observer sema' t-trace wara l-aħħar repeater tar-rotta tiegħu.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -8383,6 +8403,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Kull blokka hija test, mill-qadim għall-ġdid.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Kull blokka hija test, mill-qadim għall-ġdid: l-aħħar {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Kull tabella tgħodd kejl wieħed. Il-post ġenerali ta' repeater huwa l-medja tal-postijiet tiegħu fuq it-tabelli l-oħra tar-repeater. Ringieli bl-istess numru jaqsmu post.",
     "_ai": true,
@@ -12588,6 +12618,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Kemm sema' b'saħħa {to} lill-mittent.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Kemm sema' b'saħħa {to} lil {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Kif il-pakkett isemmi lil min jibgħat. 1 byte hu l-ewwel byte taċ-ċavetta ta' min jibgħat, Key hija ċ-ċavetta pubblika kollha. Għaqqad kif trid.",
     "_ai": true,
@@ -16119,6 +16159,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured with traces": {
+    "value": "Imkejjel bit-traces",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Imkejjel, mhux mismugħ",
     "_ai": true,
@@ -18875,10 +18920,9 @@
     "_seeded": "2026-12-24"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "L-ebda pakkett għal dan it-trace f'dan il-perjodu",
+    "value": "L-ebda pakkett għal dan it-trace fl-aħħar 14-il jum",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "L-ebda pakkett mismugħ mingħajr path f'din it-tieqa",
@@ -19412,6 +19456,11 @@
   },
   "No timeline in this window.": {
     "value": "L-ebda timeline f'din it-tieqa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No traces in this period": {
+    "value": "L-ebda trace f'dan il-perjodu",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21606,8 +21655,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Ringiela għal kull trace, aġġornata kull 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Sekonda waħda turi {amount}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Trace wieħed, mill-aħħar 90 jum.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23733,6 +23792,11 @@
   },
   "Pick a larger area under More filters, or another metric.": {
     "value": "Agħżel żona akbar taħt Aktar filtri, jew metrika oħra.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Agħżel perjodu itwal jew post ieħor fil-bar ta' fuq.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -31321,6 +31385,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Tested links": {
+    "value": "Links ittestjati",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Qed nittestjaw. Dan jieħu mhux aktar minn 15-il sekonda.",
     "_ai": true,
@@ -32496,6 +32565,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The median of {n} values.": {
+    "value": "Il-medjan ta' {n} valuri.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Il-mesh",
     "_ai": true,
@@ -32629,6 +32703,11 @@
   },
   "The newest frames in this window, folded into runs: frames of one kind, one sender and one block. Open a run to see its frames, and open a frame to see who heard it.": {
     "value": "L-aktar frames ġodda f'din it-tieqa, miġbura f'serje: frames ta' tip wieħed, mittent wieħed u blokk wieħed. Iftaħ serje biex tara l-frames tagħha. Iftaħ frame biex tara min semgħu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "L-aktar valur ġdid. Minn 3 valuri 'l fuq, dan juri l-medjan.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33422,6 +33501,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Il-bidu ta' ċavetta. L-ebda repeater ma jaqbel waħdu, għalhekk m'għandux isem.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "L-istatus isegwi l-filtru tiegħek fejn ir-rapport jista', inkella jgħodd il-mesh kollu. Xi rapporti għandhom il-perjodu tagħhom. “ara” tfisser li dan ir-rapport ma jagħti l-ebda għadd. “data mhux biżżejjed” tfisser li nstema' ftit wisq hawn biex tiġġudika.",
     "_ai": true,
@@ -33519,6 +33603,11 @@
   },
   "The top 5": {
     "value": "L-ewwel 5",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "It-trace seta' wasal xorta: l-ebda observer ma semgħu ġej lura.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33774,6 +33863,11 @@
   },
   "These requests named no provider, so they belong to no connection.": {
     "value": "Dawn it-talbiet ma semmew l-ebda fornitur, għalhekk ma jappartjenu għal l-ebda konnessjoni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Dawn it-traces komplew fuq repeater ieħor, għalhekk ma ġewx lura direttament.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -34392,6 +34486,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This trace is not here": {
+    "value": "Dan it-trace mhux hawn",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Din il-veduta hi ppjanata u għadha mhix mibnija.",
     "_ai": true,
@@ -34942,8 +35041,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Traces",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "It-traces jibqgħu 90 jum. Neħħi l-filtru biex tara l-aktar ġodda.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39437,6 +39546,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back": {
+    "value": "lura",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "lura {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "batterija",
     "_ai": true,
@@ -39589,6 +39708,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "bytes",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "ġie lura",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40657,6 +40781,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "kemm jisimgħu lil xulxin b'saħħa, imkejjel bit-traces, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "kif tikber in-network",
     "_ai": true,
@@ -41556,6 +41685,11 @@
     "value": "l-ebda tweġiba",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "no answer heard": {
+    "value": "ma nstemgħet l-ebda risposta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "ebda żona tiegħu",
@@ -43193,6 +43327,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "route cannot be read": {
+    "value": "ir-rotta ma tistax tinqara",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "rotot",
     "_ai": true,
@@ -43608,6 +43747,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "ittestjat f'direzzjoni waħda",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "regola tat-test",
     "_ai": true,
@@ -43935,6 +44079,21 @@
   },
   "the {n} with the most": {
     "value": "il-{n} bl-aktar",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "'l hemm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "'l hemm {there} · lura {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "'l hemm {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47370,6 +47529,11 @@
   },
   "{n} of {m}": {
     "value": "{n} minn {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} of {m} came back": {
+    "value": "{n} minn {m} ġew lura",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

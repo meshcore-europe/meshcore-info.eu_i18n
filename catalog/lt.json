@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Bandymas be atsakymo vis tiek galėjo pasiekti tikslą: joks stebėtojas negirdėjo jo grįžtant.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Storesnė linija reiškia daugiau priėmimų.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Įrankis Windows ir Linux, kuris jungiasi prie tavo kompaniono radijo ir rodo, kiek srauto perduoda retransliatoriai šalia tavęs, pagal regioną, žinutės tipą ir kanalą. Jis taip pat randa ratu sukančius paketus ir braižo maršrutus žemėlapyje. Paketų duomenys lieka tavo kompiuteryje. Nemokamas privačiam, nekomerciniam naudojimui.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Trace yra bandomasis paketas. Kiekvienas maršruto retransliatorius užrašo, kaip stipriai girdėjo ankstesnį.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Suderinta antena ir trumpas kabelis duoda daugiau nuotolio nei papildoma galia. Patikrink savo kompaniono anteną, o retransliatoriui anteną išsirink, prijunk ir pritvirtink.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "Visi šio mazgo trace →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Visi tipai",
     "_ai": true,
@@ -2939,6 +2954,11 @@
     "value": "Stebėtojas gauna puslapį, kai tik įkelia duomenis, bet jo mazgo puslapis atsiranda tik mums išgirdus jo išsiųstą skelbimą. Skelbimas yra žinutė, kurią mazgas siunčia pranešti, kad egzistuoja. Išsiųsk flood skelbimą iš mazgo ir po kelių minučių patikrink dar kartą.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Stebėtojas išgirdo trace už paskutinio maršruto retransliatoriaus.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "Stebėtojas išgirsta paketą eteryje.",
@@ -8388,6 +8408,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Kiekvienas blokas yra vienas bandymas, nuo seno iki naujo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Kiekvienas blokas yra vienas bandymas, nuo seno iki naujo: paskutiniai {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Kiekviena lenta skaičiuoja vieną rodiklį. Bendra retransliatoriaus vieta yra jo vietų kitose retransliatorių lentose vidurkis. Eilutės su tuo pačiu numeriu dalijasi vieta.",
     "_ai": true,
@@ -12593,6 +12623,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Kaip stipriai {to} girdėjo siuntėją.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Kaip stipriai {to} girdėjo {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Kaip paketas nurodo siuntėją. 1 byte yra pirmasis siuntėjo rakto baitas, Key yra visas viešasis raktas. Gali derinti bet kuriuos.",
     "_ai": true,
@@ -16124,6 +16164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "Išmatuota su trace",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Išmatuota, neišgirsta",
     "_ai": true,
@@ -18880,10 +18925,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Šiame laikotarpyje nėra šio trace paketų",
+    "value": "Per pastarąsias 14 dienų šio trace paketų nėra",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Šiame laikotarpyje nėra paketų, išgirstų be maršruto",
@@ -19419,6 +19463,11 @@
     "value": "Šiame lange laiko juostos nėra.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "Šiuo laikotarpiu trace nėra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "Šiame lange transportiniu maršrutu siųstų žinučių nėra.",
@@ -21611,10 +21660,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Viena eilutė kiekvienam trace, atnaujinama kas 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Viena sekundė rodo {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Vienas trace iš pastarųjų 90 dienų.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "Viena kiekvieno stebėtojo reikšmė, greta",
@@ -23740,6 +23799,11 @@
     "value": "Pasirink didesnę zoną skiltyje Daugiau filtrų arba kitą metriką.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Viršutinėje juostoje pasirink ilgesnį laikotarpį arba kitą vietą.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "Pasirink pavadinimą ir adresą. Pradėsi savo konsolėje, o lankytojai tavo svetainę matys tik ją paskelbus.",
@@ -31326,6 +31390,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "Išbandytos jungtys",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Bandoma. Tai trunka ne ilgiau kaip 15 sekundžių.",
     "_ai": true,
@@ -32501,6 +32570,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "{n} reikšmių mediana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Mesh tinklas",
     "_ai": true,
@@ -32636,6 +32710,11 @@
     "value": "Naujausi šio laikotarpio kadrai, sugrupuoti į serijas: vienos rūšies, vieno siuntėjo ir vieno bloko kadrai. Atidaryk seriją, kad pamatytum jos kadrus, ir atidaryk kadrą, kad pamatytum, kas jį girdėjo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Naujausia reikšmė. Nuo 3 reikšmių rodoma mediana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "Kitas susitikimas {date}: {name}.",
@@ -33427,6 +33506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Rakto pradžia. Jos neatitinka lygiai vienas retransliatorius, todėl pavadinimo nėra.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Būsena seka tavo filtrą, kur ataskaita gali, kitaip ji skaičiuoja visą mesh tinklą. Kai kurios ataskaitos turi savo laikotarpį. „peržiūra“ reiškia, kad ši ataskaita nepateikia skaičiaus. „per mažai duomenų“ reiškia, kad čia išgirsta per mažai, kad būtų galima spręsti.",
     "_ai": true,
@@ -33526,6 +33610,11 @@
     "value": "Geriausi 5",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Trace vis tiek galėjo pasiekti tikslą: joks stebėtojas negirdėjo jo grįžtant.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "{name} abipusė dalis buvo {d} procentinių punktų {word} nei {other}.",
@@ -33781,6 +33870,11 @@
     "value": "Šios užklausos nenurodė tiekėjo, todėl nepriklauso jokiam ryšiui.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Šie trace keliavo toliau per kitą retransliatorių, todėl negrįžo tiesiai.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "Jie neša visą gamybinę svetainę. Ir ačiū tau, pilovali, kad talpini serverį, kuriame viską pirmiausia išbandome. Be šių dviejų šios svetainės nebūtų.",
@@ -34397,6 +34491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "Šio trace čia nėra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Šis rodinys suplanuotas, bet dar nesukurtas.",
     "_ai": true,
@@ -34947,10 +35046,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Pėdsakai",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Trace saugomi 90 dienų. Išvalyk filtrą ir pamatysi naujausius.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "Sekamas maršrutas...",
@@ -39442,6 +39551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "atgal",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "atgal {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "baterija",
     "_ai": true,
@@ -39594,6 +39713,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "baitai",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "grįžo",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40662,6 +40786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "kaip stipriai jie girdi vienas kitą, išmatuota su trace, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "kaip auga tinklas",
     "_ai": true,
@@ -41561,6 +41690,11 @@
     "value": "nėra atsakymo",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "no answer heard": {
+    "value": "atsakymo negirdėta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "nėra savo zonos",
@@ -43198,6 +43332,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "maršruto perskaityti negalima",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "maršrutai",
     "_ai": true,
@@ -43613,6 +43752,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "išbandyta viena kryptimi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "teksto taisyklė",
     "_ai": true,
@@ -43940,6 +44084,21 @@
   },
   "the {n} with the most": {
     "value": "{n} su didžiausia",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "ten",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "ten {there} · atgal {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "ten {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47377,6 +47536,11 @@
     "value": "{n} iš {m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "grįžo {n} iš {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} iš {total}",
