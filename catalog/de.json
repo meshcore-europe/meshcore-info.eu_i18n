@@ -1248,7 +1248,6 @@
   "Asked for data": "Fragte nach Daten",
   "Asked for: {scope}": "Angefragt: {scope}",
   "Asked fragments delivered": "Angeforderte Fragmente geliefert",
-  "Asked when you start": "Fragen wir beim Start",
   "Asked {target} for {fragments} of block {block}, {times}.": "Fragte {target} nach {fragments} von Block {block}, {times}.",
   "Asked, no data frame heard": "Angefragt, kein Datenframe gehört",
   "Asked, still missing": "Angefragt, fehlt noch",
@@ -4346,7 +4345,6 @@
   "Good reach from repeaters": "Gute Reichweite ab Repeatern",
   "Good reach, {count}": "Gute Reichweite, {count}",
   "Good to know before you start": "Gut zu wissen, bevor du anfängst",
-  "Got it": "Verstanden",
   "Graph": "Graph",
   "Graph\u0004nx_rrfh_graph": "Grafik",
   "Greece": {
@@ -6651,6 +6649,7 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Mood": "Stimmung",
   "More": "Mehr",
   "More about KiekR": "Mehr über KiekR",
   "More about MeshCore": {
@@ -12527,6 +12526,7 @@
   "The site you work in": "Die Website, in der du arbeitest",
   "The site's default view": "Die Standardansicht der Seite",
   "The site's own colours.": "Die eigenen Farben der Website.",
+  "The sound did not load. Tap the button to try again.": "Der Ton wurde nicht geladen. Tippe auf den Knopf, um es noch einmal zu versuchen.",
   "The source of meshcore-info.eu. Read along, or send a change.": "Die Quelle von meshcore-info.eu. Lies mit oder schick eine Änderung.",
   "The spamdeck is for people who manage a site": "Das Spamdeck ist für Leute, die eine Seite verwalten",
   "The start name has {n} characters. Set the brute-force start length to {n} to search names that long.": "Der Startname hat {n} Zeichen. Stell die Brute-Force-Startlänge auf {n}, um so lange Namen zu suchen.",
@@ -13626,6 +13626,7 @@
   "We send a code here, now and each time you sign in. You need no password.": "Dorthin schicken wir einen Code, jetzt und jedes Mal, wenn du dich anmeldest. Ein Passwort brauchst du nicht.",
   "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": "Wir senden die Kartenzelle, in der du bist, nicht deinen GPS-Punkt. Wir senden auch Name, Modell, Firmware und Funkeinstellungen deines Funkgeräts. Eine Zelle ist ein Sechseck mit etwa 460 m Seitenlänge. Sie zeigt, wo du warst, als du einen Node gehört hast, nicht wo der Node steht. Ist das Prüfen an, fragt dein Funkgerät ab und zu, welche Repeater dich hören, und wir speichern, welche Orte stimmen.",
   "We send you a code to start your site. You sign in with this address too, without a password.": "Wir schicken dir einen Code, um deine Seite zu starten. Auch die Anmeldung geht mit dieser Adresse, ohne Passwort.",
+  "We send your map cell, not your GPS point": "Wir senden deine Kartenzelle, nicht deinen GPS-Punkt",
   "We sent a code to {email}. It works for 15 minutes. No mail? Look in your spam folder.": "Wir haben einen Code an {email} geschickt. Er funktioniert 15 Minuten. Keine Mail? Schau im Spam-Ordner nach.",
   "We sent a code to {email}. Type it here, or open the link in the mail. Both work for 15 minutes.": "Wir haben einen Code an {email} geschickt. Gib ihn hier ein oder öffne den Link in der Mail. Beides funktioniert 15 Minuten lang.",
   "We simplified its outline from {from} to {to} points, the most a site can store.": "Wir haben den Umriss von {from} auf {to} Punkte vereinfacht, mehr kann eine Seite nicht speichern.",
@@ -14162,6 +14163,7 @@
     "_seeded": "2026-10-26"
   },
   "With an answer": "Mit Antwort",
+  "With music": "Mit Musik",
   "With several airports picked, the distinct-packet total is replaced by receptions: a packet heard at two airports counts twice.": "Mit mehreren gewählten Flughäfen wird die Gesamtzahl eindeutiger Pakete durch Empfänge ersetzt: Ein an zwei Flughäfen gehörtes Paket zählt doppelt.",
   "With skew": "Mit Abweichung",
   "With the KiekR app": {
@@ -14553,7 +14555,6 @@
     "_seeded": "2026-12-24"
   },
   "Your place": "Dein Platz",
-  "Your position": "Deine Position",
   "Your position works the same way: we show what you set in your node. Set nothing, and we have nothing either. When you map coverage with your phone, we store map cells and never your GPS points.": "Mit deiner Position ist es genauso: Wir zeigen, was du in deinem Node eingestellt hast. Stellst du nichts ein, haben wir auch nichts. Kartierst du mit deinem Handy Abdeckung, speichern wir Kartenzellen und nie deine GPS-Punkte.",
   "Your profile": "Dein Profil",
   "Your province": {
