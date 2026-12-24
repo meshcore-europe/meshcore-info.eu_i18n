@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Még nem érhető el. A Pinghez előbb közös adásidő-korlát kell.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Itt nincs ellenőrizve, a küldő csomópont írta alá",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Ha egyszerre több repülőteret választasz, a kettőn hallott csomag kétszer számít. Ezért a különböző csomagok összesét csak egy repülőtérre, egy egész országra vagy az egész hálózatra mutatjuk.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "A térképcellát küldjük el, amelyben vagy, nem a GPS-pontodat. Elküldjük a rádiód nevét, modelljét, firmware-ét és rádióbeállításait is. Egy cella egy hatszög, oldalai nagyjából 460 m-esek. Azt mutatja, hol voltál, amikor egy csomópontot hallottál, nem azt, hol van a csomópont. Bekapcsolt ellenőrzéssel a rádiód választ kér az átjátszóktól, amelyek mellett elhaladsz, és elmentjük, mely pozíciók helyesek.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Küldünk egy kódot az oldalad indításához. Ezzel a címmel jelszó nélkül be is jelentkezel.",
@@ -37380,11 +37371,6 @@
     "value": "Ha a helyszínen ellenőrzöl egy átjátszót, az eredményt úgy tároljuk, hogy nem jelöljük, ki végezte. Csak ha úgy döntesz, hogy beszámítasz a Rangsorba, akkor őrizzük meg a rádiód nevét, a nyilvános kulcsát és azt, mely átjátszókat ellenőrizted. Ha kiveszed magad, azonnal töröljük ezt.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Amikor elhaladsz egy átjátszó mellett, a rádiód választ kér tőle. Ha a pozíciója helyes, elmentjük.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Ahol egy átjátszót hallanak, a rádióbeállításai színével",
@@ -39045,6 +39031,12 @@
     "value": "A rádiód a zajt is megmérte, {n} helyen. Minél alacsonyabb, annál csendesebb a sáv.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Amikor elhaladsz egy átjátszó mellett, a rádiód választ kér tőle. Ha a pozíciója helyes, elmentjük.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "A rádióválasztásod {n} csomópontot rejt el",

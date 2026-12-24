@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Pole veel saadaval. Ping vajab enne ühist eetriaja piirangut.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Siin ei kontrollita, allkirjastas saatev sõlm",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Kui valid korraga mitu lennujaama, loeb kahes neist kuuldud pakett kaks korda. Seepärast näed eristuvate pakettide summat ainult ühe lennujaama, terve riigi või kogu võrgu puhul.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Me saadame kaardiruudu, kus sa oled, mitte sinu GPS-punkti. Me saadame ka sinu raadio nime, mudeli, püsivara ja raadioseadistused. Ruut on kuusnurk, mille küljed on umbes 460 m. See näitab, kus sa olid, kui sõlme kuulsid, mitte seda, kus sõlm on. Kui kontrollimine on sees, küsib sinu raadio möödutavatelt repiiteritelt vastust ja me salvestame, millised asukohad on õiged.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Saadame sulle koodi saidi käivitamiseks. Selle aadressiga logid sa ka sisse, ilma paroolita.",
@@ -37380,11 +37371,6 @@
     "value": "Kui kontrollid repiitrit kohapeal, salvestame tulemuse ilma märkimata, kes seda tegi. Ainult siis, kui valid edetabelis osalemise, hoiame sinu raadio nime, selle avalikku võtit ja seda, milliseid repiitreid sa kontrollisid. Võta end sealt maha ja me kustutame selle kohe.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Kui sa möödud repiiterist, küsib sinu raadio temalt vastust. Kui tema asukoht on õige, salvestame selle.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Kus repiiterit kuuldakse, selle raadioseadete värvis",
@@ -39045,6 +39031,12 @@
     "value": "Sinu raadio mõõtis ka müra, {n} kohas. Mida madalam, seda vaiksem on sagedusala.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Kui sa möödud repiiterist, küsib sinu raadio temalt vastust. Kui tema asukoht on õige, salvestame selle.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Sinu raadiovalik peidab {n} sõlme",

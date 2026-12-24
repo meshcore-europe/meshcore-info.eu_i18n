@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Vēl nav pieejams. Ping vispirms vajag kopīgu ētera laika ierobežojumu.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Šeit nav pārbaudīts, parakstījis sūtītājs mezgls",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Ja izvēlies vairākas lidostas reizē, pakete, kas dzirdēta divās no tām, skaitās divreiz. Tāpēc atšķirīgo pakešu kopskaitu rāda tikai vienai lidostai, visai valstij vai visam tīklam.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Mēs nosūtām kartes šūnu, kurā tu esi, nevis tavu GPS punktu. Mēs nosūtām arī tava radio nosaukumu, modeli, programmaparatūru un radio iestatījumus. Šūna ir sešstūris ar aptuveni 460 m garām malām. Tā rāda, kur tu biji, kad dzirdēji mezglu, nevis kur mezgls atrodas. Ja pārbaude ir ieslēgta, tavs radio lūdz atbildi retranslatoriem, kuriem tu brauc garām, un mēs saglabājam, kuras pozīcijas ir pareizas.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Mēs tev nosūtīsim kodu vietnes palaišanai. Ar šo adresi tu arī piesakies, bez paroles.",
@@ -37380,11 +37371,6 @@
     "value": "Kad tu uz vietas pārbaudi retranslatoru, mēs glabājam rezultātu, nenorādot, kas to darīja. Tikai ja tu izvēlies piedalīties Ranking, mēs glabājam tava radio nosaukumu, tā publisko atslēgu un to, kurus retranslatorus tu pārbaudīji. Izņem sevi, un mēs to uzreiz dzēšam.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Kad tu brauc garām retranslatoram, tavs radio lūdz tam atbildi. Ja tā pozīcija ir pareiza, mēs to saglabājam.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Kur dzirdams retranslators, tā radio iestatījumu krāsā",
@@ -39045,6 +39031,12 @@
     "value": "Tavs radio izmērīja arī troksni, {n} vietās. Jo zemāks, jo klusāka josla.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Kad tu brauc garām retranslatoram, tavs radio lūdz tam atbildi. Ja tā pozīcija ir pareiza, mēs to saglabājam.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Tava radio izvēle paslēpj {n} mezglus",

@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Още не е налично. Първо Ping изисква общ лимит за ефирно време.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Не се проверява тук, подписано от изпращащия възел",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Ако избереш няколко летища наведнъж, пакет, чут на две от тях, се брои два пъти. Затова общият брой различни пакети се показва само за едно летище, цяла държава или цялата мрежа.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Изпращаме клетката от картата, в която си, а не GPS точката ти. Изпращаме и името, модела, фърмуера и радионастройките на радиото ти. Клетката е шестоъгълник със страни от около 460 m. Тя показва къде си бил, когато си чул възел, а не къде е възелът. С включена проверка радиото ти иска отговор от ретранслаторите, покрай които минаваш, и ние запазваме кои позиции са верни.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Ще ти изпратим код, за да стартираш сайта си. С този адрес и влизаш, без парола.",
@@ -37380,11 +37371,6 @@
     "value": "Когато проверяваш ретранслатор на място, съхраняваме резултата, без да казваме кой го е направил. Само ако избереш да участваш в Класирането, пазим името на радиото ти, публичния му ключ и кои ретранслатори си проверил. Махни се оттам и ние веднага изтриваме това.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Когато минаваш покрай ретранслатор, радиото ти иска отговор от него. Ако позицията му е вярна, ние я запазваме.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Къде се чува ретранслатор, в цвета на радионастройките му",
@@ -39045,6 +39031,12 @@
     "value": "Радиото ти измери и шума, на {n} места. Колкото по-нисък е, толкова по-тиха е лентата.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Когато минаваш покрай ретранслатор, радиото ти иска отговор от него. Ако позицията му е вярна, ние я запазваме.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Изборът ти на радио скрива {n} възела",

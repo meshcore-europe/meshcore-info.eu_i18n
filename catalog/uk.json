@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Поки недоступно. Для Ping спершу потрібен спільний ліміт ефірного часу.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Тут не перевіряється, підписано вузлом-відправником",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Якщо ти обираєш кілька аеропортів одразу, пакет, почутий у двох із них, рахується двічі. Тому кількість різних пакетів показано лише для одного аеропорту, цілої країни або всієї мережі.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Ми надсилаємо клітинку мапи, у якій ти перебуваєш, а не твою точку GPS. Ми також надсилаємо назву, модель, прошивку та налаштування твого радіо. Клітинка це шестикутник зі сторонами приблизно 460 m. Вона показує, де був ти, коли почув вузол, а не де вузол. Коли перевірку ввімкнено, твоє радіо просить відповіді в ретрансляторів, повз які ти проходиш, і ми зберігаємо, які позиції правильні.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Ми надішлемо тобі код для запуску сайту. З цією адресою ти також входиш, без пароля.",
@@ -37380,11 +37371,6 @@
     "value": "Коли ти перевіряєш ретранслятор на місці, ми зберігаємо результат, не вказуючи, хто це зробив. Лише якщо ти вирішиш брати участь у Ranking, ми зберігаємо ім’я твого радіо, його публічний ключ і які ретранслятори ти перевірив. Вийди звідти, і ми одразу це видалимо.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Коли ти проходиш повз ретранслятор, твоє радіо просить у нього відповіді. Якщо його позиція правильна, ми це зберігаємо.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Де чути ретранслятор, у кольорі його радіоналаштувань",
@@ -39045,6 +39031,12 @@
     "value": "Твоє радіо також виміряло шум у {n} місцях. Що нижче значення, то тихіший діапазон.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Коли ти проходиш повз ретранслятор, твоє радіо просить у нього відповіді. Якщо його позиція правильна, ми це зберігаємо.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Твій вибір радіо приховує вузли: {n}",

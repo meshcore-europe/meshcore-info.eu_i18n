@@ -20111,11 +20111,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Ez dago eskuragarri oraindik. Ping-ek aireko denboraren muga partekatu bat behar du lehenik.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Hemen egiaztatu gabea, nodo igorleak sinatua",
     "_ai": true,
@@ -24048,11 +24043,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Hainbat aireportu batera hautatzen badituzu, horietako bitan entzundako pakete bat bi aldiz zenbatzen da. Horregatik, pakete desberdinen guztizkoa aireportu bakarrerako, herrialde osorako edo sare osorako bakarrik ageri da.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36801,10 +36791,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Zauden mapa-gelaxka bidaltzen dugu, ez zure GPS puntua. Zure irratiaren izena, modeloa, firmwarea eta irrati-ezarpenak ere bidaltzen ditugu. Gelaxka bat 460 m inguruko aldeak dituen hexagonoa da. Nodo bat entzun zenuenean zu non zeunden erakusten du, ez nodoa non dagoen. Egiaztatzea piztuta, zure irratiak pasatzen dituzun errepikagailuei erantzuna eskatzen die, eta zein kokapen diren zuzenak gordetzen dugu.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Kode bat bidaltzen dizugu zure gunea abiarazteko. Helbide honekin hasten duzu saioa ere, pasahitzik gabe.",
@@ -37373,11 +37364,6 @@
   },
   "When you check a repeater on site, we store the result without saying who did it. Only if you choose to count on Ranking do we keep your radio's name, its public key and which repeaters you checked. Take yourself off, and we delete that at once.": {
     "value": "Errepikagailu bat tokian bertan egiaztatzen duzunean, emaitza gordetzen dugu nork egin zuen esan gabe. Rankingean zenbatzea aukeratzen baduzu bakarrik gordetzen ditugu zure irratiaren izena, bere gako publikoa eta zein errepikagailu egiaztatu dituzun. Kendu zeure burua, eta berehala ezabatzen dugu hori.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Errepikagailu baten ondotik pasatzean, zure irratiak erantzuna eskatzen dio. Haren kokapena zuzena bada, gorde egiten dugu.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39040,6 +39026,12 @@
     "value": "Zure irratiak zarata ere neurtu du, {n} lekutan. Zenbat eta baxuagoa, orduan eta lasaiagoa banda.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Errepikagailu baten ondotik pasatzean, zure irratiak erantzuna eskatzen dio. Haren kokapena zuzena bada, gorde egiten dugu.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Zure irrati-aukerak {n} nodo ezkutatzen ditu",

@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Inte tillgängligt än. Ping kräver först en gemensam gräns för sändtid.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Kontrolleras inte här, signerat av den sändande noden",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Väljer du flera flygplatser samtidigt räknas ett paket som hörs vid två av dem två gånger. Därför visas antalet unika paket bara för en enskild flygplats, ett helt land eller hela nätverket.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Vi skickar kartrutan du är i, inte din GPS-punkt. Vi skickar också namn, modell, firmware och radioinställningar för din radio. En ruta är en sexhörning med sidor på ungefär 460 m. Den visar var du var när du hörde en nod, inte var noden finns. Med kontroll påslagen ber din radio repeaters du passerar om ett svar, och vi sparar vilka positioner som stämmer.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Vi skickar dig en kod för att starta din webbplats. Du loggar också in med den här adressen, utan lösenord.",
@@ -37380,11 +37371,6 @@
     "value": "När du kontrollerar en repeater på plats lagrar vi resultatet utan att ange vem som gjorde det. Bara om du väljer att räknas i Ranking sparar vi din radios namn, dess offentliga nyckel och vilka repeaters du kontrollerade. Tar du bort dig raderar vi det direkt.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "När du passerar en repeater ber din radio den om ett svar. Om dess position stämmer sparar vi det.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Där en repeater hörs, i färgen för dess radioinställningar",
@@ -39045,6 +39031,12 @@
     "value": "Din radio mätte också bruset, på {n} platser. Ju lägre, desto tystare band.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "När du passerar en repeater ber din radio den om ett svar. Om dess position stämmer sparar vi det.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Ditt radioval döljer {n} noder",

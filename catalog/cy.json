@@ -20111,11 +20111,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Ddim ar gael eto. Mae Ping angen terfyn a rennir ar amser darlledu yn gyntaf.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Heb ei wirio yma, wedi'i lofnodi gan y nod sy'n anfon",
     "_ai": true,
@@ -24048,11 +24043,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Os wyt ti'n dewis sawl maes awyr ar unwaith, mae pecyn a glywyd mewn dau ohonyn nhw yn cyfrif ddwywaith. Felly dim ond ar gyfer un maes awyr, gwlad gyfan neu'r rhwydwaith cyfan y dangosir cyfanswm y pecynnau gwahanol.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36801,10 +36791,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Rydyn ni'n anfon y gell map rwyt ti ynddi, nid dy bwynt GPS. Rydyn ni hefyd yn anfon enw, model, cadarnwedd a gosodiadau radio dy radio. Hecsagon gydag ochrau o tua 460 m yw cell. Mae'n dangos ble roeddet ti pan glywaist ti nod, nid ble mae'r nod. Gyda gwirio ymlaen, mae dy radio yn gofyn i'r ailadroddyddion rwyt ti'n eu pasio am ateb, ac rydyn ni'n cadw pa leoliadau sy'n gywir.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Rydyn ni'n anfon cod atat ti i ddechrau dy safle. Rwyt ti hefyd yn mewngofnodi gyda'r cyfeiriad hwn, heb gyfrinair.",
@@ -37373,11 +37364,6 @@
   },
   "When you check a repeater on site, we store the result without saying who did it. Only if you choose to count on Ranking do we keep your radio's name, its public key and which repeaters you checked. Take yourself off, and we delete that at once.": {
     "value": "Pan wyt ti'n gwirio ailadroddydd yn y fan a'r lle, rydyn ni'n storio'r canlyniad heb ddweud pwy a'i gwnaeth. Dim ond os wyt ti'n dewis cyfrif ar y Safle rydyn ni'n cadw enw dy radio, ei allwedd gyhoeddus a pha ailadroddyddion a wiriaist ti. Tynna dy hun i ffwrdd, ac rydyn ni'n dileu hynny ar unwaith.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Pan fyddi di'n pasio ailadroddydd, mae dy radio yn gofyn iddo am ateb. Os yw ei leoliad yn gywir, rydyn ni'n cadw hynny.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39040,6 +39026,12 @@
     "value": "Fe fesurodd dy radio'r sŵn hefyd, mewn {n} lle. Po isaf, tawelaf y band.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Pan fyddi di'n pasio ailadroddydd, mae dy radio yn gofyn iddo am ateb. Os yw ei leoliad yn gywir, rydyn ni'n cadw hynny.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Mae dy ddewis radio'n cuddio {n} nod",

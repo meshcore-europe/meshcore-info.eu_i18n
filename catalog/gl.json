@@ -20111,11 +20111,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Aínda non dispoñible. Ping necesita antes un límite compartido de tempo de emisión.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Non se comproba aquí, asinado polo nodo remitente",
     "_ai": true,
@@ -24048,11 +24043,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Se escolles varios aeroportos á vez, un paquete oído en dous deles conta dúas veces. Por iso o total de paquetes distintos só se mostra para un único aeroporto, un país enteiro ou toda a rede.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36801,10 +36791,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Enviamos a cela do mapa na que estás, non o teu punto GPS. Tamén enviamos o nome, o modelo, o firmware e a configuración de radio da túa radio. Unha cela é un hexágono con lados de aproximadamente 460 m. Amosa onde estabas cando escoitaches un nodo, non onde está o nodo. Coa comprobación activada, a túa radio pídelles resposta aos repetidores polos que pasas, e gardamos que posicións son correctas.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Enviámosche un código para iniciar o teu sitio. Tamén inicias sesión con este enderezo, sen contrasinal.",
@@ -37373,11 +37364,6 @@
   },
   "When you check a repeater on site, we store the result without saying who did it. Only if you choose to count on Ranking do we keep your radio's name, its public key and which repeaters you checked. Take yourself off, and we delete that at once.": {
     "value": "Cando comprobas un repetidor no lugar, gardamos o resultado sen dicir quen o fixo. Só se elixes contar no Ranking gardamos o nome da túa radio, a súa chave pública e que repetidores comprobaches. Se te retiras, borrámolo de inmediato.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Cando pasas preto dun repetidor, a túa radio pídelle unha resposta. Se a súa posición é correcta, gardámolo.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39040,6 +39026,12 @@
     "value": "A túa radio tamén mediu o ruído, en {n} lugares. Canto máis baixo, máis tranquila está a banda.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Cando pasas preto dun repetidor, a túa radio pídelle unha resposta. Se a súa posición é correcta, gardámolo.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "A túa escolla de radio agocha {n} nodos",

@@ -20111,11 +20111,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Níl sé ar fáil fós. Teastaíonn teorainn chomhroinnte ar am craolta ó Ping ar dtús.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Gan seiceáil anseo, sínithe ag an nód seolta",
     "_ai": true,
@@ -24048,11 +24043,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Má roghnaíonn tú roinnt aerfort le chéile, áirítear paicéad a chualathas ag dhá cheann acu faoi dhó. Mar sin ní thaispeántar líon na bpaicéad ar leith ach d'aerfort amháin, do thír iomlán nó don líonra iomlán.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36801,10 +36791,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Seolaimid an chill léarscáile ina bhfuil tú, ní do phointe GPS. Seolaimid ainm, múnla, dochtearraí agus socruithe raidió do raidió freisin. Is heicseagán í cill le sleasa thart ar 460 m. Taispeánann sí cá raibh tusa nuair a chuala tú nód, ní cá bhfuil an nód. Le seiceáil ar siúl, iarrann do raidió freagra ar na hathsheoltóirí a théann tú tharstu, agus sábhálaimid cé na suíomhanna atá ceart.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Seolaimid cód chugat chun do shuíomh a thosú. Síníonn tú isteach leis an seoladh seo freisin, gan phasfhocal.",
@@ -37373,11 +37364,6 @@
   },
   "When you check a repeater on site, we store the result without saying who did it. Only if you choose to count on Ranking do we keep your radio's name, its public key and which repeaters you checked. Take yourself off, and we delete that at once.": {
     "value": "Nuair a sheiceálann tú athsheoltóir ar an láthair, stórálaimid an toradh gan a rá cé a rinne é. Ní choinnímid ainm do raidió, a eochair phoiblí agus cé na hathsheoltóirí a sheiceáil tú ach amháin má roghnaíonn tú áireamh ar Ranking. Bain tú féin de, agus scriosaimid é sin láithreach.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Nuair a théann tú thar athsheoltóir, iarrann do raidió freagra air. Má tá a shuíomh ceart, sábhálaimid é sin.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39040,6 +39026,12 @@
     "value": "Thomhais do raidió an torann freisin, in {n} áit. Dá ísle é, is ciúine an banda.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Nuair a théann tú thar athsheoltóir, iarrann do raidió freagra air. Má tá a shuíomh ceart, sábhálaimid é sin.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Cuireann do rogha raidió {n} nód i bhfolach",

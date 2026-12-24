@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Ei vielä käytettävissä. Ping vaatii ensin yhteisen lähetysajan rajan.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Ei tarkisteta täällä, lähettävä solmu allekirjoitti",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Jos valitset useita lentokenttiä kerralla, kahdella niistä kuultu paketti lasketaan kahdesti. Siksi eri pakettien määrä näkyy vain yhdelle lentokentälle, koko maalle tai koko verkolle.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Lähetämme karttasolun, jossa olet, emme GPS-sijaintiasi. Lähetämme myös radiosi nimen, mallin, laiteohjelmiston ja radioasetukset. Solu on kuusikulmio, jonka sivut ovat noin 460 m. Se näyttää, missä olit kuullessasi solmun, ei missä solmu on. Kun tarkistus on päällä, radiosi pyytää ohittamiltasi toistimilta vastausta. Tallennamme, mitkä sijainnit ovat oikein.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Lähetämme sinulle koodin sivustosi käynnistämiseen. Kirjaudut myös tällä osoitteella, ilman salasanaa.",
@@ -37380,11 +37371,6 @@
     "value": "Kun tarkistat toistimen paikan päällä, tallennamme tuloksen kertomatta, kuka sen teki. Vain jos valitset osallistumisen Rankingiin, säilytämme radiosi nimen, sen julkisen avaimen ja tarkistamasi toistimet. Poista itsesi, niin poistamme ne heti.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Kun ohitat toistimen, radiosi pyytää siltä vastausta. Jos sen sijainti on oikein, tallennamme sen.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Missä toistin kuuluu, sen radioasetusten värillä",
@@ -39045,6 +39031,12 @@
     "value": "Radiosi mittasi myös kohinan {n} paikassa. Mitä pienempi lukema, sitä hiljaisempi kaista.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Kun ohitat toistimen, radiosi pyytää siltä vastausta. Jos sen sijainti on oikein, tallennamme sen.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Radiovalintasi piilottaa {n} solmua",

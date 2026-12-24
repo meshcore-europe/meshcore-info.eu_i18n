@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Zatím není k dispozici. Ping nejdřív potřebuje společný limit vysílacího času.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Zde nekontrolováno, podepsal odesílající uzel",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Když vybereš více letišť naráz, paket slyšený na dvou z nich se počítá dvakrát. Součet různých paketů proto uvidíš jen pro jedno letiště, celou zemi nebo celou síť.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Posíláme buňku mapy, ve které jsi, ne tvůj bod z GPS. Posíláme také název, model, firmware a nastavení rádia. Buňka je šestiúhelník se stranami asi 460 m. Ukazuje, kde jsi byl, když jsi slyšel uzel, ne kde uzel je. Se zapnutou kontrolou tvoje rádio žádá repeatery, kolem kterých jedeš, o odpověď. My ukládáme, které polohy jsou správné.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Pošleme ti kód ke spuštění webu. Touto adresou se také přihlašuješ, bez hesla.",
@@ -37380,11 +37371,6 @@
     "value": "Když na místě kontroluješ repeater, výsledek uložíme bez údaje, kdo to udělal. Jen pokud se rozhodneš počítat se do Žebříčku, uchováme jméno tvého rádia, jeho veřejný klíč a které repeatery jsi zkontroloval. Když se odhlásíš, hned to smažeme.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Když jedeš kolem repeateru, tvoje rádio ho požádá o odpověď. Pokud je jeho poloha správná, uložíme to.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Kde je repeater slyšet, v barvě jeho rádiových nastavení",
@@ -39045,6 +39031,12 @@
     "value": "Tvoje rádio změřilo i šum, na {n} místech. Čím nižší, tím je pásmo tišší.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Když jedeš kolem repeateru, tvoje rádio ho požádá o odpověď. Pokud je jeho poloha správná, uložíme to.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Tvoje volba rádia skrývá uzly: {n}",

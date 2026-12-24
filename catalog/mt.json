@@ -20111,11 +20111,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Għadu mhux disponibbli. Ping jeħtieġ l-ewwel limitu komuni fuq l-airtime.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Mhux iċċekkjat hawn, iffirmat min-node li jibgħat",
     "_ai": true,
@@ -24048,11 +24043,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Jekk tagħżel diversi ajruporti flimkien, pakkett li jinstema' f'tnejn minnhom jingħadd darbtejn. Għalhekk it-total ta' pakketti distinti jidher biss għal ajruport wieħed, pajjiż sħiħ jew in-netwerk kollu.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36801,10 +36791,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Nibagħtu ċ-ċella tal-mappa fejn tinsab, mhux il-punt GPS tiegħek. Nibagħtu wkoll l-isem, il-mudell, il-firmware u s-settings tar-radju tiegħek. Ċella hija eżagonu b'ġnub ta' madwar 460 m. Turi fejn kont meta smajt node, mhux fejn jinsab in-node. Bil-verifika mixgħula, ir-radju tiegħek jitlob tweġiba lir-repeaters li tgħaddi minnhom, u aħna nsalvaw liema pożizzjonijiet huma korretti.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Nibagħtulek kodiċi biex tibda s-sit tiegħek. Tidħol b'dan l-indirizz ukoll, mingħajr password.",
@@ -37373,11 +37364,6 @@
   },
   "When you check a repeater on site, we store the result without saying who did it. Only if you choose to count on Ranking do we keep your radio's name, its public key and which repeaters you checked. Take yourself off, and we delete that at once.": {
     "value": "Meta tivverifika repeater fuq il-post, naħżnu r-riżultat mingħajr ma ngħidu min għamlu. Jekk tagħżel li tingħadd fir-Ranking biss, inżommu l-isem tar-radju tiegħek, iċ-ċavetta pubblika tiegħu u liema repeaters ivverifikajt. Neħħi lilek innifsek, u nħassru dan minnufih.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Meta tgħaddi minn repeater, ir-radju tiegħek jitolbu tweġiba. Jekk il-pożizzjoni tiegħu hija korretta, insalvawha.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39040,6 +39026,12 @@
     "value": "Ir-radju tiegħek kejjel ukoll l-istorbju, f'{n} postijiet. Iktar ma jkun baxx, iktar il-banda hi kwieta.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Meta tgħaddi minn repeater, ir-radju tiegħek jitolbu tweġiba. Jekk il-pożizzjoni tiegħu hija korretta, insalvawha.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "L-għażla tar-radju tiegħek taħbi {n} nodes",

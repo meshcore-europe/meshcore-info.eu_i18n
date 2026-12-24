@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Još nije dostupno. Ping prvo traži zajedničko ograničenje vremena emitovanja.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Ovde nije provereno, potpisao čvor pošiljalac",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Kad izabereš više aerodroma odjednom, paket čut na dva od njih broji se dvaput. Zato se ukupan broj različitih paketa prikazuje samo za jedan aerodrom, celu zemlju ili celu mrežu.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Šaljemo ćeliju mape u kojoj si, ne tvoju GPS tačku. Šaljemo i ime, model, firmver i radio podešavanja tvog radija. Ćelija je šestougao sa stranicama od oko 460 m. Pokazuje gde si bio kada si čuo čvor, ne gde je čvor. Sa uključenom proverom, tvoj radio traži odgovor od repetitora pored kojih prolaziš, a mi čuvamo koje su pozicije tačne.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Šaljemo ti kod da pokreneš sajt. Sa ovom adresom se i prijavljuješ, bez lozinke.",
@@ -37380,11 +37371,6 @@
     "value": "Kad proveravaš repetitor na licu mesta, čuvamo rezultat bez podatka ko je to uradio. Samo ako izabereš da se računaš na Rang listi, čuvamo ime tvog radija, njegov javni ključ i koje si repetitore proverio. Ukloni se, i to odmah brišemo.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Kada prolaziš pored repetitora, tvoj radio traži od njega odgovor. Ako je njegova pozicija tačna, mi to čuvamo.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Gde se repetitor čuje, u boji njegovih radio podešavanja",
@@ -39045,6 +39031,12 @@
     "value": "Tvoj radio je izmerio i šum, na ovoliko mesta: {n}. Što je niži, to je opseg tiši.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Kada prolaziš pored repetitora, tvoj radio traži od njega odgovor. Ako je njegova pozicija tačna, mi to čuvamo.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Tvoj izbor radija sakriva {n} čvorova",

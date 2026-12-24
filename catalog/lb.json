@@ -20111,11 +20111,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Nach net disponibel. Ping brauch fir d'éischt eng gemeinsam Limit fir d'Airtime.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Hei net iwwerpréift, signéiert vum schéckenden Node",
     "_ai": true,
@@ -24048,11 +24043,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Wann s du e puer Fluchhäfen op eemol wiels, zielt e Paket, deen op zwee dovun héieren gouf, duebel. Dofir gesäis du d'Zuel vun de verschiddene Paketen nëmme fir een eenzege Fluchhafen, e ganzt Land oder dat ganzt Netz.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36801,10 +36791,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Mir schécken d'Kaartenzell, an där s du bass, net däi GPS-Punkt. Mir schécken och den Numm, de Modell, d'Firmware an d'Radioastellunge vun dengem Radio. Eng Zell ass e Sechseck mat Säite vu ronn 460 m. Si weist, wou s du wars, wéi s du en Node héieres, net wou den Node ass. Mat Kontroll un freet däi Radio d'Repeater, laanscht déi s du kënns, no enger Äntwert, a mir späicheren, wéi eng Positiounen stëmmen.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Mir schécken dir e Code, fir däi Site ze starten. Mat dëser Adress mells du dech och un, ouni Passwuert.",
@@ -37373,11 +37364,6 @@
   },
   "When you check a repeater on site, we store the result without saying who did it. Only if you choose to count on Ranking do we keep your radio's name, its public key and which repeaters you checked. Take yourself off, and we delete that at once.": {
     "value": "Wann s du e Repeater op der Plaz préifs, späichere mir d'Resultat, ouni ze soen, wien et gemaach huet. Nëmme wann s du wiels, beim Ranking matzezielen, behale mir den Numm vun dengem Radio, säin ëffentleche Schlëssel a wéi eng Repeater s du gepréift hues. Hues du dech erofgeholl, läsche mir dat direkt.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Wann s du laanscht e Repeater kënns, freet däi Radio en no enger Äntwert. Wann seng Positioun stëmmt, späichere mir dat.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39040,6 +39026,12 @@
     "value": "Däi Radio huet och d'Rauschen gemooss, op {n} Plazen. Wat méi niddreg, wat méi roueg d'Band.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Wann s du laanscht e Repeater kënns, freet däi Radio en no enger Äntwert. Wann seng Positioun stëmmt, späichere mir dat.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Deng Radio-Auswiel verstoppt {n} Noden",

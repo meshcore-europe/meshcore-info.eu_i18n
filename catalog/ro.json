@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Încă indisponibil. Ping are nevoie mai întâi de o limită comună pentru timpul de emisie.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Neverificat aici, semnat de nodul expeditor",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Dacă alegi mai multe aeroporturi deodată, un pachet auzit la două dintre ele contează de două ori. De aceea totalul de pachete distincte apare doar pentru un singur aeroport, o țară întreagă sau toată rețeaua.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Trimitem celula de hartă în care ești, nu punctul tău GPS. Trimitem și numele, modelul, firmware-ul și setările radio ale radioului tău. O celulă este un hexagon cu laturi de circa 460 m. Arată unde erai când ai auzit un nod, nu unde este nodul. Cu verificarea pornită, radioul tău cere un răspuns repetoarelor pe lângă care treci, iar noi salvăm care poziții sunt corecte.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Îți trimitem un cod ca să pornești site-ul. Te conectezi tot cu această adresă, fără parolă.",
@@ -37380,11 +37371,6 @@
     "value": "Când verifici un repetor la fața locului, stocăm rezultatul fără să spunem cine l-a făcut. Doar dacă alegi să apari în Ranking păstrăm numele radioului tău, cheia lui publică și ce repetoare ai verificat. Dacă te retragi, le ștergem imediat.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Când treci pe lângă un repetor, radioul tău îi cere un răspuns. Dacă poziția lui e corectă, o salvăm.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Unde se aude un repetor, în culoarea setărilor lui radio",
@@ -39045,6 +39031,12 @@
     "value": "Radioul tău a măsurat și zgomotul, în {n} locuri. Cu cât e mai mic, cu atât banda e mai liniștită.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Când treci pe lângă un repetor, radioul tău îi cere un răspuns. Dacă poziția lui e corectă, o salvăm.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Alegerea ta radio ascunde {n} noduri",

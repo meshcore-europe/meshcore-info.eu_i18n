@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Noch net beskikber. Ping hat earst in dielde grins op stjoertiid nedich.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Hjir net kontrolearre, ûndertekene troch de stjoerende node",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Kiesto ferskate fleanfjilden tagelyk, dan telt in pakket dat op twa dêrfan heard is twa kear. Dêrom stiet it tal ferskillende pakketten der allinne foar ien fleanfjild, in hiel lân of it hiele netwurk.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Wy stjoere it kaartfak dêr'tsto yn bist, net dyn GPS-punt. Wy stjoere ek de namme, it model, de firmware en de radioynstellingen fan dyn radio. In fak is in seshoeke mei kanten fan sawat 460 m. It lit sjen wêrsto wiest doe'tsto in node hearde, net wêr't de node is. Mei kontrolearjen oan freget dyn radio de repeaters dêr'tsto lâns komst om in antwurd, en wy bewarje hokker posysjes kloppe.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Wy stjoere dy in koade om dyn side te starten. Mei dit adres meldsto dy ek oan, sûnder wachtwurd.",
@@ -37380,11 +37371,6 @@
     "value": "As do in repeater op it plak kontrolearrest, bewarje wy it resultaat sûnder te sizzen wa't it die. Allinnich as do kiest om mei te tellen op Ranking, bewarje wy de namme fan dyn radio, syn publike kaai en hokker repeaters do kontrolearre hast. Helje dysels derôf, en wy wiskje dat daliks.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "As do lâns in repeater komst, freget dyn radio him om in antwurd. As syn posysje klopt, bewarje wy dat.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Wêr't in repeater heard wurdt, yn de kleur fan syn radio-ynstellings",
@@ -39045,6 +39031,12 @@
     "value": "Dyn radio hat ek it lûd metten, op {n} plakken. Hoe leger, hoe stiller de band.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "As do lâns in repeater komst, freget dyn radio him om in antwurd. As syn posysje klopt, bewarje wy dat.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Dyn radiokeuze ferberget {n} nodes",

@@ -20116,11 +20116,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not available yet. Ping needs a shared limit on airtime first.": {
-    "value": "Δεν είναι ακόμα διαθέσιμο. Το Ping χρειάζεται πρώτα ένα κοινό όριο στον χρόνο εκπομπής.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Not checked here, signed by the sending node": {
     "value": "Δεν ελέγχεται εδώ, υπογράφεται από τον κόμβο αποστολής",
     "_ai": true,
@@ -24053,11 +24048,6 @@
   },
   "Picking several airports at once counts a packet heard at two of them twice, so the distinct-packet total is shown only for a single airport, a whole country, or the whole network.": {
     "value": "Αν διαλέξεις πολλά αεροδρόμια μαζί, ένα πακέτο που ακούστηκε σε δύο από αυτά μετράει δύο φορές. Γι' αυτό το σύνολο διακριτών πακέτων εμφανίζεται μόνο για ένα αεροδρόμιο, μια ολόκληρη χώρα ή όλο το δίκτυο.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Ping": {
-    "value": "Ping",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -36806,10 +36796,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks the repeaters you pass for an answer, and we save which positions are right.": {
+  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
     "value": "Στέλνουμε το κελί του χάρτη όπου βρίσκεσαι, όχι το σημείο GPS σου. Στέλνουμε επίσης το όνομα, το μοντέλο, το υλικολογισμικό και τις ρυθμίσεις του πομποδέκτη σου. Ένα κελί είναι εξάγωνο με πλευρές περίπου 460 m. Δείχνει πού ήσουν όταν άκουσες έναν κόμβο, όχι πού είναι ο κόμβος. Με τον έλεγχο ενεργό, ο πομποδέκτης σου ζητά απάντηση από τους αναμεταδότες που περνάς, και αποθηκεύουμε ποιες θέσεις είναι σωστές.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Σου στέλνουμε έναν κωδικό για να ξεκινήσεις τον ιστότοπό σου. Με αυτή τη διεύθυνση συνδέεσαι κιόλας, χωρίς κωδικό πρόσβασης.",
@@ -37380,11 +37371,6 @@
     "value": "Όταν ελέγχεις έναν αναμεταδότη επί τόπου, αποθηκεύουμε το αποτέλεσμα χωρίς να λέμε ποιος το έκανε. Μόνο αν επιλέξεις να μετράς στην Κατάταξη κρατάμε το όνομα του πομποδέκτη σου, το δημόσιο κλειδί του και ποιους αναμεταδότες έλεγξες. Αν αφαιρέσεις τον εαυτό σου, τα διαγράφουμε αμέσως.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "When you pass a repeater, your radio asks it for an answer. If its position is right, we save that.": {
-    "value": "Όταν περνάς δίπλα από έναν αναμεταδότη, ο πομποδέκτης σου του ζητά απάντηση. Αν η θέση του είναι σωστή, την αποθηκεύουμε.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Πού ακούγεται ένας αναμεταδότης, στο χρώμα των ρυθμίσεων ραδιοφώνου του",
@@ -39045,6 +39031,12 @@
     "value": "Ο ασύρματός σου μέτρησε επίσης τον θόρυβο, σε {n} σημεία. Όσο χαμηλότερος, τόσο πιο ήσυχη η ζώνη.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+    "value": "Όταν περνάς δίπλα από έναν αναμεταδότη, ο πομποδέκτης σου του ζητά απάντηση. Αν η θέση του είναι σωστή, την αποθηκεύουμε.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "aedd5b02"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Η επιλογή ραδιοφώνου σου κρύβει {n} κόμβους",
