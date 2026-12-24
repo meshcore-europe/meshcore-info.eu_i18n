@@ -544,6 +544,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 repeater heard you": {
+    "value": "Slišal te je 1 repetitor",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 repeater is the only path for {min} or more nodes": {
     "value": "1 repetitor je edina pot za {min} ali več vozlišč",
     "_ai": true,
@@ -644,6 +649,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1, 2 or 3 bytes": {
+    "value": "1, 2 ali 3 bajti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "1, 2 or 3 bytes in the path": {
+    "value": "1, 2 ali 3 bajti v poti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1, a few or dozens": {
     "value": "1, nekaj ali na desetine",
     "_ai": true,
@@ -683,6 +698,11 @@
     "value": "2 - Na zahtevo",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "2 bytes": {
+    "value": "2 bajta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "2 characters for 1 byte, 4 for 2 bytes. The firmware refuses 00 and FF.": {
     "value": "2 znaka za 1 bajt, 4 za 2 bajta. Vdelana programska oprema zavrne 00 in FF.",
@@ -729,6 +749,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "3 bytes": {
+    "value": "3 bajti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "3 community analysers, each in its own branding, fed by meshcore-analyzer.eu": {
     "value": "3 analizatorji skupnosti, vsak v svoji podobi, ki jih napaja meshcore-analyzer.eu",
     "_ai": true,
@@ -753,6 +778,11 @@
     "value": "30 dni",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "31 days": {
+    "value": "31 dni",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "3D arcs": {
     "value": "3D loki",
@@ -910,10 +940,9 @@
     "_seeded": "2026-12-12"
   },
   "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
-    "value": "Celica šteje enkrat na kartografa, ne glede na to, kolikokrat greš skoznjo. Država ali regija šteje samo tvoje celice v njej, zato ti vožnja čez mejo da mesto na obeh lestvicah. Celica šteje v regiji najbližjega repetitorja v 30 km, v Evropi pa samo, ko takega ni. Nalaganje, ki zamuja več kot 3 dni, ne šteje. Z Anonymous v KiekR se tvoje celice združijo s celicami vseh drugih anonimnih kartografov, zato niso na nobeni lestvici. Nalagaj pod svojim imenom, da se pojaviš tukaj. Kartografi z enakim številom si delijo mesto.",
+    "value": "Celica šteje enkrat na kartografa, ne glede na to, kolikokrat greš skoznjo. Država ali regija šteje samo tvoje celice v njej, zato ti vožnja čez mejo da mesto na obeh lestvicah. Celica šteje v regiji najbližjega repetitorja v 30 km, v Evropi pa samo, ko takega ni. Nalaganje, ki zamuja več kot 3 dni, ne šteje. Z Anonymous v KiekR se tvoje celice združijo s celicami vseh drugih anonimnih kartografov, zato niso na nobeni lestvici. Nalagaj pod svojim imenom, da se pojaviš tukaj. Celice iz Mapperja na tem spletnem mestu štejejo samo, ko vklopiš »Štej me na lestvici«. Kartografi z enakim številom si delijo mesto.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "8131b681"
+    "_seeded": "2026-12-24"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Zgoščena vrednost kanala je 1 bajt. Več zasebnih kanalov si jo lahko deli, zato ta vrstica lahko zajema več kanalov.",
@@ -944,6 +973,11 @@
     "value": "Kanal ali iskanje, ki ga označiš z zvezdico, se doda tudi tukaj. Besede poveži z OR, AND in NOT: repeater OR antenna NOT test.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A channel we have no key for is shown by its code, such as 0x67. A message that comes in through more repeaters counts every time.": {
+    "value": "Kanal, za katerega nimamo ključa, je naveden s svojo kodo, na primer 0x67. Sporočilo, ki pride prek več repetitorjev, šteje vsakič.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A channel whose key we do not have is listed there as a hash, without a name and without text.": {
     "value": "Kanal, katerega ključa nimamo, je tam naveden kot hash, brez imena in brez besedila.",
@@ -2365,6 +2399,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Air pressure": {
+    "value": "Zračni tlak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Air pressure at the sender, not reduced to sea level.": {
     "value": "Zračni tlak pri pošiljatelju, ni preračunan na morsko gladino.",
     "_ai": true,
@@ -2374,6 +2413,16 @@
     "value": "Zračni tlak pri pošiljatelju, ni preračunan na morsko gladino. {d} hPa v 12 h.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Air pressure it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Zračni tlak, ki ga vozlišče samo sporoči na kanalu, povprečje na dan, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Air pressure it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Zračni tlak, ki ga vozlišče samo sporoči na kanalu, povprečje na uro, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Air time": {
     "value": "Čas oddajanja",
@@ -2770,6 +2819,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All {n} links between repeaters in {place}, {when}.": {
+    "value": "Vse povezave med repetitorji: {n}, {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "All {n} links of {name}, {when}.": {
+    "value": "Vse povezave, {name}: {n}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All {n} →": {
     "value": "Vseh {n} →",
     "_ai": true,
@@ -3069,6 +3128,11 @@
     "value": "Kaj pa lahko kdo iz tega razbere?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "And {n} more.": {
+    "value": "In še {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Andorra": {
     "value": "Andora",
@@ -3671,6 +3735,31 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "At {name} the SNR drops along with the strength of the packet.": {
+    "value": "Pri {name} SNR pada skupaj z močjo paketa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the air pressure was {d} hPa {word} than at {other}.": {
+    "value": "Povprečje zračnega tlaka pri {name} je bilo za {d} hPa {word} kot pri {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the air pressure was {v} hPa on average.": {
+    "value": "Pri {name} je bil zračni tlak v povprečju {v} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the humidity was {v} on average.": {
+    "value": "Pri {name} je bila vlažnost v povprečju {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the strength of a packet says little about its SNR.": {
+    "value": "Pri {name} moč paketa pove malo o njegovem SNR.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "At {name}, all {n} broker links worked every day.": {
     "value": "Pri {name} je vseh {n} povezav s posrednikom delovalo vsak dan.",
     "_ai": true,
@@ -3796,6 +3885,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Average RSSI": {
+    "value": "Povprečni RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Average RSSI at the last hop": {
     "value": "Povprečni RSSI na zadnjem skoku",
     "_ai": true,
@@ -3821,6 +3915,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Average per day, {from} to {to}. A larger circle is more nodes.": {
+    "value": "Povprečje na dan, od {from} do {to}. Večji krog pomeni več vozlišč.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Average per hour": {
     "value": "Povprečje na uro",
     "_ai": true,
@@ -3840,6 +3939,16 @@
     "value": "Povprečna sporočena raven šuma; višji (manj negativen) dBm = bolj šumna lokacija.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Average strength of all it heard, per day, {from} to {to}.": {
+    "value": "Povprečna moč vsega, kar je slišal, na dan, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Average strength of all it heard, per hour, {from} to {to}.": {
+    "value": "Povprečna moč vsega, kar je slišal, na uro, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Avg": {
     "value": "Povpr.",
@@ -4031,6 +4140,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Battery voltage": {
+    "value": "Napetost baterije",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Battery voltage it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Napetost baterije, ki jo vozlišče samo sporoči na kanalu, povprečje na dan, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Battery voltage it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Napetost baterije, ki jo vozlišče samo sporoči na kanalu, povprečje na uro, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Battery voltage per day, the average of what the observer reports, {from} to {to}.": {
     "value": "Napetost baterije na dan, povprečje tega, kar sporoča opazovalec, od {from} do {to}.",
     "_ai": true,
@@ -4110,6 +4234,11 @@
     "value": "Zvonovi: Jarred Gibb. Glasba: Kevin MacLeod, CC BY 4.0.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Best SNR": {
+    "value": "Najboljši SNR",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Best SNR (direct)": {
     "value": "Najboljši SNR (neposredno)",
@@ -6342,10 +6471,9 @@
     "_seeded": "2026-12-23"
   },
   "Connect your radio if you want this ride to count on Ranking.": {
-    "value": "Poveži svoj radio, če želiš, da ta preverjanja štejejo na lestvici.",
+    "value": "Poveži svoj radio, če želiš, da ta vožnja šteje na lestvici.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "9e922804"
+    "_seeded": "2026-12-24"
   },
   "Connect your radio to add a channel.": {
     "value": "Poveži svoj radio, da dodaš kanal.",
@@ -7102,6 +7230,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Countries": {
+    "value": "Države",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Countries reached": {
     "value": "Dosežene države",
     "_ai": true,
@@ -7141,6 +7274,11 @@
     "value": "Šteje samo pakete, slišane pri teh radijskih nastavitvah: {profile}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Counts the nodes an observer heard in the chosen period, once each. How many nodes were ever heard is on Network statistics.": {
+    "value": "Šteje vozlišča, ki jih je opazovalec slišal v izbranem obdobju, vsako enkrat. Koliko vozlišč je bilo kdaj slišanih, najdeš v Statistiki omrežja.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Coverage": {
     "value": "Pokritost",
@@ -8207,6 +8345,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Drag the bar to look back": {
+    "value": "Povleci vrstico za pogled nazaj",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Drag the file onto that drive. The board restarts with the new firmware; an update keeps its keys.": {
     "value": "Povleci datoteko na ta pogon. Ploščica se znova zažene z novo vdelano programsko opremo; posodobitev ohrani njene ključe.",
     "_ai": true,
@@ -8438,10 +8581,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each dot is a node {name} heard with no repeater in between, in the last 24 hours.": {
+    "value": "Vsaka pika je vozlišče, ki ga je {name} v zadnjih 24 urah slišal brez repetitorja vmes.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each dot is one hour of this observer. The line is the median of all observers at that load.": {
     "value": "Vsaka pika je ena ura tega opazovalca. Črta je mediana vseh opazovalcev pri tej obremenitvi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Each dot is one reception: how strong the packet was, and how well it stood out from the noise.": {
+    "value": "Vsaka pika je en prejem: kako močan je bil paket in kako dobro je izstopal iz šuma.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Each filter setting with its command and what it changes.": {
     "value": "Vsaka nastavitev filtra z ukazom in opisom, kaj spremeni.",
@@ -9132,6 +9285,16 @@
     "value": "Vse meritve, ki jih je poslalo to vozlišče, kot grafi na njegovi strani.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
+    "value": "Šteje vsak prejem, neposredno in prek repetitorjev. SNR je od zadnjega skoka.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every reception counts, of all types of packets.": {
+    "value": "Šteje vsak prejem, za vse vrste paketov.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Every reception counts, so a packet that came in twice counts twice. Kept 90 days.": {
     "value": "Šteje vsak sprejem, zato paket, ki je prišel dvakrat, šteje dvakrat. Hranjeno 90 dni.",
@@ -10868,6 +11031,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the path of each packet. A packet counts for every repeater it came through. A short ID that fits more repeaters is shown as a code.": {
+    "value": "Iz poti vsakega paketa. Paket šteje pri vsakem repetitorju, prek katerega je prišel. Kratek ID, ki ustreza več repetitorjem, je naveden kot koda.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the path of each packet. The arrow points the way the packet travelled, the second one is the repeater the observer heard itself.": {
+    "value": "Iz poti vsakega paketa. Puščica kaže, kam je paket potoval, drugi je repetitor, ki ga je opazovalec sam slišal.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the paths of floods. A channel we have no key for is shown by its code, such as 0x86.": {
     "value": "Iz poti poplavnih paketov. Kanal, za katerega nimamo ključa, je prikazan s svojo kodo, na primer 0x86.",
     "_ai": true,
@@ -12303,6 +12476,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Hops on arrival": {
+    "value": "Skoki ob prihodu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Hops per advert": {
     "value": "Skoki na najavo",
     "_ai": true,
@@ -12583,6 +12761,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How much time you see": {
+    "value": "Koliko časa vidiš",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Kako pogosto je to vozlišče na najkrajši poti med 2 drugima vozliščema. Odstotek ga primerja z vozlišči z isto letališko kodo. Najboljše vozlišče tam doseže 100 %. Prikazano le v vednost.",
     "_ai": true,
@@ -12748,6 +12931,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Humidity it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Vlažnost, ki jo vozlišče samo sporoči na kanalu, povprečje na dan, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Humidity it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Vlažnost, ki jo vozlišče samo sporoči na kanalu, povprečje na uro, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Hung, restarted by the watchdog": {
     "value": "Zamrznil, nadzornik ga je ponovno zagnal",
     "_ai": true,
@@ -12792,6 +12985,16 @@
     "value": "Velikost ID-ja",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "ID sizes": {
+    "value": "Velikosti ID",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "ID sizes of repeaters": {
+    "value": "Velikosti ID repetitorjev",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "ID {id}": {
     "value": "ID {id}",
@@ -13058,6 +13261,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "In the {k} hours with {top}, the air pressure at {name} was {hi} hPa, in the other hours {lo} hPa.": {
+    "value": "V {k} urah z {top} je bil zračni tlak pri {name} {hi} hPa, v drugih urah {lo} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, the average RSSI of {name} was {hi} dBm, in the other hours {lo} dBm.": {
+    "value": "V {k} urah z {top} je bil povprečni RSSI pri {name} {hi} dBm, v drugih urah {lo} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, the battery of {name} was at {hi} V, in the other hours at {lo} V.": {
     "value": "V {k} urah z {top} je imela baterija vozlišča {name} {hi} V, v drugih urah {lo} V.",
     "_ai": true,
@@ -13077,6 +13290,11 @@
     "value": "V {k} urah z {top} je filter vozlišča {name} ustavil {hi} paketov na uro, v drugih urah {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, the humidity at {name} was {hi}, in the other hours {lo}.": {
+    "value": "V {k} urah z {top} je bila vlažnost pri {name} {hi}, v drugih urah {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, the noise floor of {name} was {hi} dBm, in the other hours {lo} dBm.": {
     "value": "V {k} urah z {top} je bila raven šuma pri {name} {hi} dBm, v drugih urah {lo} dBm.",
@@ -13470,6 +13688,11 @@
   },
   "It answered, but the check was not saved.": {
     "value": "Odzval se je, a preverjanje ni bilo shranjeno.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
+    "value": "Ni odgovoril. Morda je izklopljen, zato to o njegovem položaju ne pove ničesar. Ničesar nismo shranili.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -14138,6 +14361,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last repeater": {
+    "value": "Zadnji repetitor",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Last repeaters": {
+    "value": "Zadnji repetitorji",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Last request {when}.": {
     "value": "Zadnja zahteva {when}.",
     "_ai": true,
@@ -14658,6 +14891,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Links\u0004nx_dl_fig_busylinks": {
+    "value": "Povezave",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Links\u0004nx_dl_fig_links": {
     "value": "Povezave",
     "_ai": true,
@@ -14680,6 +14918,11 @@
   },
   "Links last seen in this period, between two nodes with a position.": {
     "value": "Povezave, nazadnje videne v tem obdobju, med dvema vozliščema s položajem.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Links of {name}": {
+    "value": "Povezave, {name}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -15404,10 +15647,9 @@
     "_seeded": "2026-12-23"
   },
   "Look back over the last 30 days, with a bar at the bottom of the map": {
-    "value": "Live, Play (10 minut paketov) in 30-dnevni drsnik na dnu zemljevida",
+    "value": "Poglej nazaj na zadnjih 30 dni z vrstico na dnu zemljevida",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "03316e38"
+    "_seeded": "2026-12-24"
   },
   "Look up a board or a network": {
     "value": "Poišči ploščo ali omrežje",
@@ -16884,6 +17126,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Minute": {
+    "value": "Minuta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Missing": {
     "value": "Manjka",
     "_ai": true,
@@ -16954,6 +17201,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Moment on the timeline": {
+    "value": "Trenutek na časovnici",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Moment {n} · {time}": {
     "value": "Trenutek {n} · {time}",
     "_ai": true,
@@ -16973,6 +17225,16 @@
     "value": "Črna gora",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Month": {
+    "value": "Mesec",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Mood": {
+    "value": "Vzdušje",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "More": {
     "value": "Več",
@@ -17129,6 +17391,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Most nodes were heard in {top}: {n} on an average day.": {
+    "value": "Največ vozlišč je bilo slišanih tukaj: {top}, {n} na povprečen dan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Most observed": {
     "value": "Največkrat opažena",
     "_ai": true,
@@ -17178,6 +17445,11 @@
     "value": "Najpogostejši: {list}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Mostly one way": {
+    "value": "Večinoma v eno smer",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Move left": {
     "value": "Premakni levo",
@@ -17844,6 +18116,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Next ping in {n} s": {
+    "value": "Naslednji ping čez {n} s",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No": {
     "value": "Ne",
     "_ai": true,
@@ -18164,6 +18441,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No country, area or repeater with this name, but:": {
+    "value": "Ni države, območja ali repetitorja s tem imenom, je pa:",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No data for this cell.": {
     "value": "Ni podatkov za to celico.",
     "_ai": true,
@@ -18434,6 +18716,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No known routes at this moment": {
+    "value": "V tem trenutku ni znanih poti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No learned links in this window": {
     "value": "V tem obdobju ni naučenih povezav",
     "_ai": true,
@@ -18448,6 +18735,11 @@
     "value": "Nobena povezava v tem oknu ne izpolnjuje vseh pogojev.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No links between repeaters measured in these days.": {
+    "value": "V teh dneh ni izmerjenih povezav med repetitorji.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No links yet.": {
     "value": "Povezav še ni.",
@@ -18718,6 +19010,11 @@
     "value": "Dodanih vozlišč še ni",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No nodes heard in the last {window}.": {
+    "value": "V zadnjem obdobju ({window}) ni bilo slišano nobeno vozlišče.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No nodes seen yet": {
     "value": "Videnih vozlišč še ni",
@@ -19014,6 +19311,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No pings for now": {
+    "value": "Za zdaj brez pingov",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No position": {
     "value": "Brez položaja",
     "_ai": true,
@@ -19173,6 +19475,11 @@
     "value": "V tem oknu noben repetitor ni vprašal drugega.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No repeater has answered here yet.": {
+    "value": "Tukaj še ni odgovoril noben repetitor.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No repeater has reported its status": {
     "value": "Noben repetitor ni poročal svojega statusa",
@@ -19664,6 +19971,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes\u0004nx_dl_fig_dist": {
+    "value": "Vozlišča",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes\u0004picture.page_nodes": {
     "value": "Vozlišča",
     "_ai": true,
@@ -19703,6 +20015,11 @@
     "value": "Slišana vozlišča",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nodes heard\u0004nx_rroles_heard": {
+    "value": "Slišana vozlišča",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Nodes heard by several observers": {
     "value": "Vozlišča, ki jih sliši več opazovalcev",
@@ -19779,6 +20096,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes per country": {
+    "value": "Vozlišča po državah",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes per country and area": {
     "value": "Vozlišča po državah in območjih",
     "_ai": true,
@@ -19823,6 +20145,11 @@
     "value": "Vozlišča, ki jih ne sliši noben repetitor",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nodes that observers heard, by the role they advertise.": {
+    "value": "Vozlišča, ki so jih slišali opazovalci, po vlogi, ki jo oglašajo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Nodes that offered this campaign: {total}. Holding all {pages} pages: {held}.": {
     "value": "Vozlišča, ki so ponudila to kampanjo: {total}. Z vsemi {pages} stranmi: {held}.",
@@ -20105,10 +20432,9 @@
     "_seeded": "2026-12-23"
   },
   "Not everything counts yet. Turn the switch off and on to try again.": {
-    "value": "Vsa preverjanja še ne štejejo. Izklopi in vklopi stikalo, da poskusiš znova.",
+    "value": "Vse še ne šteje. Izklopi in vklopi stikalo, da poskusiš znova.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "4c80c790"
+    "_seeded": "2026-12-24"
   },
   "Not found": {
     "value": "Ni najdeno",
@@ -20269,6 +20595,11 @@
     "value": "V prejšnjih 7 dneh ni bil na tej lestvici: manj kot 10 sosedov ali ni bil preštet. Zato ni spremembe za prikaz.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not on this map: {list}.": {
+    "value": "Ni na tem zemljevidu: {list}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Not replaceable": {
     "value": "Nenadomestljivo",
@@ -20520,6 +20851,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Number of hops most packets arrived with: {v} at {name}, {d} at {other}.": {
+    "value": "Število skokov, s katerim je prišlo največ paketov: {v} pri {name}, {d} pri {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Numbers for this list": {
     "value": "Številke za ta seznam",
     "_ai": true,
@@ -20699,6 +21035,11 @@
     "value": "Opazovalci so na dan neposredno slišali za 1 najavo {name} {word} kot najav {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Observers heard no nodes in these {days} days.": {
+    "value": "Opazovalci v teh {days} dneh niso slišali nobenega vozlišča.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Observers heard {d} {word} adverts of {name} directly a day than of {other}.": {
     "value": "Opazovalci so na dan neposredno slišali za {d} najav {name} {word} kot najav {other}.",
@@ -20889,6 +21230,16 @@
     "value": "Zasedeno",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of the last hop, directly or over a repeater.": {
+    "value": "Od zadnjega skoka, neposredno ali prek repetitorja.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
+    "value": "Od zadnjega skoka, neposredno ali prek repetitorja. Bližje 0 je močneje.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Od parov sosedov, med katerimi je ta posrednik v opaženih poteh, delež tistih, pri katerih nikoli nismo videli drugega posrednika, ki bi delal isto. V tej oceni je 2026-09-22 zamenjal vmesnost, ker je polovica vsega prometa poslana s poplavljanjem in sploh ne izbere poti. Stolpec je oslabljen glede na število parov, zato posrednik, ki služi dvema paroma, ne more prehiteti vozlišča. Števila pod njim so surova vrednost.",
@@ -21090,6 +21441,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On an average day, the packets at {name} came through {n} repeaters, most often through {top}.": {
+    "value": "Število repetitorjev, prek katerih so paketi do {name} prišli na povprečen dan: {n}, najpogosteje {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On battery or solar": {
     "value": "Na baterijo ali sonce",
     "_ai": true,
@@ -21195,6 +21551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, the air pressure at {name} was {hi} hPa, on the other days {lo} hPa.": {
+    "value": "V {k} dneh z {top} je bil zračni tlak pri {name} {hi} hPa, v drugih dneh {lo} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, the average RSSI of {name} was {hi} dBm, on the other days {lo} dBm.": {
+    "value": "V {k} dneh z {top} je bil povprečni RSSI pri {name} {hi} dBm, v drugih dneh {lo} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, the battery of {name} was at {hi} V, on the other days at {lo} V.": {
     "value": "V {k} dneh z {top} je imela baterija {name} {hi} V, v drugih dneh {lo} V.",
     "_ai": true,
@@ -21219,6 +21585,11 @@
     "value": "V {k} dneh z {top} je filter {name} na dan ustavil {hi} paketov, v drugih dneh {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, the humidity at {name} was {hi}, on the other days {lo}.": {
+    "value": "V {k} dneh z {top} je bila vlažnost pri {name} {hi}, v drugih dneh {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, the noise floor of {name} was {hi} dBm, on the other days {lo} dBm.": {
     "value": "V {k} dneh z {top} je bilo šumno dno pri {name} {hi} dBm, v drugih dneh {lo} dBm.",
@@ -21470,6 +21841,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One column per day, one colour per ID size, {from} to {to}.": {
+    "value": "En stolpec na dan, ena barva na velikost ID, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One column per day, one colour per number of observers that heard the packet, {from} to {to}.": {
     "value": "En stolpec na dan, ena barva na število opazovalcev, ki so slišali paket, od {from} do {to}.",
     "_ai": true,
@@ -21605,6 +21981,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per country, one cell per day, {from} to {to}.": {
+    "value": "Ena vrstica na državo, eno polje na dan, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Ena vrstica na soseda, ena celica na dan s povprečnim SNR, od {from} do {to}. Močnejša barva pomeni boljši signal.",
     "_ai": true,
@@ -21640,6 +22021,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per region, one cell per day, {from} to {to}.\u0004nx_dl_sub_oregions": {
+    "value": "Ena vrstica na regijo, eno polje na dan, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per repeater that was the last to pass the packet on, one cell per day, {from} to {to}.": {
+    "value": "Ena vrstica na repetitor, ki je zadnji posredoval paket, eno polje na dan, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per repeater, one cell per day, {from} to {to}.": {
     "value": "Ena vrstica na repetitor, ena celica na dan, od {from} do {to}.",
     "_ai": true,
@@ -21647,6 +22038,11 @@
   },
   "One row per trace, refreshed every 30 s.": {
     "value": "Ena vrstica na sledenje, osveženo vsakih 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per two repeaters, one cell per day, {from} to {to}.": {
+    "value": "Ena vrstica na dva repetitorja, eno polje na dan, od {from} do {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21795,6 +22191,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
+    "value": "Samo za celotno omrežje. Vozlišče šteje v vsaki državi, kjer ga je slišal opazovalec, zato ob meji včasih v dveh državah.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only frames that observers in {where} heard count here. Change the filter or pick a longer window.": {
     "value": "Tu štejejo samo okvirji, ki so jih slišali opazovalci v {where}. Spremeni filter ali izberi daljše okno.",
     "_ai": true,
@@ -21889,6 +22290,11 @@
     "value": "Tukaj so samo vozlišča, ki jih je slišal opazovalec. Za več spodaj vklopi vozlišča MeshCore.io.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only nodes with a place on the map.": {
+    "value": "Samo vozlišča z mestom na zemljevidu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Only one known repeater has this ID, and it is also heard by {names}. Every observer named here hears the frames of this ID directly, without a relay. It rests on reception alone, with no signature, so it is no proof.": {
     "value": "Ta ID ima samo en znan repetitor, sliši ga tudi {names}. Vsak tu naveden opazovalec sliši okvirje tega ID-ja neposredno, brez posredovanja. To temelji samo na sprejemu, brez podpisa, zato ni dokaz.",
@@ -22990,6 +23396,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Packets most often reached {name} after 1 hop.": {
+    "value": "Paketi so do {name} najpogosteje prišli po 1 skoku.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Packets most often reached {name} after {v} hops.": {
+    "value": "Paketi so do {name} najpogosteje prišli po {v} skokih.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Packets per country": {
     "value": "Paketi po državah",
     "_ai": true,
@@ -23214,6 +23630,11 @@
     "value": "Par {src} → {dest}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pairs": {
+    "value": "Pari",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pairs (2 hops)": {
     "value": "Pari (2 skoka)",
@@ -23775,10 +24196,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Pick a country or the whole network, or type an area, airport code or repeater.": {
+    "value": "Izberi državo ali celotno omrežje ali vpiši območje, kodo letališča ali repetitor.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Pick a country, the whole mesh, or type an area or airport code.": {
     "value": "Izberi državo, celo mrežo ali vpiši območje ali kodo letališča.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a date and time": {
+    "value": "Izberi datum in uro",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a dot to see which node it is.": {
+    "value": "Izberi piko za ogled, katero vozlišče je.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a larger area under More filters, or another metric.": {
     "value": "Pod Več filtrov izberi večje območje ali drugo metriko.",
@@ -23847,6 +24283,11 @@
   },
   "Pick a second node. You get one grid with the difference between the two.": {
     "value": "Izberi drugo vozlišče. Dobiš eno mrežo z razliko med obema.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a second observer. Its bars stand beside the first ones.": {
+    "value": "Izberi drugega opazovalca. Njegovi stolpci stojijo ob prvih.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -24060,6 +24501,26 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Play: 1 hour per second": {
+    "value": "Predvajaj: 1 ura na sekundo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: 1 minute per second": {
+    "value": "Predvajaj: 1 minuta na sekundo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: half a day per second": {
+    "value": "Predvajaj: pol dneva na sekundo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: real time": {
+    "value": "Predvajaj: dejanski čas",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Plug a MeshCore companion radio into this computer over USB, or pair it over Bluetooth. Connect it with the radio icon. On a phone it sits top right, on a big screen next to the search field. This browser then republishes everything it hears to MQTT.": {
     "value": "Companion radio MeshCore (radio, ki ga upravljaš z računalnikom ali telefonom) priključi na ta računalnik prek USB ali ga seznani prek Bluetooth. Poveži ga z ikono radia. Na telefonu je zgoraj desno, na velikem zaslonu ob iskalnem polju. Ta brskalnik nato vse, kar sliši, objavi naprej v MQTT.",
     "_ai": true,
@@ -24214,6 +24675,11 @@
     "value": "Izpad elektrike",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "Power of repeaters": {
+    "value": "Napajanje repetitorjev",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Power on": {
     "value": "Vklop napajanja",
@@ -24810,10 +25276,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "RSSI in the middle": {
+    "value": "Srednji RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "RSSI over time": {
     "value": "RSSI skozi čas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "RSSI per day": {
+    "value": "RSSI na dan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "RSSI, last hop": {
     "value": "RSSI, zadnji skok",
@@ -26175,6 +26651,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Repeater pairs": {
+    "value": "Pari repetitorjev",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeater prefix...": {
     "value": "Predpona repetitorja ...",
     "_ai": true,
@@ -26250,6 +26731,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Repeaters in the paths": {
+    "value": "Repetitorji v poteh",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeaters listen better before they send, so busy meshes have fewer collisions.": {
     "value": "Repetitorji pred oddajanjem bolje poslušajo, zato je v zasedenih mrežah manj trkov.",
     "_ai": true,
@@ -26285,6 +26771,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Repeaters per day": {
+    "value": "Repetitorji na dan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeaters ranked by packets relayed: every packet an observer heard a repeater pass on, of every type. We count the last 7 days again every night.": {
     "value": "Repetitorji, razvrščeni po posredovanih paketih: vsak paket vseh vrst, za katerega je opazovalec slišal, da ga je repetitor posredoval. Zadnjih 7 dni preštejemo znova vsako noč.",
     "_ai": true,
@@ -26314,6 +26805,16 @@
     "value": "Repetitorji, ki so ta repetitor prosili za podatke, in podatkovni okvirji, ki jih je poslal. Zahteva komurkoli ne navaja ponudnika, zato se prikaže samo kot poslani podatkovni okvirji.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Repeaters that observers heard, per ID size, {from} to {to}.": {
+    "value": "Repetitorji, ki so jih slišali opazovalci, po velikosti ID, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Repeaters that observers heard, per power source, {from} to {to}.": {
+    "value": "Repetitorji, ki so jih slišali opazovalci, po viru napajanja, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Repetitorji, ki so prvi posredovali poplavljanje tega para, v 300 km od opazovalcev, ki ga slišijo z najmanj skoki. Pošiljatelj je v njihovem radijskem dosegu.",
@@ -27205,6 +27706,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SNR and RSSI": {
+    "value": "SNR in RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR at the last hop {min} to {max} dB": {
     "value": "SNR na zadnjem skoku od {min} do {max} dB",
     "_ai": true,
@@ -27219,6 +27725,11 @@
     "value": "SNR pri zadnjem skoku, najboljši / povprečni",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR by distance": {
+    "value": "SNR po razdalji",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR by type, last hop": {
     "value": "SNR po vrsti, zadnji skok",
@@ -27245,10 +27756,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR in the middle": {
+    "value": "Srednji SNR",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR now": {
     "value": "SNR zdaj",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR of receptions": {
+    "value": "SNR prejemov",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR per hop": {
     "value": "SNR po skokih",
@@ -27339,6 +27860,16 @@
     "value": "Enako, zadnjih 30 dni",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Same, last 31 days": {
+    "value": "Enako, zadnjih 31 dni",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Same, last 7 days": {
+    "value": "Enako, zadnjih 7 dni",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Same, last 90 days": {
     "value": "Enako, zadnjih 90 dni",
@@ -28770,6 +29301,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the receptions per number of hops, {from} to {to}. 0 hops is heard directly.": {
+    "value": "Delež prejemov po številu skokov, od {from} do {to}. 0 skokov pomeni slišano neposredno.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per size, {from} to {to}.": {
     "value": "Delež prejemov po velikosti, od {from} do {to}.",
     "_ai": true,
@@ -29040,6 +29576,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show all {n}\u0004nx_dl_links_more": {
+    "value": "Prikaži vse ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Pokaži vseh {n}",
     "_ai": true,
@@ -29304,6 +29845,11 @@
     "value": "Pokaži statusna sporočila za {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the 50 busiest": {
+    "value": "Prikaži 50 najbolj prometnih",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Show the legend": {
     "value": "Prikaži legendo",
@@ -31485,6 +32031,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "That takes a place on the map for both the observer and the node. We do not show what a phone hears.": {
+    "value": "Za to morata imeti mesto na zemljevidu opazovalec in vozlišče. Ne prikazujemo, kaj sliši telefon.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "That works too, without your own analyser. Share a read-only feed from your MQTT server, or also point your observers to mqtt.meshcore-analyzer.eu. Your own server and observers keep running as they are. It makes the map better for every community.": {
     "value": "Tudi to gre, brez lastnega analizatorja. Deli dovod samo za branje s svojega strežnika MQTT ali usmeri svoje opazovalce tudi na mqtt.meshcore-analyzer.eu. Tvoj strežnik in opazovalci delujejo naprej kot zdaj. Zemljevid postane boljši za vsako skupnost.",
     "_ai": true,
@@ -31589,6 +32140,11 @@
     "value": "GPS lahko varčuje z energijo: gps period ga zbuja v intervalih, gps once pridobi en fiks. Ukaze GPS sprejema tudi companion.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "The ID size is in the packet and is the choice of the sender. Longer IDs fit two repeaters less often.": {
+    "value": "Velikost ID je v paketu in jo izbere pošiljatelj. Daljši ID redkeje ustrezajo dvema repetitorjema.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The KiekR app is in 28 languages. Read your own language.": {
     "value": "Aplikacija KiekR je v 28 jezikih. Preberi svoj jezik.",
@@ -31830,6 +32386,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The average RSSI of {name} was {d} dB {word} than that of {other}.": {
+    "value": "Povprečje RSSI pri {name} je bilo za {d} dB {word} kot pri {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The average observer hears a noise floor of {avg}; the noisiest sits at {worst}.": {
     "value": "Povprečen opazovalec sliši šumno dno {avg}, najbolj šumen je pri {worst}.",
     "_ai": true,
@@ -31850,6 +32411,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The battery of {name} stayed at {n} V.": {
+    "value": "Napetost baterije {name} je ostala na {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The battery of {name} was at {v} V in an average hour.": {
     "value": "Baterija vozlišča {name} je imela v povprečni uri {v} V.",
     "_ai": true,
@@ -31865,10 +32431,35 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The battery of {name} went down in {span} days from {first} to {n} V.": {
+    "value": "Napetost baterije {name} je v {span} dneh padla s {first} na {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went down in {span} hours from {first} to {n} V.": {
+    "value": "Napetost baterije {name} je v {span} urah padla s {first} na {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went up in {span} days from {first} to {n} V.": {
+    "value": "Napetost baterije {name} je v {span} dneh narasla s {first} na {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went up in {span} hours from {first} to {n} V.": {
+    "value": "Napetost baterije {name} je v {span} urah narasla s {first} na {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The beam of a dipole and a fibreglass collinear, cut through the mast and seen from the side, to scale. The collinear reaches a node far along the horizon. Only the dipole reaches a node steep below.": {
     "value": "Snop dipola in kolinearne antene iz steklenih vlaken, v prerezu skozi jambor, s strani in v merilu. Kolinearna antena doseže vozlišče daleč ob obzorju. Samo dipol doseže vozlišče strmo spodaj.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "The best answer of each repeater. The higher the number, the better.": {
+    "value": "Najboljši odgovor vsakega repetitorja. Višje kot je število, bolje je.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The blocks of the update": {
     "value": "Bloki posodobitve",
@@ -32370,6 +32961,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The humidity at {name} was {d} percentage points {word} than at {other}.": {
+    "value": "Povprečje vlažnosti pri {name} je bilo za {d} odstotne točke {word} kot pri {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The image is not available right now. Copy the link instead, it opens this part.": {
     "value": "Slika trenutno ni na voljo. Namesto nje kopiraj povezavo, ta odpre ta del.",
     "_ai": true,
@@ -32404,6 +33000,26 @@
     "value": "Jezik, v katerem se tvoja stran odpre, tvoje strani, pasice, povezave, noga in meni.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
+    "value": "Največji ID, s katerim je repetitor poslal najavo, kot ga poznamo zdaj, tudi za prejšnje dni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
+    "value": "Zadnji skok v poti je repetitor, ki ga je opazovalec sam slišal. Kratek ID, ki ustreza več repetitorjem, je naveden kot koda.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last two repeaters before {name} were always {top} in these {days} days.": {
+    "value": "Zadnja dva repetitorja pred {name} sta bila v teh {days} dneh vedno {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last two repeaters before {name} were most often {top}.": {
+    "value": "Zadnja dva repetitorja pred {name} sta bila najpogosteje {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The last {days} whole days, counted in UTC. Today is not in it.": {
     "value": "Zadnjih {days} celih dni, šteto v UTC. Današnji dan ni vključen.",
@@ -32499,6 +33115,11 @@
     "value": "Zemljevid tega še ne more prikazati. Podatki beležijo samo to, kar je bilo sprejeto.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The map could not load. The rows show the same.": {
+    "value": "Zemljevida ni bilo mogoče naložiti. Vrstice kažejo isto.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The map did not load on this device. The messages are listed here.": {
     "value": "Zemljevid se na tej napravi ni naložil. Sporočila so navedena tukaj.",
@@ -32646,10 +33267,9 @@
     "_seeded": "2026-12-24"
   },
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
-    "value": "Ime tvojega radia se potem prikaže pod Preverjeni repetitorji.",
+    "value": "Ime tvojega radia je potem na lestvici, s celicami, ki jih obiščeš, in repetitorji, ki jih preveriš.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "8f430c29"
+    "_seeded": "2026-12-24"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Ime, ki ga vidiš tukaj, je tisto, ki ga tvoje vozlišče pošilja v najavi. Izbereš ga sam, zato izberi ime, ki ga sme brati vsak.",
@@ -32896,6 +33516,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The only link between repeaters in {place}, {when}.": {
+    "value": "Edina povezava med repetitorji: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The only link of {name}, {when}.": {
+    "value": "Edina povezava, {name}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The operator told a system admin that the group is an internet bridge, and the admin marked it.": {
     "value": "Upravljavec je sistemskemu skrbniku povedal, da je skupina internetni most, in skrbnik jo je označil.",
     "_ai": true,
@@ -32955,6 +33585,11 @@
     "value": "Seznam paketov sega 7 dni nazaj.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The packets at {name} came through 1 repeater in these {days} days: {top}.": {
+    "value": "Paketi so do {name} v teh {days} dneh prišli prek 1 repetitorja: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The packets do not say.": {
     "value": "Paketi tega ne povedo.",
@@ -33076,6 +33711,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The power source comes from the name the repeater has now, also for the days before.": {
+    "value": "Vir napajanja izhaja iz imena, ki ga ima repetitor zdaj, tudi za prejšnje dni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The power source comes from the name the repeater has now, also for the days before. {p} name none and do not count here.": {
+    "value": "Vir napajanja izhaja iz imena, ki ga ima repetitor zdaj, tudi za prejšnje dni. {p} ne navaja nobenega in tu ne šteje.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The preset and settings for your area": {
     "value": "Prednastavitev in nastavitve za tvoje območje",
     "_ai": true,
@@ -33190,6 +33835,11 @@
     "value": "Regija (ali obseg), v kateri so ti repetitorji poslali okvirje. Če je noben okvir ne navaja, uporabimo regijo njihovih najav. Regija omejuje, kako daleč seže poplavljanje.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The region is in the packet, when the sender chose one. Every packet counts once. A region with one packet can be a mistake. Kept 35 days.": {
+    "value": "Regija je v paketu, če jo je pošiljatelj izbral. Vsak paket šteje enkrat. Regija z enim paketom je lahko pomota. Hranimo 35 dni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The region is inferred, not sent along: a packet limited to a region carries only a 16-bit code, which a wrong region name also produces for about 3.6% of packets. A few matches in a quiet region can be chance.": {
     "value": "Regija je izpeljana, ne poslana: paket, omejen na regijo, nosi le 16-bitno kodo. Napačno ime regije da isto kodo pri približno 3.6 % paketov. Nekaj zadetkov v mirni regiji je lahko naključje.",
@@ -33486,6 +34136,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The sound did not load. Tap the button to try again.": {
+    "value": "Zvok se ni naložil. Dotakni se gumba za nov poskus.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The source of meshcore-info.eu. Read along, or send a change.": {
     "value": "Izvorna koda meshcore-info.eu. Beri jo ali pošlji spremembo.",
     "_ai": true,
@@ -33606,6 +34261,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The traffic did not load. Tap to try again.": {
+    "value": "Promet se ni naložil. Dotakni se za nov poskus.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Dvosmerni delež {name} je bil za {d} odstotnih točk {word} kot delež {other}.",
     "_ai": true,
@@ -33690,6 +34350,16 @@
     "value": "Leto mreže: {level}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The {k} busiest of {n} links between repeaters in {place}, {when}.": {
+    "value": "Najbolj prometne povezave med repetitorji: {k} od {n}, {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {k} busiest of {n} links of {name}, {when}.": {
+    "value": "Najbolj prometne povezave, {name}: {k} od {n}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The {k} most recent of more than {n} runs not heard.": {
     "value": "{k} najnovejših od več kot {n} nizov, ki niso bili slišani.",
@@ -34461,6 +35131,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This spot has had enough pings this hour. The Mapper goes on listening and pings again when you move on.": {
+    "value": "To mesto je imelo to uro dovolj pingov. Mapper posluša naprej in spet pinga, ko greš naprej.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This starts when the team approves your broker.": {
     "value": "To se začne, ko ekipa odobri tvojega posrednika.",
     "_ai": true,
@@ -34680,6 +35355,11 @@
     "value": "Če želiš nekomu podeliti vlogo za posrednika, ki ga že beremo, odpri Vsi uporabniki in izberi Vloga posrednika.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "To now": {
+    "value": "Na zdaj",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "To talk with a group, make a private channel in the MeshCore app. It gets a secret key, and you give that only to the people you want to talk with. Never post it in a public channel.": {
     "value": "Za pogovor s skupino naredi zasebni kanal v aplikaciji MeshCore. Dobi skrivni ključ, ki ga daš samo ljudem, s katerimi se želiš pogovarjati. Nikoli ga ne objavi v javnem kanalu.",
@@ -35247,10 +35927,9 @@
     "_seeded": "2026-11-02"
   },
   "Turn it on now, and your last ride counts too.": {
-    "value": "Vklopi zdaj in štela bodo tudi zgornja preverjanja.",
+    "value": "Vklopi zdaj in šteje tudi tvoja zadnja vožnja.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "dab59f01"
+    "_seeded": "2026-12-24"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Izklopi najavo, ki jo slišijo samo tvoji neposredni sosedje.",
@@ -35301,6 +35980,11 @@
     "value": "Dva grafa",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Two repeaters next to each other in the path of a packet that an observer heard. One packet counts on every link it passed. Links go back 31 days.": {
+    "value": "Dva repetitorja drug ob drugem v poti paketa, ki ga je slišal opazovalec. En paket šteje na vsaki povezavi, po kateri je šel. Povezave segajo 31 dni nazaj.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Two-way": {
     "value": "Obojesmerno",
@@ -36187,6 +36871,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waiting for an answer": {
+    "value": "Čakanje na odgovor",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Waiting for its signed advert": {
     "value": "Čakam na njegovo podpisano najavo",
     "_ai": true,
@@ -36303,10 +36992,9 @@
     "_seeded": "2026-12-23"
   },
   "We also send the name, model, firmware and settings of your radio. You choose in a moment whether that name shows on Ranking.": {
-    "value": "Pošljemo celico zemljevida, v kateri si, ne tvoje točke GPS. Pošljemo tudi ime, model, vdelano programsko opremo in radijske nastavitve tvojega radia. Celica je šesterokotnik s stranicami približno 460 m. Pokaže, kje si bil, ko si slišal vozlišče, ne kje je vozlišče. Ko je preverjanje vklopljeno, tvoj radio prosi repetitorje, mimo katerih greš, za odgovor, mi pa shranimo, kateri položaji so pravilni.",
+    "value": "Pošljemo tudi ime, model, vdelano programsko opremo in nastavitve tvojega radia. Čez trenutek izbereš, ali se to ime prikaže na lestvici.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "2d4fe350"
+    "_seeded": "2026-12-24"
   },
   "We answered your feedback.": {
     "value": "Odgovorili smo na tvoje povratne informacije.",
@@ -36667,6 +37355,11 @@
     "value": "Poslali ti bomo kodo za zagon strani. S tem naslovom se tudi prijaviš, brez gesla.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We send your map cell, not your GPS point": {
+    "value": "Pošljemo tvojo celico na zemljevidu, ne tvoje točke GPS",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "We sent a code to {email}. Type it here, or open the link in the mail. Both work for 15 minutes.": {
     "value": "Kodo smo poslali na {email}. Vpiši jo tukaj ali odpri povezavo v pošti. Oboje deluje 15 minut.",
@@ -37643,6 +38336,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Who hears you here?": {
+    "value": "Kdo te tukaj sliši?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who hears {name}": {
     "value": "Kdo sliši {name}",
     "_ai": true,
@@ -37920,6 +38618,11 @@
   },
   "With an answer": {
     "value": "Z odgovorom",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "With music": {
+    "value": "Z glasbo",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -38528,6 +39231,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your cells now count on Ranking.": {
+    "value": "Tvoje celice zdaj štejejo na lestvici.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your change waits for the team. We read on with the old connection until then.": {
     "value": "Tvoja sprememba čaka na ekipo. Do takrat beremo naprej prek stare povezave.",
     "_ai": true,
@@ -38889,10 +39597,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
-    "value": "Ko greš mimo repetitorja, ga tvoj radio prosi za odgovor. Če je njegov položaj pravilen, to shranimo.",
+    "value": "Tvoj radio občasno vpraša, kateri repetitorji te slišijo. Ko greš mimo katerega in je njegov položaj pravilen, to shranimo.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "aedd5b02"
+    "_seeded": "2026-12-24"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Tvoja izbira radia skrije toliko vozlišč: {n}",
@@ -38950,10 +39657,9 @@
     "_seeded": "2026-12-23"
   },
   "Your radio is signing your ride.": {
-    "value": "Tvoj radio podpisuje preverjanja.",
+    "value": "Tvoj radio podpisuje tvojo vožnjo.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "3e086270"
+    "_seeded": "2026-12-24"
   },
   "Your radio preset": {
     "value": "Tvoja radijska prednastavitev",
@@ -38976,10 +39682,9 @@
     "_seeded": "2026-12-23"
   },
   "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
-    "value": "Ime tvoje radijske postaje in število preverjenih repetitorjev bosta nato prikazana na Lestvici.",
+    "value": "Ime tvoje radijske postaje in število preverjenih repetitorjev bosta nato prikazana na lestvici, prav tako celice, ki jih obiščeš z Mapperjem.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "652b3dab"
+    "_seeded": "2026-12-24"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Lastne nastavitve tvojega radia: {params}. Zapišejo se nazaj, ko se pregled ustavi.",
@@ -39176,6 +39881,16 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "a dot per node heard directly": {
+    "value": "pika za vsako neposredno slišano vozlišče",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "a dot per reception": {
+    "value": "pika za vsak prejem",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "a group nearby": {
     "value": "skupino v bližini",
     "_ai": true,
@@ -39326,6 +40041,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "air pressure": {
+    "value": "zračni tlak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "airport code": {
     "value": "letališka koda",
     "_ai": true,
@@ -39336,8 +40056,18 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "all known routes": {
+    "value": "vse znane poti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "all observers": {
     "value": "vsi opazovalci",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "all of them are below": {
+    "value": "vse so spodaj",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39506,6 +40236,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "average RSSI": {
+    "value": "povprečni RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "average SNR and receptions per hour, {window}": {
     "value": "povprečni SNR in sprejemi na uro, {window}",
     "_ai": true,
@@ -39551,10 +40286,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "bars: whole network": {
+    "value": "stolpci: celotno omrežje",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "baterija",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "battery voltage": {
+    "value": "napetost baterije",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "battery {pct}%": {
     "value": "baterija {pct} %",
@@ -40071,6 +40816,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "distance in km": {
+    "value": "razdalja v km",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "distinct nodes heard per bucket": {
     "value": "različna slišana vozlišča na interval",
     "_ai": true,
@@ -40446,6 +41196,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "hPa": {
+    "value": "hPa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "hard": {
     "value": "hard",
     "_ai": true,
@@ -40621,6 +41376,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "hears you": {
+    "value": "sliši tebe",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "height m": {
     "value": "višina m",
     "_ai": true,
@@ -40711,6 +41471,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how far packets had come": {
+    "value": "kakšno pot so paketi že imeli za sabo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how it hears its neighbours": {
     "value": "kako sliši svoje sosede",
     "_ai": true,
@@ -40771,6 +41536,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strong everything arrives": {
+    "value": "kako močno vse prihaja",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how strong it arrives": {
     "value": "kako močan prispe",
     "_ai": true,
@@ -40798,6 +41568,11 @@
   },
   "how well it hears each neighbour": {
     "value": "kako dobro sliši vsakega soseda",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "humidity": {
+    "value": "vlažnost",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41011,6 +41786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "in the last 24 hours\u0004nx_dl_fig_dots_all": {
+    "value": "v zadnjih 24 urah",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "in the last 3 days": {
     "value": "v zadnjih 3 dneh",
     "_ai": true,
@@ -41090,6 +41870,11 @@
     "value": "sliši te pri {snr} dB, ti ga slišiš pri {rssi} dBm",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "it is below": {
+    "value": "je spodaj",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "it relays from": {
     "value": "posreduje od",
@@ -41206,6 +41991,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 31 days": {
+    "value": "zadnjih 31 dni",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "last 60 s": {
     "value": "zadnjih 60 s",
     "_ai": true,
@@ -41275,6 +42065,11 @@
     "value": "nazadnje videno {ago}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "last whole day": {
+    "value": "zadnji cel dan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "last {range}": {
     "value": "zadnjih {range}",
@@ -41821,6 +42616,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "node per day": {
+    "value": "vozlišče na dan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "nodes": {
     "value": "vozlišč",
     "_ai": true,
@@ -41885,6 +42685,11 @@
     "value": "vozlišča po najavljeni vlogi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes per day": {
+    "value": "vozlišč na dan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "nodes that advertised more than one size, last {window}": {
     "value": "vozlišča, ki so najavila več velikosti, zadnjih {window}",
@@ -42005,6 +42810,11 @@
     "value": "tukaj še ni izmerjeno",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "not measured, or not among the top {n} of that day": {
+    "value": "ni izmerjeno ali ni med prvimi {n} tistega dne",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "not on the board by packets relayed, so it counts as {place} there": {
     "value": "ni na lestvici po posredovanih paketih, zato tam šteje kot {place}",
@@ -42150,6 +42960,11 @@
     "value": "časa oddajanja",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of all it hears": {
+    "value": "vsega, kar sliši",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of all its neighbours": {
     "value": "od vseh njegovih sosedov",
@@ -42426,6 +43241,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "one side passes on 3 times as much": {
+    "value": "ena stran posreduje 3-krat več",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "one-way": {
     "value": "enosmerno",
     "_ai": true,
@@ -42452,10 +43272,9 @@
     "_seeded": "2026-12-23"
   },
   "only without a repeater in between, dB": {
-    "value": "zadnji skok, dB",
+    "value": "samo brez repetitorja vmes, dB",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "08491f5d"
+    "_seeded": "2026-12-24"
   },
   "opens the CLI guide": {
     "value": "odpre vodnik CLI",
@@ -42511,6 +43330,11 @@
     "value": "prek Bluetooth ali USB",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "over all links": {
+    "value": "od vseh povezav",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "own counter against the paths": {
     "value": "lastni števec v primerjavi s potmi",
@@ -42642,6 +43466,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "part of the packets": {
+    "value": "del paketov",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "paste the address": {
     "value": "prilepi naslov",
     "_ai": true,
@@ -42738,6 +43567,11 @@
     "_seeded": "2026-12-24"
   },
   "per region, per day": {
+    "value": "po regijah, na dan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per region, per day\u0004nx_dl_card_oregions_sub": {
     "value": "po regijah, na dan",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -43607,6 +44441,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "solar, mains or battery": {
+    "value": "sonce, omrežno napajanje ali baterija",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "source": {
     "value": "vir",
     "_ai": true,
@@ -43782,6 +44621,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the highest RSSI": {
+    "value": "najvišji RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest air pressure": {
+    "value": "najvišji zračni tlak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest availability": {
     "value": "najvišja razpoložljivost",
     "_ai": true,
@@ -43791,6 +44640,16 @@
     "value": "najvišjo napetostjo baterije",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the highest battery voltage\u0004nx_dl_top_sbat": {
+    "value": "najvišjo napetostjo baterije",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest humidity": {
+    "value": "najvišja vlažnost",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the highest noise floor": {
     "value": "najvišjim šumnim dnom",
@@ -43867,10 +44726,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the last two in the path": {
+    "value": "zadnja dva v poti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the last {n} minutes": {
     "value": "zadnjih {n} minutah",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the latest": {
+    "value": "najnovejši",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the middle half of {n}": {
     "value": "srednja polovica od {n}",
@@ -44052,6 +44921,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the {k} busiest are below": {
+    "value": "spodaj je {k} najbolj prometnih",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the {n} busiest nodes, last {window}": {
     "value": "{n} najbolj dejavnih vozlišč, zadnjih {window}",
     "_ai": true,
@@ -44144,6 +45018,11 @@
   },
   "time on air": {
     "value": "čas oddajanja",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "timelapse": {
+    "value": "časovni posnetek",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44532,6 +45411,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "where observers heard them": {
+    "value": "kje so jih slišali opazovalci",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "where packets were heard, last {period}": {
     "value": "kje so bili paketi slišani, zadnje obdobje {period}",
     "_ai": true,
@@ -44557,10 +45441,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "which repeaters pass the most to each other": {
+    "value": "kateri repetitorji si največ posredujejo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who it heard the packet from": {
+    "value": "od koga je slišal paket",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "who it relays for, and who it relays to": {
     "value": "za koga posreduje in komu posreduje",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "who its packets came through": {
+    "value": "prek koga so prišli njegovi paketi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "who or where": {
     "value": "kdo ali kje",
@@ -44571,6 +45470,11 @@
     "value": "kdo ali katero mesto",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "who this observer heard the packet from · top 10": {
+    "value": "od koga je ta opazovalec slišal paket · top 10",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "whole network": {
     "value": "celotno omrežje",
@@ -44641,6 +45545,11 @@
     "value": "včeraj",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "you hear it": {
+    "value": "ti slišiš njega",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "your location": {
     "value": "tvoja lokacija",
@@ -44761,6 +45670,16 @@
     "value": "{a} in {b} vozlišča {name} nista bila v nobeni uri izmerjena oba.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{a} and {b} pass the most to each other: 1 packet.": {
+    "value": "{a} in {b} si posredujeta največ: 1 paket.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} pass the most to each other: {n} packets.": {
+    "value": "{a} in {b} si posredujeta največ, število paketov: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{a} and {b}, both directions": {
     "value": "{a} in {b}, v obe smeri",
@@ -45172,6 +46091,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{km} km, best SNR {snr} dB": {
+    "value": "{km} km, najboljši SNR {snr} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{label} (so far)": {
     "value": "{label} (do zdaj)",
     "_ai": true,
@@ -45366,6 +46290,16 @@
     "value": "{name} (nedokumentirano)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} and {b} pass the most to each other: 1 packet.": {
+    "value": "{name} in {b} si posredujeta največ: 1 paket.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} and {b} pass the most to each other: {n} packets.": {
+    "value": "{name} in {b} si posredujeta največ, število paketov: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} and {other} had the same average.": {
     "value": "{name} in {other} sta imela enako povprečje.",
@@ -45562,6 +46496,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard 1 region in these {days} days: {top}.": {
+    "value": "{name} je v teh {days} dneh slišal 1 regijo: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard 1 repeater in these {days} days: {top}.": {
+    "value": "{name} je v teh {days} dneh slišal 1 repetitor: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard 1 unique packet on an average day.": {
     "value": "{name} je na povprečen dan slišal 1 edinstven paket.",
     "_ai": true,
@@ -45591,6 +46535,56 @@
     "value": "{name} ga je slišal neposredno",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} heard messages from 1 channel in these {days} days: {top}.": {
+    "value": "{name} je v teh {days} dneh slišal sporočila iz 1 kanala: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard messages from {n} channels in these {days} days, most often {top}.": {
+    "value": "Število kanalov, iz katerih je {name} v teh {days} dneh slišal sporočila: {n}, najpogosteje {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no messages in channels in these {days} days.": {
+    "value": "{name} v teh {days} dneh ni slišal nobenega sporočila v kanalih.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no node in the last 24 hours whose distance we know.": {
+    "value": "{name} v zadnjih 24 urah ni slišal nobenega vozlišča, za katero poznamo razdaljo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets in these {days} days.": {
+    "value": "{name} v teh {days} dneh ni slišal nobenega paketa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets that came through two repeaters in these {days} days.": {
+    "value": "{name} v teh {days} dneh ni slišal nobenega paketa, ki bi prišel prek dveh repetitorjev.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets through repeaters in these {days} days.": {
+    "value": "{name} v teh {days} dneh ni slišal nobenega paketa prek repetitorjev.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard only packets without a region in these {days} days, or of one we do not know.": {
+    "value": "{name} je v teh {days} dneh slišal samo pakete brez regije ali iz regije, ki je ne poznamo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard the most packets directly, with no repeater in between.": {
+    "value": "{name} je največ paketov slišal neposredno, brez repetitorja vmes.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard the most packets through {top}.": {
+    "value": "{name} je največ paketov slišal prek {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} heard {d} {word} nodes a day than {other} that nobody else heard.": {
     "value": "{name} je na dan slišal za {d} vozlišč {word} kot {other}, ki jih ni slišal nihče drug.",
@@ -45627,10 +46621,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard {n} regions in these {days} days, most often {top}.": {
+    "value": "Število regij, ki jih je {name} slišal v teh {days} dneh: {n}, najpogosteje {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {n} unique packets on an average day.": {
     "value": "{name} je na povprečen dan slišal {n} edinstvenih paketov.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} hears the farthest node, {far}, at {n} km.": {
+    "value": "{name} sliši najbolj oddaljeno vozlišče, {far}, na {n} km.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} hears {top} at {v} dB on average, the only neighbour it reported.": {
     "value": "{name} sliši {top} v povprečju z {v} dB, edinega soseda, ki ga je sporočil.",
@@ -45832,10 +46836,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} received at {v} dBm on average.": {
+    "value": "{name} je sprejemal v povprečju s {v} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} received no packets in these {days} days.": {
     "value": "{name} v teh {days} dneh ni prejel nobenega paketa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} received nothing with an SNR and an RSSI in the last 24 hours.": {
+    "value": "{name} v zadnjih 24 urah ni prejel ničesar s SNR in RSSI.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} received too little in the last 24 hours to compare SNR and RSSI.": {
+    "value": "{name} je v zadnjih 24 urah prejel premalo za primerjavo SNR in RSSI.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} received {d} {word} broken packets a day than {other}.": {
     "value": "{name} je na dan prejel za {d} pokvarjenih paketov {word} kot {other}.",
@@ -46262,6 +47281,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the receptions had an SNR below {half} dB, at {other} below {d} dB.": {
+    "value": "{name}: polovica prejemov je imela SNR pod {half} dB, pri {other} pod {d} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the receptions had an SNR below {half} dB.": {
     "value": "{name}: polovica prejemov je imela SNR pod {half} dB.",
     "_ai": true,
@@ -46559,6 +47583,11 @@
   },
   "{name}: {p} of the packets were heard by only 1 observer.": {
     "value": "{name}: {p} paketov je slišal samo 1 opazovalec.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the receptions had a path with IDs of {top}.": {
+    "value": "{name}: {p} prejemov je imelo pot z ID velikosti {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47522,6 +48551,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} of {max} this hour": {
+    "value": "{n} od {max} to uro",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} of {m}": {
     "value": "{n} od {m}",
     "_ai": true,
@@ -47816,6 +48850,11 @@
     "value": "{n} repetitorjev ima hash {hash}: {names}. Ni jasno, kateri ga je posredoval.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters heard you": {
+    "value": "Repetitorji, ki so te slišali: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} repeaters here": {
     "value": "Repetitorji tukaj: {n}",
@@ -48342,6 +49381,31 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{p} of the repeaters use IDs of {top}.": {
+    "value": "{p} repetitorjev uporablja ID velikosti {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on a battery.": {
+    "value": "{p} repetitorjev z znanim virom napajanja deluje na baterijo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on mains.": {
+    "value": "{p} repetitorjev z znanim virom napajanja deluje na omrežno napajanje.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on solar with a battery.": {
+    "value": "{p} repetitorjev z znanim virom napajanja deluje na sonce z baterijo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on solar.": {
+    "value": "{p} repetitorjev z znanim virom napajanja deluje na sonce.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{p} of {unit}": {
     "value": "{p} od {unit}",
     "_ai": true,
@@ -48416,6 +49480,11 @@
     "value": "{requester} je poslal {n} zahtev vozlišču {provider}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{role} is the largest group: {share} % of the {total} nodes heard in the last {window}.": {
+    "value": "{role} je največja skupina: {share} % od {total} vozlišč, slišanih v zadnjem obdobju ({window}).",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{role} · first heard by, {window}": {
     "value": "{role} · prvi ga je slišal, {window}",
@@ -48666,6 +49735,11 @@
     "value": "{version} (gradnja {build})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{v} dB": {
+    "value": "{v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "Slišanih je bilo {v} najav vozlišča {name}.",
@@ -49042,6 +50116,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "← back": {
+    "value": "← nazaj",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "↑ Newest messages": {
     "value": "↑ Najnovejša sporočila",
     "_ai": true,
@@ -49056,6 +50135,11 @@
     "value": "↑ {n} novih",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "→ from the upper to the lower": {
+    "value": "→ od zgornjega k spodnjemu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "↓ New messages": {
     "value": "↓ Nova sporočila",

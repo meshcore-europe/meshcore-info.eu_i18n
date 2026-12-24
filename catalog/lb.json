@@ -544,6 +544,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 repeater heard you": {
+    "value": "1 Repeater huet dech héiert",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 repeater is the only path for {min} or more nodes": {
     "value": "1 Repeater ass deen eenzege Wee fir {min} oder méi Noden",
     "_ai": true,
@@ -644,6 +649,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1, 2 or 3 bytes": {
+    "value": "1, 2 oder 3 Bytes",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "1, 2 or 3 bytes in the path": {
+    "value": "1, 2 oder 3 Bytes am Wee",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1, a few or dozens": {
     "value": "1, e puer oder Dosenden",
     "_ai": true,
@@ -681,6 +696,11 @@
   },
   "2 - On Request": {
     "value": "2 - Op Ufro",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "2 bytes": {
+    "value": "2 Bytes",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -729,6 +749,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "3 bytes": {
+    "value": "3 Bytes",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "3 community analysers, each in its own branding, fed by meshcore-analyzer.eu": {
     "value": "3 Communautéits-Analyseren, all an hirem eegene Branding, gespeist vu meshcore-analyzer.eu",
     "_ai": true,
@@ -751,6 +776,11 @@
   },
   "30 days": {
     "value": "30 Deeg",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "31 days": {
+    "value": "31 Deeg",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -910,10 +940,9 @@
     "_seeded": "2026-12-13"
   },
   "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
-    "value": "Eng Zell zielt eemol pro Mapper, egal wéi dacks du doduerch kënns. E Land oder eng Regioun zielt nëmmen deng Zellen dobannen, also kriss du mat enger Fahrt iwwer eng Grenz eng Plaz op béiden Tabellen. Eng Zell zielt an der Regioun vum nächste Repeater bannent 30 km, an an Europa nëmmen, wann et keen do gëtt. En Upload, dee méi wéi 3 Deeg ze spéit ass, zielt net. Mat Anonymous a KiekR ginn deng Zellen mat deene vun allen aneren anonyme Mapper zesummegeluecht, also sinn se op kenger Tabell. Lued ënner dengem eegenen Numm erop, fir hei ze stoen. Mapper mat der selwechter Zuel deelen eng Plaz.",
+    "value": "Eng Zell zielt eemol pro Mapper, egal wéi dacks du doduerch kënns. E Land oder eng Regioun zielt nëmmen deng Zellen dobannen, also kriss du mat enger Fahrt iwwer eng Grenz eng Plaz op béiden Tabellen. Eng Zell zielt an der Regioun vum nächste Repeater bannent 30 km, an an Europa nëmmen, wann et keen do gëtt. En Upload, dee méi wéi 3 Deeg ze spéit ass, zielt net. Mat Anonymous a KiekR ginn deng Zellen mat deene vun allen aneren anonyme Mapper zesummegeluecht, also sinn se op kenger Tabell. Lued ënner dengem eegenen Numm erop, fir hei ze stoen. Zelle vum Mapper op dësem Site zielen nëmmen, wann s du „Ziel mech am Ranking“ uschalts. Mapper mat der selwechter Zuel deelen eng Plaz.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "8131b681"
+    "_seeded": "2026-12-24"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "E Kanal-Hash ass 1 Byte. Méi privat Kanäl kënnen een deelen, also kann dës Zeil méi wéi ee Kanal enthalen.",
@@ -942,6 +971,11 @@
   },
   "A channel or a search you star is added here too. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": {
     "value": "E Kanal oder eng Sich, déi s du mat engem Stär markéiers, kënnt och hei derbäi. Kombinéier Wierder mat OR, AND an NOT: repeater OR antenna NOT test.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "A channel we have no key for is shown by its code, such as 0x67. A message that comes in through more repeaters counts every time.": {
+    "value": "E Kanal, fir dee mir kee Schlëssel hunn, steet mat sengem Code do, zum Beispill 0x67. E Message, deen iwwer méi Repeateren erakënnt, zielt all Kéier.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -2365,6 +2399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Air pressure": {
+    "value": "Loftdrock",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Air pressure at the sender, not reduced to sea level.": {
     "value": "Loftdrock beim Sender, net op Mieresspigel ëmgerechent.",
     "_ai": true,
@@ -2372,6 +2411,16 @@
   },
   "Air pressure at the sender, not reduced to sea level. {d} hPa in 12 h.": {
     "value": "Loftdrock beim Sender, net op Mieresspigel ëmgerechent. {d} hPa an 12 h.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Air pressure it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Loftdrock, deen den Node selwer op engem Kanal mellt, Duerchschnëtt pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Air pressure it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Loftdrock, deen den Node selwer op engem Kanal mellt, Duerchschnëtt pro Stonn, {from} bis {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -2770,6 +2819,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} links between repeaters in {place}, {when}.": {
+    "value": "All {n} Verbindungen tëscht Repeateren, Plaz: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "All {n} links of {name}, {when}.": {
+    "value": "All {n} Verbindunge vun {name}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All {n} →": {
     "value": "All {n} →",
     "_ai": true,
@@ -3067,6 +3126,11 @@
   },
   "And what can someone work out from that?": {
     "value": "A wat kann een doraus erausfannen?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "And {n} more.": {
+    "value": "An nach {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -3671,6 +3735,31 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "At {name} the SNR drops along with the strength of the packet.": {
+    "value": "Bei {name} fält de SNR mat der Stäerkt vum Pak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the air pressure was {d} hPa {word} than at {other}.": {
+    "value": "Bei {name} war de Loftdrock {d} hPa {word} wéi bei {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the air pressure was {v} hPa on average.": {
+    "value": "Bei {name} war de Loftdrock am Duerchschnëtt {v} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the humidity was {v} on average.": {
+    "value": "Bei {name} war d'Fiichtegkeet am Duerchschnëtt {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the strength of a packet says little about its SNR.": {
+    "value": "Bei {name} seet d'Stäerkt vun engem Pak wéineg iwwer säi SNR.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "At {name}, all {n} broker links worked every day.": {
     "value": "Bei {name} hunn all {n} Broker-Verbindunge all Dag funktionéiert.",
     "_ai": true,
@@ -3796,6 +3885,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Average RSSI": {
+    "value": "Duerchschnëttleche RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Average RSSI at the last hop": {
     "value": "Duerchschnëttleche RSSI um leschten Hop",
     "_ai": true,
@@ -3821,6 +3915,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Average per day, {from} to {to}. A larger circle is more nodes.": {
+    "value": "Duerchschnëtt pro Dag, {from} bis {to}. E gréissere Krees si méi Noden.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Average per hour": {
     "value": "Duerchschnëtt pro Stonn",
     "_ai": true,
@@ -3838,6 +3937,16 @@
   },
   "Average reported noise floor; higher (less negative) dBm = a noisier site.": {
     "value": "Duerchschnëttleche gemellte Rauschniveau. Méi héich (manner negativ) dBm = e méi lauten Standuert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Average strength of all it heard, per day, {from} to {to}.": {
+    "value": "Duerchschnëttlech Stäerkt vun allem, wat en héiert huet, pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Average strength of all it heard, per hour, {from} to {to}.": {
+    "value": "Duerchschnëttlech Stäerkt vun allem, wat en héiert huet, pro Stonn, {from} bis {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -4031,6 +4140,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Battery voltage": {
+    "value": "Batteriespannung",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Battery voltage it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Batteriespannung, déi den Node selwer op engem Kanal mellt, Duerchschnëtt pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Battery voltage it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Batteriespannung, déi den Node selwer op engem Kanal mellt, Duerchschnëtt pro Stonn, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Battery voltage per day, the average of what the observer reports, {from} to {to}.": {
     "value": "Batteriespannung pro Dag, den Duerchschnëtt vun deem, wat den Observer mellt, {from} bis {to}.",
     "_ai": true,
@@ -4108,6 +4232,11 @@
   },
   "Bells: Jarred Gibb. Music: Kevin MacLeod, CC BY 4.0.": {
     "value": "Klacken: Jarred Gibb. Musek: Kevin MacLeod, CC BY 4.0.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Best SNR": {
+    "value": "Beschte SNR",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -6342,10 +6471,9 @@
     "_seeded": "2026-12-24"
   },
   "Connect your radio if you want this ride to count on Ranking.": {
-    "value": "Verbann däi Radio, wann s du wëlls, datt dës Kontrollen am Ranking zielen.",
+    "value": "Verbann däi Radio, wann s du wëlls, datt dës Tour am Ranking zielt.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "9e922804"
+    "_seeded": "2026-12-24"
   },
   "Connect your radio to add a channel.": {
     "value": "Verbann däi Radio, fir e Kanal derbäizesetzen.",
@@ -7097,6 +7225,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Countries": {
+    "value": "Länner",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Countries reached": {
     "value": "Erreecht Länner",
     "_ai": true,
@@ -7134,6 +7267,11 @@
   },
   "Counts only packets heard on these radio settings: {profile}.": {
     "value": "Zielt nëmme Paketen, déi op dësen Radioastellunge gehéiert goufen: {profile}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Counts the nodes an observer heard in the chosen period, once each. How many nodes were ever heard is on Network statistics.": {
+    "value": "Zielt d'Noden, déi en Observer an der gewielter Zäit héiert huet, jee eng Kéier. Wéi vill Noden iwwerhaapt schonn héiert goufen, steet bei Netzwierkstatistiken.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -8202,6 +8340,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Drag the bar to look back": {
+    "value": "Zéi de Balken, fir zeréckzekucken",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Drag the file onto that drive. The board restarts with the new firmware; an update keeps its keys.": {
     "value": "Zéi d'Datei op dësen Drive. D'Board start mat der neier Firmware nei; en Update behält seng Schlësselen.",
     "_ai": true,
@@ -8433,8 +8576,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Each dot is a node {name} heard with no repeater in between, in the last 24 hours.": {
+    "value": "All Punkt ass en Node, deen {name} an de leschte 24 Stonnen ouni Repeater dertëscht héiert huet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each dot is one hour of this observer. The line is the median of all observers at that load.": {
     "value": "All Punkt ass eng Stonn vun dësem Observer. D'Linn ass de Median vun allen Observeren bei där Belaaschtung.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each dot is one reception: how strong the packet was, and how well it stood out from the noise.": {
+    "value": "All Punkt ass een Empfang: wéi staark de Pak war, a wéi gutt en aus dem Rauschen erausgestach ass.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -9125,6 +9278,16 @@
   },
   "Every reading this node sent, as charts on its page.": {
     "value": "All Moosswäert, deen dësen Node geschéckt huet, als Grafiken op senger Säit.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
+    "value": "All Empfang zielt, direkt an iwwer Repeateren. De SNR ass dee vum leschten Hop.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every reception counts, of all types of packets.": {
+    "value": "All Empfang zielt, vun alle Paketzorten.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -10863,6 +11026,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the path of each packet. A packet counts for every repeater it came through. A short ID that fits more repeaters is shown as a code.": {
+    "value": "Aus dem Wee vun all Pak. E Pak zielt bei all Repeater, iwwer deen e koum. Eng kuerz ID, déi bei méi Repeatere passt, steet als Code do.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the path of each packet. The arrow points the way the packet travelled, the second one is the repeater the observer heard itself.": {
+    "value": "Aus dem Wee vun all Pak. De Feil weist, wou de Pak higaangen ass, deen zweeten ass de Repeater, deen den Observer selwer héiert huet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the paths of floods. A channel we have no key for is shown by its code, such as 0x86.": {
     "value": "Aus de Weeër vu Floods. E Kanal, vun deem mir de Schlëssel net hunn, steet do mat sengem Code, wéi 0x86.",
     "_ai": true,
@@ -12298,6 +12471,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Hops on arrival": {
+    "value": "Hops bei der Arrivée",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Hops per advert": {
     "value": "Hops pro Advert",
     "_ai": true,
@@ -12578,6 +12756,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How much time you see": {
+    "value": "Wéi vill Zäit s du gesäis",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Wéi dacks dësen Node um kierzste Wee tëscht 2 aneren Nodes läit. De Prozentsaz vergläicht en mat den Nodes mam selwechte Fluchhafecode. Den Top-Node do kritt 100%. Nëmmen zur Informatioun gewisen.",
     "_ai": true,
@@ -12743,6 +12926,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Humidity it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Fiichtegkeet, déi den Node selwer op engem Kanal mellt, Duerchschnëtt pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Humidity it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Fiichtegkeet, déi den Node selwer op engem Kanal mellt, Duerchschnëtt pro Stonn, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Hung, restarted by the watchdog": {
     "value": "Hänke bliwwen, vum Watchdog nei gestart",
     "_ai": true,
@@ -12785,6 +12978,16 @@
   },
   "ID size": {
     "value": "ID-Gréisst",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "ID sizes": {
+    "value": "ID-Gréissten",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "ID sizes of repeaters": {
+    "value": "ID-Gréisste vu Repeateren",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -13053,6 +13256,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "In the {k} hours with {top}, the air pressure at {name} was {hi} hPa, in the other hours {lo} hPa.": {
+    "value": "Un den {k} Stonnen mat {top} war de Loftdrock bei {name} {hi} hPa, un den anere Stonnen {lo} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, the average RSSI of {name} was {hi} dBm, in the other hours {lo} dBm.": {
+    "value": "Un den {k} Stonnen mat {top} war den duerchschnëttleche RSSI vun {name} {hi} dBm, un den anere Stonnen {lo} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, the battery of {name} was at {hi} V, in the other hours at {lo} V.": {
     "value": "An de {k} Stonnen mat {top} war d'Batterie vun {name} op {hi} V, an den anere Stonnen op {lo} V.",
     "_ai": true,
@@ -13070,6 +13283,11 @@
   },
   "In the {k} hours with {top}, the filter of {name} stopped {hi} packets an hour, in the other hours {lo}.": {
     "value": "An de {k} Stonnen mat {top} huet de Filter vun {name} {hi} Paketen pro Stonn gestoppt, an den anere Stonnen {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, the humidity at {name} was {hi}, in the other hours {lo}.": {
+    "value": "Un den {k} Stonnen mat {top} war d'Fiichtegkeet bei {name} {hi}, un den anere Stonnen {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -13465,6 +13683,11 @@
   },
   "It answered, but the check was not saved.": {
     "value": "En huet geäntwert, mä d'Préiwung gouf net gespäichert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
+    "value": "Keng Äntwert. Vläicht ass en ausgeschalt, also seet dat näischt iwwer seng Positioun. Mir hunn näischt gespäichert.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -14133,6 +14356,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Last repeater": {
+    "value": "Leschte Repeater",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Last repeaters": {
+    "value": "Lescht Repeateren",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Last request {when}.": {
     "value": "Lescht Ufro {when}.",
     "_ai": true,
@@ -14653,6 +14886,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Links\u0004nx_dl_fig_busylinks": {
+    "value": "Verbindungen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Links\u0004nx_dl_fig_links": {
     "value": "Verbindungen",
     "_ai": true,
@@ -14675,6 +14913,11 @@
   },
   "Links last seen in this period, between two nodes with a position.": {
     "value": "Verbindungen, déi an dëser Period fir d'lescht gesi goufen, tëscht zwee Noden mat enger Positioun.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Links of {name}": {
+    "value": "Verbindunge vun {name}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -15399,10 +15642,9 @@
     "_seeded": "2026-12-24"
   },
   "Look back over the last 30 days, with a bar at the bottom of the map": {
-    "value": "Live, Play (10 Minutte Paketen) an e 30-Deeg-Scrubber ënnen op der Kaart",
+    "value": "Kuck op déi lescht 30 Deeg zréck, mat engem Balken ënnen op der Kaart",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "03316e38"
+    "_seeded": "2026-12-24"
   },
   "Look up a board or a network": {
     "value": "E Board oder e Netz nokucken",
@@ -16879,6 +17121,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Minute": {
+    "value": "Minutt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Missing": {
     "value": "Feelt",
     "_ai": true,
@@ -16949,6 +17196,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Moment on the timeline": {
+    "value": "Moment op der Zäitlinn",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Moment {n} · {time}": {
     "value": "Moment {n} · {time}",
     "_ai": true,
@@ -16968,6 +17220,16 @@
     "value": "Montenegro",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Month": {
+    "value": "Mount",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Mood": {
+    "value": "Stëmmung",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "More": {
     "value": "Méi",
@@ -17124,6 +17386,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Most nodes were heard in {top}: {n} on an average day.": {
+    "value": "Am meeschten Noden héiert: {top}, {n} un engem duerchschnëttlechen Dag.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Most observed": {
     "value": "Am meeschte beobacht",
     "_ai": true,
@@ -17171,6 +17438,11 @@
   },
   "Most used: {list}.": {
     "value": "Am meeschte benotzt: {list}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Mostly one way": {
+    "value": "Virun allem an eng Richtung",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -17839,6 +18111,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Next ping in {n} s": {
+    "value": "Nächste Ping an {n} s",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No": {
     "value": "Nee",
     "_ai": true,
@@ -18159,6 +18436,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No country, area or repeater with this name, but:": {
+    "value": "Kee Land, Gebitt oder Repeater mat dësem Numm, mee et gëtt:",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No data for this cell.": {
     "value": "Keng Donnéeë fir dës Zell.",
     "_ai": true,
@@ -18429,6 +18711,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No known routes at this moment": {
+    "value": "Keng bekannt Weeër an dësem Moment",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No learned links in this window": {
     "value": "Keng geléiert Verbindungen an dëser Zäitspan",
     "_ai": true,
@@ -18441,6 +18728,11 @@
   },
   "No link in this window meets every condition.": {
     "value": "Keng Verbindung an dëser Zäitspan erfëllt all Konditioun.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No links between repeaters measured in these days.": {
+    "value": "An dësen Deeg goufe keng Verbindungen tëscht Repeatere gemooss.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -18711,6 +19003,11 @@
   },
   "No nodes added yet": {
     "value": "Nach keng Nodes derbäikomm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No nodes heard in the last {window}.": {
+    "value": "Keng Noden an de leschten {window} héiert.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -19009,6 +19306,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No pings for now": {
+    "value": "Fir de Moment keng Pings",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No position": {
     "value": "Keng Positioun",
     "_ai": true,
@@ -19166,6 +19468,11 @@
   },
   "No repeater asked another one in this window.": {
     "value": "Kee Repeater huet an dëser Zäitspan en anere gefrot.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No repeater has answered here yet.": {
+    "value": "Hei huet nach kee Repeater geäntwert.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -19659,6 +19966,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes\u0004nx_dl_fig_dist": {
+    "value": "Noden",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes\u0004picture.page_nodes": {
     "value": "Nodes",
     "_ai": true,
@@ -19696,6 +20008,11 @@
   },
   "Nodes heard\u0004nx_home_kpi_nodes": {
     "value": "Nodes héieren",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Nodes heard\u0004nx_rroles_heard": {
+    "value": "Héiert Nodes",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -19774,6 +20091,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes per country": {
+    "value": "Node pro Land",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes per country and area": {
     "value": "Nodes pro Land a Gebitt",
     "_ai": true,
@@ -19816,6 +20138,11 @@
   },
   "Nodes that no repeater hears": {
     "value": "Noden, déi kee Repeater héiert",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Nodes that observers heard, by the role they advertise.": {
+    "value": "Noden, déi Observeren héiert hunn, no der Roll, déi se mellen.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20100,10 +20427,9 @@
     "_seeded": "2026-12-24"
   },
   "Not everything counts yet. Turn the switch off and on to try again.": {
-    "value": "Nach net all Kontrollen zielen. Schalt de Schalter aus an nees un, fir et nach eng Kéier ze probéieren.",
+    "value": "Nach net alles zielt. Schalt de Schalter aus an nees un, fir et nach eng Kéier ze probéieren.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "4c80c790"
+    "_seeded": "2026-12-24"
   },
   "Not found": {
     "value": "Net fonnt",
@@ -20262,6 +20588,11 @@
   },
   "Not on this board in the 7 days before: under 10 neighbours, or not counted. So there is no change to show.": {
     "value": "An de 7 Deeg virdrun net op dëser Tabell: ënner 10 Noperen, oder net gezielt. Dofir gëtt et keng Ännerung ze weisen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Not on this map: {list}.": {
+    "value": "Net op dëser Kaart: {list}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20515,6 +20846,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Number of hops most packets arrived with: {v} at {name}, {d} at {other}.": {
+    "value": "Zuel vun Hops, mat där déi meescht Paketen ukoumen: {v} bei {name}, {d} bei {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Numbers for this list": {
     "value": "Zuelen fir dës Lëscht",
     "_ai": true,
@@ -20692,6 +21028,11 @@
   },
   "Observers heard 1 {word} advert of {name} directly a day than of {other}.": {
     "value": "Observeren hunn den Dag 1 Advert {word} vun {name} direkt héieren wéi vun {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Observers heard no nodes in these {days} days.": {
+    "value": "D'Observeren hunn an dësen {days} Deeg keng Noden héiert.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20882,6 +21223,16 @@
   },
   "Occupied": {
     "value": "Besat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of the last hop, directly or over a repeater.": {
+    "value": "Vum leschten Hop, direkt oder iwwer e Repeater.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
+    "value": "Vum leschten Hop, direkt oder iwwer e Repeater. Méi no un 0 ass méi staark.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21085,6 +21436,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, the packets at {name} came through {n} repeaters, most often through {top}.": {
+    "value": "Un engem duerchschnëttlechen Dag koumen d'Pakete bei {name} iwwer {n} Repeateren, am heefegsten iwwer {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On battery or solar": {
     "value": "Op Batterie oder Solar",
     "_ai": true,
@@ -21190,6 +21546,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On the {k} days with {top}, the air pressure at {name} was {hi} hPa, on the other days {lo} hPa.": {
+    "value": "Un den {k} Deeg mat {top} war de Loftdrock bei {name} {hi} hPa, un den aneren Deeg {lo} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, the average RSSI of {name} was {hi} dBm, on the other days {lo} dBm.": {
+    "value": "Un den {k} Deeg mat {top} war den duerchschnëttleche RSSI vun {name} {hi} dBm, un den aneren Deeg {lo} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, the battery of {name} was at {hi} V, on the other days at {lo} V.": {
     "value": "Un den {k} Deeg mat {top} louch d'Batterie vun {name} bei {hi} V, un den aneren Deeg bei {lo} V.",
     "_ai": true,
@@ -21212,6 +21578,11 @@
   },
   "On the {k} days with {top}, the filter of {name} stopped {hi} packets a day, on the other days {lo}.": {
     "value": "Un den {k} Deeg mat {top} huet de Filter vun {name} den Dag {hi} Paketen gestoppt, un den aneren Deeg {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, the humidity at {name} was {hi}, on the other days {lo}.": {
+    "value": "Un den {k} Deeg mat {top} war d'Fiichtegkeet bei {name} {hi}, un den aneren Deeg {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21465,6 +21836,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One column per day, one colour per ID size, {from} to {to}.": {
+    "value": "Eng Sail pro Dag, eng Faarf pro ID-Gréisst, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One column per day, one colour per number of observers that heard the packet, {from} to {to}.": {
     "value": "Eng Kolonn pro Dag, eng Faarf pro Zuel vun Observeren, déi de Paket héieren hunn, {from} bis {to}.",
     "_ai": true,
@@ -21600,6 +21976,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per country, one cell per day, {from} to {to}.": {
+    "value": "Eng Zeil pro Land, eng Zell pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Eng Rei pro Noper, eng Zell pro Dag mam duerchschnëttleche SNR, {from} bis {to}. Eng méi staark Faarf ass e bessert Signal.",
     "_ai": true,
@@ -21635,6 +22016,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per region, one cell per day, {from} to {to}.\u0004nx_dl_sub_oregions": {
+    "value": "Eng Zeil pro Regioun, eng Zell pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per repeater that was the last to pass the packet on, one cell per day, {from} to {to}.": {
+    "value": "Eng Zeil pro Repeater, deen de Pak als leschte weiderginn huet, eng Zell pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per repeater, one cell per day, {from} to {to}.": {
     "value": "Eng Rei pro Repeater, eng Zell pro Dag, {from} bis {to}.",
     "_ai": true,
@@ -21642,6 +22033,11 @@
   },
   "One row per trace, refreshed every 30 s.": {
     "value": "Eng Zeil pro Trace, all 30 s aktualiséiert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per two repeaters, one cell per day, {from} to {to}.": {
+    "value": "Eng Zeil pro zwee Repeateren, eng Zell pro Dag, {from} bis {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21790,6 +22186,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
+    "value": "Nëmme fir dat ganzt Netzwierk. En Node zielt an all Land, wou en Observer en héiert huet, also no bei enger Grenz heiansdo an zwee Länner.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only frames that observers in {where} heard count here. Change the filter or pick a longer window.": {
     "value": "Hei zielen nëmme Frames, déi Observeren an {where} héieren hunn. Änner de Filter oder wiel eng méi laang Zäitspan.",
     "_ai": true,
@@ -21882,6 +22283,11 @@
   },
   "Only nodes that an observer heard are here. For more, turn on MeshCore.io nodes below.": {
     "value": "Hei sinn nëmmen Nodes, déi en Observer héieren huet. Fir méi, schalt MeshCore.io-Nodes ënnen un.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only nodes with a place on the map.": {
+    "value": "Nëmmen Node mat enger Plaz op der Kaart.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -22985,6 +23391,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Packets most often reached {name} after 1 hop.": {
+    "value": "D'Pakete koumen am heefegsten no 1 Hop bei {name} un.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Packets most often reached {name} after {v} hops.": {
+    "value": "D'Pakete koumen am heefegsten no {v} Hops bei {name} un.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Packets per country": {
     "value": "Paketen pro Land",
     "_ai": true,
@@ -23207,6 +23623,11 @@
   },
   "Pair {src} → {dest}": {
     "value": "Pair {src} → {dest}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pairs": {
+    "value": "Puer",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23770,8 +24191,23 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Pick a country or the whole network, or type an area, airport code or repeater.": {
+    "value": "Wiel e Land oder dat ganzt Netzwierk, oder tipp e Gebitt, e Fluchhafecode oder e Repeater.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Pick a country, the whole mesh, or type an area or airport code.": {
     "value": "Wiel e Land, de ganze Mesh, oder tipp e Gebitt oder e Fluchhafecode.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a date and time": {
+    "value": "Wiel Datum an Zäit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a dot to see which node it is.": {
+    "value": "Wiel e Punkt, fir ze gesinn, wéi en Node et ass.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23842,6 +24278,11 @@
   },
   "Pick a second node. You get one grid with the difference between the two.": {
     "value": "Wiel en zweeten Node. Du kriss e Raster mam Ënnerscheed tëscht deenen zwee.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a second observer. Its bars stand beside the first ones.": {
+    "value": "Wiel en zweeten Observer. Seng Balke stinn nieft deenen éischten.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -24055,6 +24496,26 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Play: 1 hour per second": {
+    "value": "Ofspillen: 1 Stonn pro Sekonn",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: 1 minute per second": {
+    "value": "Ofspillen: 1 Minutt pro Sekonn",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: half a day per second": {
+    "value": "Ofspillen: en hallwen Dag pro Sekonn",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: real time": {
+    "value": "Ofspillen: Echtzäit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Plug a MeshCore companion radio into this computer over USB, or pair it over Bluetooth. Connect it with the radio icon. On a phone it sits top right, on a big screen next to the search field. This browser then republishes everything it hears to MQTT.": {
     "value": "Schléiss e MeshCore-Companion-Radio iwwer USB un dëse Computer un, oder koppel en iwwer Bluetooth. Verbann en mat der Radio-Ikon. Um Handy ass se uewe riets, op engem grousse Bildschierm nieft dem Sichfeld. Dëse Browser publizéiert dann alles, wat en héiert, weider op MQTT.",
     "_ai": true,
@@ -24209,6 +24670,11 @@
     "value": "Stroumausfall",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "Power of repeaters": {
+    "value": "Stroumversuergung vu Repeateren",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Power on": {
     "value": "Ageschalt",
@@ -24805,8 +25271,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "RSSI in the middle": {
+    "value": "RSSI an der Mëtt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "RSSI over time": {
     "value": "RSSI iwwer d'Zäit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "RSSI per day": {
+    "value": "RSSI pro Dag",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -26170,6 +26646,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Repeater pairs": {
+    "value": "Repeaterpuer",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeater prefix...": {
     "value": "Repeater-Präfix...",
     "_ai": true,
@@ -26245,6 +26726,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Repeaters in the paths": {
+    "value": "Repeateren an de Weeër",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeaters listen better before they send, so busy meshes have fewer collisions.": {
     "value": "Repeatere lauschtere besser, ier se schécken, dofir gëtt et a vill benotzte Meshes manner Kollisiounen.",
     "_ai": true,
@@ -26280,6 +26766,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Repeaters per day": {
+    "value": "Repeatere pro Dag",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeaters ranked by packets relayed: every packet an observer heard a repeater pass on, of every type. We count the last 7 days again every night.": {
     "value": "Repeateren no weidergeleete Paketen opgelëscht: all Paket, dat en Observer e Repeater huet héieren weiderginn, vun all Typ. Mir zielen all Nuecht déi lescht 7 Deeg nei.",
     "_ai": true,
@@ -26307,6 +26798,16 @@
   },
   "Repeaters that asked this one for data, and the data frames it sent. A request to anyone names no provider, so it shows only as data frames sent.": {
     "value": "Repeater, déi dësen no Daten gefrot hunn, an d'Datefframes, déi e geschéckt huet. Eng Ufro un jiddwereen nennt kee Provider, also erschéngt se nëmmen als geschéckt Datefframes.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Repeaters that observers heard, per ID size, {from} to {to}.": {
+    "value": "Repeateren, déi Observeren héiert hunn, pro ID-Gréisst, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Repeaters that observers heard, per power source, {from} to {to}.": {
+    "value": "Repeateren, déi Observeren héiert hunn, pro Stroumversuergung, {from} bis {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -27200,6 +27701,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR and RSSI": {
+    "value": "SNR a RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR at the last hop {min} to {max} dB": {
     "value": "SNR um leschten Hop {min} bis {max} dB",
     "_ai": true,
@@ -27212,6 +27718,11 @@
   },
   "SNR at the last hop, best / average": {
     "value": "SNR beim leschten Hop, bescht / duerchschnëttlech",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "SNR by distance": {
+    "value": "SNR no Distanz",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -27240,8 +27751,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR in the middle": {
+    "value": "SNR an der Mëtt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR now": {
     "value": "SNR elo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "SNR of receptions": {
+    "value": "SNR vun den Empfäng",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -27332,6 +27853,16 @@
   },
   "Same, last 30 days": {
     "value": "Datselwecht, lescht 30 Deeg",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Same, last 31 days": {
+    "value": "Datselwecht, lescht 31 Deeg",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Same, last 7 days": {
+    "value": "Datselwecht, lescht 7 Deeg",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -28765,6 +29296,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the receptions per number of hops, {from} to {to}. 0 hops is heard directly.": {
+    "value": "Undeel vun den Empfäng pro Zuel vun Hops, {from} bis {to}. 0 Hops ass direkt héiert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per size, {from} to {to}.": {
     "value": "Undeel vun den Empfäng pro Gréisst, {from} bis {to}.",
     "_ai": true,
@@ -29035,6 +29571,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show all {n}\u0004nx_dl_links_more": {
+    "value": "All {n} weisen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "All {n} weisen",
     "_ai": true,
@@ -29297,6 +29838,11 @@
   },
   "Show status messages of {name}": {
     "value": "Statusmessagen vu(n) {name} weisen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Show the 50 busiest": {
+    "value": "Déi 50 meescht benotzt weisen",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -31480,6 +32026,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "That takes a place on the map for both the observer and the node. We do not show what a phone hears.": {
+    "value": "Dofir brauchen den Observer an den Node allebéid eng Plaz op der Kaart. Mir weisen net, wat en Telefon héiert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "That works too, without your own analyser. Share a read-only feed from your MQTT server, or also point your observers to mqtt.meshcore-analyzer.eu. Your own server and observers keep running as they are. It makes the map better for every community.": {
     "value": "Dat geet och, ouni eegenen Analyser. Deel e Read-only-Feed vun dengem MQTT-Server, oder riicht deng Observer och op mqtt.meshcore-analyzer.eu. Däin eegene Server an deng Observer lafen weider wéi bis elo. Et mécht d'Kaart besser fir all Communautéit.",
     "_ai": true,
@@ -31584,6 +32135,11 @@
     "value": "De GPS kann Stroum spueren: gps period weckt en an engem Intervall, a gps once hëlt ee Fix. E Companion hëlt d'GPS-Commanden och un.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "The ID size is in the packet and is the choice of the sender. Longer IDs fit two repeaters less often.": {
+    "value": "D'ID-Gréisst steet am Pak a gëtt vum Absender gewielt. Méi laang IDe passe manner dacks bei zwee Repeateren.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The KiekR app is in 28 languages. Read your own language.": {
     "value": "D'KiekR-App gëtt et an 28 Sproochen. Lies deng eege Sprooch.",
@@ -31825,6 +32381,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The average RSSI of {name} was {d} dB {word} than that of {other}.": {
+    "value": "Den duerchschnëttleche RSSI vun {name} war {d} dB {word} wéi dee vun {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The average observer hears a noise floor of {avg}; the noisiest sits at {worst}.": {
     "value": "Den duerchschnëttlechen Observer héiert e Rauschniveau vun {avg}. Dee mat dem meeschte Rauschen läit bei {worst}.",
     "_ai": true,
@@ -31845,6 +32406,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The battery of {name} stayed at {n} V.": {
+    "value": "D'Batterie vun {name} ass bei {n} V bliwwen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The battery of {name} was at {v} V in an average hour.": {
     "value": "D'Batterie vun {name} war op {v} V an enger duerchschnëttlecher Stonn.",
     "_ai": true,
@@ -31860,10 +32426,35 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The battery of {name} went down in {span} days from {first} to {n} V.": {
+    "value": "D'Batterie vun {name} ass an {span} Deeg vun {first} op {n} V gefall.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went down in {span} hours from {first} to {n} V.": {
+    "value": "D'Batterie vun {name} ass an {span} Stonnen vun {first} op {n} V gefall.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went up in {span} days from {first} to {n} V.": {
+    "value": "D'Batterie vun {name} ass an {span} Deeg vun {first} op {n} V geklommen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went up in {span} hours from {first} to {n} V.": {
+    "value": "D'Batterie vun {name} ass an {span} Stonnen vun {first} op {n} V geklommen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The beam of a dipole and a fibreglass collinear, cut through the mast and seen from the side, to scale. The collinear reaches a node far along the horizon. Only the dipole reaches a node steep below.": {
     "value": "De Strahl vun engem Dipol an engem Glasfaser-Kollinear, duerch de Mast geschnidden a vun der Säit gesinn, massstabsgerecht. De Kollinear erreecht en Node wäit um Horizont. Nëmmen den Dipol erreecht en Node steil drënner.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "The best answer of each repeater. The higher the number, the better.": {
+    "value": "Déi bescht Äntwert vun all Repeater. Wat d'Zuel méi héich ass, wat besser.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The blocks of the update": {
     "value": "D'Bléck vum Update",
@@ -32365,6 +32956,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The humidity at {name} was {d} percentage points {word} than at {other}.": {
+    "value": "D'Fiichtegkeet bei {name} war {d} Prozentpunkte {word} wéi bei {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The image is not available right now. Copy the link instead, it opens this part.": {
     "value": "D'Bild ass grad net verfügbar. Kopéier amplaz de Link, en mécht dësen Deel op.",
     "_ai": true,
@@ -32397,6 +32993,26 @@
   },
   "The language your site opens in, your own pages, banners, links, footer and menu.": {
     "value": "D'Sprooch, an där deng Säit opgeet, deng eege Säiten, Banneren, Linken, Fousszeil a Menü.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
+    "value": "Déi gréissten ID, mat där e Repeater en Advert geschéckt huet, sou wéi mir se elo kennen, och fir d'Deeg virdrun.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
+    "value": "De leschten Hop am Wee ass de Repeater, deen den Observer selwer héiert huet. Eng kuerz ID, déi bei méi Repeatere passt, steet als Code do.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last two repeaters before {name} were always {top} in these {days} days.": {
+    "value": "Déi lescht zwee Repeatere virun {name} waren an dësen {days} Deeg ëmmer {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last two repeaters before {name} were most often {top}.": {
+    "value": "Déi lescht zwee Repeatere virun {name} waren am heefegsten {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -32492,6 +33108,11 @@
   },
   "The map cannot show this yet. The data only records what was received.": {
     "value": "D'Kaart kann dat nach net weisen. D'Donnéeë späicheren nëmmen, wat empfaangen gouf.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The map could not load. The rows show the same.": {
+    "value": "D'Kaart konnt net geluede ginn. D'Zeile weisen datselwecht.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -32641,10 +33262,9 @@
     "_seeded": "2026-12-24"
   },
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
-    "value": "Den Numm vun dengem Radio steet dann ënner Repeaters checked.",
+    "value": "Den Numm vun dengem Radio steet dann am Ranking, mat den Zellen, déi s du besichs, an de Repeateren, déi s du préifs.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "8f430c29"
+    "_seeded": "2026-12-24"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Den Numm, deen s du hei gesäis, ass deen, deen däin Node a sengem Advert schéckt. Du wiels en selwer, also huel en Numm, deen jiddereen liese dierf.",
@@ -32891,6 +33511,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The only link between repeaters in {place}, {when}.": {
+    "value": "Déi eenzeg Verbindung tëscht Repeateren, Plaz: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The only link of {name}, {when}.": {
+    "value": "Déi eenzeg Verbindung vun {name}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The operator told a system admin that the group is an internet bridge, and the admin marked it.": {
     "value": "De Bedreiwer huet engem Systemadmin gesot, datt de Grupp eng Internet-Bréck ass, an den Admin huet en markéiert.",
     "_ai": true,
@@ -32948,6 +33578,11 @@
   },
   "The packet list reaches back 7 days.": {
     "value": "D'Paketlëscht geet 7 Deeg zréck.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The packets at {name} came through 1 repeater in these {days} days: {top}.": {
+    "value": "D'Pakete bei {name} koumen an dësen {days} Deeg iwwer 1 Repeater: {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33071,6 +33706,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The power source comes from the name the repeater has now, also for the days before.": {
+    "value": "D'Stroumversuergung kënnt aus dem Numm, deen de Repeater elo huet, och fir d'Deeg virdrun.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The power source comes from the name the repeater has now, also for the days before. {p} name none and do not count here.": {
+    "value": "D'Stroumversuergung kënnt aus dem Numm, deen de Repeater elo huet, och fir d'Deeg virdrun. {p} nenne keng an zielen hei net mat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The preset and settings for your area": {
     "value": "De Preset an d'Astellunge fir deng Regioun",
     "_ai": true,
@@ -33183,6 +33828,11 @@
   },
   "The region (or scope) these repeaters sent their frames in. When no frame names one, we use the region of their adverts. A region limits how far a flood travels.": {
     "value": "D'Regioun (oder de Scope), an där dës Repeateren hir Frames geschéckt hunn. Wann kee Frame eng nennt, huele mir d'Regioun vun hiren Adverts. Eng Regioun limitéiert, wéi wäit e Flood geet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The region is in the packet, when the sender chose one. Every packet counts once. A region with one packet can be a mistake. Kept 35 days.": {
+    "value": "D'Regioun steet am Pak, wann den Absender eng gewielt huet. All Pak zielt eng Kéier. Eng Regioun mat engem eenzege Pak kann e Feeler sinn. 35 Deeg gespäichert.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33481,6 +34131,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The sound did not load. Tap the button to try again.": {
+    "value": "Den Toun ass net gelueden. Tipp op de Knäppchen, fir et nach eng Kéier ze probéieren.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The source of meshcore-info.eu. Read along, or send a change.": {
     "value": "De Quellcode vu meshcore-info.eu. Lies mat, oder schéck eng Ännerung.",
     "_ai": true,
@@ -33601,6 +34256,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The traffic did not load. Tap to try again.": {
+    "value": "De Verkéier ass net gelueden. Tipp, fir et nach eng Kéier ze probéieren.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Den Undeel a béid Richtungen vun {name} war {d} Prozentpunkten {word} wéi deen vun {other}.",
     "_ai": true,
@@ -33683,6 +34343,16 @@
   },
   "The year of the mesh: {level}.": {
     "value": "D'Joer vum Mesh: {level}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {k} busiest of {n} links between repeaters in {place}, {when}.": {
+    "value": "Déi {k} meescht benotzt vun {n} Verbindungen tëscht Repeateren, Plaz: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {k} busiest of {n} links of {name}, {when}.": {
+    "value": "Déi {k} meescht benotzt vun {n} Verbindunge vun {name}, {when}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -34456,6 +35126,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This spot has had enough pings this hour. The Mapper goes on listening and pings again when you move on.": {
+    "value": "Dës Plaz krut dës Stonn genuch Pings. De Mapper lauschtert weider a pingt nees, wann s du weider bass.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This starts when the team approves your broker.": {
     "value": "Dat fänkt un, wann d'Team däi Broker guttgeheescht huet.",
     "_ai": true,
@@ -34673,6 +35348,11 @@
   },
   "To give someone the role for a broker we already read, open All users and pick Broker role.": {
     "value": "Fir engem d'Roll fir e Broker ze ginn, dee mir schonn liesen, maach All Benotzer op a wiel Broker-Roll.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "To now": {
+    "value": "Op elo",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -35242,10 +35922,9 @@
     "_seeded": "2026-11-02"
   },
   "Turn it on now, and your last ride counts too.": {
-    "value": "Schalt et elo un, an d'Kontrollen uewendriwwer zielen och.",
+    "value": "Schalt et elo un, da zielt och deng lescht Tour.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "dab59f01"
+    "_seeded": "2026-12-24"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Schalt den Advert aus, deen nëmmen deng direkt Noperen héieren.",
@@ -35294,6 +35973,11 @@
   },
   "Two charts": {
     "value": "Zwou Grafiken",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Two repeaters next to each other in the path of a packet that an observer heard. One packet counts on every link it passed. Links go back 31 days.": {
+    "value": "Zwee Repeateren niefteneen am Wee vun engem Pak, deen en Observer héiert huet. E Pak zielt op all Verbindung, iwwer déi e koum. D'Verbindunge ginn 31 Deeg zréck.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36182,6 +36866,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Waiting for an answer": {
+    "value": "Waart op eng Äntwert",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Waiting for its signed advert": {
     "value": "Waart op säin ënnerschriwwenen Advert",
     "_ai": true,
@@ -36298,10 +36987,9 @@
     "_seeded": "2026-12-24"
   },
   "We also send the name, model, firmware and settings of your radio. You choose in a moment whether that name shows on Ranking.": {
-    "value": "Mir schécken d'Kaartenzell, an där s du bass, net däi GPS-Punkt. Mir schécken och den Numm, de Modell, d'Firmware an d'Radioastellunge vun dengem Radio. Eng Zell ass e Sechseck mat Säite vu ronn 460 m. Si weist, wou s du wars, wéi s du en Node héieres, net wou den Node ass. Mat Kontroll un freet däi Radio d'Repeater, laanscht déi s du kënns, no enger Äntwert, a mir späicheren, wéi eng Positiounen stëmmen.",
+    "value": "Mir schécken och den Numm, de Modell, d'Firmware an d'Astellunge vun dengem Radio. Geschwënn wiels du, ob dësen Numm am Ranking steet.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "2d4fe350"
+    "_seeded": "2026-12-24"
   },
   "We answered your feedback.": {
     "value": "Mir hunn op däi Feedback geäntwert.",
@@ -36660,6 +37348,11 @@
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Mir schécken dir e Code, fir däi Site ze starten. Mat dëser Adress mells du dech och un, ouni Passwuert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "We send your map cell, not your GPS point": {
+    "value": "Mir schécken deng Zell op der Kaart, net däi GPS-Punkt",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -37638,6 +38331,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Who hears you here?": {
+    "value": "Wien héiert dech hei?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who hears {name}": {
     "value": "Wien héiert {name}",
     "_ai": true,
@@ -37915,6 +38613,11 @@
   },
   "With an answer": {
     "value": "Mat Äntwert",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "With music": {
+    "value": "Mat Musek",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -38523,6 +39226,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Your cells now count on Ranking.": {
+    "value": "Deng Zellen zielen elo am Ranking.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your change waits for the team. We read on with the old connection until then.": {
     "value": "Deng Ännerung waart op d'Team. Bis dohin liese mir mat der aler Verbindung weider.",
     "_ai": true,
@@ -38884,10 +39592,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
-    "value": "Wann s du laanscht e Repeater kënns, freet däi Radio en no enger Äntwert. Wann seng Positioun stëmmt, späichere mir dat.",
+    "value": "Däi Radio freet heiansdo, wéi eng Repeateren dech héieren. Wann s du laanscht ee kënns a seng Positioun stëmmt, späichere mir dat.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "aedd5b02"
+    "_seeded": "2026-12-24"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Deng Radio-Auswiel verstoppt {n} Noden",
@@ -38945,10 +39652,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio is signing your ride.": {
-    "value": "Däi Radio ënnerschreift d'Kontrollen.",
+    "value": "Däi Radio ënnerschreift deng Tour.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "3e086270"
+    "_seeded": "2026-12-24"
   },
   "Your radio preset": {
     "value": "Däi Radio-Preset",
@@ -38971,10 +39677,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
-    "value": "Den Numm vun dengem Radio a wéi vill Repeater s du gepréift hues, erschéngen dann op Ranking.",
+    "value": "Den Numm vun dengem Radio a wéi vill Repeateren s du gepréift hues, erschéngen dann am Ranking, an och d'Zellen, déi s du mam Mapper besichs.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "652b3dab"
+    "_seeded": "2026-12-24"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Déi eege Astellunge vun dengem Radio: {params}. Si ginn zeréckgeschriwwen, wann de Scan stoppt.",
@@ -39171,6 +39876,16 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "a dot per node heard directly": {
+    "value": "e Punkt pro Node, direkt héiert",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "a dot per reception": {
+    "value": "e Punkt pro Empfang",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "a group nearby": {
     "value": "enger Grupp an der Géigend",
     "_ai": true,
@@ -39321,6 +40036,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "air pressure": {
+    "value": "loftdrock",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "airport code": {
     "value": "Fluchhafecode",
     "_ai": true,
@@ -39331,8 +40051,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "all known routes": {
+    "value": "all bekannt Weeër",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "all observers": {
     "value": "all Observeren",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "all of them are below": {
+    "value": "se stinn all hei drënner",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39501,6 +40231,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "average RSSI": {
+    "value": "duerchschnëttleche RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "average SNR and receptions per hour, {window}": {
     "value": "duerchschnëttleche SNR an Empfäng pro Stonn, {window}",
     "_ai": true,
@@ -39546,8 +40281,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "bars: whole network": {
+    "value": "Balken: ganzt Netzwierk",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "Batterie",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "battery voltage": {
+    "value": "batteriespannung",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40066,6 +40811,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "distance in km": {
+    "value": "Distanz a km",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "distinct nodes heard per bucket": {
     "value": "verschidden héieren Nodes pro Intervall",
     "_ai": true,
@@ -40441,6 +41191,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "hPa": {
+    "value": "hPa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "hard": {
     "value": "hard",
     "_ai": true,
@@ -40616,6 +41371,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "hears you": {
+    "value": "héiert dech",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "height m": {
     "value": "Héicht m",
     "_ai": true,
@@ -40706,6 +41466,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how far packets had come": {
+    "value": "wéi wäit d'Pakete schonn ënnerwee waren",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how it hears its neighbours": {
     "value": "wéi en seng Noperen héiert",
     "_ai": true,
@@ -40766,6 +41531,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how strong everything arrives": {
+    "value": "wéi staark alles ukënnt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how strong it arrives": {
     "value": "wéi staark et ukënnt",
     "_ai": true,
@@ -40793,6 +41563,11 @@
   },
   "how well it hears each neighbour": {
     "value": "wéi gutt en all Noper héiert",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "humidity": {
+    "value": "fiichtegkeet",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41006,6 +41781,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in the last 24 hours\u0004nx_dl_fig_dots_all": {
+    "value": "an de leschten 24 Stonnen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "in the last 3 days": {
     "value": "an de leschten 3 Deeg",
     "_ai": true,
@@ -41083,6 +41863,11 @@
   },
   "it hears you at {snr} dB, you hear it at {rssi} dBm": {
     "value": "en héiert dech mat {snr} dB, du héiers en mat {rssi} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "it is below": {
+    "value": "si steet hei drënner",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41201,6 +41986,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "last 31 days": {
+    "value": "lescht 31 Deeg",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "last 60 s": {
     "value": "lescht 60 s",
     "_ai": true,
@@ -41268,6 +42058,11 @@
   },
   "last seen {ago}": {
     "value": "fir d'lescht gesinn {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "last whole day": {
+    "value": "leschte ganzen Dag",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41816,6 +42611,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "node per day": {
+    "value": "Node pro Dag",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "nodes": {
     "value": "Node",
     "_ai": true,
@@ -41878,6 +42678,11 @@
   },
   "nodes per advertised role": {
     "value": "Noden pro annoncéiert Roll",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "nodes per day": {
+    "value": "Node pro Dag",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41998,6 +42803,11 @@
   },
   "not measured yet here": {
     "value": "hei nach net gemooss",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "not measured, or not among the top {n} of that day": {
+    "value": "net gemooss, oder net bei den Top {n} vun deem Dag",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42143,6 +42953,11 @@
   },
   "of airtime": {
     "value": "vun der Airtime",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of all it hears": {
+    "value": "vun allem, wat en héiert",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42421,6 +43236,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "one side passes on 3 times as much": {
+    "value": "eng Säit gëtt 3 Mol sou vill weider",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "one-way": {
     "value": "an eng Richtung",
     "_ai": true,
@@ -42447,10 +43267,9 @@
     "_seeded": "2026-12-24"
   },
   "only without a repeater in between, dB": {
-    "value": "leschten Hop, dB",
+    "value": "nëmmen ouni Repeater dertëscht, dB",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "08491f5d"
+    "_seeded": "2026-12-24"
   },
   "opens the CLI guide": {
     "value": "mécht de CLI-Guide op",
@@ -42504,6 +43323,11 @@
   },
   "over Bluetooth or USB": {
     "value": "iwwer Bluetooth oder USB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "over all links": {
+    "value": "iwwer all Verbindungen",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42637,6 +43461,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "part of the packets": {
+    "value": "en Deel vun de Paketen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "paste the address": {
     "value": "d'Adress apechen",
     "_ai": true,
@@ -42733,6 +43562,11 @@
     "_seeded": "2026-12-24"
   },
   "per region, per day": {
+    "value": "pro Regioun, pro Dag",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per region, per day\u0004nx_dl_card_oregions_sub": {
     "value": "pro Regioun, pro Dag",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -43602,6 +44436,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "solar, mains or battery": {
+    "value": "Solar, Netzstroum oder Batterie",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "source": {
     "value": "Quell",
     "_ai": true,
@@ -43777,6 +44616,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest RSSI": {
+    "value": "deen héchste RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest air pressure": {
+    "value": "deen héchste Loftdrock",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest availability": {
     "value": "déi héchst Disponibilitéit",
     "_ai": true,
@@ -43784,6 +44633,16 @@
   },
   "the highest battery voltage": {
     "value": "der héchster Batteriespannung",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest battery voltage\u0004nx_dl_top_sbat": {
+    "value": "der héchster Batteriespannung",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest humidity": {
+    "value": "déi héchst Fiichtegkeet",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -43862,8 +44721,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the last two in the path": {
+    "value": "déi lescht zwee am Wee",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the last {n} minutes": {
     "value": "de leschten {n} Minutten",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the latest": {
+    "value": "déi lescht",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44047,6 +44916,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the {k} busiest are below": {
+    "value": "déi {k} meescht benotzt stinn hei drënner",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the {n} busiest nodes, last {window}": {
     "value": "déi {n} aktiivst Node, lescht {window}",
     "_ai": true,
@@ -44139,6 +45013,11 @@
   },
   "time on air": {
     "value": "Zäit um Äther",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "timelapse": {
+    "value": "Zäitraffer",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44527,6 +45406,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "where observers heard them": {
+    "value": "wou Observeren se héiert hunn",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "where packets were heard, last {period}": {
     "value": "wou Paketen héieren goufen, lescht {period}",
     "_ai": true,
@@ -44552,8 +45436,23 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "which repeaters pass the most to each other": {
+    "value": "wéi eng Repeateren sech am meeschte weiderginn",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who it heard the packet from": {
+    "value": "vu wiem en de Pak héiert huet",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "who it relays for, and who it relays to": {
     "value": "fir wien en weiderleet, an un wien en weiderleet",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who its packets came through": {
+    "value": "iwwer wien seng Pakete koumen",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44564,6 +45463,11 @@
   },
   "who or which place": {
     "value": "wien oder wéi eng Plaz",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who this observer heard the packet from · top 10": {
+    "value": "vu wiem dësen Observer de Pak héieren huet · Top 10",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44634,6 +45538,11 @@
   },
   "yesterday": {
     "value": "gëschter",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "you hear it": {
+    "value": "du héiers en",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44754,6 +45663,16 @@
   },
   "{a} and {b} of {name} were not both measured in any hour.": {
     "value": "{a} an {b} vun {name} goufen a keener Stonn allebéid gemooss.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} pass the most to each other: 1 packet.": {
+    "value": "{a} an {b} ginn sech am meeschte weider: 1 Pak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} pass the most to each other: {n} packets.": {
+    "value": "{a} an {b} ginn sech am meeschte weider: {n} Paketen.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45167,6 +46086,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{km} km, best SNR {snr} dB": {
+    "value": "{km} km, beschte SNR {snr} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{label} (so far)": {
     "value": "{label} (bis elo)",
     "_ai": true,
@@ -45359,6 +46283,16 @@
   },
   "{name} (undocumented)": {
     "value": "{name} (net dokumentéiert)",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} and {b} pass the most to each other: 1 packet.": {
+    "value": "{name} an {b} ginn sech am meeschte weider: 1 Pak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} and {b} pass the most to each other: {n} packets.": {
+    "value": "{name} an {b} ginn sech am meeschte weider: {n} Paketen.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45557,6 +46491,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} heard 1 region in these {days} days: {top}.": {
+    "value": "{name} huet an dësen {days} Deeg 1 Regioun héiert: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard 1 repeater in these {days} days: {top}.": {
+    "value": "{name} huet an dësen {days} Deeg 1 Repeater héiert: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard 1 unique packet on an average day.": {
     "value": "{name} huet un engem duerchschnëttlechen Dag 1 eenzegaartegt Paket héieren.",
     "_ai": true,
@@ -45584,6 +46528,56 @@
   },
   "{name} heard it direct": {
     "value": "{name} huet en direkt gehéiert",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard messages from 1 channel in these {days} days: {top}.": {
+    "value": "{name} huet an dësen {days} Deeg Messagen aus 1 Kanal héiert: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard messages from {n} channels in these {days} days, most often {top}.": {
+    "value": "{name} huet an dësen {days} Deeg Messagen aus {n} Kanäl héiert, am heefegsten {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no messages in channels in these {days} days.": {
+    "value": "{name} huet an dësen {days} Deeg keng Messagen a Kanäl héiert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no node in the last 24 hours whose distance we know.": {
+    "value": "{name} huet an de leschte 24 Stonne keen Node héiert, vun deem mir d'Distanz kennen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets in these {days} days.": {
+    "value": "{name} huet an dësen {days} Deeg keng Paketen héiert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets that came through two repeaters in these {days} days.": {
+    "value": "{name} huet an dësen {days} Deeg keng Pakete héiert, déi iwwer zwee Repeatere koumen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets through repeaters in these {days} days.": {
+    "value": "{name} huet an dësen {days} Deeg keng Pakete iwwer Repeateren héiert.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard only packets without a region in these {days} days, or of one we do not know.": {
+    "value": "{name} huet an dësen {days} Deeg nëmme Paketen ouni Regioun héiert, oder vun enger, déi mir net kennen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard the most packets directly, with no repeater in between.": {
+    "value": "{name} huet déi meescht Paketen direkt héiert, ouni Repeater dertëscht.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard the most packets through {top}.": {
+    "value": "{name} huet déi meescht Pakete iwwer {top} héiert.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45622,8 +46616,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} heard {n} regions in these {days} days, most often {top}.": {
+    "value": "{name} huet an dësen {days} Deeg {n} Regiounen héiert, am heefegsten {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {n} unique packets on an average day.": {
     "value": "{name} huet un engem duerchschnëttlechen Dag {n} eenzegaarteg Paketen héieren.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} hears the farthest node, {far}, at {n} km.": {
+    "value": "{name} héiert dee wäitsten Node, {far}, op {n} km.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45827,8 +46831,23 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} received at {v} dBm on average.": {
+    "value": "{name} huet am Duerchschnëtt mat {v} dBm empfaangen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} received no packets in these {days} days.": {
     "value": "{name} huet an dësen {days} Deeg keng Paketen empfaangen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} received nothing with an SNR and an RSSI in the last 24 hours.": {
+    "value": "{name} huet an de leschte 24 Stonnen näischt mat engem SNR an engem RSSI empfaangen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} received too little in the last 24 hours to compare SNR and RSSI.": {
+    "value": "{name} huet an de leschte 24 Stonnen ze wéineg empfaangen, fir SNR a RSSI ze vergläichen.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -46257,6 +47276,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the receptions had an SNR below {half} dB, at {other} below {d} dB.": {
+    "value": "{name}: d'Hallschent vun den Empfäng hat e SNR ënner {half} dB, bei {other} ënner {d} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the receptions had an SNR below {half} dB.": {
     "value": "{name}: d'Hallschent vun den Empfäng hat e SNR ënner {half} dB.",
     "_ai": true,
@@ -46554,6 +47578,11 @@
   },
   "{name}: {p} of the packets were heard by only 1 observer.": {
     "value": "{name}: {p} vun de Pakete goufen nëmme vun 1 Observer héieren.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the receptions had a path with IDs of {top}.": {
+    "value": "{name}: {p} vun den Empfäng haten e Wee mat IDe vu {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47517,6 +48546,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} of {max} this hour": {
+    "value": "{n} vun {max} dës Stonn",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} of {m}": {
     "value": "{n} vu {m}",
     "_ai": true,
@@ -47809,6 +48843,11 @@
   },
   "{n} repeaters have hash {hash}: {names}. Which one passed it on is not clear.": {
     "value": "{n} Repeater hunn den Hash {hash}: {names}. Et ass net kloer, wéieen et weiderginn huet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} repeaters heard you": {
+    "value": "{n} Repeateren hunn dech héiert",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -48337,6 +49376,31 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{p} of the repeaters use IDs of {top}.": {
+    "value": "{p} vun de Repeatere benotzen IDe vu {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on a battery.": {
+    "value": "{p} vun de Repeatere mat bekannter Stroumversuergung lafen op Batterie.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on mains.": {
+    "value": "{p} vun de Repeatere mat bekannter Stroumversuergung lafen um Stroumnetz.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on solar with a battery.": {
+    "value": "{p} vun de Repeatere mat bekannter Stroumversuergung lafen mat Solarstroum an enger Batterie.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on solar.": {
+    "value": "{p} vun de Repeatere mat bekannter Stroumversuergung lafen mat Solarstroum.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{p} of {unit}": {
     "value": "{p} vun {unit}",
     "_ai": true,
@@ -48409,6 +49473,11 @@
   },
   "{requester} sent {n} requests to {provider}.": {
     "value": "{requester} huet {n} Ufroen un {provider} geschéckt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{role} is the largest group: {share} % of the {total} nodes heard in the last {window}.": {
+    "value": "{role} ass déi gréisste Grupp: {share} % vun den {total} Noden, déi an de leschten {window} héiert goufen.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -48659,6 +49728,11 @@
   },
   "{version} (build {build})": {
     "value": "{version} (Build {build})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{v} dB": {
+    "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -49037,6 +50111,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "← back": {
+    "value": "← zréck",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "↑ Newest messages": {
     "value": "↑ Neiste Messagen",
     "_ai": true,
@@ -49049,6 +50128,11 @@
   },
   "↑ {n} new": {
     "value": "↑ {n} nei",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "→ from the upper to the lower": {
+    "value": "→ vum ieweschten op deen ënneschten",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

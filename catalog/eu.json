@@ -544,6 +544,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 repeater heard you": {
+    "value": "Errepikagailu 1ek entzun zaitu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 repeater is the only path for {min} or more nodes": {
     "value": "Errepikagailu 1 da {min} nodo edo gehiagoren bide bakarra",
     "_ai": true,
@@ -644,6 +649,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1, 2 or 3 bytes": {
+    "value": "1, 2 edo 3 byte",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "1, 2 or 3 bytes in the path": {
+    "value": "1, 2 edo 3 byte bidean",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1, a few or dozens": {
     "value": "1, gutxi batzuk edo dozenaka",
     "_ai": true,
@@ -681,6 +696,11 @@
   },
   "2 - On Request": {
     "value": "2 - Eskatuta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "2 bytes": {
+    "value": "2 byte",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -729,6 +749,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "3 bytes": {
+    "value": "3 byte",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "3 community analysers, each in its own branding, fed by meshcore-analyzer.eu": {
     "value": "3 komunitate-analizatzaile, bakoitza bere markarekin, meshcore-analyzer.eu-k elikatuta",
     "_ai": true,
@@ -751,6 +776,11 @@
   },
   "30 days": {
     "value": "30 egun",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "31 days": {
+    "value": "31 egun",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -910,10 +940,9 @@
     "_seeded": "2026-12-13"
   },
   "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
-    "value": "Gelaxka bat behin zenbatzen da mapatzaile bakoitzeko, edozenbat aldiz igaro arren. Herrialde edo eskualde batek bere barruko zure gelaxkak bakarrik zenbatzen ditu, beraz muga bat zeharkatuz bi tauletan lortzen duzu postua. Gelaxka bat 30 km barruko errepikagailu hurbilenaren eskualdean zenbatzen da, eta Europan bakarrik halakorik ez dagoenean. 3 egun baino beranduago igotakoa ez da zenbatzen. KiekR-en Anonymous erabiliz, zure gelaxkak beste mapatzaile anonimo guztienekin batzen dira, beraz ez daude inongo taulan. Igo zure izenarekin hemen agertzeko. Zenbaketa bera duten mapatzaileek postua partekatzen dute.",
+    "value": "Gelaxka bat behin zenbatzen da mapatzaile bakoitzeko, edozenbat aldiz igaro arren. Herrialde edo eskualde batek bere barruko zure gelaxkak bakarrik zenbatzen ditu, beraz muga bat zeharkatuz bi tauletan lortzen duzu postua. Gelaxka bat 30 km barruko errepikagailu hurbilenaren eskualdean zenbatzen da, eta Europan bakarrik halakorik ez dagoenean. 3 egun baino beranduago igotakoa ez da zenbatzen. KiekR-en Anonymous erabiliz, zure gelaxkak beste mapatzaile anonimo guztienekin batzen dira, beraz ez daude inongo taulan. Igo zure izenarekin hemen agertzeko. Gune honetako Mapper-en gelaxkak “Zenbatu nazazu Ranking-en” aktibatzen duzunean bakarrik zenbatzen dira. Zenbaketa bera duten mapatzaileek postua partekatzen dute.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "8131b681"
+    "_seeded": "2026-12-24"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Kanal-hash bat byte 1 da. Kanal pribatu batzuek hash bera izan dezakete, beraz errenkada honek kanal bat baino gehiago izan ditzake.",
@@ -942,6 +971,11 @@
   },
   "A channel or a search you star is added here too. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": {
     "value": "Izarra jartzen diozun kanal edo bilaketa ere hemen gehitzen da. Konbinatu hitzak OR, AND eta NOT erabiliz: repeater OR antenna NOT test.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "A channel we have no key for is shown by its code, such as 0x67. A message that comes in through more repeaters counts every time.": {
+    "value": "Gakorik ez dugun kanala bere kodearekin agertzen da, adibidez 0x67. Errepikagailu baten baino gehiagoren bidez datorren mezua aldi bakoitzean zenbatzen da.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -2365,6 +2399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Air pressure": {
+    "value": "Airearen presioa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Air pressure at the sender, not reduced to sea level.": {
     "value": "Aire presioa igorlearen tokian, itsas mailara murriztu gabe.",
     "_ai": true,
@@ -2372,6 +2411,16 @@
   },
   "Air pressure at the sender, not reduced to sea level. {d} hPa in 12 h.": {
     "value": "Aire presioa igorlearen tokian, itsas mailara murriztu gabe. {d} hPa 12 h-tan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Air pressure it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Nodoak berak kanal batean jakinarazten duen airearen presioa, eguneko batez bestekoa, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Air pressure it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Nodoak berak kanal batean jakinarazten duen airearen presioa, orduko batez bestekoa, {from} - {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -2770,6 +2819,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} links between repeaters in {place}, {when}.": {
+    "value": "Errepikagailuen arteko {n} lotura guztiak: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "All {n} links of {name}, {when}.": {
+    "value": "{n} lotura guztiak: {name}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All {n} →": {
     "value": "{n} guztiak →",
     "_ai": true,
@@ -3067,6 +3126,11 @@
   },
   "And what can someone work out from that?": {
     "value": "Eta zer ondoriozta dezake norbaitek horretatik?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "And {n} more.": {
+    "value": "Eta beste {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -3671,6 +3735,31 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "At {name} the SNR drops along with the strength of the packet.": {
+    "value": "{name}: SNR paketearen indarrarekin batera jaisten da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the air pressure was {d} hPa {word} than at {other}.": {
+    "value": "{name}: airearen presioa {d} hPa {word} {other} baino.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the air pressure was {v} hPa on average.": {
+    "value": "{name}: airearen presioa {v} hPa izan zen batez beste.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the humidity was {v} on average.": {
+    "value": "{name}: hezetasuna {v} izan zen batez beste.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the strength of a packet says little about its SNR.": {
+    "value": "{name}: pakete baten indarrak gutxi esaten du haren SNRari buruz.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "At {name}, all {n} broker links worked every day.": {
     "value": "{name}(e)n, {n} broker lotura guztiek funtzionatu zuten egunero.",
     "_ai": true,
@@ -3796,6 +3885,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Average RSSI": {
+    "value": "Batez besteko RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Average RSSI at the last hop": {
     "value": "Batez besteko RSSI azken jauzian",
     "_ai": true,
@@ -3821,6 +3915,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Average per day, {from} to {to}. A larger circle is more nodes.": {
+    "value": "Eguneko batez bestekoa, {from} - {to}. Zirkulu handiagoa nodo gehiago da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Average per hour": {
     "value": "Orduko batez bestekoa",
     "_ai": true,
@@ -3838,6 +3937,16 @@
   },
   "Average reported noise floor; higher (less negative) dBm = a noisier site.": {
     "value": "Jakinarazitako zarata-mailaren batez bestekoa. dBm altuagoa (ez hain negatiboa) = gune zaratatsuagoa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Average strength of all it heard, per day, {from} to {to}.": {
+    "value": "Entzundako guztiaren batez besteko indarra, eguneko batez bestekoa, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Average strength of all it heard, per hour, {from} to {to}.": {
+    "value": "Entzundako guztiaren batez besteko indarra, orduko batez bestekoa, {from} - {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -4031,6 +4140,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Battery voltage": {
+    "value": "Bateriaren tentsioa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Battery voltage it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Nodoak berak kanal batean jakinarazten duen bateriaren tentsioa, eguneko batez bestekoa, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Battery voltage it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Nodoak berak kanal batean jakinarazten duen bateriaren tentsioa, orduko batez bestekoa, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Battery voltage per day, the average of what the observer reports, {from} to {to}.": {
     "value": "Bateriaren tentsioa eguneko, behatzaileak jakinarazten duenaren batez bestekoa, {from} eta {to} artean.",
     "_ai": true,
@@ -4108,6 +4232,11 @@
   },
   "Bells: Jarred Gibb. Music: Kevin MacLeod, CC BY 4.0.": {
     "value": "Kanpaiak: Jarred Gibb. Musika: Kevin MacLeod, CC BY 4.0.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Best SNR": {
+    "value": "SNR onena",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -6342,10 +6471,9 @@
     "_seeded": "2026-12-24"
   },
   "Connect your radio if you want this ride to count on Ranking.": {
-    "value": "Konektatu zure irratia egiaztapen hauek Ranking-en zenbatzea nahi baduzu.",
+    "value": "Konektatu zure irratia ibilaldi hau Ranking-en zenbatzea nahi baduzu.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "9e922804"
+    "_seeded": "2026-12-24"
   },
   "Connect your radio to add a channel.": {
     "value": "Konektatu zure irratia kanal bat gehitzeko.",
@@ -7097,6 +7225,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Countries": {
+    "value": "Herrialdeak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Countries reached": {
     "value": "Iritsitako herrialdeak",
     "_ai": true,
@@ -7134,6 +7267,11 @@
   },
   "Counts only packets heard on these radio settings: {profile}.": {
     "value": "Irrati-ezarpen hauetan entzundako paketeak bakarrik zenbatzen ditu: {profile}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Counts the nodes an observer heard in the chosen period, once each. How many nodes were ever heard is on Network statistics.": {
+    "value": "Behatzaile batek aukeratutako aldian entzundako nodoak zenbatzen ditu, bakoitza behin. Guztira zenbat nodo entzun diren Sarearen estatistikak orrian dago.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -8202,6 +8340,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Drag the bar to look back": {
+    "value": "Arrastatu barra atzera begiratzeko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Drag the file onto that drive. The board restarts with the new firmware; an update keeps its keys.": {
     "value": "Arrastatu fitxategia unitate horretara. Plaka firmware berriarekin berrabiarazten da; eguneratze batek gakoak gordetzen ditu.",
     "_ai": true,
@@ -8433,8 +8576,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Each dot is a node {name} heard with no repeater in between, in the last 24 hours.": {
+    "value": "Puntu bakoitza {name}(e)k azken 24 orduetan tarteko errepikagailurik gabe entzundako nodo bat da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each dot is one hour of this observer. The line is the median of all observers at that load.": {
     "value": "Puntu bakoitza behatzaile honen ordu bat da. Lerroa karga horretan behatzaile guztien mediana da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each dot is one reception: how strong the packet was, and how well it stood out from the noise.": {
+    "value": "Puntu bakoitza harrera bat da: zein indartsu zegoen paketea, eta zein ondo nabarmentzen zen zarataren gainetik.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -9125,6 +9278,16 @@
   },
   "Every reading this node sent, as charts on its page.": {
     "value": "Nodo honek bidalitako irakurketa guztiak, grafiko gisa bere orrian.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
+    "value": "Harrera bakoitza zenbatzen da, zuzenean eta errepikagailuen bidez. SNR azken jauziarena da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every reception counts, of all types of packets.": {
+    "value": "Harrera bakoitza zenbatzen da, pakete mota guztietan.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -10863,6 +11026,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the path of each packet. A packet counts for every repeater it came through. A short ID that fits more repeaters is shown as a code.": {
+    "value": "Pakete bakoitzaren bidetik. Pakete bat zeharkatu duen errepikagailu bakoitzean zenbatzen da. Errepikagailu bati baino gehiagori dagokion ID laburra kode gisa agertzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the path of each packet. The arrow points the way the packet travelled, the second one is the repeater the observer heard itself.": {
+    "value": "Pakete bakoitzaren bidetik. Geziak paketearen norabidea erakusten du, eta bigarrena behatzaileak berak entzun zuen errepikagailua da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the paths of floods. A channel we have no key for is shown by its code, such as 0x86.": {
     "value": "Flood paketeen bideetatik. Gakoa ez dugun kanal bat bere kodearekin agertzen da, adibidez 0x86.",
     "_ai": true,
@@ -12298,6 +12471,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Hops on arrival": {
+    "value": "Jauziak iristean",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Hops per advert": {
     "value": "Jauziak iragarki bakoitzeko",
     "_ai": true,
@@ -12578,6 +12756,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How much time you see": {
+    "value": "Zenbat denbora ikusten duzun",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Zenbat aldiz dagoen nodo hau beste 2 nodoren arteko biderik laburrenean. Ehunekoak aireportu-kode bereko nodoekin alderatzen du. Han goreneko nodoak % 100 lortzen du. Informazio gisa soilik erakusten da.",
     "_ai": true,
@@ -12743,6 +12926,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Humidity it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Nodoak berak kanal batean jakinarazten duen hezetasuna, eguneko batez bestekoa, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Humidity it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Nodoak berak kanal batean jakinarazten duen hezetasuna, orduko batez bestekoa, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Hung, restarted by the watchdog": {
     "value": "Blokeatuta, watchdog-ak berrabiarazia",
     "_ai": true,
@@ -12785,6 +12978,16 @@
   },
   "ID size": {
     "value": "ID tamaina",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "ID sizes": {
+    "value": "ID tamainak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "ID sizes of repeaters": {
+    "value": "Errepikagailuen ID tamainak",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -13053,6 +13256,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "In the {k} hours with {top}, the air pressure at {name} was {hi} hPa, in the other hours {lo} hPa.": {
+    "value": "{top} izan zuten {k} orduetan, airearen presioa {hi} hPa izan zen hemen: {name}, gainerako orduetan {lo} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, the average RSSI of {name} was {hi} dBm, in the other hours {lo} dBm.": {
+    "value": "{top} izan zuten {k} orduetan, {name}(r)en batez besteko RSSI {hi} dBm izan zen, gainerako orduetan {lo} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, the battery of {name} was at {hi} V, in the other hours at {lo} V.": {
     "value": "{top} izan zen {k} orduetan, {name}-ren bateria {hi} V-tan zegoen, beste orduetan {lo} V-tan.",
     "_ai": true,
@@ -13070,6 +13283,11 @@
   },
   "In the {k} hours with {top}, the filter of {name} stopped {hi} packets an hour, in the other hours {lo}.": {
     "value": "{top} izan zen {k} orduetan, {name}-ren iragazkiak {hi} pakete gelditu zituen orduko, beste orduetan {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, the humidity at {name} was {hi}, in the other hours {lo}.": {
+    "value": "{top} izan zuten {k} orduetan, hezetasuna {hi} izan zen hemen: {name}, gainerako orduetan {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -13465,6 +13683,11 @@
   },
   "It answered, but the check was not saved.": {
     "value": "Erantzun du, baina egiaztapena ez da gorde.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
+    "value": "Ez du erantzun. Agian itzalita dago, beraz honek ez du ezer esaten haren kokapenaz. Ez dugu ezer gorde.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -14133,6 +14356,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Last repeater": {
+    "value": "Azken errepikagailua",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Last repeaters": {
+    "value": "Azken errepikagailuak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Last request {when}.": {
     "value": "Azken eskaera: {when}.",
     "_ai": true,
@@ -14653,6 +14886,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Links\u0004nx_dl_fig_busylinks": {
+    "value": "Loturak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Links\u0004nx_dl_fig_links": {
     "value": "Loturak",
     "_ai": true,
@@ -14675,6 +14913,11 @@
   },
   "Links last seen in this period, between two nodes with a position.": {
     "value": "Aldi honetan azkenekoz ikusitako loturak, kokapena duten bi nodoren artean.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Links of {name}": {
+    "value": "Loturak: {name}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -15399,10 +15642,9 @@
     "_seeded": "2026-12-24"
   },
   "Look back over the last 30 days, with a bar at the bottom of the map": {
-    "value": "Live, Play (10 minutuko paketeak) eta 30 egunerako denbora-barra maparen behealdean",
+    "value": "Begiratu atzera azken 30 egunetara, maparen beheko barrarekin",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "03316e38"
+    "_seeded": "2026-12-24"
   },
   "Look up a board or a network": {
     "value": "Bilatu plaka edo sare bat",
@@ -16879,6 +17121,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Minute": {
+    "value": "Minutua",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Missing": {
     "value": "Falta da",
     "_ai": true,
@@ -16949,6 +17196,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Moment on the timeline": {
+    "value": "Unea denbora-lerroan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Moment {n} · {time}": {
     "value": "{n}. unea · {time}",
     "_ai": true,
@@ -16968,6 +17220,16 @@
     "value": "Montenegro",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Month": {
+    "value": "Hilabetea",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Mood": {
+    "value": "Giroa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "More": {
     "value": "Gehiago",
@@ -17124,6 +17386,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Most nodes were heard in {top}: {n} on an average day.": {
+    "value": "Hemen entzun ziren nodo gehien: {top}, {n} batez besteko egun batean.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Most observed": {
     "value": "Gehien behatuak",
     "_ai": true,
@@ -17171,6 +17438,11 @@
   },
   "Most used: {list}.": {
     "value": "Erabilienak: {list}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Mostly one way": {
+    "value": "Batez ere norabide batean",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -17839,6 +18111,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Next ping in {n} s": {
+    "value": "Hurrengo pinga {n} s barru",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No": {
     "value": "Ez",
     "_ai": true,
@@ -18159,6 +18436,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No country, area or repeater with this name, but:": {
+    "value": "Ez dago izen horretako herrialde, eremu edo errepikagailurik, baina hau bai:",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No data for this cell.": {
     "value": "Ez dago daturik gelaxka honetarako.",
     "_ai": true,
@@ -18429,6 +18711,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No known routes at this moment": {
+    "value": "Ez dago ibilbide ezagunik une honetan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No learned links in this window": {
     "value": "Ez dago ikasitako loturarik tarte honetan",
     "_ai": true,
@@ -18441,6 +18728,11 @@
   },
   "No link in this window meets every condition.": {
     "value": "Leiho honetan ez dago baldintza guztiak betetzen dituen loturarik.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No links between repeaters measured in these days.": {
+    "value": "Ez da errepikagailuen arteko loturarik neurtu egun hauetan.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -18711,6 +19003,11 @@
   },
   "No nodes added yet": {
     "value": "Oraindik ez da nodorik gehitu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No nodes heard in the last {window}.": {
+    "value": "Ez da nodorik entzun azken {window} tartean.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -19009,6 +19306,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No pings for now": {
+    "value": "Pingik ez oraingoz",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No position": {
     "value": "Kokapenik ez",
     "_ai": true,
@@ -19166,6 +19468,11 @@
   },
   "No repeater asked another one in this window.": {
     "value": "Leiho honetan ez dio errepikagailu batek besteari ezer eskatu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No repeater has answered here yet.": {
+    "value": "Oraindik ez du errepikagailurik erantzun hemen.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -19659,6 +19966,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes\u0004nx_dl_fig_dist": {
+    "value": "Nodoak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes\u0004picture.page_nodes": {
     "value": "Nodoak",
     "_ai": true,
@@ -19695,6 +20007,11 @@
     "_seeded": "2026-12-24"
   },
   "Nodes heard\u0004nx_home_kpi_nodes": {
+    "value": "Entzundako nodoak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Nodes heard\u0004nx_rroles_heard": {
     "value": "Entzundako nodoak",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -19774,6 +20091,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes per country": {
+    "value": "Nodoak herrialdeko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes per country and area": {
     "value": "Nodoak herrialde eta eremu bakoitzeko",
     "_ai": true,
@@ -19816,6 +20138,11 @@
   },
   "Nodes that no repeater hears": {
     "value": "Errepikagailu batek ere entzuten ez dituen nodoak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Nodes that observers heard, by the role they advertise.": {
+    "value": "Behatzaileek entzundako nodoak, iragartzen duten rolaren arabera.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20100,10 +20427,9 @@
     "_seeded": "2026-12-24"
   },
   "Not everything counts yet. Turn the switch off and on to try again.": {
-    "value": "Egiaztapen guztiak ez dira oraindik zenbatzen. Itzali eta piztu etengailua berriro saiatzeko.",
+    "value": "Oraindik ez da dena zenbatzen. Itzali eta piztu etengailua berriro saiatzeko.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "4c80c790"
+    "_seeded": "2026-12-24"
   },
   "Not found": {
     "value": "Ez da aurkitu",
@@ -20262,6 +20588,11 @@
   },
   "Not on this board in the 7 days before: under 10 neighbours, or not counted. So there is no change to show.": {
     "value": "Ez zegoen taula honetan aurreko 7 egunetan: 10 auzokide baino gutxiago, edo zenbatu gabe. Beraz ez dago aldaketarik erakusteko.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Not on this map: {list}.": {
+    "value": "Ez daude mapa honetan: {list}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20515,6 +20846,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Number of hops most packets arrived with: {v} at {name}, {d} at {other}.": {
+    "value": "Pakete gehienek iristean zuten jauzi kopurua: {name} {v}, {other} {d}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Numbers for this list": {
     "value": "Zerrenda honen zenbakiak",
     "_ai": true,
@@ -20692,6 +21028,11 @@
   },
   "Observers heard 1 {word} advert of {name} directly a day than of {other}.": {
     "value": "Behatzaileek egunean {name}(r)en iragarki 1 {word} entzun zuten zuzenean {other}(r)enak baino.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Observers heard no nodes in these {days} days.": {
+    "value": "Behatzaileek ez zuten nodorik entzun {days} egun hauetan.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20882,6 +21223,16 @@
   },
   "Occupied": {
     "value": "Okupatua",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of the last hop, directly or over a repeater.": {
+    "value": "Azken jauziarena, zuzenean edo errepikagailu baten bidez.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
+    "value": "Azken jauziarena, zuzenean edo errepikagailu baten bidez. 0tik gertuago, indartsuago.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21085,6 +21436,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, the packets at {name} came through {n} repeaters, most often through {top}.": {
+    "value": "Batez besteko egun batean, {name}: paketeak {n} errepikagailuren bidez etorri ziren, gehienetan {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On battery or solar": {
     "value": "Bateriarekin edo eguzkiarekin",
     "_ai": true,
@@ -21190,6 +21546,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On the {k} days with {top}, the air pressure at {name} was {hi} hPa, on the other days {lo} hPa.": {
+    "value": "{top} izan zuten {k} egunetan, airearen presioa {hi} hPa izan zen hemen: {name}, gainerako egunetan {lo} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, the average RSSI of {name} was {hi} dBm, on the other days {lo} dBm.": {
+    "value": "{top} izan zuten {k} egunetan, {name}(r)en batez besteko RSSI {hi} dBm izan zen, gainerako egunetan {lo} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, the battery of {name} was at {hi} V, on the other days at {lo} V.": {
     "value": "{top} izan zuten {k} egunetan, {name}(r)en bateria {hi} V-tan zegoen, gainerako egunetan {lo} V-tan.",
     "_ai": true,
@@ -21212,6 +21578,11 @@
   },
   "On the {k} days with {top}, the filter of {name} stopped {hi} packets a day, on the other days {lo}.": {
     "value": "{top} izan zuten {k} egunetan, {name}(r)en iragazkiak egunean {hi} pakete geldiarazi zituen, gainerako egunetan {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, the humidity at {name} was {hi}, on the other days {lo}.": {
+    "value": "{top} izan zuten {k} egunetan, hezetasuna {hi} izan zen hemen: {name}, gainerako egunetan {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21465,6 +21836,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One column per day, one colour per ID size, {from} to {to}.": {
+    "value": "Zutabe bat eguneko, kolore bat ID tamainako, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One column per day, one colour per number of observers that heard the packet, {from} to {to}.": {
     "value": "Zutabe bat egun bakoitzeko, kolore bat paketea entzun zuten behatzaile kopuru bakoitzeko, {from}–{to}.",
     "_ai": true,
@@ -21600,6 +21976,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per country, one cell per day, {from} to {to}.": {
+    "value": "Lerro bat herrialdeko, gelaxka bat eguneko, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Errenkada bat auzokide bakoitzeko, gelaxka bat egun bakoitzeko SNR batez bestekoarekin, {from} eta {to} artean. Kolore biziagoa seinale hobea da.",
     "_ai": true,
@@ -21635,6 +22016,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per region, one cell per day, {from} to {to}.\u0004nx_dl_sub_oregions": {
+    "value": "Lerro bat eskualdeko, gelaxka bat eguneko, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per repeater that was the last to pass the packet on, one cell per day, {from} to {to}.": {
+    "value": "Lerro bat paketea azkena birbidali zuen errepikagailuko, gelaxka bat eguneko, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per repeater, one cell per day, {from} to {to}.": {
     "value": "Errenkada bat errepikagailu bakoitzeko, gelaxka bat egun bakoitzeko, {from} eta {to} artean.",
     "_ai": true,
@@ -21642,6 +22033,11 @@
   },
   "One row per trace, refreshed every 30 s.": {
     "value": "Lerro bat trace bakoitzeko, 30 s-ro freskatua.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per two repeaters, one cell per day, {from} to {to}.": {
+    "value": "Lerro bat bi errepikagailuko, gelaxka bat eguneko, {from} - {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21790,6 +22186,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
+    "value": "Sare osorako bakarrik. Nodo bat behatzaile batek entzun zuen herrialde bakoitzean zenbatzen da, beraz mugatik gertu batzuetan bi herrialdetan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only frames that observers in {where} heard count here. Change the filter or pick a longer window.": {
     "value": "{where} lekuko behatzaileek entzundako frameak bakarrik zenbatzen dira hemen. Aldatu iragazkia edo hautatu leiho luzeagoa.",
     "_ai": true,
@@ -21882,6 +22283,11 @@
   },
   "Only nodes that an observer heard are here. For more, turn on MeshCore.io nodes below.": {
     "value": "Behatzaile batek entzundako nodoak baino ez daude hemen. Gehiago ikusteko, aktibatu behean MeshCore.io nodoak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only nodes with a place on the map.": {
+    "value": "Mapan lekua duten nodoak bakarrik.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -22985,6 +23391,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Packets most often reached {name} after 1 hop.": {
+    "value": "Paketeak gehienetan jauzi 1en ondoren iritsi ziren hona: {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Packets most often reached {name} after {v} hops.": {
+    "value": "Paketeak gehienetan {v} jauziren ondoren iritsi ziren hona: {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Packets per country": {
     "value": "Paketeak herrialdeka",
     "_ai": true,
@@ -23207,6 +23623,11 @@
   },
   "Pair {src} → {dest}": {
     "value": "{src} → {dest} bikotea",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pairs": {
+    "value": "Bikoteak",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23770,8 +24191,23 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Pick a country or the whole network, or type an area, airport code or repeater.": {
+    "value": "Aukeratu herrialde bat edo sare osoa, edo idatzi eremu bat, aireportu-kode bat edo errepikagailu bat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Pick a country, the whole mesh, or type an area or airport code.": {
     "value": "Aukeratu herrialde bat, mesh sare osoa, edo idatzi eremu edo aireportu kode bat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a date and time": {
+    "value": "Aukeratu data eta ordua",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a dot to see which node it is.": {
+    "value": "Aukeratu puntu bat zein nodo den ikusteko.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23842,6 +24278,11 @@
   },
   "Pick a second node. You get one grid with the difference between the two.": {
     "value": "Aukeratu bigarren nodo bat. Bien arteko aldea duen sareta bat lortzen duzu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a second observer. Its bars stand beside the first ones.": {
+    "value": "Aukeratu bigarren behatzaile bat. Bere barrak lehenengoen ondoan daude.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -24055,6 +24496,26 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Play: 1 hour per second": {
+    "value": "Erreproduzitu: ordu 1 segundoko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: 1 minute per second": {
+    "value": "Erreproduzitu: minutu 1 segundoko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: half a day per second": {
+    "value": "Erreproduzitu: egun erdia segundoko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: real time": {
+    "value": "Erreproduzitu: denbora erreala",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Plug a MeshCore companion radio into this computer over USB, or pair it over Bluetooth. Connect it with the radio icon. On a phone it sits top right, on a big screen next to the search field. This browser then republishes everything it hears to MQTT.": {
     "value": "Konektatu MeshCore companion irrati bat (telefonoarekin erabiltzen duzun irratia) ordenagailu honetara USB bidez, edo parekatu Bluetooth bidez. Konektatu irratiaren ikonoarekin. Telefonoan goian eskuinean dago, pantaila handian bilaketa-eremuaren ondoan. Orduan nabigatzaile honek entzuten duen guztia MQTT-ra birbidaltzen du.",
     "_ai": true,
@@ -24209,6 +24670,11 @@
     "value": "Argindar-etenaldia",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "Power of repeaters": {
+    "value": "Errepikagailuen elikadura",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Power on": {
     "value": "Piztea",
@@ -24805,8 +25271,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "RSSI in the middle": {
+    "value": "RSSIaren mediana",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "RSSI over time": {
     "value": "RSSI denboran",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "RSSI per day": {
+    "value": "RSSI eguneko",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -26170,6 +26646,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Repeater pairs": {
+    "value": "Errepikagailu-bikoteak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeater prefix...": {
     "value": "Errepikagailu-aurrizkia...",
     "_ai": true,
@@ -26245,6 +26726,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Repeaters in the paths": {
+    "value": "Errepikagailuak bideetan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeaters listen better before they send, so busy meshes have fewer collisions.": {
     "value": "Errepikagailuek hobeto entzuten dute bidali aurretik, beraz mesh sare okupatuetan talka gutxiago daude.",
     "_ai": true,
@@ -26280,6 +26766,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Repeaters per day": {
+    "value": "Errepikagailuak eguneko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeaters ranked by packets relayed: every packet an observer heard a repeater pass on, of every type. We count the last 7 days again every night.": {
     "value": "Errepikagailuak birbidalitako paketeen arabera ordenatuta: behatzaile batek errepikagailu batek pasatzen entzun zuen pakete oro, mota guztietakoak. Azken 7 egunak gauero berriro zenbatzen ditugu.",
     "_ai": true,
@@ -26307,6 +26798,16 @@
   },
   "Repeaters that asked this one for data, and the data frames it sent. A request to anyone names no provider, so it shows only as data frames sent.": {
     "value": "Errepikagailu honi datuak eskatu dizkioten errepikagailuak, eta hark bidalitako datu-frameak. Edonori egindako eskaerak ez du hornitzailerik aipatzen, beraz bidalitako datu-frame gisa bakarrik agertzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Repeaters that observers heard, per ID size, {from} to {to}.": {
+    "value": "Behatzaileek entzundako errepikagailuak, ID tamainaren arabera, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Repeaters that observers heard, per power source, {from} to {to}.": {
+    "value": "Behatzaileek entzundako errepikagailuak, elikaduraren arabera, {from} - {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -27200,6 +27701,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR and RSSI": {
+    "value": "SNR eta RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR at the last hop {min} to {max} dB": {
     "value": "Azken jauziko SNR: {min} eta {max} dB artean",
     "_ai": true,
@@ -27212,6 +27718,11 @@
   },
   "SNR at the last hop, best / average": {
     "value": "SNR azken jauzian, onena / batez bestekoa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "SNR by distance": {
+    "value": "SNR distantziaren arabera",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -27240,8 +27751,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR in the middle": {
+    "value": "SNRaren mediana",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR now": {
     "value": "SNR orain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "SNR of receptions": {
+    "value": "Harreren SNR",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -27332,6 +27853,16 @@
   },
   "Same, last 30 days": {
     "value": "Berdin, azken 30 egunak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Same, last 31 days": {
+    "value": "Berdin, azken 31 egunak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Same, last 7 days": {
+    "value": "Berdin, azken 7 egunak",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -28765,6 +29296,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the receptions per number of hops, {from} to {to}. 0 hops is heard directly.": {
+    "value": "Harreren zatia jauzi kopuruaren arabera, {from} - {to}. 0 jauzi zuzenean entzundakoa da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per size, {from} to {to}.": {
     "value": "Harreren proportzioa tamainaren arabera, {from}–{to}.",
     "_ai": true,
@@ -29035,6 +29571,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show all {n}\u0004nx_dl_links_more": {
+    "value": "Erakutsi {n} guztiak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Erakutsi {n}ak",
     "_ai": true,
@@ -29297,6 +29838,11 @@
   },
   "Show status messages of {name}": {
     "value": "Erakutsi {name}(r)en egoera-mezuak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Show the 50 busiest": {
+    "value": "Erakutsi 50 jendetsuenak",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -31480,6 +32026,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "That takes a place on the map for both the observer and the node. We do not show what a phone hears.": {
+    "value": "Horretarako, behatzaileak eta nodoak mapan lekua behar dute. Ez dugu erakusten telefono batek zer entzuten duen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "That works too, without your own analyser. Share a read-only feed from your MQTT server, or also point your observers to mqtt.meshcore-analyzer.eu. Your own server and observers keep running as they are. It makes the map better for every community.": {
     "value": "Hori ere egin daiteke, zure analizatzailerik gabe. Partekatu zure MQTT zerbitzariko irakurtzeko soilik den jario bat, edo bideratu zure behatzaileak mqtt.meshcore-analyzer.eu-ra ere. Zure zerbitzariak eta behatzaileek orain bezala jarraitzen dute. Horrek mapa hobetzen du komunitate guztientzat.",
     "_ai": true,
@@ -31584,6 +32135,11 @@
     "value": "GPSak energia aurreztu dezake: gps period-ek tarte batean esnatzen du, eta gps once-k finkapen bat lortzen du. Companion batek ere onartzen ditu GPS komandoak.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "The ID size is in the packet and is the choice of the sender. Longer IDs fit two repeaters less often.": {
+    "value": "ID tamaina paketean dago, eta igorleak aukeratzen du. ID luzeagoak gutxiagotan datoz bat bi errepikagailurekin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The KiekR app is in 28 languages. Read your own language.": {
     "value": "KiekR aplikazioa 28 hizkuntzatan dago. Irakurri zure hizkuntza.",
@@ -31825,6 +32381,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The average RSSI of {name} was {d} dB {word} than that of {other}.": {
+    "value": "{name}(r)en batez besteko RSSI {d} dB {word} izan zen {other}(e)n baino.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The average observer hears a noise floor of {avg}; the noisiest sits at {worst}.": {
     "value": "Batez besteko behatzaileak {avg}-ko zarata-maila entzuten du; zaratatsuena {worst}-n dago.",
     "_ai": true,
@@ -31845,6 +32406,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The battery of {name} stayed at {n} V.": {
+    "value": "{name}(r)en bateria {n} V-tan mantendu zen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The battery of {name} was at {v} V in an average hour.": {
     "value": "{name}-ren bateria {v} V-tan zegoen batez besteko ordu batean.",
     "_ai": true,
@@ -31860,10 +32426,35 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The battery of {name} went down in {span} days from {first} to {n} V.": {
+    "value": "{name}(r)en bateria jaitsi egin zen {span} egunean: lehen {first} V, orain {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went down in {span} hours from {first} to {n} V.": {
+    "value": "{name}(r)en bateria jaitsi egin zen {span} orduan: lehen {first} V, orain {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went up in {span} days from {first} to {n} V.": {
+    "value": "{name}(r)en bateria igo egin zen {span} egunean: lehen {first} V, orain {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went up in {span} hours from {first} to {n} V.": {
+    "value": "{name}(r)en bateria igo egin zen {span} orduan: lehen {first} V, orain {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The beam of a dipole and a fibreglass collinear, cut through the mast and seen from the side, to scale. The collinear reaches a node far along the horizon. Only the dipole reaches a node steep below.": {
     "value": "Dipolo baten eta beira-zuntzezko kolineal baten sorta, mastan zehar ebakita eta albotik ikusita, eskalan. Kolinealak horizontean urrun dagoen nodo batera iristen da. Dipoloa bakarrik iristen da oso behean dagoen nodo batera.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "The best answer of each repeater. The higher the number, the better.": {
+    "value": "Errepikagailu bakoitzaren erantzunik onena. Zenbat eta zenbaki handiagoa, orduan eta hobeto.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The blocks of the update": {
     "value": "Eguneratzearen blokeak",
@@ -32365,6 +32956,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The humidity at {name} was {d} percentage points {word} than at {other}.": {
+    "value": "{name}: hezetasuna {d} ehuneko puntu {word} {other} baino.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The image is not available right now. Copy the link instead, it opens this part.": {
     "value": "Irudia ez dago erabilgarri orain. Kopiatu esteka horren ordez: zati hau irekitzen du.",
     "_ai": true,
@@ -32397,6 +32993,26 @@
   },
   "The language your site opens in, your own pages, banners, links, footer and menu.": {
     "value": "Zure gunea irekitzen den hizkuntza, zure orriak, bannerrak, estekak, oina eta menua.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
+    "value": "Errepikagailu batek iragarki bat bidaltzeko erabili duen ID handiena, orain ezagutzen dugun bezala, aurreko egunetarako ere bai.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
+    "value": "Bideko azken jauzia behatzaileak berak entzun zuen errepikagailua da. Errepikagailu bati baino gehiagori dagokion ID laburra kode gisa agertzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last two repeaters before {name} were always {top} in these {days} days.": {
+    "value": "{name} baino lehenagoko azken bi errepikagailuak beti berak izan ziren {days} egun hauetan: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last two repeaters before {name} were most often {top}.": {
+    "value": "{name} baino lehenagoko azken bi errepikagailuak gehienetan: {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -32492,6 +33108,11 @@
   },
   "The map cannot show this yet. The data only records what was received.": {
     "value": "Mapak ezin du hau erakutsi oraindik. Datuek jasotakoa bakarrik erregistratzen dute.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The map could not load. The rows show the same.": {
+    "value": "Ezin izan da mapa kargatu. Errenkadek gauza bera erakusten dute.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -32641,10 +33262,9 @@
     "_seeded": "2026-12-24"
   },
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
-    "value": "Orduan zure irratiaren izena Egiaztatutako errepikagailuak zerrendan agertzen da.",
+    "value": "Orduan zure irratiaren izena Ranking-en agertzen da, bisitatzen dituzun gelaxkekin eta egiaztatzen dituzun errepikagailuekin.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "8f430c29"
+    "_seeded": "2026-12-24"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Hemen ikusten duzun izena zure nodoak bere iragarkian bidaltzen duena da. Zuk zeuk aukeratzen duzu, beraz aukeratu edonork irakur dezakeen izen bat.",
@@ -32891,6 +33511,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The only link between repeaters in {place}, {when}.": {
+    "value": "Errepikagailuen arteko lotura bakarra: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The only link of {name}, {when}.": {
+    "value": "Lotura bakarra: {name}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The operator told a system admin that the group is an internet bridge, and the admin marked it.": {
     "value": "Operadoreak sistema administratzaile bati esan zion taldea internet zubi bat dela, eta administratzaileak markatu zuen.",
     "_ai": true,
@@ -32948,6 +33578,11 @@
   },
   "The packet list reaches back 7 days.": {
     "value": "Pakete-zerrendak 7 egun atzera iristen da.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The packets at {name} came through 1 repeater in these {days} days: {top}.": {
+    "value": "{days} egun hauetan, {name}: paketeak errepikagailu 1en bidez etorri ziren, {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33071,6 +33706,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The power source comes from the name the repeater has now, also for the days before.": {
+    "value": "Elikadura errepikagailuak orain duen izenetik dator, aurreko egunetarako ere bai.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The power source comes from the name the repeater has now, also for the days before. {p} name none and do not count here.": {
+    "value": "Elikadura errepikagailuak orain duen izenetik dator, aurreko egunetarako ere bai. {p}: ez dute bat ere aipatzen eta ez dira hemen zenbatzen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The preset and settings for your area": {
     "value": "Zure eremurako aurrezarpena eta ezarpenak",
     "_ai": true,
@@ -33183,6 +33828,11 @@
   },
   "The region (or scope) these repeaters sent their frames in. When no frame names one, we use the region of their adverts. A region limits how far a flood travels.": {
     "value": "Errepikagailu hauek beren frameak bidali dituzten eskualdea (edo esparrua). Frame batek ere izendatzen ez duenean, beren iragarkien eskualdea erabiltzen dugu. Eskualde batek mugatzen du flood bat zenbateraino iristen den.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The region is in the packet, when the sender chose one. Every packet counts once. A region with one packet can be a mistake. Kept 35 days.": {
+    "value": "Eskualdea paketean dago, igorleak bat aukeratu badu. Pakete bakoitza behin zenbatzen da. Pakete bakarreko eskualdea akats bat izan daiteke. 35 egunez gordetzen da.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33481,6 +34131,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The sound did not load. Tap the button to try again.": {
+    "value": "Soinua ez da kargatu. Sakatu botoia berriro saiatzeko.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The source of meshcore-info.eu. Read along, or send a change.": {
     "value": "meshcore-info.eu-ren iturburua. Irakurri, edo bidali aldaketa bat.",
     "_ai": true,
@@ -33601,6 +34256,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The traffic did not load. Tap to try again.": {
+    "value": "Trafikoa ez da kargatu. Sakatu berriro saiatzeko.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "{name}(r)en bi norabideko proportzioa {d} ehuneko puntu {word} izan zen {other}(r)ena baino.",
     "_ai": true,
@@ -33683,6 +34343,16 @@
   },
   "The year of the mesh: {level}.": {
     "value": "Mesh sarearen urtea: {level}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {k} busiest of {n} links between repeaters in {place}, {when}.": {
+    "value": "Errepikagailuen arteko {n} loturetatik {k} jendetsuenak: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {k} busiest of {n} links of {name}, {when}.": {
+    "value": "{n} loturetatik {k} jendetsuenak: {name}, {when}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -34456,6 +35126,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This spot has had enough pings this hour. The Mapper goes on listening and pings again when you move on.": {
+    "value": "Leku honek nahikoa ping izan ditu ordu honetan. Mapper-ek entzuten jarraitzen du eta berriro egiten du ping aurrera zoazenean.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This starts when the team approves your broker.": {
     "value": "Hau taldeak zure brokerra onartzen duenean hasten da.",
     "_ai": true,
@@ -34673,6 +35348,11 @@
   },
   "To give someone the role for a broker we already read, open All users and pick Broker role.": {
     "value": "Dagoeneko irakurtzen dugun broker baten rola norbaiti emateko, ireki Erabiltzaile guztiak eta aukeratu Broker-rola.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "To now": {
+    "value": "Orainera",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -35242,10 +35922,9 @@
     "_seeded": "2026-11-02"
   },
   "Turn it on now, and your last ride counts too.": {
-    "value": "Piztu orain, eta goiko egiaztapenak ere zenbatuko dira.",
+    "value": "Aktibatu orain, eta zure azken ibilaldia ere zenbatuko da.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "dab59f01"
+    "_seeded": "2026-12-24"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Itzali zure ondoko zuzenek bakarrik entzuten duten iragarkia.",
@@ -35294,6 +35973,11 @@
   },
   "Two charts": {
     "value": "Bi grafiko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Two repeaters next to each other in the path of a packet that an observer heard. One packet counts on every link it passed. Links go back 31 days.": {
+    "value": "Bata bestearen ondoko bi errepikagailu, behatzaile batek entzundako pakete baten bidean. Pakete bat zeharkatu duen lotura bakoitzean zenbatzen da. Loturak 31 egun atzera doaz.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36182,6 +36866,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Waiting for an answer": {
+    "value": "Erantzunaren zain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Waiting for its signed advert": {
     "value": "Bere iragarki sinatuaren zain",
     "_ai": true,
@@ -36298,10 +36987,9 @@
     "_seeded": "2026-12-24"
   },
   "We also send the name, model, firmware and settings of your radio. You choose in a moment whether that name shows on Ranking.": {
-    "value": "Zauden mapa-gelaxka bidaltzen dugu, ez zure GPS puntua. Zure irratiaren izena, modeloa, firmwarea eta irrati-ezarpenak ere bidaltzen ditugu. Gelaxka bat 460 m inguruko aldeak dituen hexagonoa da. Nodo bat entzun zenuenean zu non zeunden erakusten du, ez nodoa non dagoen. Egiaztatzea piztuta, zure irratiak pasatzen dituzun errepikagailuei erantzuna eskatzen die, eta zein kokapen diren zuzenak gordetzen dugu.",
+    "value": "Zure irratiaren izena, modeloa, firmwarea eta ezarpenak ere bidaltzen ditugu. Laster aukeratuko duzu izen hori Ranking-en agertzen den.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "2d4fe350"
+    "_seeded": "2026-12-24"
   },
   "We answered your feedback.": {
     "value": "Zure iritziari erantzun diogu.",
@@ -36660,6 +37348,11 @@
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Kode bat bidaltzen dizugu zure gunea abiarazteko. Helbide honekin hasten duzu saioa ere, pasahitzik gabe.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "We send your map cell, not your GPS point": {
+    "value": "Zure mapako gelaxka bidaltzen dugu, ez zure GPS puntua",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -37638,6 +38331,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Who hears you here?": {
+    "value": "Nork entzuten zaitu hemen?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who hears {name}": {
     "value": "Nork entzuten du {name}",
     "_ai": true,
@@ -37915,6 +38613,11 @@
   },
   "With an answer": {
     "value": "Erantzunarekin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "With music": {
+    "value": "Musikarekin",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -38523,6 +39226,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Your cells now count on Ranking.": {
+    "value": "Zure gelaxkak orain Ranking-en zenbatzen dira.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your change waits for the team. We read on with the old connection until then.": {
     "value": "Zure aldaketa taldearen zain dago. Konexio zaharrarekin irakurtzen jarraitzen dugu ordura arte.",
     "_ai": true,
@@ -38884,10 +39592,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
-    "value": "Errepikagailu baten ondotik pasatzean, zure irratiak erantzuna eskatzen dio. Haren kokapena zuzena bada, gorde egiten dugu.",
+    "value": "Zure irratiak noizean behin galdetzen du zein errepikagailuk entzuten zaituzten. Baten ondotik pasatzean haren kokapena zuzena bada, gorde egiten dugu.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "aedd5b02"
+    "_seeded": "2026-12-24"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Zure irrati-aukerak {n} nodo ezkutatzen ditu",
@@ -38945,10 +39652,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio is signing your ride.": {
-    "value": "Zure irratia egiaztapenak sinatzen ari da.",
+    "value": "Zure irratia zure ibilaldia sinatzen ari da.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "3e086270"
+    "_seeded": "2026-12-24"
   },
   "Your radio preset": {
     "value": "Zure irratiaren preseta",
@@ -38971,10 +39677,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
-    "value": "Orduan zure irratiaren izena eta zenbat errepikagailu egiaztatu dituzun Ranking-en agertuko dira.",
+    "value": "Orduan zure irratiaren izena eta zenbat errepikagailu egiaztatu dituzun Ranking-en agertuko dira, baita Mapper-ekin bisitatzen dituzun gelaxkak ere.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "652b3dab"
+    "_seeded": "2026-12-24"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Zure irratiaren berezko ezarpenak: {params}. Eskaneatzea gelditzean berridazten dira.",
@@ -39171,6 +39876,16 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "a dot per node heard directly": {
+    "value": "puntu bat zuzenean entzundako nodoko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "a dot per reception": {
+    "value": "puntu bat harrerako",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "a group nearby": {
     "value": "inguruko talde bati",
     "_ai": true,
@@ -39321,6 +40036,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "air pressure": {
+    "value": "airearen presioa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "airport code": {
     "value": "aireportu-kode",
     "_ai": true,
@@ -39331,8 +40051,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "all known routes": {
+    "value": "ezagutzen diren ibilbide guztiak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "all observers": {
     "value": "behatzaile guztiak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "all of them are below": {
+    "value": "guztiak behean daude",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39501,6 +40231,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "average RSSI": {
+    "value": "batez besteko RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "average SNR and receptions per hour, {window}": {
     "value": "batez besteko SNR eta harrerak orduko, {window}",
     "_ai": true,
@@ -39546,8 +40281,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "bars: whole network": {
+    "value": "barrak: sare osoa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "bateria",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "battery voltage": {
+    "value": "bateriaren tentsioa",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40066,6 +40811,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "distance in km": {
+    "value": "distantzia km-tan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "distinct nodes heard per bucket": {
     "value": "multzo bakoitzean entzundako nodo desberdinak",
     "_ai": true,
@@ -40441,6 +41191,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "hPa": {
+    "value": "hPa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "hard": {
     "value": "hard",
     "_ai": true,
@@ -40616,6 +41371,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "hears you": {
+    "value": "zu entzuten zaitu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "height m": {
     "value": "altuera m",
     "_ai": true,
@@ -40706,6 +41466,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how far packets had come": {
+    "value": "zenbateko bidea egina zuten paketeek",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how it hears its neighbours": {
     "value": "nola entzuten dituen auzokideak",
     "_ai": true,
@@ -40766,6 +41531,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how strong everything arrives": {
+    "value": "zein indartsu iristen den dena",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how strong it arrives": {
     "value": "zein indartsu iristen den",
     "_ai": true,
@@ -40793,6 +41563,11 @@
   },
   "how well it hears each neighbour": {
     "value": "bizilagun bakoitza zein ondo entzuten duen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "humidity": {
+    "value": "hezetasuna",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41006,6 +41781,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in the last 24 hours\u0004nx_dl_fig_dots_all": {
+    "value": "azken 24 orduetan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "in the last 3 days": {
     "value": "azken 3 egunetan",
     "_ai": true,
@@ -41083,6 +41863,11 @@
   },
   "it hears you at {snr} dB, you hear it at {rssi} dBm": {
     "value": "hark {snr} dB-tan entzuten zaitu, zuk {rssi} dBm-tan entzuten duzu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "it is below": {
+    "value": "behean dago",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41201,6 +41986,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "last 31 days": {
+    "value": "azken 31 egunak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "last 60 s": {
     "value": "azken 60 s",
     "_ai": true,
@@ -41268,6 +42058,11 @@
   },
   "last seen {ago}": {
     "value": "azkenez ikusia {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "last whole day": {
+    "value": "azken egun osoa",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41816,6 +42611,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "node per day": {
+    "value": "nodo eguneko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "nodes": {
     "value": "nodo",
     "_ai": true,
@@ -41878,6 +42678,11 @@
   },
   "nodes per advertised role": {
     "value": "nodoak iragarritako rol bakoitzeko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "nodes per day": {
+    "value": "nodo eguneko",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41998,6 +42803,11 @@
   },
   "not measured yet here": {
     "value": "oraindik ez da hemen neurtu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "not measured, or not among the top {n} of that day": {
+    "value": "neurtu gabe, edo ez dago egun horretako lehen {n} artean",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42143,6 +42953,11 @@
   },
   "of airtime": {
     "value": "aireko denboratik",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of all it hears": {
+    "value": "entzuten duen guztiarena",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42421,6 +43236,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "one side passes on 3 times as much": {
+    "value": "alde batek 3 aldiz gehiago birbidaltzen du",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "one-way": {
     "value": "noranzko bakarra",
     "_ai": true,
@@ -42447,10 +43267,9 @@
     "_seeded": "2026-12-24"
   },
   "only without a repeater in between, dB": {
-    "value": "azken jauzia, dB",
+    "value": "tarteko errepikagailurik gabe bakarrik, dB",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "08491f5d"
+    "_seeded": "2026-12-24"
   },
   "opens the CLI guide": {
     "value": "CLI gida irekitzen du",
@@ -42504,6 +43323,11 @@
   },
   "over Bluetooth or USB": {
     "value": "Bluetooth edo USB bidez",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "over all links": {
+    "value": "lotura guztietan",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42637,6 +43461,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "part of the packets": {
+    "value": "paketeen zati bat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "paste the address": {
     "value": "itsatsi helbidea",
     "_ai": true,
@@ -42733,6 +43562,11 @@
     "_seeded": "2026-12-24"
   },
   "per region, per day": {
+    "value": "eskualdeka, eguneko",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per region, per day\u0004nx_dl_card_oregions_sub": {
     "value": "eskualdeka, eguneko",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -43602,6 +44436,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "solar, mains or battery": {
+    "value": "eguzkia, sare elektrikoa edo bateria",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "source": {
     "value": "iturria",
     "_ai": true,
@@ -43777,6 +44616,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest RSSI": {
+    "value": "RSSI altuena",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest air pressure": {
+    "value": "airearen presio altuena",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest availability": {
     "value": "erabilgarritasunik altuena",
     "_ai": true,
@@ -43784,6 +44633,16 @@
   },
   "the highest battery voltage": {
     "value": "bateria-tentsio altuena",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest battery voltage\u0004nx_dl_top_sbat": {
+    "value": "bateria-tentsio altuena",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest humidity": {
+    "value": "hezetasun handiena",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -43862,8 +44721,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the last two in the path": {
+    "value": "bideko azken biak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the last {n} minutes": {
     "value": "azken {n} minutuetan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the latest": {
+    "value": "azkenak",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44047,6 +44916,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the {k} busiest are below": {
+    "value": "{k} jendetsuenak behean daude",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the {n} busiest nodes, last {window}": {
     "value": "{n} nodo lanpetuenak, azken {window}",
     "_ai": true,
@@ -44139,6 +45013,11 @@
   },
   "time on air": {
     "value": "aireko denbora",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "timelapse": {
+    "value": "timelapse",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44527,6 +45406,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "where observers heard them": {
+    "value": "behatzaileek entzun zituzten lekuan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "where packets were heard, last {period}": {
     "value": "paketeak non entzun ziren, azken {period}",
     "_ai": true,
@@ -44552,8 +45436,23 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "which repeaters pass the most to each other": {
+    "value": "zein errepikagailuk birbidaltzen dioten elkarri gehien",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who it heard the packet from": {
+    "value": "nori entzun zion paketea",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "who it relays for, and who it relays to": {
     "value": "norentzat berbidaltzen duen, eta nori berbidaltzen dion",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who its packets came through": {
+    "value": "noren bidez etorri ziren haren paketeak",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44564,6 +45463,11 @@
   },
   "who or which place": {
     "value": "nor edo zein toki",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who this observer heard the packet from · top 10": {
+    "value": "nori entzun zion behatzaile honek paketea · top 10",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44634,6 +45538,11 @@
   },
   "yesterday": {
     "value": "atzo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "you hear it": {
+    "value": "zuk entzuten duzu",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44754,6 +45663,16 @@
   },
   "{a} and {b} of {name} were not both measured in any hour.": {
     "value": "{name}-ren {a} eta {b} ez ziren biak neurtu inongo ordutan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} pass the most to each other: 1 packet.": {
+    "value": "{a} eta {b}: elkarri gehien birbidaltzen diotenak, pakete 1.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} pass the most to each other: {n} packets.": {
+    "value": "{a} eta {b}: elkarri gehien birbidaltzen diotenak, {n} pakete.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45167,6 +46086,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{km} km, best SNR {snr} dB": {
+    "value": "{km} km, SNR onena {snr} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{label} (so far)": {
     "value": "{label} (orain arte)",
     "_ai": true,
@@ -45359,6 +46283,16 @@
   },
   "{name} (undocumented)": {
     "value": "{name} (dokumentatu gabea)",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} and {b} pass the most to each other: 1 packet.": {
+    "value": "{name} eta {b}: elkarri gehien birbidaltzen diotenak, pakete 1.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} and {b} pass the most to each other: {n} packets.": {
+    "value": "{name} eta {b}: elkarri gehien birbidaltzen diotenak, {n} pakete.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45557,6 +46491,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} heard 1 region in these {days} days: {top}.": {
+    "value": "{name}(e)k eskualde 1 entzun zuen {days} egun hauetan: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard 1 repeater in these {days} days: {top}.": {
+    "value": "{name}(e)k errepikagailu 1 entzun zuen {days} egun hauetan: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard 1 unique packet on an average day.": {
     "value": "{name}(e)k pakete bakar 1 entzun zuen egun arrunt batean.",
     "_ai": true,
@@ -45584,6 +46528,56 @@
   },
   "{name} heard it direct": {
     "value": "{name}(e)k zuzenean entzun zuen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard messages from 1 channel in these {days} days: {top}.": {
+    "value": "{name}(e)k kanal 1eko mezuak entzun zituen {days} egun hauetan: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard messages from {n} channels in these {days} days, most often {top}.": {
+    "value": "{name}(e)k {n} kanaletako mezuak entzun zituen {days} egun hauetan, gehienetan {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no messages in channels in these {days} days.": {
+    "value": "{name}(e)k ez zuen mezurik entzun kanaletan {days} egun hauetan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no node in the last 24 hours whose distance we know.": {
+    "value": "{name}(e)k ez du azken 24 orduetan distantzia ezaguna duen nodorik entzun.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets in these {days} days.": {
+    "value": "{name}(e)k ez zuen paketerik entzun {days} egun hauetan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets that came through two repeaters in these {days} days.": {
+    "value": "{name}(e)k ez zuen bi errepikagailuren bidez etorritako paketerik entzun {days} egun hauetan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets through repeaters in these {days} days.": {
+    "value": "{name}(e)k ez zuen paketerik entzun errepikagailuen bidez {days} egun hauetan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard only packets without a region in these {days} days, or of one we do not know.": {
+    "value": "{name}(e)k eskualderik gabeko paketeak bakarrik entzun zituen {days} egun hauetan, edo ezagutzen ez dugun eskualde batekoak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard the most packets directly, with no repeater in between.": {
+    "value": "{name}(e)k zuzenean entzun zituen pakete gehienak, tarteko errepikagailurik gabe.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard the most packets through {top}.": {
+    "value": "{name}(e)k honen bidez entzun zituen pakete gehien: {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45622,8 +46616,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} heard {n} regions in these {days} days, most often {top}.": {
+    "value": "{name}(e)k {n} eskualde entzun zituen {days} egun hauetan, gehienetan {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {n} unique packets on an average day.": {
     "value": "{name}(e)k {n} pakete bakar entzun zituen egun arrunt batean.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} hears the farthest node, {far}, at {n} km.": {
+    "value": "{name}(e)k {n} km-ra entzuten du nodorik urrunena, {far}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45827,8 +46831,23 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} received at {v} dBm on average.": {
+    "value": "{name}(e)k {v} dBm-tan jaso zuen batez beste.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} received no packets in these {days} days.": {
     "value": "{name}(e)k ez zuen paketerik jaso {days} egun hauetan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} received nothing with an SNR and an RSSI in the last 24 hours.": {
+    "value": "{name}(e)k ez du SNR eta RSSI duen ezer jaso azken 24 orduetan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} received too little in the last 24 hours to compare SNR and RSSI.": {
+    "value": "{name}(e)k gutxiegi jaso du azken 24 orduetan SNR eta RSSI alderatzeko.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -46257,6 +47276,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the receptions had an SNR below {half} dB, at {other} below {d} dB.": {
+    "value": "{name}: harreren erdiek {half} dB baino SNR txikiagoa izan zuten, eta hemen {d} dB baino txikiagoa: {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the receptions had an SNR below {half} dB.": {
     "value": "{name}: harreren erdiek {half} dB baino SNR txikiagoa izan zuten.",
     "_ai": true,
@@ -46554,6 +47578,11 @@
   },
   "{name}: {p} of the packets were heard by only 1 observer.": {
     "value": "{name}: paketeen {p} behatzaile 1ek bakarrik entzun zuen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the receptions had a path with IDs of {top}.": {
+    "value": "{name}: harreren {p} bide batekin etorri zen, ID tamaina hau zuena: {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47517,6 +48546,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} of {max} this hour": {
+    "value": "{n} / {max} ordu honetan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} of {m}": {
     "value": "{n} / {m}",
     "_ai": true,
@@ -47809,6 +48843,11 @@
   },
   "{n} repeaters have hash {hash}: {names}. Which one passed it on is not clear.": {
     "value": "{n} errepikagailuk dute {hash} hash-a: {names}. Ez dago argi zeinek birbidali zuen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} repeaters heard you": {
+    "value": "{n} errepikagailuk entzun zaituzte",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -48337,6 +49376,31 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{p} of the repeaters use IDs of {top}.": {
+    "value": "Errepikagailuen {p} ID hauekin dabil: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on a battery.": {
+    "value": "Elikadura ezaguna duten errepikagailuen {p} honekin dabil: bateria.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on mains.": {
+    "value": "Elikadura ezaguna duten errepikagailuen {p} honekin dabil: sare elektrikoa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on solar with a battery.": {
+    "value": "Elikadura ezaguna duten errepikagailuen {p} honekin dabil: eguzki-energia eta bateria.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on solar.": {
+    "value": "Elikadura ezaguna duten errepikagailuen {p} honekin dabil: eguzki-energia.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{p} of {unit}": {
     "value": "{unit}: {p}",
     "_ai": true,
@@ -48409,6 +49473,11 @@
   },
   "{requester} sent {n} requests to {provider}.": {
     "value": "{requester}(e)k {n} eskaera bidali dizkio {provider}(r)i.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{role} is the largest group: {share} % of the {total} nodes heard in the last {window}.": {
+    "value": "{role} da talderik handiena: azken {window} tartean entzundako {total} nodoen % {share}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -48659,6 +49728,11 @@
   },
   "{version} (build {build})": {
     "value": "{version} ({build} builda)",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{v} dB": {
+    "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -49037,6 +50111,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "← back": {
+    "value": "← itzulera",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "↑ Newest messages": {
     "value": "↑ Mezu berrienak",
     "_ai": true,
@@ -49049,6 +50128,11 @@
   },
   "↑ {n} new": {
     "value": "↑ {n} berri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "→ from the upper to the lower": {
+    "value": "→ goikotik behekora",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
