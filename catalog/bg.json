@@ -544,6 +544,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 repeater heard you": {
+    "value": "1 ретранслатор те чу",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 repeater is the only path for {min} or more nodes": {
     "value": "1 ретранслатор е единственият път за {min} или повече възела",
     "_ai": true,
@@ -644,6 +649,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1, 2 or 3 bytes": {
+    "value": "1, 2 или 3 байта",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "1, 2 or 3 bytes in the path": {
+    "value": "1, 2 или 3 байта в пътя",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1, a few or dozens": {
     "value": "1, няколко или десетки",
     "_ai": true,
@@ -683,6 +698,11 @@
     "value": "2 - При заявка",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "2 bytes": {
+    "value": "2 байта",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "2 characters for 1 byte, 4 for 2 bytes. The firmware refuses 00 and FF.": {
     "value": "2 знака за 1 байт, 4 за 2 байта. Фърмуерът отказва 00 и FF.",
@@ -729,6 +749,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "3 bytes": {
+    "value": "3 байта",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "3 community analysers, each in its own branding, fed by meshcore-analyzer.eu": {
     "value": "3 анализатора на общности, всеки със свой брандинг, захранвани от meshcore-analyzer.eu",
     "_ai": true,
@@ -740,7 +765,7 @@
     "_seeded": "2026-12-23"
   },
   "3. Set it on your repeater": {
-    "value": "3. Задай го на репийтъра си",
+    "value": "3. Задай го на ретранслатора си",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -753,6 +778,11 @@
     "value": "30 дни",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "31 days": {
+    "value": "31 дни",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "3D arcs": {
     "value": "3D дъги",
@@ -910,10 +940,9 @@
     "_seeded": "2026-12-13"
   },
   "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
-    "value": "Клетката се брои веднъж на картограф, колкото и често да минаваш през нея. Държава или регион брои само твоите клетки в тях, така че пътуване през граница ти дава място и в двете класации. Клетката се брои в региона на най-близкия ретранслатор до 30 km, а в Европа само когато няма такъв. Качване с повече от 3 дни закъснение не се брои. С Anonymous в KiekR клетките ти се сливат с тези на всеки друг анонимен картограф, затова не са в никоя класация. Качвай под свое име, за да се появиш тук. Картографи с еднакъв брой делят място.",
+    "value": "Клетката се брои веднъж на картограф, колкото и често да минаваш през нея. Държава или регион брои само твоите клетки в тях, така че пътуване през граница ти дава място и в двете класации. Клетката се брои в региона на най-близкия ретранслатор до 30 km, а в Европа само когато няма такъв. Качване с повече от 3 дни закъснение не се брои. С Anonymous в KiekR клетките ти се сливат с тези на всеки друг анонимен картограф, затова не са в никоя класация. Качвай под свое име, за да се появиш тук. Клетките от Mapper на този сайт се броят само когато включиш „Отчитай ме в Класацията“. Картографи с еднакъв брой делят място.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "8131b681"
+    "_seeded": "2026-12-24"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Хешът на канала е 1 байт. Няколко частни канала може да имат един и същ хеш, така че този ред може да съдържа повече от един канал.",
@@ -944,6 +973,11 @@
     "value": "Канал или търсене, които отбележиш със звезда, също се добавят тук. Комбинирай думи с OR, AND и NOT: repeater OR antenna NOT test.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A channel we have no key for is shown by its code, such as 0x67. A message that comes in through more repeaters counts every time.": {
+    "value": "Канал, за който нямаме ключ, е даден с кода си, например 0x67. Съобщение, което идва през повече ретранслатори, се брои всеки път.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A channel whose key we do not have is listed there as a hash, without a name and without text.": {
     "value": "Канал, чийто ключ нямаме, е изброен там като хеш, без име и без текст.",
@@ -2365,6 +2399,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Air pressure": {
+    "value": "Атмосферно налягане",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Air pressure at the sender, not reduced to sea level.": {
     "value": "Атмосферно налягане при подателя, без привеждане към морското равнище.",
     "_ai": true,
@@ -2374,6 +2413,16 @@
     "value": "Атмосферно налягане при подателя, без привеждане към морското равнище. {d} hPa за 12 h.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Air pressure it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Атмосферно налягане, което възелът сам съобщава в канал, средно на ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Air pressure it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Атмосферно налягане, което възелът сам съобщава в канал, средно на час, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Air time": {
     "value": "Ефирно време",
@@ -2770,6 +2819,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All {n} links between repeaters in {place}, {when}.": {
+    "value": "Всички връзки между ретранслатори: {n}, {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "All {n} links of {name}, {when}.": {
+    "value": "Всички връзки на {name}: {n}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All {n} →": {
     "value": "Всички {n} →",
     "_ai": true,
@@ -3069,6 +3128,11 @@
     "value": "А какво може някой да изведе от това?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "And {n} more.": {
+    "value": "И още {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Andorra": {
     "value": "Андора",
@@ -3567,7 +3631,7 @@
     "_seeded": "2026-12-23"
   },
   "Asks the repeaters in direct range to reply, and adds each reply to the neighbours. Use it to fill the list without waiting for their adverts. A repeater with both advert intervals at 0, or with repeat off, stays silent.": {
-    "value": "Моли репийтърите в пряк обхват да отговорят и добавя всеки отговор към съседите. Използвай я, за да попълниш списъка, без да чакаш обявите им. Репийтър с двата интервала за обяви на 0 или с изключено препредаване остава безмълвен.",
+    "value": "Моли ретранслаторите в пряк обхват да отговорят и добавя всеки отговор към съседите. Използвай я, за да попълниш списъка, без да чакаш обявите им. Ретранслатор с двата интервала за обяви на 0 или с изключено препредаване остава безмълвен.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -3668,6 +3732,31 @@
   },
   "At {name} it was {v} °C on average.": {
     "value": "При {name} беше средно {v} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the SNR drops along with the strength of the packet.": {
+    "value": "При {name} SNR пада заедно със силата на пакета.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the air pressure was {d} hPa {word} than at {other}.": {
+    "value": "При {name} атмосферното налягане беше с {d} hPa {word}, отколкото при {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the air pressure was {v} hPa on average.": {
+    "value": "При {name} атмосферното налягане беше средно {v} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the humidity was {v} on average.": {
+    "value": "При {name} влажността беше средно {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the strength of a packet says little about its SNR.": {
+    "value": "При {name} силата на пакета казва малко за неговия SNR.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -3796,6 +3885,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Average RSSI": {
+    "value": "Среден RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Average RSSI at the last hop": {
     "value": "Среден RSSI при последния hop",
     "_ai": true,
@@ -3821,6 +3915,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Average per day, {from} to {to}. A larger circle is more nodes.": {
+    "value": "Средно на ден, от {from} до {to}. По-голям кръг означава повече възли.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Average per hour": {
     "value": "Средно на час",
     "_ai": true,
@@ -3840,6 +3939,16 @@
     "value": "Средно отчетено ниво на шума. По-висок (по-малко отрицателен) dBm = по-шумно място.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Average strength of all it heard, per day, {from} to {to}.": {
+    "value": "Средна сила на всичко, което чу, на ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Average strength of all it heard, per hour, {from} to {to}.": {
+    "value": "Средна сила на всичко, което чу, на час, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Avg": {
     "value": "Средно",
@@ -4031,6 +4140,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Battery voltage": {
+    "value": "Напрежение на батерията",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Battery voltage it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Напрежение на батерията, което възелът сам съобщава в канал, средно на ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Battery voltage it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Напрежение на батерията, което възелът сам съобщава в канал, средно на час, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Battery voltage per day, the average of what the observer reports, {from} to {to}.": {
     "value": "Напрежение на батерията по дни, средното от отчетите на наблюдателя, от {from} до {to}.",
     "_ai": true,
@@ -4110,6 +4234,11 @@
     "value": "Камбанки: Jarred Gibb. Музика: Kevin MacLeod, CC BY 4.0.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Best SNR": {
+    "value": "Най-добър SNR",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Best SNR (direct)": {
     "value": "Най-добър SNR (директно)",
@@ -6342,10 +6471,9 @@
     "_seeded": "2026-12-23"
   },
   "Connect your radio if you want this ride to count on Ranking.": {
-    "value": "Свържи радиото си, ако искаш тези проверки да се броят в Класацията.",
+    "value": "Свържи радиото си, ако искаш това пътуване да се брои в Класацията.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "9e922804"
+    "_seeded": "2026-12-24"
   },
   "Connect your radio to add a channel.": {
     "value": "Свържи радиото си, за да добавиш канал.",
@@ -7102,6 +7230,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Countries": {
+    "value": "Държави",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Countries reached": {
     "value": "Достигнати държави",
     "_ai": true,
@@ -7141,6 +7274,11 @@
     "value": "Брои само пакети, чути при тези радионастройки: {profile}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Counts the nodes an observer heard in the chosen period, once each. How many nodes were ever heard is on Network statistics.": {
+    "value": "Брои възлите, които наблюдател чу през избрания период, всеки по веднъж. Колко възела са чути изобщо, пише в Статистика на мрежата.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Coverage": {
     "value": "Покритие",
@@ -8207,6 +8345,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Drag the bar to look back": {
+    "value": "Плъзни лентата, за да погледнеш назад",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Drag the file onto that drive. The board restarts with the new firmware; an update keeps its keys.": {
     "value": "Плъзни файла върху това устройство. Платката се рестартира с новия фърмуер; при обновяване ключовете ѝ се запазват.",
     "_ai": true,
@@ -8273,7 +8416,7 @@
     "_seeded": "2026-11-02"
   },
   "Drop traffic your repeater should not pass on, with the packet filter.": {
-    "value": "С филтъра за пакети отхвърляй трафика, който репийтърът ти не трябва да препредава.",
+    "value": "С филтъра за пакети отхвърляй трафика, който ретранслаторът ти не трябва да препредава.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -8288,7 +8431,7 @@
     "_seeded": "2026-12-23"
   },
   "Drops flood packets that already carry this repeater's hash in their path too often. A stricter level drops a looping packet after fewer repeats. A repeater updated from an older version keeps the level it had.": {
-    "value": "Отхвърля flood пакети, които вече носят твърде често хеша на този репийтър в пътя си. По-строго ниво отхвърля зациклил пакет след по-малко повторения. Репийтър, обновен от по-стара версия, запазва нивото, което е имал.",
+    "value": "Отхвърля flood пакети, които вече носят твърде често хеша на този ретранслатор в пътя си. По-строго ниво отхвърля зациклил пакет след по-малко повторения. Ретранслатор, обновен от по-стара версия, запазва нивото, което е имал.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -8438,10 +8581,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each dot is a node {name} heard with no repeater in between, in the last 24 hours.": {
+    "value": "Всяка точка е възел, който {name} чу без ретранслатор помежду през последните 24 часа.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each dot is one hour of this observer. The line is the median of all observers at that load.": {
     "value": "Всяка точка е един час от този наблюдател. Линията е медианата на всички наблюдатели при това натоварване.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Each dot is one reception: how strong the packet was, and how well it stood out from the noise.": {
+    "value": "Всяка точка е едно приемане: колко силен беше пакетът и колко добре се открояваше от шума.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Each filter setting with its command and what it changes.": {
     "value": "Всяка настройка на филтъра с нейната команда и какво променя.",
@@ -9132,6 +9285,16 @@
     "value": "Всяко измерване, изпратено от този възел, като графики на страницата му.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
+    "value": "Брои се всяко приемане, директно и през ретранслатори. SNR е от последния hop.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every reception counts, of all types of packets.": {
+    "value": "Брои се всяко приемане, за всички видове пакети.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Every reception counts, so a packet that came in twice counts twice. Kept 90 days.": {
     "value": "Брои се всяко приемане, така че пакет, дошъл два пъти, се брои два пъти. Пази се 90 дни.",
@@ -10868,6 +11031,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the path of each packet. A packet counts for every repeater it came through. A short ID that fits more repeaters is shown as a code.": {
+    "value": "От пътя на всеки пакет. Пакетът се брои за всеки ретранслатор, през който е дошъл. Кратък ID, който съвпада с повече ретранслатори, е даден като код.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the path of each packet. The arrow points the way the packet travelled, the second one is the repeater the observer heard itself.": {
+    "value": "От пътя на всеки пакет. Стрелката сочи накъде е пътувал пакетът, вторият е ретранслаторът, който наблюдателят сам е чул.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the paths of floods. A channel we have no key for is shown by its code, such as 0x86.": {
     "value": "От пътищата на flood пакетите. Канал, за който нямаме ключ, се показва с кода си, например 0x86.",
     "_ai": true,
@@ -11264,7 +11437,7 @@
     "_seeded": "2026-12-23"
   },
   "Give your repeater a prefix that no repeater near you uses.": {
-    "value": "Дай на репийтъра си префикс, който никой репийтър близо до теб не използва.",
+    "value": "Дай на ретранслатора си префикс, който никой ретранслатор близо до теб не използва.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -12303,6 +12476,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Hops on arrival": {
+    "value": "Hops при пристигане",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Hops per advert": {
     "value": "Hop на обявление",
     "_ai": true,
@@ -12583,6 +12761,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How much time you see": {
+    "value": "Колко време виждаш",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Колко често този възел лежи на най-краткия маршрут между 2 други възела. Процентът го сравнява с възлите със същия летищен код. Най-добрият възел там има 100%. Показва се само за информация.",
     "_ai": true,
@@ -12748,6 +12931,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Humidity it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Влажност, която възелът сам съобщава в канал, средно на ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Humidity it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Влажност, която възелът сам съобщава в канал, средно на час, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Hung, restarted by the watchdog": {
     "value": "Блокирал, рестартиран от watchdog",
     "_ai": true,
@@ -12792,6 +12985,16 @@
     "value": "Размер на ID",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "ID sizes": {
+    "value": "Размери на ID",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "ID sizes of repeaters": {
+    "value": "Размери на ID на ретранслаторите",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "ID {id}": {
     "value": "ID {id}",
@@ -13058,6 +13261,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "In the {k} hours with {top}, the air pressure at {name} was {hi} hPa, in the other hours {lo} hPa.": {
+    "value": "В {k} часа с {top} атмосферното налягане при {name} беше {hi} hPa, в останалите часове {lo} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, the average RSSI of {name} was {hi} dBm, in the other hours {lo} dBm.": {
+    "value": "В {k} часа с {top} средният RSSI при {name} беше {hi} dBm, в останалите часове {lo} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, the battery of {name} was at {hi} V, in the other hours at {lo} V.": {
     "value": "В {k}-те часа с {top} батерията на {name} е била на {hi} V, в другите часове на {lo} V.",
     "_ai": true,
@@ -13077,6 +13290,11 @@
     "value": "В {k}-те часа с {top} филтърът на {name} е спирал {hi} пакета на час, в другите часове {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, the humidity at {name} was {hi}, in the other hours {lo}.": {
+    "value": "В {k} часа с {top} влажността при {name} беше {hi}, в останалите часове {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, the noise floor of {name} was {hi} dBm, in the other hours {lo} dBm.": {
     "value": "В {k}-те часа с {top} нивото на шума на {name} е било {hi} dBm, в другите часове {lo} dBm.",
@@ -13470,6 +13688,11 @@
   },
   "It answered, but the check was not saved.": {
     "value": "Отговори, но проверката не беше запазена.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
+    "value": "Не отговори. Може да е изключен, така че това не казва нищо за мястото му. Не сме запазили нищо.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -14138,6 +14361,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last repeater": {
+    "value": "Последен ретранслатор",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Last repeaters": {
+    "value": "Последни ретранслатори",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Last request {when}.": {
     "value": "Последна заявка {when}.",
     "_ai": true,
@@ -14658,6 +14891,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Links\u0004nx_dl_fig_busylinks": {
+    "value": "Връзки",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Links\u0004nx_dl_fig_links": {
     "value": "Връзки",
     "_ai": true,
@@ -14680,6 +14918,11 @@
   },
   "Links last seen in this period, between two nodes with a position.": {
     "value": "Връзки, видени последно в този период, между два възела с позиция.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Links of {name}": {
+    "value": "Връзки на {name}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -14734,7 +14977,7 @@
     "_seeded": "2026-11-02"
   },
   "Lists the repeaters this node heard directly, with the most recent one first. Each line shows a key prefix, seconds since heard and the SNR times 4.": {
-    "value": "Изброява репийтърите, които този възел е чул директно, като най-скорошният е първи. Всеки ред показва префикс на ключа, секундите от чуването и SNR, умножено по 4.",
+    "value": "Изброява ретранслаторите, които този възел е чул директно, като най-скорошният е първи. Всеки ред показва префикс на ключа, секундите от чуването и SNR, умножено по 4.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -15404,10 +15647,9 @@
     "_seeded": "2026-12-23"
   },
   "Look back over the last 30 days, with a bar at the bottom of the map": {
-    "value": "Live, Play (10 минути пакети) и 30-дневна времева лента в долната част на картата",
+    "value": "Погледни назад към последните 30 дни с лента в долната част на картата",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "03316e38"
+    "_seeded": "2026-12-24"
   },
   "Look up a board or a network": {
     "value": "Потърси платка или мрежа",
@@ -16884,6 +17126,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Minute": {
+    "value": "Минута",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Missing": {
     "value": "Липсващ",
     "_ai": true,
@@ -16954,6 +17201,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Moment on the timeline": {
+    "value": "Момент на времевата линия",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Moment {n} · {time}": {
     "value": "Момент {n} · {time}",
     "_ai": true,
@@ -16973,6 +17225,16 @@
     "value": "Черна гора",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Month": {
+    "value": "Месец",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Mood": {
+    "value": "Настроение",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "More": {
     "value": "Още",
@@ -17129,6 +17391,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Most nodes were heard in {top}: {n} on an average day.": {
+    "value": "Най-много възли са чути тук: {top}, {n} в среден ден.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Most observed": {
     "value": "Най-често наблюдавани",
     "_ai": true,
@@ -17178,6 +17445,11 @@
     "value": "Най-често: {list}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Mostly one way": {
+    "value": "Предимно в едната посока",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Move left": {
     "value": "Премести наляво",
@@ -17844,6 +18116,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Next ping in {n} s": {
+    "value": "Следващ ping след {n} s",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No": {
     "value": "Не",
     "_ai": true,
@@ -18164,6 +18441,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No country, area or repeater with this name, but:": {
+    "value": "Няма държава, район или ретранслатор с това име, но има:",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No data for this cell.": {
     "value": "Няма данни за тази клетка.",
     "_ai": true,
@@ -18434,6 +18716,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No known routes at this moment": {
+    "value": "Няма известни маршрути в този момент",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No learned links in this window": {
     "value": "Няма научени връзки в този период",
     "_ai": true,
@@ -18448,6 +18735,11 @@
     "value": "Никоя връзка в този период не отговаря на всички условия.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No links between repeaters measured in these days.": {
+    "value": "През тези дни не са измерени връзки между ретранслатори.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No links yet.": {
     "value": "Още няма връзки.",
@@ -18718,6 +19010,11 @@
     "value": "Още няма добавени възли",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No nodes heard in the last {window}.": {
+    "value": "Няма чути възли през последните {window}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No nodes seen yet": {
     "value": "Още няма засечени възли",
@@ -19014,6 +19311,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No pings for now": {
+    "value": "Засега без ping",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No position": {
     "value": "Без позиция",
     "_ai": true,
@@ -19173,6 +19475,11 @@
     "value": "Никой ретранслатор не е питал друг в този период.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No repeater has answered here yet.": {
+    "value": "Тук още не е отговорил ретранслатор.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No repeater has reported its status": {
     "value": "Нито един ретранслатор не е докладвал състоянието си",
@@ -19664,6 +19971,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes\u0004nx_dl_fig_dist": {
+    "value": "Възли",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes\u0004picture.page_nodes": {
     "value": "Възли",
     "_ai": true,
@@ -19703,6 +20015,11 @@
     "value": "Чути възли",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nodes heard\u0004nx_rroles_heard": {
+    "value": "Чути възли",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Nodes heard by several observers": {
     "value": "Възли, чути от няколко наблюдателя",
@@ -19779,6 +20096,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes per country": {
+    "value": "Възли по държава",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes per country and area": {
     "value": "Възли по държава и област",
     "_ai": true,
@@ -19823,6 +20145,11 @@
     "value": "Възли, които не чува нито един ретранслатор",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nodes that observers heard, by the role they advertise.": {
+    "value": "Възли, които наблюдателите чуха, според ролята, която обявяват.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Nodes that offered this campaign: {total}. Holding all {pages} pages: {held}.": {
     "value": "Възли, предложили тази кампания: {total}. Държат всички {pages} страници: {held}.",
@@ -20105,10 +20432,9 @@
     "_seeded": "2026-12-23"
   },
   "Not everything counts yet. Turn the switch off and on to try again.": {
-    "value": "Още не всички проверки се броят. Изключи и включи превключвателя, за да опиташ отново.",
+    "value": "Още не всичко се брои. Изключи и включи превключвателя, за да опиташ отново.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "4c80c790"
+    "_seeded": "2026-12-24"
   },
   "Not found": {
     "value": "Не е намерено",
@@ -20269,6 +20595,11 @@
     "value": "Не е бил в класацията през предишните 7 дни: под 10 съседи или не е преброен. Затова няма промяна за показване.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not on this map: {list}.": {
+    "value": "Извън тази карта: {list}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Not replaceable": {
     "value": "Незаменим",
@@ -20520,6 +20851,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Number of hops most packets arrived with: {v} at {name}, {d} at {other}.": {
+    "value": "Брой hops, с които пристигнаха най-много пакети: {v} при {name}, {d} при {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Numbers for this list": {
     "value": "Числа за този списък",
     "_ai": true,
@@ -20699,6 +21035,11 @@
     "value": "Наблюдателите чуха директно с 1 обявление на ден {word} от {name}, отколкото от {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Observers heard no nodes in these {days} days.": {
+    "value": "Наблюдателите не чуха възли през тези {days} дни.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Observers heard {d} {word} adverts of {name} directly a day than of {other}.": {
     "value": "Наблюдателите чуха директно с {d} обявления на ден {word} от {name}, отколкото от {other}.",
@@ -20889,6 +21230,16 @@
     "value": "Зает",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of the last hop, directly or over a repeater.": {
+    "value": "От последния hop, директно или през ретранслатор.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
+    "value": "От последния hop, директно или през ретранслатор. По-близо до 0 е по-силно.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "От двойките съседи, между които този ретранслиращ възел стои в наблюдаваните маршрути, делът, за който никога не е виждан друг възел да прави същото. От 2026-09-22 това замени betweenness в тази оценка, защото половината трафик е flood и не избира маршрут. Лентата е смекчена според броя двойки, така че възел с две двойки не може да изпревари център; числата под нея са суровата стойност.",
@@ -21090,6 +21441,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On an average day, the packets at {name} came through {n} repeaters, most often through {top}.": {
+    "value": "В среден ден пакетите при {name} дойдоха през {n} ретранслатора, най-често през {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On battery or solar": {
     "value": "На батерия или слънце",
     "_ai": true,
@@ -21195,6 +21551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, the air pressure at {name} was {hi} hPa, on the other days {lo} hPa.": {
+    "value": "В {k} дни с {top} атмосферното налягане при {name} беше {hi} hPa, в останалите дни {lo} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, the average RSSI of {name} was {hi} dBm, on the other days {lo} dBm.": {
+    "value": "В {k} дни с {top} средният RSSI при {name} беше {hi} dBm, в останалите дни {lo} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, the battery of {name} was at {hi} V, on the other days at {lo} V.": {
     "value": "В {k} дни с {top} батерията на {name} беше на {hi} V, в останалите дни на {lo} V.",
     "_ai": true,
@@ -21219,6 +21585,11 @@
     "value": "В {k} дни с {top} филтърът на {name} спираше {hi} пакета на ден, в останалите дни {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, the humidity at {name} was {hi}, on the other days {lo}.": {
+    "value": "В {k} дни с {top} влажността при {name} беше {hi}, в останалите дни {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, the noise floor of {name} was {hi} dBm, on the other days {lo} dBm.": {
     "value": "В {k} дни с {top} нивото на шума при {name} беше {hi} dBm, в останалите дни {lo} dBm.",
@@ -21470,6 +21841,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One column per day, one colour per ID size, {from} to {to}.": {
+    "value": "Един стълб на ден, един цвят на размер на ID, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One column per day, one colour per number of observers that heard the packet, {from} to {to}.": {
     "value": "Една колона на ден, един цвят за броя наблюдатели, чули пакета, от {from} до {to}.",
     "_ai": true,
@@ -21605,6 +21981,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per country, one cell per day, {from} to {to}.": {
+    "value": "Един ред на държава, една клетка на ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Един ред на съсед, една клетка на ден със средния SNR, от {from} до {to}. По-силният цвят означава по-добър сигнал.",
     "_ai": true,
@@ -21640,6 +22021,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per region, one cell per day, {from} to {to}.\u0004nx_dl_sub_oregions": {
+    "value": "Един ред на регион, една клетка на ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per repeater that was the last to pass the packet on, one cell per day, {from} to {to}.": {
+    "value": "Един ред на ретранслатор, който последен е препредал пакета, една клетка на ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per repeater, one cell per day, {from} to {to}.": {
     "value": "Един ред за всеки ретранслатор, една клетка за всеки ден, от {from} до {to}.",
     "_ai": true,
@@ -21647,6 +22038,11 @@
   },
   "One row per trace, refreshed every 30 s.": {
     "value": "Един ред на trace, опреснява се на всеки 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per two repeaters, one cell per day, {from} to {to}.": {
+    "value": "Един ред на всеки два ретранслатора, една клетка на ден, от {from} до {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21731,12 +22127,12 @@
     "_seeded": "2026-12-24"
   },
   "Only adverts without a repeater in between.": {
-    "value": "Само обявления без репийтър помежду.",
+    "value": "Само обявления без ретранслатор помежду.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
   "Only adverts without a repeater in between. 0 dB is a normal value.": {
-    "value": "Само обявления без репийтър помежду. 0 dB е нормална стойност.",
+    "value": "Само обявления без ретранслатор помежду. 0 dB е нормална стойност.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21792,6 +22188,11 @@
   },
   "Only for the whole mesh. Only messages in channels, also the ones we cannot read.": {
     "value": "Само за целия mesh. Само съобщения в канали, и тези, които не можем да прочетем.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
+    "value": "Само за цялата мрежа. Възелът се брои във всяка държава, където наблюдател го е чул, затова близо до граница понякога в две държави.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21889,6 +22290,11 @@
     "value": "Тук са само възли, които наблюдател е чул. За повече включи възлите от MeshCore.io по-долу.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only nodes with a place on the map.": {
+    "value": "Само възли с място на картата.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Only one known repeater has this ID, and it is also heard by {names}. Every observer named here hears the frames of this ID directly, without a relay. It rests on reception alone, with no signature, so it is no proof.": {
     "value": "Само един познат ретранслатор има този ID и той се чува и от {names}. Всеки посочен тук наблюдател чува рамките на този ID директно, без препредаване. Това се опира само на приемането, без подпис, затова не е доказателство.",
@@ -22571,7 +22977,7 @@
     "_seeded": "2026-12-23"
   },
   "Other repeaters": {
-    "value": "Други репийтъри",
+    "value": "Други ретранслатори",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -22990,6 +23396,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Packets most often reached {name} after 1 hop.": {
+    "value": "Пакетите най-често стигаха до {name} след 1 hop.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Packets most often reached {name} after {v} hops.": {
+    "value": "Пакетите най-често стигаха до {name} след {v} hops.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Packets per country": {
     "value": "Пакети по държава",
     "_ai": true,
@@ -23214,6 +23630,11 @@
     "value": "Двойка {src} → {dest}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pairs": {
+    "value": "Двойки",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pairs (2 hops)": {
     "value": "Двойки (2 hop-а)",
@@ -23556,7 +23977,7 @@
     "_seeded": "2026-11-02"
   },
   "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
-    "value": "До хора в твоя регион, които също имат радио. Репийтърите, радиа по покриви и мачти, си предават съобщението ти един на друг.",
+    "value": "До хора в твоя регион, които също имат радио. Ретранслаторите, радиа по покриви и мачти, си предават съобщението ти един на друг.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23775,10 +24196,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Pick a country or the whole network, or type an area, airport code or repeater.": {
+    "value": "Избери държава или цялата мрежа, или напиши район, код на летище или ретранслатор.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Pick a country, the whole mesh, or type an area or airport code.": {
     "value": "Избери държава, целия mesh, или въведи област или код на летище.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a date and time": {
+    "value": "Избери дата и час",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a dot to see which node it is.": {
+    "value": "Избери точка, за да видиш кой е възелът.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a larger area under More filters, or another metric.": {
     "value": "Избери по-голяма област в Още филтри или друга метрика.",
@@ -23847,6 +24283,11 @@
   },
   "Pick a second node. You get one grid with the difference between the two.": {
     "value": "Избери втори възел. Получаваш една мрежа с разликата между двата.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a second observer. Its bars stand beside the first ones.": {
+    "value": "Избери втори наблюдател. Стълбовете му стоят до първите.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -24060,6 +24501,26 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Play: 1 hour per second": {
+    "value": "Пускане: 1 час в секунда",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: 1 minute per second": {
+    "value": "Пускане: 1 минута в секунда",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: half a day per second": {
+    "value": "Пускане: половин ден в секунда",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: real time": {
+    "value": "Пускане: реално време",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Plug a MeshCore companion radio into this computer over USB, or pair it over Bluetooth. Connect it with the radio icon. On a phone it sits top right, on a big screen next to the search field. This browser then republishes everything it hears to MQTT.": {
     "value": "Свържи компаньон радио с MeshCore към този компютър през USB или го сдвои през Bluetooth. Свържи го с иконата на радио. На телефон тя е горе вдясно, на голям екран до полето за търсене. След това този браузър препраща всичко, което чува, към MQTT.",
     "_ai": true,
@@ -24214,6 +24675,11 @@
     "value": "Спиране на тока",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "Power of repeaters": {
+    "value": "Захранване на ретранслаторите",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Power on": {
     "value": "Включване",
@@ -24810,10 +25276,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "RSSI in the middle": {
+    "value": "Среден по ред RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "RSSI over time": {
     "value": "RSSI във времето",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "RSSI per day": {
+    "value": "RSSI на ден",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "RSSI, last hop": {
     "value": "RSSI, последен hop",
@@ -26066,7 +26542,7 @@
     "_seeded": "2026-11-02"
   },
   "Removes every neighbour whose public key starts with the hex prefix you give. Use it to clear an old repeater from the neighbour list.": {
-    "value": "Премахва всеки съсед, чийто публичен ключ започва с дадения от теб hex префикс. Използвай я, за да изчистиш стар репийтър от списъка със съседи.",
+    "value": "Премахва всеки съсед, чийто публичен ключ започва с дадения от теб hex префикс. Използвай я, за да изчистиш стар ретранслатор от списъка със съседи.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -26096,7 +26572,7 @@
     "_seeded": "2026-12-23"
   },
   "Repeater": {
-    "value": "Репийтър",
+    "value": "Ретранслатор",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -26175,6 +26651,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Repeater pairs": {
+    "value": "Двойки ретранслатори",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeater prefix...": {
     "value": "Префикс на ретранслатор...",
     "_ai": true,
@@ -26250,6 +26731,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Repeaters in the paths": {
+    "value": "Ретранслатори в пътищата",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeaters listen better before they send, so busy meshes have fewer collisions.": {
     "value": "Репитърите слушат по-добре, преди да изпращат, така че натоварените мрежи имат по-малко сблъсъци.",
     "_ai": true,
@@ -26271,7 +26757,7 @@
     "_seeded": "2026-12-23"
   },
   "Repeaters pass a message on as far as they hear each other. Regions keep it local.": {
-    "value": "Репийтърите предават съобщението толкова далеч, докъдето се чуват помежду си. Регионите го държат локално.",
+    "value": "Ретранслаторите предават съобщението толкова далеч, докъдето се чуват помежду си. Регионите го държат локално.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -26284,6 +26770,11 @@
     "value": "Ретранслаторите го предават нататък, така че може да прекоси mesh мрежата.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Repeaters per day": {
+    "value": "Ретранслатори на ден",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Repeaters ranked by packets relayed: every packet an observer heard a repeater pass on, of every type. We count the last 7 days again every night.": {
     "value": "Ретранслатори по брой предадени пакети: всеки пакет, който наблюдател е чул ретранслаторът да предава, от всеки тип. Преброяваме последните 7 дни наново всяка нощ.",
@@ -26314,6 +26805,16 @@
     "value": "Ретранслатори, които са поискали данни от този, и рамките с данни, които той е пратил. Заявка до всеки не посочва доставчик, затова се вижда само като пратени рамки с данни.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Repeaters that observers heard, per ID size, {from} to {to}.": {
+    "value": "Ретранслатори, които наблюдателите чуха, според размера на ID, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Repeaters that observers heard, per power source, {from} to {to}.": {
+    "value": "Ретранслатори, които наблюдателите чуха, според захранването, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Ретранслатори, които първи са препратили flood на тази двойка, до 300 km от наблюдателите, които го чуват с най-малко hop. Подателят е в радиообхвата им.",
@@ -27121,7 +27622,7 @@
     "_seeded": "2026-12-23"
   },
   "Run this command on your repeater, then reboot it. It keeps its settings and access list, but becomes a new node for everyone. Add it again in the app after its first advert.": {
-    "value": "Изпълни тази команда на репийтъра си, после го рестартирай. Той запазва настройките и списъка си за достъп, но за всички става нов възел. Добави го отново в приложението след първата му обява.",
+    "value": "Изпълни тази команда на ретранслатора си, после го рестартирай. Той запазва настройките и списъка си за достъп, но за всички става нов възел. Добави го отново в приложението след първата му обява.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -27205,6 +27706,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SNR and RSSI": {
+    "value": "SNR и RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR at the last hop {min} to {max} dB": {
     "value": "SNR на последния hop от {min} до {max} dB",
     "_ai": true,
@@ -27219,6 +27725,11 @@
     "value": "SNR при последния hop, най-добър / среден",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR by distance": {
+    "value": "SNR според разстоянието",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR by type, last hop": {
     "value": "SNR по тип, последен hop",
@@ -27245,10 +27756,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR in the middle": {
+    "value": "Среден по ред SNR",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR now": {
     "value": "SNR сега",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR of receptions": {
+    "value": "SNR на приеманията",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR per hop": {
     "value": "SNR за всеки hop",
@@ -27339,6 +27860,16 @@
     "value": "Същото, последните 30 дни",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Same, last 31 days": {
+    "value": "Същото, последните 31 дни",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Same, last 7 days": {
+    "value": "Същото, последните 7 дни",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Same, last 90 days": {
     "value": "Същото, последните 90 дни",
@@ -28171,7 +28702,7 @@
     "_seeded": "2026-12-23"
   },
   "Sends an advert to direct neighbours only, and no repeater passes it on. Use it to announce the node nearby without loading the whole mesh.": {
-    "value": "Изпраща обява само до преките съседи и никой репийтър не я препредава. Използвай я, за да обявиш възела наблизо, без да натоварваш цялата mesh мрежа.",
+    "value": "Изпраща обява само до преките съседи и никой ретранслатор не я препредава. Използвай я, за да обявиш възела наблизо, без да натоварваш цялата mesh мрежа.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -28551,7 +29082,7 @@
     "_seeded": "2026-11-02"
   },
   "Sets the random wait before the node repeats a flood packet, scaled by airtime. A higher value avoids collisions between repeaters but adds delay.": {
-    "value": "Задава случайното изчакване, преди възелът да препредаде flood пакет, мащабирано спрямо ефирното време. По-висока стойност избягва сблъсъци между репийтъри, но добавя забавяне.",
+    "value": "Задава случайното изчакване, преди възелът да препредаде flood пакет, мащабирано спрямо ефирното време. По-висока стойност избягва сблъсъци между ретранслатори, но добавя забавяне.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -28767,6 +29298,11 @@
   },
   "Share of the receptions per SNR, {from} to {to}.": {
     "value": "Дял на приеманията по SNR, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the receptions per number of hops, {from} to {to}. 0 hops is heard directly.": {
+    "value": "Дял на приеманията според броя hops, от {from} до {to}. 0 hops означава чуто директно.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -29040,6 +29576,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show all {n}\u0004nx_dl_links_more": {
+    "value": "Покажи всички {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Покажи всички {n}",
     "_ai": true,
@@ -29304,6 +29845,11 @@
     "value": "Покажи съобщенията за състояние на {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the 50 busiest": {
+    "value": "Покажи 50-те най-натоварени",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Show the legend": {
     "value": "Покажи легендата",
@@ -29611,7 +30157,7 @@
     "_seeded": "2026-12-23"
   },
   "Shows the full public key of the node in hex. Share it when someone asks which node is yours, or when a repeater owner gives your companion a role with setperm.": {
-    "value": "Показва целия публичен ключ на възела в hex. Сподели го, когато някой пита кой възел е твой или когато собственик на репийтър дава роля на компаньона ти със setperm.",
+    "value": "Показва целия публичен ключ на възела в hex. Сподели го, когато някой пита кой възел е твой или когато собственик на ретранслатор дава роля на компаньона ти със setperm.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -31485,6 +32031,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "That takes a place on the map for both the observer and the node. We do not show what a phone hears.": {
+    "value": "За това и наблюдателят, и възелът трябва да имат място на картата. Не показваме какво чува телефон.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "That works too, without your own analyser. Share a read-only feed from your MQTT server, or also point your observers to mqtt.meshcore-analyzer.eu. Your own server and observers keep running as they are. It makes the map better for every community.": {
     "value": "И това става, без собствен анализатор. Сподели поток само за четене от своя MQTT сървър или насочи наблюдателите си и към mqtt.meshcore-analyzer.eu. Твоят сървър и наблюдатели продължават да работят както досега. Така картата става по-добра за всяка общност.",
     "_ai": true,
@@ -31589,6 +32140,11 @@
     "value": "GPS може да пести енергия: gps period го събужда през интервал, а gps once взима един fix. Компаньонът също приема командите за GPS.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "The ID size is in the packet and is the choice of the sender. Longer IDs fit two repeaters less often.": {
+    "value": "Размерът на ID е в пакета и го избира подателят. По-дългите ID по-рядко съвпадат с два ретранслатора.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The KiekR app is in 28 languages. Read your own language.": {
     "value": "Приложението KiekR е на 28 езика. Прочети своя език.",
@@ -31830,6 +32386,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The average RSSI of {name} was {d} dB {word} than that of {other}.": {
+    "value": "При {name} средната стойност на RSSI беше с {d} dB {word}, отколкото при {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The average observer hears a noise floor of {avg}; the noisiest sits at {worst}.": {
     "value": "Средният наблюдател чува ниво на шума {avg}. Най-шумният е на {worst}.",
     "_ai": true,
@@ -31850,6 +32411,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The battery of {name} stayed at {n} V.": {
+    "value": "Батерията на {name} остана на {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The battery of {name} was at {v} V in an average hour.": {
     "value": "Батерията на {name} е била на {v} V в среден час.",
     "_ai": true,
@@ -31865,10 +32431,35 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The battery of {name} went down in {span} days from {first} to {n} V.": {
+    "value": "Батерията на {name} падна за {span} дни от {first} на {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went down in {span} hours from {first} to {n} V.": {
+    "value": "Батерията на {name} падна за {span} часа от {first} на {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went up in {span} days from {first} to {n} V.": {
+    "value": "Батерията на {name} се покачи за {span} дни от {first} на {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went up in {span} hours from {first} to {n} V.": {
+    "value": "Батерията на {name} се покачи за {span} часа от {first} на {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The beam of a dipole and a fibreglass collinear, cut through the mast and seen from the side, to scale. The collinear reaches a node far along the horizon. Only the dipole reaches a node steep below.": {
     "value": "Лъчът на дипол и на колинеарна антена от фибростъкло, в разрез през мачтата и погледнат отстрани, в мащаб. Колинеарната антена достига възел далеч по хоризонта. Само диполът достига възел стръмно отдолу.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "The best answer of each repeater. The higher the number, the better.": {
+    "value": "Най-добрият отговор на всеки ретранслатор. Колкото по-високо е числото, толкова по-добре.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The blocks of the update": {
     "value": "Блоковете на обновлението",
@@ -32370,6 +32961,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The humidity at {name} was {d} percentage points {word} than at {other}.": {
+    "value": "При {name} нивото на влажност беше с {d} процентни пункта {word}, отколкото при {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The image is not available right now. Copy the link instead, it opens this part.": {
     "value": "Изображението не е налично в момента. Вместо това копирай връзката, тя отваря тази част.",
     "_ai": true,
@@ -32404,6 +33000,26 @@
     "value": "Езикът, на който се отваря сайтът ти, твоите страници, банери, връзки, долен колонтитул и меню.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
+    "value": "Най-големият ID, с който ретранслаторът е пратил обявление, както го знаем сега, и за предишните дни.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
+    "value": "Последният hop в пътя е ретранслаторът, който наблюдателят сам е чул. Кратък ID, който съвпада с повече ретранслатори, е даден като код.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last two repeaters before {name} were always {top} in these {days} days.": {
+    "value": "Последните два ретранслатора преди {name} през тези {days} дни винаги бяха {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last two repeaters before {name} were most often {top}.": {
+    "value": "Последните два ретранслатора преди {name} най-често бяха {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The last {days} whole days, counted in UTC. Today is not in it.": {
     "value": "Последните {days} цели дни, броени в UTC. Днешният ден не е включен.",
@@ -32499,6 +33115,11 @@
     "value": "Картата още не може да покаже това. Данните записват само какво е прието.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The map could not load. The rows show the same.": {
+    "value": "Картата не можа да се зареди. Редовете показват същото.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The map did not load on this device. The messages are listed here.": {
     "value": "Картата не се зареди на това устройство. Съобщенията са изброени тук.",
@@ -32646,10 +33267,9 @@
     "_seeded": "2026-12-24"
   },
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
-    "value": "Тогава името на радиото ти се показва в „Проверени ретранслатори“.",
+    "value": "Името на радиото ти тогава се показва в Класацията, с клетките, които посещаваш, и ретранслаторите, които проверяваш.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "8f430c29"
+    "_seeded": "2026-12-24"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Името, което виждаш тук, е това, което възелът ти изпраща в обявлението си. Избираш го сам, затова избери име, което всеки може да чете.",
@@ -32896,6 +33516,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The only link between repeaters in {place}, {when}.": {
+    "value": "Единствената връзка между ретранслатори: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The only link of {name}, {when}.": {
+    "value": "Единствената връзка на {name}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The operator told a system admin that the group is an internet bridge, and the admin marked it.": {
     "value": "Операторът е казал на системен администратор, че групата е интернет мост, и администраторът я е отбелязал.",
     "_ai": true,
@@ -32955,6 +33585,11 @@
     "value": "Списъкът с пакети стига 7 дни назад.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The packets at {name} came through 1 repeater in these {days} days: {top}.": {
+    "value": "През тези {days} дни пакетите при {name} дойдоха през 1 ретранслатор: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The packets do not say.": {
     "value": "Пакетите не показват.",
@@ -33076,6 +33711,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The power source comes from the name the repeater has now, also for the days before.": {
+    "value": "Захранването идва от името, което ретранслаторът има сега, и за предишните дни.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The power source comes from the name the repeater has now, also for the days before. {p} name none and do not count here.": {
+    "value": "Захранването идва от името, което ретранслаторът има сега, и за предишните дни. {p} не посочват такова и не се броят тук.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The preset and settings for your area": {
     "value": "Профилът и настройките за твоя район",
     "_ai": true,
@@ -33190,6 +33835,11 @@
     "value": "Регионът (или обхватът), в който тези ретранслатори са пратили кадрите си. Когато нито един кадър не посочва такъв, ползваме региона от обявленията им. Регионът ограничава докъде стига един flood.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The region is in the packet, when the sender chose one. Every packet counts once. A region with one packet can be a mistake. Kept 35 days.": {
+    "value": "Регионът е в пакета, ако подателят е избрал такъв. Всеки пакет се брои веднъж. Регион с един пакет може да е грешка. Пази се 35 дни.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The region is inferred, not sent along: a packet limited to a region carries only a 16-bit code, which a wrong region name also produces for about 3.6% of packets. A few matches in a quiet region can be chance.": {
     "value": "Регионът се извежда, той не се изпраща: пакет, ограничен до регион, носи само 16-битов код. Грешно име на регион дава същия код за около 3.6% от пакетите. Няколко съвпадения в тих регион може да са случайни.",
@@ -33486,6 +34136,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The sound did not load. Tap the button to try again.": {
+    "value": "Звукът не се зареди. Докосни бутона, за да опиташ отново.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The source of meshcore-info.eu. Read along, or send a change.": {
     "value": "Изходният код на meshcore-info.eu. Чети го или изпрати промяна.",
     "_ai": true,
@@ -33606,6 +34261,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The traffic did not load. Tap to try again.": {
+    "value": "Трафикът не се зареди. Докосни, за да опиташ отново.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Двупосочният дял на {name} беше с {d} процентни пункта {word}, отколкото при {other}.",
     "_ai": true,
@@ -33690,6 +34350,16 @@
     "value": "Годината на mesh мрежата: {level}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The {k} busiest of {n} links between repeaters in {place}, {when}.": {
+    "value": "Най-натоварените връзки между ретранслатори: {k} от {n}, {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {k} busiest of {n} links of {name}, {when}.": {
+    "value": "Най-натоварените връзки на {name}: {k} от {n}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The {k} most recent of more than {n} runs not heard.": {
     "value": "Последните {k} от над {n} поредици, които не са чути.",
@@ -34077,7 +34747,7 @@
     "_seeded": "2026-12-23"
   },
   "This is your repeater's private key. Anyone who has it can act as your repeater, so keep it to yourself. Your browser made it, and this page sends it nowhere.": {
-    "value": "Това е частният ключ на репийтъра ти. Всеки, който го има, може да действа като твоя репийтър, затова го пази за себе си. Браузърът ти го създаде и тази страница не го изпраща никъде.",
+    "value": "Това е частният ключ на ретранслатора ти. Всеки, който го има, може да действа като твоя ретранслатор, затова го пази за себе си. Браузърът ти го създаде и тази страница не го изпраща никъде.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -34461,6 +35131,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This spot has had enough pings this hour. The Mapper goes on listening and pings again when you move on.": {
+    "value": "Това място получи достатъчно ping за този час. Mapper продължава да слуша и праща ping отново, когато продължиш напред.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This starts when the team approves your broker.": {
     "value": "Това започва, когато екипът одобри брокера ти.",
     "_ai": true,
@@ -34680,6 +35355,11 @@
     "value": "За да дадеш на някого ролята за брокер, който вече четем, отвори Всички потребители и избери Роля на брокер.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "To now": {
+    "value": "Към сега",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "To talk with a group, make a private channel in the MeshCore app. It gets a secret key, and you give that only to the people you want to talk with. Never post it in a public channel.": {
     "value": "За разговор с група направи частен канал в приложението MeshCore. Той получава таен ключ и го даваш само на хората, с които искаш да говориш. Никога не го публикувай в публичен канал.",
@@ -35247,10 +35927,9 @@
     "_seeded": "2026-11-02"
   },
   "Turn it on now, and your last ride counts too.": {
-    "value": "Включи го сега и проверките по-горе също ще се броят.",
+    "value": "Включи го сега и последното ти пътуване също се брои.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "dab59f01"
+    "_seeded": "2026-12-24"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Изключи обявлението, което чуват само преките ти съседи.",
@@ -35301,6 +35980,11 @@
     "value": "Две графики",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Two repeaters next to each other in the path of a packet that an observer heard. One packet counts on every link it passed. Links go back 31 days.": {
+    "value": "Два съседни ретранслатора в пътя на пакет, който наблюдател е чул. Един пакет се брои за всяка връзка, през която е минал. Връзките стигат 31 дни назад.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Two-way": {
     "value": "Двупосочно",
@@ -36187,6 +36871,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waiting for an answer": {
+    "value": "Чака се отговор",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Waiting for its signed advert": {
     "value": "Чакаме подписаното му обявление",
     "_ai": true,
@@ -36303,10 +36992,9 @@
     "_seeded": "2026-12-23"
   },
   "We also send the name, model, firmware and settings of your radio. You choose in a moment whether that name shows on Ranking.": {
-    "value": "Изпращаме клетката от картата, в която си, а не GPS точката ти. Изпращаме и името, модела, фърмуера и радионастройките на радиото ти. Клетката е шестоъгълник със страни от около 460 m. Тя показва къде си бил, когато си чул възел, а не къде е възелът. С включена проверка радиото ти иска отговор от ретранслаторите, покрай които минаваш, и ние запазваме кои позиции са верни.",
+    "value": "Изпращаме и името, модела, фърмуера и настройките на радиото ти. След малко избираш дали това име да се показва в Класацията.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "2d4fe350"
+    "_seeded": "2026-12-24"
   },
   "We answered your feedback.": {
     "value": "Отговорихме на обратната ти връзка.",
@@ -36667,6 +37355,11 @@
     "value": "Ще ти изпратим код, за да стартираш сайта си. С този адрес и влизаш, без парола.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We send your map cell, not your GPS point": {
+    "value": "Изпращаме клетката ти на картата, не твоята GPS точка",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "We sent a code to {email}. Type it here, or open the link in the mail. Both work for 15 minutes.": {
     "value": "Изпратихме код на {email}. Въведи го тук или отвори връзката в писмото. И двете важат 15 минути.",
@@ -37214,7 +37907,7 @@
     "_seeded": "2026-12-23"
   },
   "When to put up a repeater": {
-    "value": "Кога да поставиш репийтър",
+    "value": "Кога да поставиш ретранслатор",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -37519,7 +38212,7 @@
     "_seeded": "2026-12-24"
   },
   "Which packets a repeater can drop, and how that keeps the mesh quiet.": {
-    "value": "Кои пакети може да отхвърля репийтърът и как това пази mesh мрежата тиха.",
+    "value": "Кои пакети може да отхвърля ретранслаторът и как това пази mesh мрежата тиха.",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -37642,6 +38335,11 @@
     "value": "Кой чува това, което никой друг не чува",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who hears you here?": {
+    "value": "Кой те чува тук?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who hears {name}": {
     "value": "Кой чува {name}",
@@ -37920,6 +38618,11 @@
   },
   "With an answer": {
     "value": "С отговор",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "With music": {
+    "value": "С музика",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -38528,6 +39231,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your cells now count on Ranking.": {
+    "value": "Клетките ти вече се броят в Класацията.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your change waits for the team. We read on with the old connection until then.": {
     "value": "Промяната ти чака екипа. Дотогава четем през старата връзка.",
     "_ai": true,
@@ -38839,7 +39547,7 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Телефонът или лаптопът ти изпраща съобщение до компаньона ти, радиото, което носиш със себе си, през Bluetooth или USB. Компаньонът го изпраща по радиото до репийтър на някой покрив. Оттам то скача от покрив на покрив.",
+    "value": "Телефонът или лаптопът ти изпраща съобщение до компаньона ти, радиото, което носиш със себе си, през Bluetooth или USB. Компаньонът го изпраща по радиото до ретранслатор на някой покрив. Оттам то скача от покрив на покрив.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -38889,10 +39597,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
-    "value": "Когато минаваш покрай ретранслатор, радиото ти иска отговор от него. Ако позицията му е вярна, ние я запазваме.",
+    "value": "От време на време радиото ти пита кои ретранслатори те чуват. Когато минеш покрай някой и мястото му е вярно, запазваме това.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "aedd5b02"
+    "_seeded": "2026-12-24"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Изборът ти на радио скрива {n} възела",
@@ -38950,10 +39657,9 @@
     "_seeded": "2026-12-23"
   },
   "Your radio is signing your ride.": {
-    "value": "Радиото ти подписва проверките.",
+    "value": "Радиото ти подписва пътуването ти.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "3e086270"
+    "_seeded": "2026-12-24"
   },
   "Your radio preset": {
     "value": "Твоят радио пресет",
@@ -38976,10 +39682,9 @@
     "_seeded": "2026-12-23"
   },
   "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
-    "value": "Тогава името на радиостанцията ти и колко ретранслатора си проверил ще се показват в Класация.",
+    "value": "Тогава името на радиото ти и колко ретранслатора си проверил ще се показват в Класацията, както и клетките, които посещаваш с Mapper.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "652b3dab"
+    "_seeded": "2026-12-24"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Собствените настройки на радиото ти: {params}. Те се записват обратно, когато сканирането спре.",
@@ -39176,6 +39881,16 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "a dot per node heard directly": {
+    "value": "точка за всеки директно чут възел",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "a dot per reception": {
+    "value": "точка за всяко приемане",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "a group nearby": {
     "value": "група наблизо",
     "_ai": true,
@@ -39326,6 +40041,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "air pressure": {
+    "value": "атмосферно налягане",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "airport code": {
     "value": "код на летище",
     "_ai": true,
@@ -39336,8 +40056,18 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "all known routes": {
+    "value": "всички известни маршрути",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "all observers": {
     "value": "всички наблюдатели",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "all of them are below": {
+    "value": "всички са по-долу",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39506,6 +40236,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "average RSSI": {
+    "value": "среден RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "average SNR and receptions per hour, {window}": {
     "value": "среден SNR и приемания на час, {window}",
     "_ai": true,
@@ -39551,10 +40286,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "bars: whole network": {
+    "value": "стълбчета: цялата мрежа",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "батерия",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "battery voltage": {
+    "value": "напрежение на батерията",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "battery {pct}%": {
     "value": "батерия {pct}%",
@@ -40071,6 +40816,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "distance in km": {
+    "value": "разстояние в km",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "distinct nodes heard per bucket": {
     "value": "различни чути възли за интервал",
     "_ai": true,
@@ -40446,6 +41196,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "hPa": {
+    "value": "hPa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "hard": {
     "value": "hard",
     "_ai": true,
@@ -40621,6 +41376,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "hears you": {
+    "value": "чува теб",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "height m": {
     "value": "височина m",
     "_ai": true,
@@ -40711,6 +41471,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how far packets had come": {
+    "value": "колко път вече са изминали пакетите",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how it hears its neighbours": {
     "value": "как той чува съседите си",
     "_ai": true,
@@ -40771,6 +41536,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strong everything arrives": {
+    "value": "колко силно пристига всичко",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how strong it arrives": {
     "value": "колко силно пристига",
     "_ai": true,
@@ -40798,6 +41568,11 @@
   },
   "how well it hears each neighbour": {
     "value": "колко добре чува всеки съсед",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "humidity": {
+    "value": "влажност",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41011,6 +41786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "in the last 24 hours\u0004nx_dl_fig_dots_all": {
+    "value": "през последните 24 часа",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "in the last 3 days": {
     "value": "през последните 3 дни",
     "_ai": true,
@@ -41090,6 +41870,11 @@
     "value": "той те чува при {snr} dB, ти го чуваш при {rssi} dBm",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "it is below": {
+    "value": "тя е по-долу",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "it relays from": {
     "value": "препредава от",
@@ -41206,6 +41991,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 31 days": {
+    "value": "последните 31 дни",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "last 60 s": {
     "value": "последните 60 s",
     "_ai": true,
@@ -41275,6 +42065,11 @@
     "value": "последно видян {ago}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "last whole day": {
+    "value": "последният цял ден",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "last {range}": {
     "value": "последните {range}",
@@ -41821,6 +42616,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "node per day": {
+    "value": "възел на ден",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "nodes": {
     "value": "възела",
     "_ai": true,
@@ -41885,6 +42685,11 @@
     "value": "възли по обявена роля",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes per day": {
+    "value": "възела на ден",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "nodes that advertised more than one size, last {window}": {
     "value": "възли, обявили повече от един размер, последните {window}",
@@ -42005,6 +42810,11 @@
     "value": "още не е измерено тук",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "not measured, or not among the top {n} of that day": {
+    "value": "не е измерено или не е сред първите {n} за този ден",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "not on the board by packets relayed, so it counts as {place} there": {
     "value": "не е в класацията по предадени пакети, затова там се брои като {place}",
@@ -42150,6 +42960,11 @@
     "value": "от ефирното време",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "of all it hears": {
+    "value": "на всичко, което чува",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "of all its neighbours": {
     "value": "от всичките му съседи",
@@ -42426,6 +43241,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "one side passes on 3 times as much": {
+    "value": "едната страна препредава 3 пъти повече",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "one-way": {
     "value": "еднопосочна",
     "_ai": true,
@@ -42452,10 +43272,9 @@
     "_seeded": "2026-12-23"
   },
   "only without a repeater in between, dB": {
-    "value": "последен hop, dB",
+    "value": "само без ретранслатор помежду, dB",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "08491f5d"
+    "_seeded": "2026-12-24"
   },
   "opens the CLI guide": {
     "value": "отваря ръководството за CLI",
@@ -42511,6 +43330,11 @@
     "value": "през Bluetooth или USB",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "over all links": {
+    "value": "от всички връзки",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "own counter against the paths": {
     "value": "собствен брояч срещу пътищата",
@@ -42642,6 +43466,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "part of the packets": {
+    "value": "част от пакетите",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "paste the address": {
     "value": "постави адреса",
     "_ai": true,
@@ -42738,6 +43567,11 @@
     "_seeded": "2026-12-24"
   },
   "per region, per day": {
+    "value": "по регион, на ден",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per region, per day\u0004nx_dl_card_oregions_sub": {
     "value": "по регион, на ден",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -43183,7 +44017,7 @@
     "_seeded": "2026-11-02"
   },
   "repeaters heard in the last 7 days\u0004net_live_repeaters": {
-    "value": "репийтъра, чути през последните 7 дни",
+    "value": "ретранслатора, чути през последните 7 дни",
     "_ai": true,
     "_seeded": "2026-11-02"
   },
@@ -43607,6 +44441,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "solar, mains or battery": {
+    "value": "слънце, мрежово захранване или батерия",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "source": {
     "value": "източник",
     "_ai": true,
@@ -43782,6 +44621,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the highest RSSI": {
+    "value": "най-високият RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest air pressure": {
+    "value": "най-високото атмосферно налягане",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest availability": {
     "value": "най-високата достъпност",
     "_ai": true,
@@ -43791,6 +44640,16 @@
     "value": "най-високо напрежение на батерията",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the highest battery voltage\u0004nx_dl_top_sbat": {
+    "value": "най-високо напрежение на батерията",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest humidity": {
+    "value": "най-високата влажност",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the highest noise floor": {
     "value": "най-високо ниво на шума",
@@ -43867,10 +44726,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the last two in the path": {
+    "value": "последните два в пътя",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the last {n} minutes": {
     "value": "последните {n} минути",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the latest": {
+    "value": "най-новите",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the middle half of {n}": {
     "value": "средната половина от {n}",
@@ -44052,6 +44921,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the {k} busiest are below": {
+    "value": "по-долу са най-натоварените {k}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the {n} busiest nodes, last {window}": {
     "value": "{n}-те най-натоварени възела, последните {window}",
     "_ai": true,
@@ -44144,6 +45018,11 @@
   },
   "time on air": {
     "value": "ефирно време",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "timelapse": {
+    "value": "ускорено",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44532,6 +45411,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "where observers heard them": {
+    "value": "където наблюдателите ги чуха",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "where packets were heard, last {period}": {
     "value": "къде са чути пакети, последните {period}",
     "_ai": true,
@@ -44557,10 +45441,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "which repeaters pass the most to each other": {
+    "value": "кои ретранслатори си препредават най-много",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who it heard the packet from": {
+    "value": "от кого чу пакета",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "who it relays for, and who it relays to": {
     "value": "за кого препредава и към кого препредава",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "who its packets came through": {
+    "value": "през кого дойдоха пакетите му",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "who or where": {
     "value": "кой или къде",
@@ -44571,6 +45470,11 @@
     "value": "кой или кое място",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "who this observer heard the packet from · top 10": {
+    "value": "от кого този наблюдател чу пакета · топ 10",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "whole network": {
     "value": "цялата мрежа",
@@ -44623,7 +45527,7 @@
     "_seeded": "2026-12-23"
   },
   "without a repeater in between": {
-    "value": "без репийтър помежду",
+    "value": "без ретранслатор помежду",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44641,6 +45545,11 @@
     "value": "вчера",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "you hear it": {
+    "value": "ти чуваш него",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "your location": {
     "value": "твоето местоположение",
@@ -44761,6 +45670,16 @@
     "value": "{a} и {b} на {name} не са измерени заедно в нито един час.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{a} and {b} pass the most to each other: 1 packet.": {
+    "value": "{a} и {b} си препредават най-много: 1 пакет.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} pass the most to each other: {n} packets.": {
+    "value": "{a} и {b} си препредават най-много: {n} пакета.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{a} and {b}, both directions": {
     "value": "{a} и {b}, в двете посоки",
@@ -45172,6 +46091,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{km} km, best SNR {snr} dB": {
+    "value": "{km} km, най-добър SNR {snr} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{label} (so far)": {
     "value": "{label} (досега)",
     "_ai": true,
@@ -45366,6 +46290,16 @@
     "value": "{name} (недокументирано)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} and {b} pass the most to each other: 1 packet.": {
+    "value": "{name} и {b} си препредават най-много: 1 пакет.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} and {b} pass the most to each other: {n} packets.": {
+    "value": "{name} и {b} си препредават най-много: {n} пакета.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} and {other} had the same average.": {
     "value": "{name} и {other} имаха еднаква средна стойност.",
@@ -45562,6 +46496,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard 1 region in these {days} days: {top}.": {
+    "value": "{name} чу 1 регион през тези {days} дни: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard 1 repeater in these {days} days: {top}.": {
+    "value": "{name} чу 1 ретранслатор през тези {days} дни: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard 1 unique packet on an average day.": {
     "value": "{name} чу средно 1 уникален пакет на ден.",
     "_ai": true,
@@ -45591,6 +46535,56 @@
     "value": "{name} го чу директно",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} heard messages from 1 channel in these {days} days: {top}.": {
+    "value": "{name} чу съобщения от 1 канал през тези {days} дни: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard messages from {n} channels in these {days} days, most often {top}.": {
+    "value": "{name} чу съобщения от {n} канала през тези {days} дни, най-често {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no messages in channels in these {days} days.": {
+    "value": "{name} не чу съобщения в канали през тези {days} дни.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no node in the last 24 hours whose distance we know.": {
+    "value": "През последните 24 часа {name} не чу възел, чието разстояние знаем.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets in these {days} days.": {
+    "value": "{name} не чу пакети през тези {days} дни.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets that came through two repeaters in these {days} days.": {
+    "value": "{name} не чу пакети, дошли през два ретранслатора, през тези {days} дни.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets through repeaters in these {days} days.": {
+    "value": "{name} не чу пакети през ретранслатори през тези {days} дни.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard only packets without a region in these {days} days, or of one we do not know.": {
+    "value": "През тези {days} дни {name} чу само пакети без регион или от регион, който не познаваме.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard the most packets directly, with no repeater in between.": {
+    "value": "{name} чу най-много пакети директно, без ретранслатор помежду.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard the most packets through {top}.": {
+    "value": "{name} чу най-много пакети през {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} heard {d} {word} nodes a day than {other} that nobody else heard.": {
     "value": "{name} чу с {d} възела на ден {word} от {other}, които никой друг не чу.",
@@ -45627,10 +46621,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} heard {n} regions in these {days} days, most often {top}.": {
+    "value": "{name} чу {n} региона през тези {days} дни, най-често {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {n} unique packets on an average day.": {
     "value": "{name} чу средно {n} уникални пакета на ден.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} hears the farthest node, {far}, at {n} km.": {
+    "value": "{name} чува най-далечния възел, {far}, на {n} km.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} hears {top} at {v} dB on average, the only neighbour it reported.": {
     "value": "{name} чува {top} средно с {v} dB, единствения съсед, който е отчел.",
@@ -45832,10 +46836,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} received at {v} dBm on average.": {
+    "value": "{name} приемаше средно с {v} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} received no packets in these {days} days.": {
     "value": "{name} не получи нито един пакет за тези {days} дни.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} received nothing with an SNR and an RSSI in the last 24 hours.": {
+    "value": "{name} не прие нищо със SNR и RSSI през последните 24 часа.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} received too little in the last 24 hours to compare SNR and RSSI.": {
+    "value": "{name} прие твърде малко през последните 24 часа, за да се сравнят SNR и RSSI.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} received {d} {word} broken packets a day than {other}.": {
     "value": "{name} получи с {d} повредени пакета на ден {word} от {other}.",
@@ -46262,6 +47281,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the receptions had an SNR below {half} dB, at {other} below {d} dB.": {
+    "value": "{name}: половината приемания имаха SNR под {half} dB, при {other} под {d} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the receptions had an SNR below {half} dB.": {
     "value": "{name}: половината приемания имаха SNR под {half} dB.",
     "_ai": true,
@@ -46559,6 +47583,11 @@
   },
   "{name}: {p} of the packets were heard by only 1 observer.": {
     "value": "{name}: {p} от пакетите бяха чути само от 1 наблюдател.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the receptions had a path with IDs of {top}.": {
+    "value": "{name}: {p} от приеманията имаха път с ID от {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47522,6 +48551,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} of {max} this hour": {
+    "value": "{n} от {max} за този час",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} of {m}": {
     "value": "{n} от {m}",
     "_ai": true,
@@ -47816,6 +48850,11 @@
     "value": "{n} ретранслатора имат хеш {hash}: {names}. Не е ясно кой от тях го е предал.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters heard you": {
+    "value": "{n} ретранслатора те чуха",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} repeaters here": {
     "value": "{n} ретранслатора тук",
@@ -48342,6 +49381,31 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{p} of the repeaters use IDs of {top}.": {
+    "value": "{p} от ретранслаторите използват ID от {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on a battery.": {
+    "value": "{p} от ретранслаторите с известно захранване работят на батерия.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on mains.": {
+    "value": "{p} от ретранслаторите с известно захранване работят на мрежово захранване.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on solar with a battery.": {
+    "value": "{p} от ретранслаторите с известно захранване работят на слънчева енергия с батерия.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on solar.": {
+    "value": "{p} от ретранслаторите с известно захранване работят на слънчева енергия.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{p} of {unit}": {
     "value": "{p} от {unit}",
     "_ai": true,
@@ -48416,6 +49480,11 @@
     "value": "{requester} е пратил {n} заявки до {provider}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{role} is the largest group: {share} % of the {total} nodes heard in the last {window}.": {
+    "value": "{role} е най-голямата група: {share} % от {total} възела, чути през последните {window}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{role} · first heard by, {window}": {
     "value": "{role} · първо чут от, {window}",
@@ -48666,6 +49735,11 @@
     "value": "{version} (build {build})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{v} dB": {
+    "value": "{v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "Чути са {v} от обявленията на {name}.",
@@ -49042,6 +50116,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "← back": {
+    "value": "← обратно",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "↑ Newest messages": {
     "value": "↑ Най-новите съобщения",
     "_ai": true,
@@ -49056,6 +50135,11 @@
     "value": "↑ {n} нови",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "→ from the upper to the lower": {
+    "value": "→ от горния към долния",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "↓ New messages": {
     "value": "↓ Нови съобщения",

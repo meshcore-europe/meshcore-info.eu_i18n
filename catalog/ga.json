@@ -544,6 +544,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 repeater heard you": {
+    "value": "Chuala 1 athsheoltóir thú",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 repeater is the only path for {min} or more nodes": {
     "value": "Is é 1 athsheoltóir an t-aon chonair do {min} nód nó níos mó",
     "_ai": true,
@@ -644,6 +649,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1, 2 or 3 bytes": {
+    "value": "1, 2 nó 3 bheart",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "1, 2 or 3 bytes in the path": {
+    "value": "1, 2 nó 3 bheart sa chonair",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1, a few or dozens": {
     "value": "1, roinnt nó na dosaenacha",
     "_ai": true,
@@ -681,6 +696,11 @@
   },
   "2 - On Request": {
     "value": "2 - Ar iarratas",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "2 bytes": {
+    "value": "2 bheart",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -729,6 +749,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "3 bytes": {
+    "value": "3 bheart",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "3 community analysers, each in its own branding, fed by meshcore-analyzer.eu": {
     "value": "3 anailíseoir pobail, gach ceann ina bhrandáil féin, beathaithe ag meshcore-analyzer.eu",
     "_ai": true,
@@ -751,6 +776,11 @@
   },
   "30 days": {
     "value": "30 lá",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "31 days": {
+    "value": "31 lá",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -910,10 +940,9 @@
     "_seeded": "2026-12-13"
   },
   "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
-    "value": "Comhairtear cill uair amháin in aghaidh an mhapálaí, is cuma cé chomh minic a théann tú tríthi. Ní chomhairíonn tír nó réigiún ach do chealla taobh istigh de, mar sin tugann turas thar theorainn áit duit ar an dá chlár. Comhairtear cill i réigiún an athsheoltóra is gaire laistigh de 30 km, agus san Eoraip nuair nach bhfuil ceann ar bith ann. Ní chomhairtear uaslódáil atá níos mó ná 3 lá déanach. Le Anonymous in KiekR, cumascann do chealla le cealla gach mapálaí anaithnid eile, mar sin níl siad ar aon chlár. Uaslódáil faoi d'ainm féin le bheith le feiceáil anseo. Tá an áit chéanna ag mapálaithe leis an gcomhaireamh céanna.",
+    "value": "Comhairtear cill uair amháin in aghaidh an mhapálaí, is cuma cé chomh minic a théann tú tríthi. Ní chomhairíonn tír nó réigiún ach do chealla taobh istigh de, mar sin tugann turas thar theorainn áit duit ar an dá chlár. Comhairtear cill i réigiún an athsheoltóra is gaire laistigh de 30 km, agus san Eoraip nuair nach bhfuil ceann ar bith ann. Ní chomhairtear uaslódáil atá níos mó ná 3 lá déanach. Le Anonymous in KiekR, cumascann do chealla le cealla gach mapálaí anaithnid eile, mar sin níl siad ar aon chlár. Uaslódáil faoi d'ainm féin le bheith le feiceáil anseo. Ní áirítear cealla ón Mapper ar an suíomh seo ach nuair a chuireann tú “Comhair mé ar Ranking” ar siúl. Tá an áit chéanna ag mapálaithe leis an gcomhaireamh céanna.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "8131b681"
+    "_seeded": "2026-12-24"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Is 1 bheart í haiseáil cainéil. Is féidir le roinnt cainéal príobháideach an ceann céanna a roinnt, mar sin is féidir níos mó ná cainéal amháin a bheith sa ró seo.",
@@ -942,6 +971,11 @@
   },
   "A channel or a search you star is added here too. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": {
     "value": "Cuirtear anseo freisin cainéal nó cuardach a gcuireann tú réalta leis. Comhcheangail focail le OR, AND agus NOT: repeater OR antenna NOT test.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "A channel we have no key for is shown by its code, such as 0x67. A message that comes in through more repeaters counts every time.": {
+    "value": "Taispeántar cainéal nach bhfuil eochair againn dó lena chód, mar shampla 0x67. Áirítear teachtaireacht a thagann trí níos mó ná athsheoltóir amháin gach uair.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -2365,6 +2399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Air pressure": {
+    "value": "Aerbhrú",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Air pressure at the sender, not reduced to sea level.": {
     "value": "Brú aeir ag an seoltóir, gan laghdú go leibhéal na farraige.",
     "_ai": true,
@@ -2372,6 +2411,16 @@
   },
   "Air pressure at the sender, not reduced to sea level. {d} hPa in 12 h.": {
     "value": "Brú aeir ag an seoltóir, gan laghdú go leibhéal na farraige. {d} hPa in 12 h.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Air pressure it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Aerbhrú a thuairiscíonn an nód féin ar chainéal, meán in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Air pressure it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Aerbhrú a thuairiscíonn an nód féin ar chainéal, meán in aghaidh na huaire, {from} go {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -2770,6 +2819,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} links between repeaters in {place}, {when}.": {
+    "value": "Gach ceann den {n} nasc idir athsheoltóirí: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "All {n} links of {name}, {when}.": {
+    "value": "Gach ceann den {n} nasc ag {name}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All {n} →": {
     "value": "Gach ceann de {n} →",
     "_ai": true,
@@ -3067,6 +3126,11 @@
   },
   "And what can someone work out from that?": {
     "value": "Agus cad is féidir le duine a oibriú amach as sin?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "And {n} more.": {
+    "value": "Agus {n} eile.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -3671,6 +3735,31 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "At {name} the SNR drops along with the strength of the packet.": {
+    "value": "Ag {name}, titeann an SNR in éineacht le neart an phaicéid.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the air pressure was {d} hPa {word} than at {other}.": {
+    "value": "Bhí an t-aerbhrú ag {name} {d} hPa {word} ná ag {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the air pressure was {v} hPa on average.": {
+    "value": "Bhí an t-aerbhrú ag {name} {v} hPa ar an meán.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the humidity was {v} on average.": {
+    "value": "Bhí an bhogthaise ag {name} {v} ar an meán.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} the strength of a packet says little about its SNR.": {
+    "value": "Ag {name}, is beag a deir neart paicéid faoina SNR.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "At {name}, all {n} broker links worked every day.": {
     "value": "Ag {name}, d'oibrigh na {n} nasc bhróicéara uile gach lá.",
     "_ai": true,
@@ -3796,6 +3885,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Average RSSI": {
+    "value": "Meán-RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Average RSSI at the last hop": {
     "value": "Meán-RSSI ag an léim dheireanach",
     "_ai": true,
@@ -3821,6 +3915,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Average per day, {from} to {to}. A larger circle is more nodes.": {
+    "value": "Meán in aghaidh an lae, {from} go {to}. Ciallaíonn ciorcal níos mó níos mó nód.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Average per hour": {
     "value": "Meán in aghaidh na huaire",
     "_ai": true,
@@ -3838,6 +3937,16 @@
   },
   "Average reported noise floor; higher (less negative) dBm = a noisier site.": {
     "value": "Meánurlár torainn tuairiscithe. Ciallaíonn dBm níos airde (níos lú diúltach) suíomh níos torannaí.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Average strength of all it heard, per day, {from} to {to}.": {
+    "value": "Meánneart gach a gcuala sé, meán in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Average strength of all it heard, per hour, {from} to {to}.": {
+    "value": "Meánneart gach a gcuala sé, meán in aghaidh na huaire, {from} go {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -4031,6 +4140,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Battery voltage": {
+    "value": "Voltas ceallra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Battery voltage it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Voltas ceallra a thuairiscíonn an nód féin ar chainéal, meán in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Battery voltage it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Voltas ceallra a thuairiscíonn an nód féin ar chainéal, meán in aghaidh na huaire, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Battery voltage per day, the average of what the observer reports, {from} to {to}.": {
     "value": "Voltas ceallra in aghaidh an lae, meán an mhéid a thuairiscíonn an breathnóir, {from} go {to}.",
     "_ai": true,
@@ -4108,6 +4232,11 @@
   },
   "Bells: Jarred Gibb. Music: Kevin MacLeod, CC BY 4.0.": {
     "value": "Cloigíní: Jarred Gibb. Ceol: Kevin MacLeod, CC BY 4.0.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Best SNR": {
+    "value": "An SNR is fearr",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -6342,10 +6471,9 @@
     "_seeded": "2026-12-24"
   },
   "Connect your radio if you want this ride to count on Ranking.": {
-    "value": "Ceangail do raidió más mian leat go gcomhairfí na seiceálacha seo ar Ranking.",
+    "value": "Ceangail do raidió más mian leat go n-áireofaí an turas seo ar Ranking.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "9e922804"
+    "_seeded": "2026-12-24"
   },
   "Connect your radio to add a channel.": {
     "value": "Ceangail do raidió chun cainéal a chur leis.",
@@ -7097,6 +7225,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Countries": {
+    "value": "Tíortha",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Countries reached": {
     "value": "Tíortha sroichte",
     "_ai": true,
@@ -7134,6 +7267,11 @@
   },
   "Counts only packets heard on these radio settings: {profile}.": {
     "value": "Ní áirítear ach paicéid a chualathas ar na socruithe raidió seo: {profile}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Counts the nodes an observer heard in the chosen period, once each. How many nodes were ever heard is on Network statistics.": {
+    "value": "Comhaireann sé na nóid a chuala breathnóir sa tréimhse roghnaithe, uair amháin an ceann. Tá líon na nód a cloiseadh riamh ar Staitisticí an líonra.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -8202,6 +8340,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Drag the bar to look back": {
+    "value": "Tarraing an barra chun féachaint siar",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Drag the file onto that drive. The board restarts with the new firmware; an update keeps its keys.": {
     "value": "Tarraing an comhad ar an tiomántán sin. Atosaíonn an clár leis na dochtearraí nua; coinníonn nuashonrú a eochracha.",
     "_ai": true,
@@ -8433,8 +8576,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Each dot is a node {name} heard with no repeater in between, in the last 24 hours.": {
+    "value": "Is nód gach ponc a chuala {name} gan athsheoltóir eatarthu, sna 24 uair dheireanacha.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each dot is one hour of this observer. The line is the median of all observers at that load.": {
     "value": "Is uair amháin den bhreathnóir seo gach ponc. Is í an líne airmheán na mbreathnóirí ar fad ag an ualach sin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each dot is one reception: how strong the packet was, and how well it stood out from the noise.": {
+    "value": "Is glacadh amháin gach ponc: cé chomh láidir is a bhí an paicéad, agus cé chomh maith is a sheas sé amach ón torann.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -9125,6 +9278,16 @@
   },
   "Every reading this node sent, as charts on its page.": {
     "value": "Gach léamh a sheol an nód seo, mar chairteacha ar a leathanach.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
+    "value": "Áirítear gach glacadh, go díreach agus trí athsheoltóirí. Baineann an SNR leis an léim dheireanach.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every reception counts, of all types of packets.": {
+    "value": "Áirítear gach glacadh, de gach cineál paicéid.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -10863,6 +11026,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the path of each packet. A packet counts for every repeater it came through. A short ID that fits more repeaters is shown as a code.": {
+    "value": "Ó chonair gach paicéid. Áirítear paicéad do gach athsheoltóir ar tháinig sé tríd. Taispeántar ID gearr a oireann do níos mó ná athsheoltóir amháin mar chód.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the path of each packet. The arrow points the way the packet travelled, the second one is the repeater the observer heard itself.": {
+    "value": "Ó chonair gach paicéid. Taispeánann an tsaighead treo an phaicéid, agus is é an dara ceann an t-athsheoltóir a chuala an breathnóir féin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the paths of floods. A channel we have no key for is shown by its code, such as 0x86.": {
     "value": "Ó chonairí na bpaicéad tuile. Taispeántar cainéal nach bhfuil an eochair againn dó lena chód, amhail 0x86.",
     "_ai": true,
@@ -12298,6 +12471,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Hops on arrival": {
+    "value": "Léimeanna ar theacht",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Hops per advert": {
     "value": "Léimeanna in aghaidh an fhógra",
     "_ai": true,
@@ -12578,6 +12756,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How much time you see": {
+    "value": "An méid ama a fheiceann tú",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Cé chomh minic is atá an nód seo ar an mbealach is giorra idir 2 nód eile. Cuireann an céatadán i gcomparáid é leis na nóid leis an gcód aerfoirt céanna. Faigheann an nód is fearr ansin 100%. Taispeántar é le haghaidh eolais amháin.",
     "_ai": true,
@@ -12743,6 +12926,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Humidity it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Bogthaise a thuairiscíonn an nód féin ar chainéal, meán in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Humidity it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Bogthaise a thuairiscíonn an nód féin ar chainéal, meán in aghaidh na huaire, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Hung, restarted by the watchdog": {
     "value": "Crochta, atosaithe ag an bhfaireachán",
     "_ai": true,
@@ -12785,6 +12978,16 @@
   },
   "ID size": {
     "value": "Méid an aitheantais",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "ID sizes": {
+    "value": "Méideanna ID",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "ID sizes of repeaters": {
+    "value": "Méideanna ID na n-athsheoltóirí",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -13053,6 +13256,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "In the {k} hours with {top}, the air pressure at {name} was {hi} hPa, in the other hours {lo} hPa.": {
+    "value": "Ar na {k} uair le {top}, bhí an t-aerbhrú ag {name} {hi} hPa, ar na huaireanta eile {lo} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, the average RSSI of {name} was {hi} dBm, in the other hours {lo} dBm.": {
+    "value": "Ar na {k} uair le {top}, ba é {hi} dBm meán-RSSI {name}, ar na huaireanta eile {lo} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "In the {k} hours with {top}, the battery of {name} was at {hi} V, in the other hours at {lo} V.": {
     "value": "Sna {k} uair le {top}, bhí ceallra {name} ag {hi} V, sna huaireanta eile ag {lo} V.",
     "_ai": true,
@@ -13070,6 +13283,11 @@
   },
   "In the {k} hours with {top}, the filter of {name} stopped {hi} packets an hour, in the other hours {lo}.": {
     "value": "Sna {k} uair le {top}, stop scagaire {name} {hi} paicéad in aghaidh na huaire, sna huaireanta eile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, the humidity at {name} was {hi}, in the other hours {lo}.": {
+    "value": "Ar na {k} uair le {top}, bhí an bhogthaise ag {name} {hi}, ar na huaireanta eile {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -13465,6 +13683,11 @@
   },
   "It answered, but the check was not saved.": {
     "value": "D'fhreagair sé, ach níor sábháladh an seiceáil.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
+    "value": "Níor fhreagair sé. B'fhéidir go bhfuil sé múchta, mar sin ní deir sé seo dada faoina shuíomh. Níor shábhálamar aon rud.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -14133,6 +14356,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Last repeater": {
+    "value": "Athsheoltóir deireanach",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Last repeaters": {
+    "value": "Athsheoltóirí deireanacha",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Last request {when}.": {
     "value": "Iarratas deireanach {when}.",
     "_ai": true,
@@ -14653,6 +14886,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Links\u0004nx_dl_fig_busylinks": {
+    "value": "Naisc",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Links\u0004nx_dl_fig_links": {
     "value": "Naisc",
     "_ai": true,
@@ -14675,6 +14913,11 @@
   },
   "Links last seen in this period, between two nodes with a position.": {
     "value": "Naisc a chonacthas go deireanach sa tréimhse seo, idir dhá nód a bhfuil suíomh acu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Links of {name}": {
+    "value": "Naisc ag {name}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -15399,10 +15642,9 @@
     "_seeded": "2026-12-24"
   },
   "Look back over the last 30 days, with a bar at the bottom of the map": {
-    "value": "Live, Play (10 nóiméad de phaicéid) agus scrollbharra 30 lá ag bun na léarscáile",
+    "value": "Féach siar ar na 30 lá deireanacha, le barra ag bun na léarscáile",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "03316e38"
+    "_seeded": "2026-12-24"
   },
   "Look up a board or a network": {
     "value": "Aimsigh bord nó líonra",
@@ -16879,6 +17121,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Minute": {
+    "value": "Nóiméad",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Missing": {
     "value": "Ar iarraidh",
     "_ai": true,
@@ -16949,6 +17196,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Moment on the timeline": {
+    "value": "Nóiméad ar an amlíne",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Moment {n} · {time}": {
     "value": "Nóiméad {n} · {time}",
     "_ai": true,
@@ -16968,6 +17220,16 @@
     "value": "Montainéagró",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Month": {
+    "value": "Mí",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Mood": {
+    "value": "Atmaisféar",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "More": {
     "value": "Tuilleadh",
@@ -17124,6 +17386,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Most nodes were heard in {top}: {n} on an average day.": {
+    "value": "Cloiseadh an líon is mó nód in {top}: {n} ar an meánlá.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Most observed": {
     "value": "Is mó breathnaithe",
     "_ai": true,
@@ -17171,6 +17438,11 @@
   },
   "Most used: {list}.": {
     "value": "Is mó a úsáideadh: {list}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Mostly one way": {
+    "value": "Treo amháin den chuid is mó",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -17839,6 +18111,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Next ping in {n} s": {
+    "value": "An chéad phing eile i gceann {n} s",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No": {
     "value": "Níl",
     "_ai": true,
@@ -18159,6 +18436,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No country, area or repeater with this name, but:": {
+    "value": "Níl aon tír, limistéar ná athsheoltóir leis an ainm seo, ach tá:",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No data for this cell.": {
     "value": "Gan sonraí don chill seo.",
     "_ai": true,
@@ -18429,6 +18711,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No known routes at this moment": {
+    "value": "Níl aon bhealach ar eolas ag an nóiméad seo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No learned links in this window": {
     "value": "Níl aon naisc fhoghlamtha san fhuinneog seo",
     "_ai": true,
@@ -18441,6 +18728,11 @@
   },
   "No link in this window meets every condition.": {
     "value": "Níl aon nasc san fhuinneog seo a chomhlíonann gach coinníoll.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No links between repeaters measured in these days.": {
+    "value": "Níor tomhaiseadh aon nasc idir athsheoltóirí sna laethanta seo.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -18711,6 +19003,11 @@
   },
   "No nodes added yet": {
     "value": "Níor cuireadh aon nód leis fós",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No nodes heard in the last {window}.": {
+    "value": "Níor cloiseadh aon nód sna {window} deireanacha.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -19009,6 +19306,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No pings for now": {
+    "value": "Gan aon phing faoi láthair",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No position": {
     "value": "Gan suíomh",
     "_ai": true,
@@ -19166,6 +19468,11 @@
   },
   "No repeater asked another one in this window.": {
     "value": "Níor iarr aon athsheoltóir ar cheann eile san fhuinneog seo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No repeater has answered here yet.": {
+    "value": "Níor fhreagair aon athsheoltóir anseo fós.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -19659,6 +19966,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes\u0004nx_dl_fig_dist": {
+    "value": "Nóid",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes\u0004picture.page_nodes": {
     "value": "Nóid",
     "_ai": true,
@@ -19695,6 +20007,11 @@
     "_seeded": "2026-12-24"
   },
   "Nodes heard\u0004nx_home_kpi_nodes": {
+    "value": "Nóid cloiste",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Nodes heard\u0004nx_rroles_heard": {
     "value": "Nóid cloiste",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -19774,6 +20091,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes per country": {
+    "value": "Nóid de réir tíre",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes per country and area": {
     "value": "Nóid de réir tíre agus limistéir",
     "_ai": true,
@@ -19816,6 +20138,11 @@
   },
   "Nodes that no repeater hears": {
     "value": "Nóid nach gcloiseann aon athsheoltóir",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Nodes that observers heard, by the role they advertise.": {
+    "value": "Nóid a chuala breathnóirí, de réir an róil a fhógraíonn siad.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20100,10 +20427,9 @@
     "_seeded": "2026-12-24"
   },
   "Not everything counts yet. Turn the switch off and on to try again.": {
-    "value": "Ní chomhairtear na seiceálacha go léir fós. Cas an lasc as agus air le triail arís.",
+    "value": "Ní áirítear gach rud fós. Cas an lasc as agus air le triail arís.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "4c80c790"
+    "_seeded": "2026-12-24"
   },
   "Not found": {
     "value": "Gan aimsiú",
@@ -20262,6 +20588,11 @@
   },
   "Not on this board in the 7 days before: under 10 neighbours, or not counted. So there is no change to show.": {
     "value": "Ní raibh sé ar an gclár seo sna 7 lá roimhe sin: faoi 10 gcomharsa, nó gan chomhaireamh. Mar sin níl athrú le taispeáint.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Not on this map: {list}.": {
+    "value": "Níl siad ar an léarscáil seo: {list}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20515,6 +20846,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Number of hops most packets arrived with: {v} at {name}, {d} at {other}.": {
+    "value": "Líon na léimeanna lenar tháinig an chuid is mó de na paicéid: {v} ag {name}, {d} ag {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Numbers for this list": {
     "value": "Uimhreacha don liosta seo",
     "_ai": true,
@@ -20692,6 +21028,11 @@
   },
   "Observers heard 1 {word} advert of {name} directly a day than of {other}.": {
     "value": "Chuala breathnóirí 1 fhógra {word} de chuid {name} go díreach sa lá ná de chuid {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Observers heard no nodes in these {days} days.": {
+    "value": "Níor chuala breathnóirí aon nód sna {days} lá seo.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20882,6 +21223,16 @@
   },
   "Occupied": {
     "value": "Áitithe",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of the last hop, directly or over a repeater.": {
+    "value": "Den léim dheireanach, go díreach nó trí athsheoltóir.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
+    "value": "Den léim dheireanach, go díreach nó trí athsheoltóir. Níos gaire do 0 is ea is láidre.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21085,6 +21436,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, the packets at {name} came through {n} repeaters, most often through {top}.": {
+    "value": "Ar an meánlá, tháinig na paicéid ag {name} trí {n} athsheoltóir, trí {top} is minice.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On battery or solar": {
     "value": "Ar cheallra nó grian",
     "_ai": true,
@@ -21190,6 +21546,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On the {k} days with {top}, the air pressure at {name} was {hi} hPa, on the other days {lo} hPa.": {
+    "value": "Ar na {k} lá le {top}, bhí an t-aerbhrú ag {name} {hi} hPa, ar na laethanta eile {lo} hPa.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, the average RSSI of {name} was {hi} dBm, on the other days {lo} dBm.": {
+    "value": "Ar na {k} lá le {top}, ba é {hi} dBm meán-RSSI {name}, ar na laethanta eile {lo} dBm.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, the battery of {name} was at {hi} V, on the other days at {lo} V.": {
     "value": "Ar na {k} lá le {top}, bhí ceallra {name} ag {hi} V, ar na laethanta eile ag {lo} V.",
     "_ai": true,
@@ -21212,6 +21578,11 @@
   },
   "On the {k} days with {top}, the filter of {name} stopped {hi} packets a day, on the other days {lo}.": {
     "value": "Ar na {k} lá le {top}, stop scagaire {name} {hi} paicéad sa lá, ar na laethanta eile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, the humidity at {name} was {hi}, on the other days {lo}.": {
+    "value": "Ar na {k} lá le {top}, bhí an bhogthaise ag {name} {hi}, ar na laethanta eile {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21465,6 +21836,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One column per day, one colour per ID size, {from} to {to}.": {
+    "value": "Colún amháin in aghaidh an lae, dath amháin do gach méid ID, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One column per day, one colour per number of observers that heard the packet, {from} to {to}.": {
     "value": "Colún amháin in aghaidh an lae, dath amháin in aghaidh líon na mbreathnóirí a chuala an paicéad, {from} go {to}.",
     "_ai": true,
@@ -21600,6 +21976,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per country, one cell per day, {from} to {to}.": {
+    "value": "Ró amháin do gach tír, cill amháin sa lá, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Ró amháin in aghaidh na comharsan, cill amháin in aghaidh an lae leis an meán-SNR, {from} go {to}. Ciallaíonn dath níos láidre comhartha níos fearr.",
     "_ai": true,
@@ -21635,6 +22016,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per region, one cell per day, {from} to {to}.\u0004nx_dl_sub_oregions": {
+    "value": "Ró amháin do gach réigiún, cill amháin sa lá, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per repeater that was the last to pass the packet on, one cell per day, {from} to {to}.": {
+    "value": "Ró amháin do gach athsheoltóir ba dheireanaí a sheol an paicéad ar aghaidh, cill amháin sa lá, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per repeater, one cell per day, {from} to {to}.": {
     "value": "Ró amháin in aghaidh an athsheoltóra, cill amháin in aghaidh an lae, {from} go {to}.",
     "_ai": true,
@@ -21642,6 +22033,11 @@
   },
   "One row per trace, refreshed every 30 s.": {
     "value": "Ró amháin do gach rian, athnuaite gach 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per two repeaters, one cell per day, {from} to {to}.": {
+    "value": "Ró amháin do gach dhá athsheoltóir, cill amháin sa lá, {from} go {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21790,6 +22186,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
+    "value": "Don líonra iomlán amháin. Áirítear nód i ngach tír inar chuala breathnóir é, mar sin in aice le teorainn uaireanta in dhá thír.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Only frames that observers in {where} heard count here. Change the filter or pick a longer window.": {
     "value": "Ní áirítear anseo ach frámaí a chuala breathnóirí in {where}. Athraigh an scagaire nó roghnaigh tréimhse níos faide.",
     "_ai": true,
@@ -21882,6 +22283,11 @@
   },
   "Only nodes that an observer heard are here. For more, turn on MeshCore.io nodes below.": {
     "value": "Níl anseo ach nóid a chuala breathnóir. Le haghaidh tuilleadh, cuir nóid MeshCore.io ar siúl thíos.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only nodes with a place on the map.": {
+    "value": "Nóid a bhfuil áit acu ar an léarscáil amháin.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -22985,6 +23391,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Packets most often reached {name} after 1 hop.": {
+    "value": "Shroich paicéid {name} tar éis 1 léim is minice.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Packets most often reached {name} after {v} hops.": {
+    "value": "Shroich paicéid {name} tar éis {v} léim is minice.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Packets per country": {
     "value": "Paicéid in aghaidh na tíre",
     "_ai": true,
@@ -23207,6 +23623,11 @@
   },
   "Pair {src} → {dest}": {
     "value": "Péire {src} → {dest}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pairs": {
+    "value": "Péirí",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23770,8 +24191,23 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Pick a country or the whole network, or type an area, airport code or repeater.": {
+    "value": "Roghnaigh tír nó an líonra iomlán, nó clóscríobh limistéar, cód aerfoirt nó athsheoltóir.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Pick a country, the whole mesh, or type an area or airport code.": {
     "value": "Roghnaigh tír, an mogalra ar fad, nó clóscríobh limistéar nó cód aerfoirt.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a date and time": {
+    "value": "Roghnaigh dáta agus am",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a dot to see which node it is.": {
+    "value": "Roghnaigh ponc chun a fheiceáil cén nód é.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23842,6 +24278,11 @@
   },
   "Pick a second node. You get one grid with the difference between the two.": {
     "value": "Roghnaigh an dara nód. Faigheann tú greille amháin leis an difríocht idir an dá cheann.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a second observer. Its bars stand beside the first ones.": {
+    "value": "Roghnaigh an dara breathnóir. Seasann a bharraí in aice leis na cinn tosaigh.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -24055,6 +24496,26 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Play: 1 hour per second": {
+    "value": "Seinn: 1 uair sa soicind",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: 1 minute per second": {
+    "value": "Seinn: 1 nóiméad sa soicind",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: half a day per second": {
+    "value": "Seinn: leathlá sa soicind",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Play: real time": {
+    "value": "Seinn: fíor-am",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Plug a MeshCore companion radio into this computer over USB, or pair it over Bluetooth. Connect it with the radio icon. On a phone it sits top right, on a big screen next to the search field. This browser then republishes everything it hears to MQTT.": {
     "value": "Plugáil raidió compánach MeshCore isteach sa ríomhaire seo thar USB, nó déan péireáil leis thar Bluetooth. Ceangail é leis an deilbhín raidió. Ar ghuthán tá sé ag barr ar dheis, ar scáileán mór in aice leis an réimse cuardaigh. Ansin athfhoilsíonn an brabhsálaí seo gach rud a chloiseann sé chuig MQTT.",
     "_ai": true,
@@ -24209,6 +24670,11 @@
     "value": "Cliseadh cumhachta",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "Power of repeaters": {
+    "value": "Cumhacht na n-athsheoltóirí",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Power on": {
     "value": "Cumhacht air",
@@ -24805,8 +25271,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "RSSI in the middle": {
+    "value": "RSSI sa lár",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "RSSI over time": {
     "value": "RSSI le himeacht ama",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "RSSI per day": {
+    "value": "RSSI sa lá",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -26170,6 +26646,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Repeater pairs": {
+    "value": "Péirí athsheoltóirí",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeater prefix...": {
     "value": "Réimír athsheoltóra...",
     "_ai": true,
@@ -26245,6 +26726,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Repeaters in the paths": {
+    "value": "Athsheoltóirí sna conairí",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeaters listen better before they send, so busy meshes have fewer collisions.": {
     "value": "Éisteann athsheoltóirí níos fearr sula seolann siad, mar sin bíonn níos lú imbhuailtí ar mhogalraí gnóthacha.",
     "_ai": true,
@@ -26280,6 +26766,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Repeaters per day": {
+    "value": "Athsheoltóirí sa lá",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Repeaters ranked by packets relayed: every packet an observer heard a repeater pass on, of every type. We count the last 7 days again every night.": {
     "value": "Athsheoltóirí rangaithe de réir paicéad athsheolta: gach paicéad a chuala breathnóir athsheoltóir á chur ar aghaidh, de gach cineál. Comhairimid na 7 lá deiridh arís gach oíche.",
     "_ai": true,
@@ -26307,6 +26798,16 @@
   },
   "Repeaters that asked this one for data, and the data frames it sent. A request to anyone names no provider, so it shows only as data frames sent.": {
     "value": "Athsheoltóirí a d'iarr sonraí ar an gceann seo, agus na frámaí sonraí a sheol sé. Ní luann iarratas ar aon duine soláthraí, mar sin ní thaispeántar é ach mar fhrámaí sonraí seolta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Repeaters that observers heard, per ID size, {from} to {to}.": {
+    "value": "Athsheoltóirí a chuala breathnóirí, de réir méid ID, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Repeaters that observers heard, per power source, {from} to {to}.": {
+    "value": "Athsheoltóirí a chuala breathnóirí, de réir foinse cumhachta, {from} go {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -27200,6 +27701,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR and RSSI": {
+    "value": "SNR agus RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR at the last hop {min} to {max} dB": {
     "value": "SNR ag an léim dheireanach {min} go {max} dB",
     "_ai": true,
@@ -27212,6 +27718,11 @@
   },
   "SNR at the last hop, best / average": {
     "value": "SNR ag an léim dheireanach, is fearr / meán",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "SNR by distance": {
+    "value": "SNR de réir achair",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -27240,8 +27751,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR in the middle": {
+    "value": "SNR sa lár",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "SNR now": {
     "value": "SNR anois",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "SNR of receptions": {
+    "value": "SNR na nglacadh",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -27332,6 +27853,16 @@
   },
   "Same, last 30 days": {
     "value": "Mar an gcéanna, na 30 lá deireanacha",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Same, last 31 days": {
+    "value": "Mar an gcéanna, na 31 lá deireanacha",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Same, last 7 days": {
+    "value": "Mar an gcéanna, na 7 lá deireanacha",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -28765,6 +29296,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the receptions per number of hops, {from} to {to}. 0 hops is heard directly.": {
+    "value": "Sciar de na glacthaí de réir líon na léimeanna, {from} go {to}. Ciallaíonn 0 léim cloiste go díreach.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per size, {from} to {to}.": {
     "value": "Cion na nglacadh de réir méide, {from} go {to}.",
     "_ai": true,
@@ -29035,6 +29571,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show all {n}\u0004nx_dl_links_more": {
+    "value": "Taispeáin gach {n}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Taispeáin gach ceann de na {n}",
     "_ai": true,
@@ -29297,6 +29838,11 @@
   },
   "Show status messages of {name}": {
     "value": "Taispeáin teachtaireachtaí stádais {name}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Show the 50 busiest": {
+    "value": "Taispeáin na 50 is gnóthaí",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -31480,6 +32026,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "That takes a place on the map for both the observer and the node. We do not show what a phone hears.": {
+    "value": "Chuige sin, teastaíonn áit ar an léarscáil ón mbreathnóir agus ón nód. Ní thaispeánaimid cad a chloiseann fón.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "That works too, without your own analyser. Share a read-only feed from your MQTT server, or also point your observers to mqtt.meshcore-analyzer.eu. Your own server and observers keep running as they are. It makes the map better for every community.": {
     "value": "Oibríonn sé sin freisin, gan d'anailíseoir féin. Roinn fotha léite amháin ó do fhreastalaí MQTT, nó dírigh do bhreathnóirí ar mqtt.meshcore-analyzer.eu freisin. Leanann do fhreastalaí agus do bhreathnóirí féin ar aghaidh mar atá. Feabhsaíonn sé an léarscáil do gach pobal.",
     "_ai": true,
@@ -31584,6 +32135,11 @@
     "value": "Is féidir leis an GPS cumhacht a shábháil: dúisíonn gps period é ag eatramh, agus faigheann gps once socrú amháin. Glacann compánach leis na horduithe GPS freisin.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "The ID size is in the packet and is the choice of the sender. Longer IDs fit two repeaters less often.": {
+    "value": "Tá an méid ID sa phaicéad agus is é an seoltóir a roghnaíonn é. Is annaimhe a oireann ID níos faide do dhá athsheoltóir.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The KiekR app is in 28 languages. Read your own language.": {
     "value": "Tá an aip KiekR i 28 teanga. Léigh do theanga féin.",
@@ -31825,6 +32381,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The average RSSI of {name} was {d} dB {word} than that of {other}.": {
+    "value": "Bhí meán-RSSI {name} {d} dB {word} ná ag {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The average observer hears a noise floor of {avg}; the noisiest sits at {worst}.": {
     "value": "Cloiseann an gnáthbhreathnóir urlár torainn de {avg}; tá an breathnóir is torannaí ag {worst}.",
     "_ai": true,
@@ -31845,6 +32406,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The battery of {name} stayed at {n} V.": {
+    "value": "D'fhan ceallra {name} ag {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The battery of {name} was at {v} V in an average hour.": {
     "value": "Bhí ceallra {name} ag {v} V in uair mheánach.",
     "_ai": true,
@@ -31860,10 +32426,35 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The battery of {name} went down in {span} days from {first} to {n} V.": {
+    "value": "Thit ceallra {name} i {span} lá ó {first} go {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went down in {span} hours from {first} to {n} V.": {
+    "value": "Thit ceallra {name} i {span} uair ó {first} go {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went up in {span} days from {first} to {n} V.": {
+    "value": "D'ardaigh ceallra {name} i {span} lá ó {first} go {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The battery of {name} went up in {span} hours from {first} to {n} V.": {
+    "value": "D'ardaigh ceallra {name} i {span} uair ó {first} go {n} V.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The beam of a dipole and a fibreglass collinear, cut through the mast and seen from the side, to scale. The collinear reaches a node far along the horizon. Only the dipole reaches a node steep below.": {
     "value": "Bíoma dépholaigh agus comhlínigh snáithín gloine, gearrtha tríd an gcrann agus le feiceáil ón taobh, de réir scála. Sroicheann an comhlíneach nód i bhfad amach ar an léaslíne. Ní shroicheann ach an dépholach nód go géar faoi.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "The best answer of each repeater. The higher the number, the better.": {
+    "value": "An freagra is fearr ó gach athsheoltóir. Dá airde an uimhir, is ea is fearr.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The blocks of the update": {
     "value": "Bloic an nuashonraithe",
@@ -32365,6 +32956,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The humidity at {name} was {d} percentage points {word} than at {other}.": {
+    "value": "Bhí an bhogthaise ag {name} {d} pointe céatadáin {word} ná ag {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The image is not available right now. Copy the link instead, it opens this part.": {
     "value": "Níl an íomhá ar fáil faoi láthair. Cóipeáil an nasc ina háit, osclaíonn sé an chuid seo.",
     "_ai": true,
@@ -32397,6 +32993,26 @@
   },
   "The language your site opens in, your own pages, banners, links, footer and menu.": {
     "value": "An teanga ina n-osclaíonn do shuíomh, do leathanaigh féin, meirgí, naisc, buntásc agus roghchlár.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
+    "value": "An ID is mó lenar sheol athsheoltóir fógra, mar is eol dúinn anois é, do na laethanta roimhe sin freisin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
+    "value": "Is é an léim dheireanach sa chonair an t-athsheoltóir a chuala an breathnóir féin. Taispeántar ID gearr a oireann do níos mó ná athsheoltóir amháin mar chód.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last two repeaters before {name} were always {top} in these {days} days.": {
+    "value": "Ba iad {top} an dá athsheoltóir dheireanacha roimh {name} i gcónaí sna {days} lá seo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The last two repeaters before {name} were most often {top}.": {
+    "value": "Ba iad {top} an dá athsheoltóir dheireanacha roimh {name} is minice.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -32492,6 +33108,11 @@
   },
   "The map cannot show this yet. The data only records what was received.": {
     "value": "Ní féidir leis an léarscáil é seo a thaispeáint fós. Ní thaifeadann na sonraí ach an méid a fuarthas.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The map could not load. The rows show the same.": {
+    "value": "Níorbh fhéidir an léarscáil a lódáil. Taispeánann na rónna an rud céanna.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -32641,10 +33262,9 @@
     "_seeded": "2026-12-24"
   },
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
-    "value": "Taispeántar ainm do raidió ansin ar Repeaters checked.",
+    "value": "Taispeántar ainm do raidió ar Ranking ansin, leis na cealla a dtugann tú cuairt orthu agus na hathsheoltóirí a sheiceálann tú.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "8f430c29"
+    "_seeded": "2026-12-24"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Is é an t-ainm a fheiceann tú anseo an ceann a sheolann do nód ina fhógra. Roghnaíonn tú féin é, mar sin roghnaigh ainm atá ceart go leor do chách.",
@@ -32891,6 +33511,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The only link between repeaters in {place}, {when}.": {
+    "value": "An t-aon nasc idir athsheoltóirí: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The only link of {name}, {when}.": {
+    "value": "An t-aon nasc ag {name}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The operator told a system admin that the group is an internet bridge, and the admin marked it.": {
     "value": "D'inis an t-oibreoir do riarthóir córais gur droichead idirlín é an grúpa, agus mharcáil an riarthóir é.",
     "_ai": true,
@@ -32948,6 +33578,11 @@
   },
   "The packet list reaches back 7 days.": {
     "value": "Téann liosta na bpaicéad siar 7 lá.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The packets at {name} came through 1 repeater in these {days} days: {top}.": {
+    "value": "Tháinig na paicéid ag {name} trí 1 athsheoltóir sna {days} lá seo: {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33071,6 +33706,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The power source comes from the name the repeater has now, also for the days before.": {
+    "value": "Tagann an fhoinse chumhachta ón ainm atá ar an athsheoltóir anois, do na laethanta roimhe sin freisin.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The power source comes from the name the repeater has now, also for the days before. {p} name none and do not count here.": {
+    "value": "Tagann an fhoinse chumhachta ón ainm atá ar an athsheoltóir anois, do na laethanta roimhe sin freisin. Ní luann {p} ceann ar bith agus ní áirítear anseo iad.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The preset and settings for your area": {
     "value": "An réamhshocrú agus na socruithe do do cheantar",
     "_ai": true,
@@ -33183,6 +33828,11 @@
   },
   "The region (or scope) these repeaters sent their frames in. When no frame names one, we use the region of their adverts. A region limits how far a flood travels.": {
     "value": "An réigiún (nó scóip) inar sheol na hathsheoltóirí seo a bhfrámaí. Nuair nach n-ainmníonn aon fhráma ceann, úsáidimid réigiún a bhfógraí. Cuireann réigiún teorainn le cé chomh fada a théann tuile.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The region is in the packet, when the sender chose one. Every packet counts once. A region with one packet can be a mistake. Kept 35 days.": {
+    "value": "Tá an réigiún sa phaicéad, má roghnaigh an seoltóir ceann. Áirítear gach paicéad uair amháin. D'fhéadfadh réigiún le paicéad amháin a bheith ina bhotún. Coinnítear é 35 lá.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33481,6 +34131,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The sound did not load. Tap the button to try again.": {
+    "value": "Níor lódáil an fhuaim. Tapáil an cnaipe chun triail a bhaint arís as.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The source of meshcore-info.eu. Read along, or send a change.": {
     "value": "Foinse meshcore-info.eu. Léigh é, nó seol athrú.",
     "_ai": true,
@@ -33601,6 +34256,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The traffic did not load. Tap to try again.": {
+    "value": "Níor lódáil an trácht. Tapáil chun triail a bhaint arís as.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Bhí sciar dhá bhealach {name} {d} pointe céatadáin {word} ná sciar {other}.",
     "_ai": true,
@@ -33683,6 +34343,16 @@
   },
   "The year of the mesh: {level}.": {
     "value": "Bliain an mhogalra: {level}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {k} busiest of {n} links between repeaters in {place}, {when}.": {
+    "value": "Na {k} nasc is gnóthaí de {n} idir athsheoltóirí: {place}, {when}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The {k} busiest of {n} links of {name}, {when}.": {
+    "value": "Na {k} nasc is gnóthaí de {n} ag {name}, {when}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -34456,6 +35126,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This spot has had enough pings this hour. The Mapper goes on listening and pings again when you move on.": {
+    "value": "Fuair an áit seo dóthain pingeanna an uair seo. Leanann an Mapper ag éisteacht agus seolann sé ping arís nuair a bhogann tú ar aghaidh.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This starts when the team approves your broker.": {
     "value": "Tosaíonn sé seo nuair a cheadaíonn an fhoireann do bhróicéir.",
     "_ai": true,
@@ -34673,6 +35348,11 @@
   },
   "To give someone the role for a broker we already read, open All users and pick Broker role.": {
     "value": "Chun an ról a thabhairt do dhuine do bhróicéir a léimid cheana, oscail Gach úsáideoir agus roghnaigh Ról bróicéara.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "To now": {
+    "value": "Go dtí anois",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -35242,10 +35922,9 @@
     "_seeded": "2026-11-02"
   },
   "Turn it on now, and your last ride counts too.": {
-    "value": "Cas air anois é, agus comhairtear na seiceálacha thuas freisin.",
+    "value": "Cuir ar siúl anois é, agus áirítear do thuras deireanach freisin.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "dab59f01"
+    "_seeded": "2026-12-24"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Cas as an fógra nach gcloiseann ach do chomharsana díreacha.",
@@ -35294,6 +35973,11 @@
   },
   "Two charts": {
     "value": "Dhá chairt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Two repeaters next to each other in the path of a packet that an observer heard. One packet counts on every link it passed. Links go back 31 days.": {
+    "value": "Dhá athsheoltóir taobh le chéile i gconair paicéid a chuala breathnóir. Áirítear paicéad amháin ar gach nasc a ndeachaigh sé tríd. Téann naisc 31 lá siar.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36182,6 +36866,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Waiting for an answer": {
+    "value": "Ag fanacht le freagra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Waiting for its signed advert": {
     "value": "Ag fanacht lena fhógra sínithe",
     "_ai": true,
@@ -36298,10 +36987,9 @@
     "_seeded": "2026-12-24"
   },
   "We also send the name, model, firmware and settings of your radio. You choose in a moment whether that name shows on Ranking.": {
-    "value": "Seolaimid an chill léarscáile ina bhfuil tú, ní do phointe GPS. Seolaimid ainm, múnla, dochtearraí agus socruithe raidió do raidió freisin. Is heicseagán í cill le sleasa thart ar 460 m. Taispeánann sí cá raibh tusa nuair a chuala tú nód, ní cá bhfuil an nód. Le seiceáil ar siúl, iarrann do raidió freagra ar na hathsheoltóirí a théann tú tharstu, agus sábhálaimid cé na suíomhanna atá ceart.",
+    "value": "Seolaimid ainm, déanamh, dochtearraí agus socruithe do raidió freisin. Roghnóidh tú i gceann nóiméid an dtaispeántar an t-ainm sin ar Ranking.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "2d4fe350"
+    "_seeded": "2026-12-24"
   },
   "We answered your feedback.": {
     "value": "D'fhreagraíomar d'aiseolas.",
@@ -36660,6 +37348,11 @@
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Seolaimid cód chugat chun do shuíomh a thosú. Síníonn tú isteach leis an seoladh seo freisin, gan phasfhocal.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "We send your map cell, not your GPS point": {
+    "value": "Seolaimid do chill ar an léarscáil, ní do phointe GPS",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -37638,6 +38331,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Who hears you here?": {
+    "value": "Cé a chloiseann anseo thú?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who hears {name}": {
     "value": "Cé a chloiseann {name}",
     "_ai": true,
@@ -37915,6 +38613,11 @@
   },
   "With an answer": {
     "value": "Le freagra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "With music": {
+    "value": "Le ceol",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -38523,6 +39226,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Your cells now count on Ranking.": {
+    "value": "Áirítear do chealla ar Ranking anois.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Your change waits for the team. We read on with the old connection until then.": {
     "value": "Fanann d'athrú leis an bhfoireann. Leanaimid ar aghaidh ag léamh leis an seancheangal go dtí sin.",
     "_ai": true,
@@ -38884,10 +39592,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
-    "value": "Nuair a théann tú thar athsheoltóir, iarrann do raidió freagra air. Má tá a shuíomh ceart, sábhálaimid é sin.",
+    "value": "Fiafraíonn do raidió ó am go chéile cé na hathsheoltóirí a chloiseann thú. Nuair a théann tú thar cheann agus a shuíomh ceart, sábhálaimid é sin.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "aedd5b02"
+    "_seeded": "2026-12-24"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Cuireann do rogha raidió {n} nód i bhfolach",
@@ -38945,10 +39652,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio is signing your ride.": {
-    "value": "Tá do raidió ag síniú na seiceálacha.",
+    "value": "Tá do raidió ag síniú do thurais.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "3e086270"
+    "_seeded": "2026-12-24"
   },
   "Your radio preset": {
     "value": "Réamhshocrú do raidió",
@@ -38971,10 +39677,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
-    "value": "Taispeánfar ainm do raidió agus líon na n-athsheoltóirí a sheiceáil tú ar Ranking ansin.",
+    "value": "Taispeánfar ainm do raidió agus líon na n-athsheoltóirí a sheiceáil tú ar Ranking ansin, agus na cealla a dtugann tú cuairt orthu le Mapper freisin.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "652b3dab"
+    "_seeded": "2026-12-24"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Socruithe do raidió féin: {params}. Scríobhtar ar ais iad nuair a stopann an scanadh.",
@@ -39171,6 +39876,16 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "a dot per node heard directly": {
+    "value": "ponc do gach nód a cloiseadh go díreach",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "a dot per reception": {
+    "value": "ponc do gach glacadh",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "a group nearby": {
     "value": "ghrúpa in aice láimhe",
     "_ai": true,
@@ -39321,6 +40036,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "air pressure": {
+    "value": "aerbhrú",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "airport code": {
     "value": "cód aerfoirt",
     "_ai": true,
@@ -39331,8 +40051,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "all known routes": {
+    "value": "gach bealach ar eolas",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "all observers": {
     "value": "gach breathnóir",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "all of them are below": {
+    "value": "tá siad go léir thíos",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39501,6 +40231,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "average RSSI": {
+    "value": "meán-RSSI",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "average SNR and receptions per hour, {window}": {
     "value": "meán-SNR agus glacthaí in aghaidh na huaire, {window}",
     "_ai": true,
@@ -39546,8 +40281,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "bars: whole network": {
+    "value": "barraí: an líonra iomlán",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "ceallra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "battery voltage": {
+    "value": "voltas ceallra",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40066,6 +40811,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "distance in km": {
+    "value": "achar i km",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "distinct nodes heard per bucket": {
     "value": "nóid ar leith cloiste in aghaidh an bhuicéid",
     "_ai": true,
@@ -40441,6 +41191,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "hPa": {
+    "value": "hPa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "hard": {
     "value": "crua",
     "_ai": true,
@@ -40616,6 +41371,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "hears you": {
+    "value": "cloiseann sé thú",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "height m": {
     "value": "airde m",
     "_ai": true,
@@ -40706,6 +41466,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how far packets had come": {
+    "value": "cé chomh fada is a bhí taistealta ag na paicéid",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how it hears its neighbours": {
     "value": "conas a chloiseann sé a chomharsana",
     "_ai": true,
@@ -40766,6 +41531,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how strong everything arrives": {
+    "value": "cé chomh láidir is a thagann gach rud",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how strong it arrives": {
     "value": "cé chomh láidir a thagann sé",
     "_ai": true,
@@ -40793,6 +41563,11 @@
   },
   "how well it hears each neighbour": {
     "value": "cé chomh maith a chloiseann sé gach comharsa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "humidity": {
+    "value": "bogthaise",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41006,6 +41781,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in the last 24 hours\u0004nx_dl_fig_dots_all": {
+    "value": "sna 24 uair dheireanacha",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "in the last 3 days": {
     "value": "sna 3 lá deiridh",
     "_ai": true,
@@ -41083,6 +41863,11 @@
   },
   "it hears you at {snr} dB, you hear it at {rssi} dBm": {
     "value": "cloiseann sé thú ag {snr} dB, cloiseann tú é ag {rssi} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "it is below": {
+    "value": "tá sé thíos",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41201,6 +41986,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "last 31 days": {
+    "value": "na 31 lá deireanacha",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "last 60 s": {
     "value": "60 s deireanacha",
     "_ai": true,
@@ -41268,6 +42058,11 @@
   },
   "last seen {ago}": {
     "value": "feicthe go deireanach {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "last whole day": {
+    "value": "an lá iomlán deireanach",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41816,6 +42611,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "node per day": {
+    "value": "nód sa lá",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "nodes": {
     "value": "nóid",
     "_ai": true,
@@ -41878,6 +42678,11 @@
   },
   "nodes per advertised role": {
     "value": "nóid de réir róil fhógartha",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "nodes per day": {
+    "value": "nód sa lá",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -41998,6 +42803,11 @@
   },
   "not measured yet here": {
     "value": "níl sé tomhaiste anseo fós",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "not measured, or not among the top {n} of that day": {
+    "value": "gan tomhas, nó gan a bheith i measc na {n} is airde an lá sin",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42143,6 +42953,11 @@
   },
   "of airtime": {
     "value": "den am craolta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of all it hears": {
+    "value": "de gach a gcloiseann sé",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42421,6 +43236,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "one side passes on 3 times as much": {
+    "value": "seolann taobh amháin 3 oiread ar aghaidh",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "one-way": {
     "value": "aontreo",
     "_ai": true,
@@ -42447,10 +43267,9 @@
     "_seeded": "2026-12-24"
   },
   "only without a repeater in between, dB": {
-    "value": "léim dheireanach, dB",
+    "value": "gan athsheoltóir eatarthu amháin, dB",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "08491f5d"
+    "_seeded": "2026-12-24"
   },
   "opens the CLI guide": {
     "value": "osclaíonn an treoir CLI",
@@ -42504,6 +43323,11 @@
   },
   "over Bluetooth or USB": {
     "value": "thar Bluetooth nó USB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "over all links": {
+    "value": "thar na naisc go léir",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42637,6 +43461,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "part of the packets": {
+    "value": "cuid de na paicéid",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "paste the address": {
     "value": "greamaigh an seoladh",
     "_ai": true,
@@ -42733,6 +43562,11 @@
     "_seeded": "2026-12-24"
   },
   "per region, per day": {
+    "value": "de réir réigiúin, sa lá",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "per region, per day\u0004nx_dl_card_oregions_sub": {
     "value": "de réir réigiúin, sa lá",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -43602,6 +44436,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "solar, mains or battery": {
+    "value": "gréine, príomhlíonra nó ceallra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "source": {
     "value": "foinse",
     "_ai": true,
@@ -43777,6 +44616,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest RSSI": {
+    "value": "an RSSI is airde",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest air pressure": {
+    "value": "an t-aerbhrú is airde",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest availability": {
     "value": "an infhaighteacht is airde",
     "_ai": true,
@@ -43784,6 +44633,16 @@
   },
   "the highest battery voltage": {
     "value": "an voltas ceallra is airde",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest battery voltage\u0004nx_dl_top_sbat": {
+    "value": "an voltas ceallra is airde",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest humidity": {
+    "value": "an bhogthaise is airde",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -43862,8 +44721,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the last two in the path": {
+    "value": "an dá cheann dheireanacha sa chonair",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the last {n} minutes": {
     "value": "na {n} nóiméad deiridh",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the latest": {
+    "value": "na cinn is déanaí",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44047,6 +44916,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the {k} busiest are below": {
+    "value": "tá na {k} is gnóthaí thíos",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the {n} busiest nodes, last {window}": {
     "value": "na {n} nód is gnóthaí, an {window} deireanach",
     "_ai": true,
@@ -44139,6 +45013,11 @@
   },
   "time on air": {
     "value": "am ar an aer",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "timelapse": {
+    "value": "luasghrianghrafadóireacht",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44527,6 +45406,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "where observers heard them": {
+    "value": "áit ar chuala breathnóirí iad",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "where packets were heard, last {period}": {
     "value": "cá háit ar chualathas paicéid, an {period} deireanach",
     "_ai": true,
@@ -44552,8 +45436,23 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "which repeaters pass the most to each other": {
+    "value": "cé na hathsheoltóirí is mó a sheolann ar aghaidh chuig a chéile",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who it heard the packet from": {
+    "value": "cé uaidh ar chuala sé an paicéad",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "who it relays for, and who it relays to": {
     "value": "cé dó a n-athsheolann sé, agus cé chuige a n-athsheolann sé",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who its packets came through": {
+    "value": "cé tríd ar tháinig a phaicéid",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44564,6 +45463,11 @@
   },
   "who or which place": {
     "value": "cé nó cén áit",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "who this observer heard the packet from · top 10": {
+    "value": "cé uaidh ar chuala an breathnóir seo an paicéad · 10 is airde",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44634,6 +45538,11 @@
   },
   "yesterday": {
     "value": "inné",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "you hear it": {
+    "value": "cloiseann tú é",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44754,6 +45663,16 @@
   },
   "{a} and {b} of {name} were not both measured in any hour.": {
     "value": "Níor tomhaiseadh {a} agus {b} de {name} araon in aon uair.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} pass the most to each other: 1 packet.": {
+    "value": "Is iad {a} agus {b} is mó a sheolann ar aghaidh chuig a chéile: 1 phaicéad.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{a} and {b} pass the most to each other: {n} packets.": {
+    "value": "Is iad {a} agus {b} is mó a sheolann ar aghaidh chuig a chéile: {n} paicéad.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45167,6 +46086,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{km} km, best SNR {snr} dB": {
+    "value": "{km} km, an SNR is fearr {snr} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{label} (so far)": {
     "value": "{label} (go dtí seo)",
     "_ai": true,
@@ -45359,6 +46283,16 @@
   },
   "{name} (undocumented)": {
     "value": "{name} (gan doiciméadú)",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} and {b} pass the most to each other: 1 packet.": {
+    "value": "Is iad {name} agus {b} is mó a sheolann ar aghaidh chuig a chéile: 1 phaicéad.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} and {b} pass the most to each other: {n} packets.": {
+    "value": "Is iad {name} agus {b} is mó a sheolann ar aghaidh chuig a chéile: {n} paicéad.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45557,6 +46491,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} heard 1 region in these {days} days: {top}.": {
+    "value": "Chuala {name} 1 réigiún sna {days} lá seo: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard 1 repeater in these {days} days: {top}.": {
+    "value": "Chuala {name} 1 athsheoltóir sna {days} lá seo: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard 1 unique packet on an average day.": {
     "value": "Chuala {name} 1 phaicéad uathúil ar lá meánach.",
     "_ai": true,
@@ -45584,6 +46528,56 @@
   },
   "{name} heard it direct": {
     "value": "Chuala {name} go díreach é",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard messages from 1 channel in these {days} days: {top}.": {
+    "value": "Chuala {name} teachtaireachtaí ó 1 chainéal sna {days} lá seo: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard messages from {n} channels in these {days} days, most often {top}.": {
+    "value": "Chuala {name} teachtaireachtaí ó {n} cainéal sna {days} lá seo, {top} is minice.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no messages in channels in these {days} days.": {
+    "value": "Níor chuala {name} aon teachtaireacht i gcainéil sna {days} lá seo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no node in the last 24 hours whose distance we know.": {
+    "value": "Níor chuala {name} aon nód sna 24 uair dheireanacha a bhfuil a achar ar eolas againn.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets in these {days} days.": {
+    "value": "Níor chuala {name} aon phaicéad sna {days} lá seo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets that came through two repeaters in these {days} days.": {
+    "value": "Níor chuala {name} aon phaicéad a tháinig trí dhá athsheoltóir sna {days} lá seo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard no packets through repeaters in these {days} days.": {
+    "value": "Níor chuala {name} aon phaicéad trí athsheoltóirí sna {days} lá seo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard only packets without a region in these {days} days, or of one we do not know.": {
+    "value": "Sna {days} lá seo, níor chuala {name} ach paicéid gan réigiún, nó paicéid ó réigiún nach bhfuil aithne againn air.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard the most packets directly, with no repeater in between.": {
+    "value": "Chuala {name} an líon is mó paicéad go díreach, gan athsheoltóir eatarthu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} heard the most packets through {top}.": {
+    "value": "Chuala {name} an líon is mó paicéad trí {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45622,8 +46616,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} heard {n} regions in these {days} days, most often {top}.": {
+    "value": "Chuala {name} {n} réigiún sna {days} lá seo, {top} is minice.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} heard {n} unique packets on an average day.": {
     "value": "Chuala {name} {n} paicéad uathúil ar lá meánach.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} hears the farthest node, {far}, at {n} km.": {
+    "value": "Cloiseann {name} an nód is faide uaidh, {far}, ag {n} km.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45827,8 +46831,23 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} received at {v} dBm on average.": {
+    "value": "Ghlac {name} ag {v} dBm ar an meán.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} received no packets in these {days} days.": {
     "value": "Ní bhfuair {name} aon phaicéad sna {days} lá seo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} received nothing with an SNR and an RSSI in the last 24 hours.": {
+    "value": "Níor ghlac {name} aon rud le SNR agus RSSI sna 24 uair dheireanacha.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} received too little in the last 24 hours to compare SNR and RSSI.": {
+    "value": "Ba bheag a ghlac {name} sna 24 uair dheireanacha, agus níl dóthain ann chun SNR agus RSSI a chur i gcomparáid.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -46257,6 +47276,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the receptions had an SNR below {half} dB, at {other} below {d} dB.": {
+    "value": "{name}: bhí SNR faoi {half} dB ag leath na nglacadh, ag {other} faoi {d} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the receptions had an SNR below {half} dB.": {
     "value": "{name}: bhí SNR faoi {half} dB ag leath na nglacadh.",
     "_ai": true,
@@ -46554,6 +47578,11 @@
   },
   "{name}: {p} of the packets were heard by only 1 observer.": {
     "value": "{name}: níor chuala ach 1 bhreathnóir {p} de na paicéid.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: {p} of the receptions had a path with IDs of {top}.": {
+    "value": "{name}: bhí conair le ID de {top} ag {p} de na glacthaí.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47517,6 +48546,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} of {max} this hour": {
+    "value": "{n} as {max} an uair seo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} of {m}": {
     "value": "{n} as {m}",
     "_ai": true,
@@ -47809,6 +48843,11 @@
   },
   "{n} repeaters have hash {hash}: {names}. Which one passed it on is not clear.": {
     "value": "Tá an haiseáil {hash} ag {n} athsheoltóir: {names}. Níl sé soiléir cé acu a sheol ar aghaidh é.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} repeaters heard you": {
+    "value": "Chuala {n} athsheoltóir thú",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -48337,6 +49376,31 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{p} of the repeaters use IDs of {top}.": {
+    "value": "Úsáideann {p} de na hathsheoltóirí ID de {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on a battery.": {
+    "value": "Oibríonn {p} de na hathsheoltóirí a bhfuil a bhfoinse cumhachta ar eolas ar cheallra.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on mains.": {
+    "value": "Oibríonn {p} de na hathsheoltóirí a bhfuil a bhfoinse cumhachta ar eolas ar an bpríomhlíonra.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on solar with a battery.": {
+    "value": "Oibríonn {p} de na hathsheoltóirí a bhfuil a bhfoinse cumhachta ar eolas ar chumhacht na gréine le ceallra.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{p} of the repeaters with a known power source run on solar.": {
+    "value": "Oibríonn {p} de na hathsheoltóirí a bhfuil a bhfoinse cumhachta ar eolas ar chumhacht na gréine.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{p} of {unit}": {
     "value": "{p} de {unit}",
     "_ai": true,
@@ -48409,6 +49473,11 @@
   },
   "{requester} sent {n} requests to {provider}.": {
     "value": "Sheol {requester} {n} iarratas chuig {provider}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{role} is the largest group: {share} % of the {total} nodes heard in the last {window}.": {
+    "value": "{role} an grúpa is mó: {share} % den {total} nód a cloiseadh sna {window} deireanacha.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -48659,6 +49728,11 @@
   },
   "{version} (build {build})": {
     "value": "{version} (leagan {build})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{v} dB": {
+    "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -49037,6 +50111,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "← back": {
+    "value": "← ar ais",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "↑ Newest messages": {
     "value": "↑ Na teachtaireachtaí is nuaí",
     "_ai": true,
@@ -49049,6 +50128,11 @@
   },
   "↑ {n} new": {
     "value": "↑ {n} nua",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "→ from the upper to the lower": {
+    "value": "→ ón gceann uachtarach go dtí an ceann íochtarach",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
