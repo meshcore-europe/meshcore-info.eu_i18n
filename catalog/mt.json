@@ -459,6 +459,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 observer heard {name} directly in these {days} days.": {
+    "value": "1 observer sema' lil {name} direttament f'dawn il-{days} jiem.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 observer heard {name} in an average hour.": {
     "value": "1 observer sema' lil {name} f'siegħa medja.",
     "_ai": true,
@@ -2234,6 +2239,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Adverts heard, as a share of what its interval says should have come, per day, {from} to {to}.": {
+    "value": "Adverts li nstemgħu, bħala sehem minn dawk li suppost waslu skont l-intervall tiegħu, kuljum, minn {from} sa {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Adverts heard, per slot": {
     "value": "Adverts mismugħa, għal kull slot",
     "_ai": true,
@@ -3650,6 +3660,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "At {name} it was {d} °C {word} than at {other}.": {
+    "value": "Il-valur ta' {name} kien {d} °C {word} minn dak ta' {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} it was {v} °C on average.": {
+    "value": "Ħdejn {name} kien hemm medja ta' {v} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "At {name}, all {n} broker links worked every day.": {
     "value": "F'{name}, il-{n} rabtiet kollha mal-broker ħadmu kuljum.",
     "_ai": true,
@@ -3737,6 +3757,11 @@
   },
   "Autoscroll": {
     "value": "Autoscroll",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Availability": {
+    "value": "Disponibbiltà",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -5139,6 +5164,11 @@
     "value": "Kanali li nstemgħu f'pajjiżek",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Channels relayed": {
+    "value": "Kanali mgħoddija",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Channels whose messages you can read, heard in this region at any time. Encrypted channels are listed further down.": {
     "value": "Kanali li tista' taqra l-messaġġi tagħhom, li nstemgħu f'dan ir-reġjun f'kwalunkwe ħin. Il-kanali kriptati jidhru aktar 'l isfel.",
@@ -10856,6 +10886,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the paths of floods. A channel we have no key for is shown by its code, such as 0x86.": {
+    "value": "Mill-paths tal-floods. Kanal li m'għandniex iċ-ċavetta tiegħu jidher bil-kodiċi tiegħu, bħal 0x86.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the paths of floods. A region with a single packet can be a mistake: the code of a region sometimes fits another name. Kept 90 days.": {
+    "value": "Mill-paths tal-floods. Reġjun b'pakkett wieħed biss jista' jkun żball: il-kodiċi ta' reġjun xi drabi jaqbel ma' isem ieħor. Jinżamm 90 jum.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the power emoji in each node name.": {
     "value": "Mill-emoji tal-enerġija f'kull isem ta' node.",
     "_ai": true,
@@ -13038,6 +13078,11 @@
   },
   "In the {k} hours with {top}, 1 observer heard {name}, in the other hours {lo}.": {
     "value": "Fil-{k} sigħat b'{top}, observer 1 sema' lil {name}, fis-sigħat l-oħra {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "In the {k} hours with {top}, it was {hi} °C at {name}, in the other hours {lo} °C.": {
+    "value": "Fil-{k} sigħat b'{top}, kien hemm {hi} °C ħdejn {name}, fis-sigħat l-oħra {lo} °C.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -18802,6 +18847,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No observer heard {name} directly in these {days} days.": {
+    "value": "L-ebda observer ma sema' lil {name} direttament f'dawn il-{days} jiem.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No observer heard {name} in these {days} days.": {
     "value": "L-ebda observer ma sema' lil {name} f'dawn il-{days} jiem.",
     "_ai": true,
@@ -21172,6 +21222,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On the {k} days with {top}, it was {hi} °C at {name}, on the other days {lo} °C.": {
+    "value": "Fil-{k} jiem b'{top}, kien hemm {hi} °C ħdejn {name}, fil-jiem l-oħra {lo} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, observers heard 1 advert of {name} directly a day, on the other days {lo}.": {
     "value": "Fil-{k} jiem b'{top}, l-observers semgħu advert 1 ta' {name} direttament kuljum, fil-jiem l-oħra {lo}.",
     "_ai": true,
@@ -21239,6 +21294,11 @@
   },
   "On the {k} days with {top}, {hi} observers heard {name}, on the other days {lo}.": {
     "value": "Fil-{k} jiem b'{top}, {hi} observers semgħu lil {name}, fil-jiem l-oħra {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the adverts of {name} were heard, on the other days {lo}.": {
+    "value": "Fil-{k} jiem b'{top}, instemgħu {hi} tal-adverts ta' {name}, fil-jiem l-oħra {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21607,6 +21667,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per observer, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Ringiela għal kull observer, ċellola għal kull jum bl-SNR medju, minn {from} sa {to}. Kulur aktar qawwi jfisser sinjal aħjar.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per observer, one cell per day, {from} to {to}.": {
     "value": "Ringiela waħda għal kull observer, ċellola waħda għal kull jum, minn {from} sa {to}.",
     "_ai": true,
@@ -21619,6 +21684,11 @@
   },
   "One row per packet type, one cell per day, {from} to {to}.": {
     "value": "Ringiela waħda għal kull tip ta' pakkett, ċellola waħda għal kull jum, minn {from} sa {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per region, one cell per day, {from} to {to}.": {
+    "value": "Ringiela għal kull reġjun, ċellola għal kull jum, minn {from} sa {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21699,6 +21769,16 @@
   },
   "Only a number, no names. Who changes name counts twice.": {
     "value": "Numru biss, mingħajr ismijiet. Min ibiddel ismu jgħodd darbtejn.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only adverts without a repeater in between.": {
+    "value": "Biss adverts mingħajr repeater bejniethom.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only adverts without a repeater in between. 0 dB is a normal value.": {
+    "value": "Biss adverts mingħajr repeater bejniethom. 0 dB huwa valur normali.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -26442,6 +26522,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Reported by the node itself in a channel message. Only nodes with a sensor that report this way, and only when one node has that name.": {
+    "value": "Irrapportat min-node stess f'messaġġ tal-kanal. Biss nodes b'sensor li jirrapportaw hekk, u biss meta node wieħed biss għandu dak l-isem.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Reported by {n} ({pct}%) of the fleet’s observers.": {
     "value": "Irrappurtat minn {n} ({pct}%) tal-observers tal-flotta.",
     "_ai": true,
@@ -27254,6 +27339,11 @@
   },
   "SNR per neighbour over time": {
     "value": "SNR għal kull ġar maż-żmien",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "SNR per observer": {
+    "value": "SNR għal kull observer",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -31332,6 +31422,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Temperature": {
+    "value": "Temperatura",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Temperature (as reported)": {
     "value": "Temperatura (kif rapportata)",
     "_ai": true,
@@ -31344,6 +31439,16 @@
   },
   "Temperature as the sender reports it. Min {min} °C, max {max} °C.": {
     "value": "It-temperatura kif jirrapportaha l-mittent. Minimu {min} °C, massimu {max} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Temperature it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Temperatura li n-node jirrapporta hu stess fuq kanal, medja kuljum, minn {from} sa {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Temperature it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Temperatura li n-node jirrapporta hu stess fuq kanal, medja kull siegħa, minn {from} sa {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -31819,6 +31924,11 @@
   },
   "The asking repeater planned this path for its requests. The data can take another way. The page cannot tell which.": {
     "value": "Ir-repeater li qed jitlob ippjana dan il-path għat-talbiet tiegħu. Id-data tista' tieħu triq oħra. Il-paġna ma tistax tgħid liema.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The availability of {name} was {d} percentage points {word} than that of {other}.": {
+    "value": "Il-livell ta' disponibbiltà ta' {name} kien {d} punti perċentwali {word} minn dak ta' {other}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -32374,6 +32484,11 @@
   },
   "The image shows the top 5 or one repeater's place. The link opens this board.": {
     "value": "L-istampa turi l-aqwa 5 jew il-post ta' repeater wieħed. Il-link tiftaħ din il-klassifika.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The interval comes from its own setting, or from the adverts of the last 7 days. An advert counts when anyone heard it.": {
+    "value": "L-intervall ġej mis-setting tiegħu stess, jew mill-adverts tal-aħħar 7 ijiem. Advert jgħodd meta xi ħadd semgħu.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -37597,6 +37712,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Who hears it directly": {
+    "value": "Min jisimgħu direttament",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who hears the most packets": {
     "value": "Min jisma' l-aktar pakketti",
     "_ai": true,
@@ -40338,6 +40458,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "from which channels": {
+    "value": "minn liema kanali",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "from {from} to {to}": {
     "value": "minn {from} għal {to}",
     "_ai": true,
@@ -40725,6 +40850,11 @@
   },
   "how the network role is calculated": {
     "value": "kif jiġi kkalkulat ir-rwol fin-netwerk",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "how well each observer hears it": {
+    "value": "kemm jisimgħu tajjeb kull observer",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42113,6 +42243,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "of the adverts": {
+    "value": "tal-adverts",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of the adverts heard": {
+    "value": "tal-adverts li nstemgħu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of the repeaters in {country} are at a confirmed spot": {
     "value": "tar-repeaters f'{country} jinsabu f'post ikkonfermat",
     "_ai": true,
@@ -42649,6 +42789,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "per region, per day": {
+    "value": "għal kull reġjun, kuljum",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per repeater, per day": {
     "value": "kull repeater, kull jum",
     "_ai": true,
@@ -42956,6 +43101,11 @@
   },
   "region": {
     "value": "reġjun",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "region unknown": {
+    "value": "reġjun mhux magħruf",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -43419,6 +43569,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "share of its adverts heard": {
+    "value": "sehem tal-adverts tiegħu li nstemgħu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "share of the time it sends itself": {
     "value": "sehem tal-ħin li jibgħat hu stess",
     "_ai": true,
@@ -43639,6 +43794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "temperature": {
+    "value": "temperatura",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "regola tat-test",
     "_ai": true,
@@ -43674,6 +43834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest availability": {
+    "value": "l-ogħla disponibbiltà",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest battery voltage": {
     "value": "l-ogħla vultaġġ tal-batterija",
     "_ai": true,
@@ -43706,6 +43871,11 @@
   },
   "the highest signal strength": {
     "value": "l-ogħla qawwa tas-sinjal",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "the highest temperature": {
+    "value": "l-ogħla temperatura",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -44344,6 +44514,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "what a node measures and reports": {
+    "value": "dak li node ikejjel u jirrapporta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "what gets an answer and what does not": {
     "value": "x'jieħu tweġiba u x'ma jiħux",
     "_ai": true,
@@ -44481,6 +44656,11 @@
   },
   "without a region": {
     "value": "mingħajr reġjun",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "without a repeater in between": {
+    "value": "mingħajr repeater bejniethom",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45784,8 +45964,38 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} relayed messages from 1 channel in these {days} days: {top}.": {
+    "value": "{name} għadda messaġġi minn 1 kanal f'dawn il-{days} jiem: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed messages from {n} channels in these {days} days, most often {top}.": {
+    "value": "{name} għadda messaġġi minn {n} kanali f'dawn il-{days} jiem, l-aktar {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed no messages in these {days} days.": {
+    "value": "{name} ma għadda l-ebda messaġġ f'dawn il-{days} jiem.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed no packets in these {days} days.": {
     "value": "{name} ma għadda l-ebda pakkett f'dawn il-{days} jiem.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed only packets without a region in these {days} days, or of one we do not know.": {
+    "value": "F'dawn il-{days} jiem {name} għadda biss pakketti mingħajr reġjun, jew ta' reġjun li ma nafux.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed packets of 1 region in these {days} days: {top}.": {
+    "value": "{name} għadda pakketti ta' 1 reġjun f'dawn il-{days} jiem: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed packets of {n} regions in these {days} days, most often {top}.": {
+    "value": "{name} għadda pakketti ta' {n} reġjuni f'dawn il-{days} jiem, l-aktar {top}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47244,6 +47454,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} observers heard {name} directly in these {days} days, none of them every day.": {
+    "value": "{n} observers semgħu lil {name} direttament f'dawn il-{days} jiem, ħadd minnhom kuljum.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers heard {name} directly in these {days} days, {all} of them every day.": {
+    "value": "{n} observers semgħu lil {name} direttament f'dawn il-{days} jiem, {all} minnhom kuljum.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers heard {name} in an average hour.": {
     "value": "{n} observers semgħu lil {name} f'siegħa medja.",
     "_ai": true,
@@ -48429,6 +48649,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{top} hears {name} at {v} dB on average, the only observer that hears it directly.": {
+    "value": "{top} jisma' lil {name} b'medja ta' {v} dB, l-uniku observer li jisimgħu direttament.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{top} hears {name} best: {v} dB on average.": {
+    "value": "{top} jisma' lil {name} l-aħjar: medja ta' {v} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{total} neighbours · {queried} queried": {
     "value": "{total} ġirien · {queried} mistoqsija",
     "_ai": true,
@@ -48501,6 +48731,11 @@
   },
   "{version} (build {build})": {
     "value": "{version} (build {build})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{v} of the adverts of {name} were heard.": {
+    "value": "Instemgħu {v} tal-adverts ta' {name}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -48821,6 +49056,11 @@
   },
   "~{n} km": {
     "value": "~{n} km",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "°C": {
+    "value": "°C",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

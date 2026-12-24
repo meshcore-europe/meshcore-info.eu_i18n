@@ -459,6 +459,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 observer heard {name} directly in these {days} days.": {
+    "value": "1 tarkkailija kuuli solmun {name} suoraan näiden {days} päivän aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 observer heard {name} in an average hour.": {
     "value": "1 tarkkailija kuuli solmun {name} keskimääräisen tunnin aikana.",
     "_ai": true,
@@ -2234,6 +2239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Adverts heard, as a share of what its interval says should have come, per day, {from} to {to}.": {
+    "value": "Kuullut ilmoitukset osuutena niistä, joiden olisi sen välin mukaan pitänyt tulla, päivässä, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Adverts heard, per slot": {
     "value": "Kuullut ilmoitukset, jaksoittain",
     "_ai": true,
@@ -3650,6 +3660,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "At {name} it was {d} °C {word} than at {other}.": {
+    "value": "Solmun {name} lämpötila oli {d} °C {word} kuin solmun {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} it was {v} °C on average.": {
+    "value": "Solmun {name} luona oli keskimäärin {v} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "At {name}, all {n} broker links worked every day.": {
     "value": "Kohteessa {name} kaikki {n} broker-yhteyttä toimivat joka päivä.",
     "_ai": true,
@@ -3739,6 +3759,11 @@
     "value": "Automaattivieritys",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Availability": {
+    "value": "Saatavuus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Availability per week": {
     "value": "Saatavuus viikoittain",
@@ -5139,6 +5164,11 @@
     "value": "Maassasi kuullut kanavat",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Channels relayed": {
+    "value": "Välitetyt kanavat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Channels whose messages you can read, heard in this region at any time. Encrypted channels are listed further down.": {
     "value": "Kanavat, joiden viestit voit lukea ja jotka on joskus kuultu tällä alueella. Salatut kanavat ovat listalla alempana.",
@@ -10861,6 +10891,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the paths of floods. A channel we have no key for is shown by its code, such as 0x86.": {
+    "value": "Flood-pakettien reiteistä. Kanava, jonka avainta meillä ei ole, näkyy koodillaan, esimerkiksi 0x86.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the paths of floods. A region with a single packet can be a mistake: the code of a region sometimes fits another name. Kept 90 days.": {
+    "value": "Flood-pakettien reiteistä. Alue, jolla on yksi ainoa paketti, voi olla virhe: alueen koodi sopii joskus toiseen nimeen. Säilytetään 90 päivää.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the power emoji in each node name.": {
     "value": "Perustuu kunkin solmun nimen virtaemojiin.",
     "_ai": true,
@@ -13045,6 +13085,11 @@
     "value": "Niinä {k} tuntina, joina {top}, 1 tarkkailija kuuli solmun {name}, muina tunteina {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, it was {hi} °C at {name}, in the other hours {lo} °C.": {
+    "value": "Niinä {k} tuntina, joina oli {top}, solmun {name} luona oli {hi} °C, muina tunteina {lo} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, the battery of {name} was at {hi} V, in the other hours at {lo} V.": {
     "value": "Niinä {k} tuntina, joina {top}, solmun {name} akun jännite oli {hi} V, muina tunteina {lo} V.",
@@ -18807,6 +18852,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer heard {name} directly in these {days} days.": {
+    "value": "Yksikään tarkkailija ei kuullut solmua {name} suoraan näiden {days} päivän aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No observer heard {name} in these {days} days.": {
     "value": "Yksikään tarkkailija ei kuullut solmua {name} näinä {days} päivänä.",
     "_ai": true,
@@ -21177,6 +21227,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, it was {hi} °C at {name}, on the other days {lo} °C.": {
+    "value": "Niinä {k} päivänä, joina oli {top}, solmun {name} luona oli {hi} °C, muina päivinä {lo} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, observers heard 1 advert of {name} directly a day, on the other days {lo}.": {
     "value": "Niinä {k} päivänä, joina oli {top}, tarkkailijat kuulivat suoraan 1 solmun {name} ilmoituksen päivässä, muina päivinä {lo}.",
     "_ai": true,
@@ -21246,6 +21301,11 @@
     "value": "Niinä {k} päivänä, joina oli {top}, {hi} tarkkailijaa kuuli solmun {name}, muina päivinä {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {hi} of the adverts of {name} were heard, on the other days {lo}.": {
+    "value": "Niinä {k} päivänä, joina oli {top}, solmun {name} ilmoituksista kuultiin {hi}, muina päivinä {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Niinä {k} päivänä, joina oli {top}, {hi} solmun {name} naapureista kuuli myös sen, muina päivinä {lo}.",
@@ -21612,6 +21672,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per observer, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Yksi rivi tarkkailijaa kohti, yksi ruutu päivää kohti ja siinä keskimääräinen SNR, {from}–{to}. Vahvempi väri on parempi signaali.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per observer, one cell per day, {from} to {to}.": {
     "value": "Yksi rivi tarkkailijaa kohden, yksi solu päivää kohden, {from}–{to}.",
     "_ai": true,
@@ -21626,6 +21691,11 @@
     "value": "Yksi rivi pakettityyppiä kohden, yksi solu päivää kohden, {from}–{to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per region, one cell per day, {from} to {to}.": {
+    "value": "Yksi rivi aluetta kohti, yksi ruutu päivää kohti, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One row per repeater, one cell per day, {from} to {to}.": {
     "value": "Yksi rivi toistinta kohden, yksi solu päivää kohden, {from}–{to}.",
@@ -21704,6 +21774,16 @@
   },
   "Only a number, no names. Who changes name counts twice.": {
     "value": "Vain määrä, ei nimiä. Nimensä vaihtava lasketaan kahdesti.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only adverts without a repeater in between.": {
+    "value": "Vain ilmoitukset ilman toistinta välissä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only adverts without a repeater in between. 0 dB is a normal value.": {
+    "value": "Vain ilmoitukset ilman toistinta välissä. 0 dB on tavallinen arvo.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -26447,6 +26527,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported by the node itself in a channel message. Only nodes with a sensor that report this way, and only when one node has that name.": {
+    "value": "Solmu ilmoittaa sen itse kanavaviestissä. Vain anturilla varustetut solmut, jotka ilmoittavat näin, ja vain kun nimi on yhdellä ainoalla solmulla.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Reported by {n} ({pct}%) of the fleet’s observers.": {
     "value": "Raportoinut {n} ({pct}%) verkon tarkkailijoista.",
     "_ai": true,
@@ -27261,6 +27346,11 @@
     "value": "SNR naapureittain ajan mittaan",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR per observer": {
+    "value": "SNR tarkkailijoittain",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR trend": {
     "value": "SNR-trendi",
@@ -31337,6 +31427,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Temperature": {
+    "value": "Lämpötila",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Temperature (as reported)": {
     "value": "Lämpötila (ilmoitettu)",
     "_ai": true,
@@ -31351,6 +31446,16 @@
     "value": "Lämpötila lähettäjän ilmoittamana. Min {min} °C, max {max} °C.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Temperature it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Lämpötila, jonka solmu itse ilmoittaa kanavalla, päivän keskiarvo, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Temperature it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Lämpötila, jonka solmu itse ilmoittaa kanavalla, tunnin keskiarvo, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Terrain": {
     "value": "Maasto",
@@ -31826,6 +31931,11 @@
     "value": "Pyytävä toistin suunnitteli tämän reitin pyynnöilleen. Data voi kulkea toista tietä. Sivu ei voi tietää, kumpaa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The availability of {name} was {d} percentage points {word} than that of {other}.": {
+    "value": "Solmun {name} saatavuus oli {d} prosenttiyksikköä {word} kuin solmun {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The average observer hears a noise floor of {avg}; the noisiest sits at {worst}.": {
     "value": "Keskimääräinen tarkkailija kuulee kohinatason {avg}. Kohinaisin on tasolla {worst}.",
@@ -32381,6 +32491,11 @@
     "value": "Kuvassa näkyy kärki-5 tai yhden toistimen sija. Linkki avaa tämän taulukon.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The interval comes from its own setting, or from the adverts of the last 7 days. An advert counts when anyone heard it.": {
+    "value": "Väli tulee solmun omasta asetuksesta tai viimeisten 7 päivän ilmoituksista. Ilmoitus lasketaan, kun joku kuuli sen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The key of any #channel": {
     "value": "Minkä tahansa #kanavan avain",
@@ -37602,6 +37717,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Who hears it directly": {
+    "value": "Kuka kuulee sen suoraan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who hears the most packets": {
     "value": "Kuka kuulee eniten paketteja",
     "_ai": true,
@@ -40343,6 +40463,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "from which channels": {
+    "value": "miltä kanavilta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "from {from} to {to}": {
     "value": "versiosta {from} versioon {to}",
     "_ai": true,
@@ -40732,6 +40857,11 @@
     "value": "miten verkkorooli lasketaan",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "how well each observer hears it": {
+    "value": "kuinka hyvin kukin tarkkailija kuulee sen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "how well it hears each neighbour": {
     "value": "kuinka hyvin se kuulee kunkin naapurin",
@@ -42118,6 +42248,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of the adverts": {
+    "value": "ilmoituksista",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of the adverts heard": {
+    "value": "ilmoituksista kuultu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of the repeaters in {country} are at a confirmed spot": {
     "value": "maan {country} toistimista on vahvistetussa paikassa",
     "_ai": true,
@@ -42654,6 +42794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "per region, per day": {
+    "value": "alueittain, päivässä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per repeater, per day": {
     "value": "toistimittain, päivittäin",
     "_ai": true,
@@ -42963,6 +43108,11 @@
     "value": "alue",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "region unknown": {
+    "value": "alue tuntematon",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "regions": {
     "value": "aluetta",
@@ -43424,6 +43574,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "share of its adverts heard": {
+    "value": "kuinka suuri osa sen ilmoituksista kuultiin",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "share of the time it sends itself": {
     "value": "osuus ajasta, jolloin se itse lähettää",
     "_ai": true,
@@ -43644,6 +43799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "temperature": {
+    "value": "lämpötila",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "tekstisääntö",
     "_ai": true,
@@ -43679,6 +43839,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the highest availability": {
+    "value": "korkein saatavuus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest battery voltage": {
     "value": "korkein akun jännite",
     "_ai": true,
@@ -43713,6 +43878,11 @@
     "value": "korkein signaalinvoimakkuus",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the highest temperature": {
+    "value": "korkein lämpötila",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the highest two-way share": {
     "value": "suurin kaksisuuntainen osuus",
@@ -44349,6 +44519,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "what a node measures and reports": {
+    "value": "mitä solmu mittaa ja ilmoittaa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "what gets an answer and what does not": {
     "value": "mikä saa vastauksen ja mikä ei",
     "_ai": true,
@@ -44488,6 +44663,11 @@
     "value": "ilman aluetta",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "without a repeater in between": {
+    "value": "ilman toistinta välissä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "worked out from paths": {
     "value": "laskettu reiteistä",
@@ -45789,10 +45969,40 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} relayed messages from 1 channel in these {days} days: {top}.": {
+    "value": "{name} välitti näiden {days} päivän aikana viestejä 1 kanavalta: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed messages from {n} channels in these {days} days, most often {top}.": {
+    "value": "{name} välitti näiden {days} päivän aikana viestejä {n} kanavalta, useimmin {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed no messages in these {days} days.": {
+    "value": "{name} ei välittänyt yhtään viestiä näiden {days} päivän aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed no packets in these {days} days.": {
     "value": "{name} ei välittänyt näinä {days} päivänä yhtään pakettia.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} relayed only packets without a region in these {days} days, or of one we do not know.": {
+    "value": "{name} välitti näiden {days} päivän aikana vain paketteja, joilla ei ole aluetta tai joiden aluetta emme tunne.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed packets of 1 region in these {days} days: {top}.": {
+    "value": "{name} välitti näiden {days} päivän aikana paketteja 1 alueelta: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed packets of {n} regions in these {days} days, most often {top}.": {
+    "value": "{name} välitti näiden {days} päivän aikana paketteja {n} alueelta, useimmin {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} relayed {d} {word} packets a day than {other}.": {
     "value": "{name} välitti päivässä {d} pakettia {word} kuin {other}.",
@@ -47249,6 +47459,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers heard {name} directly in these {days} days, none of them every day.": {
+    "value": "{n} tarkkailijaa kuuli solmun {name} suoraan näiden {days} päivän aikana, yksikään niistä ei joka päivä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers heard {name} directly in these {days} days, {all} of them every day.": {
+    "value": "{n} tarkkailijaa kuuli solmun {name} suoraan näiden {days} päivän aikana, niistä {all} joka päivä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers heard {name} in an average hour.": {
     "value": "{n} tarkkailijaa kuuli solmun {name} keskimääräisen tunnin aikana.",
     "_ai": true,
@@ -48434,6 +48654,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{top} hears {name} at {v} dB on average, the only observer that hears it directly.": {
+    "value": "{top} kuulee solmun {name} keskimäärin tasolla {v} dB. Se on ainoa tarkkailija, joka kuulee sen suoraan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{top} hears {name} best: {v} dB on average.": {
+    "value": "{top} kuulee solmun {name} parhaiten: keskimäärin {v} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{total} neighbours · {queried} queried": {
     "value": "{total} naapuria · {queried} kysytty",
     "_ai": true,
@@ -48508,6 +48738,11 @@
     "value": "{version} (build {build})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{v} of the adverts of {name} were heard.": {
+    "value": "Solmun {name} ilmoituksista kuultiin {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{v} on average": {
     "value": "keskimäärin {v}",
@@ -48828,6 +49063,11 @@
     "value": "~{n} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "°C": {
+    "value": "°C",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "± {m} m": {
     "value": "± {m} m",

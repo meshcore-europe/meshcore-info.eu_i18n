@@ -459,6 +459,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 observer heard {name} directly in these {days} days.": {
+    "value": "Šajās {days} dienās {name} tieši dzirdēja 1 novērotājs.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 observer heard {name} in an average hour.": {
     "value": "1 novērotājs vidējā stundā dzirdēja {name}.",
     "_ai": true,
@@ -2234,6 +2239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Adverts heard, as a share of what its interval says should have come, per day, {from} to {to}.": {
+    "value": "Dzirdētie adverti kā daļa no tiem, kam pēc tā intervāla bija jāpienāk, dienā, no {from} līdz {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Adverts heard, per slot": {
     "value": "Dzirdētie advert pa laika posmiem",
     "_ai": true,
@@ -3650,6 +3660,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "At {name} it was {d} °C {word} than at {other}.": {
+    "value": "{name} rādītājs bija par {d} °C {word} nekā {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} it was {v} °C on average.": {
+    "value": "Pie {name} vidēji bija {v} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "At {name}, all {n} broker links worked every day.": {
     "value": "{name} visi {n} brokera savienojumi darbojās katru dienu.",
     "_ai": true,
@@ -3739,6 +3759,11 @@
     "value": "Automātiskā ritināšana",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Availability": {
+    "value": "Pieejamība",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Availability per week": {
     "value": "Pieejamība pa nedēļām",
@@ -5139,6 +5164,11 @@
     "value": "Tavā valstī dzirdētie kanāli",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Channels relayed": {
+    "value": "Pārsūtītie kanāli",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Channels whose messages you can read, heard in this region at any time. Encrypted channels are listed further down.": {
     "value": "Kanāli, kuru ziņas tu vari lasīt, jebkad dzirdēti šajā reģionā. Šifrētie kanāli ir sarakstā zemāk.",
@@ -10861,6 +10891,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the paths of floods. A channel we have no key for is shown by its code, such as 0x86.": {
+    "value": "No flood pakešu ceļiem. Kanālu, kura atslēgas mums nav, rāda ar tā kodu, piemēram, 0x86.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the paths of floods. A region with a single packet can be a mistake: the code of a region sometimes fits another name. Kept 90 days.": {
+    "value": "No flood pakešu ceļiem. Reģions ar vienu vienīgu paketi var būt kļūda: reģiona kods reizēm atbilst citam nosaukumam. Glabā 90 dienas.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the power emoji in each node name.": {
     "value": "Pēc barošanas emocijzīmes katra mezgla nosaukumā.",
     "_ai": true,
@@ -13045,6 +13085,11 @@
     "value": "{k} stundās ar {top} {name} dzirdēja 1 novērotājs, pārējās stundās {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, it was {hi} °C at {name}, in the other hours {lo} °C.": {
+    "value": "{k} stundās ar {top} pie {name} bija {hi} °C, pārējās stundās {lo} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, the battery of {name} was at {hi} V, in the other hours at {lo} V.": {
     "value": "{k} stundās ar {top} {name} akumulatora spriegums bija {hi} V, pārējās stundās {lo} V.",
@@ -18807,6 +18852,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer heard {name} directly in these {days} days.": {
+    "value": "Šajās {days} dienās neviens novērotājs tieši nedzirdēja {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No observer heard {name} in these {days} days.": {
     "value": "Šajās {days} dienās neviens novērotājs nedzirdēja {name}.",
     "_ai": true,
@@ -21177,6 +21227,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, it was {hi} °C at {name}, on the other days {lo} °C.": {
+    "value": "{k} dienās ar {top} pie {name} bija {hi} °C, pārējās dienās {lo} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, observers heard 1 advert of {name} directly a day, on the other days {lo}.": {
     "value": "{k} dienās ar {top} novērotāji dienā tieši dzirdēja 1 {name} advertu, pārējās dienās {lo}.",
     "_ai": true,
@@ -21246,6 +21301,11 @@
     "value": "{k} dienās ar {top} {name} dzirdēja {hi} novērotāji, pārējās dienās {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {hi} of the adverts of {name} were heard, on the other days {lo}.": {
+    "value": "{k} dienās ar {top} dzirdēja {hi} no {name} advertiem, pārējās dienās {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "{k} dienās ar {top} {hi} no {name} kaimiņiem arī to dzirdēja, pārējās dienās {lo}.",
@@ -21612,6 +21672,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per observer, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Viena rinda katram novērotājam, viens lauciņš dienā ar vidējo SNR, no {from} līdz {to}. Spēcīgāka krāsa nozīmē labāku signālu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per observer, one cell per day, {from} to {to}.": {
     "value": "Viena rinda katram novērotājam, viena šūna katrai dienai, no {from} līdz {to}.",
     "_ai": true,
@@ -21626,6 +21691,11 @@
     "value": "Viena rinda katram paketes tipam, viena šūna katrai dienai, no {from} līdz {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per region, one cell per day, {from} to {to}.": {
+    "value": "Viena rinda katram reģionam, viens lauciņš dienā, no {from} līdz {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One row per repeater, one cell per day, {from} to {to}.": {
     "value": "Viena rinda katram retranslatoram, viena šūna katrai dienai, no {from} līdz {to}.",
@@ -21704,6 +21774,16 @@
   },
   "Only a number, no names. Who changes name counts twice.": {
     "value": "Tikai skaits, bez vārdiem. Kas maina vārdu, tiek skaitīts divreiz.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only adverts without a repeater in between.": {
+    "value": "Tikai adverti bez retranslatora pa vidu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only adverts without a repeater in between. 0 dB is a normal value.": {
+    "value": "Tikai adverti bez retranslatora pa vidu. 0 dB ir parasta vērtība.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -26447,6 +26527,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported by the node itself in a channel message. Only nodes with a sensor that report this way, and only when one node has that name.": {
+    "value": "Ziņo pats mezgls kanāla ziņā. Tikai mezgli ar sensoru, kas ziņo šādi, un tikai tad, ja šis nosaukums ir vienam vienīgam mezglam.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Reported by {n} ({pct}%) of the fleet’s observers.": {
     "value": "Ziņo {n} ({pct}%) no tīkla novērotājiem.",
     "_ai": true,
@@ -27261,6 +27346,11 @@
     "value": "SNR katram kaimiņam laika gaitā",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR per observer": {
+    "value": "SNR pa novērotājiem",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR trend": {
     "value": "SNR tendence",
@@ -31337,6 +31427,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Temperature": {
+    "value": "Temperatūra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Temperature (as reported)": {
     "value": "Temperatūra (kā ziņots)",
     "_ai": true,
@@ -31351,6 +31446,16 @@
     "value": "Temperatūra, kā to ziņo sūtītājs. Min {min} °C, maks {max} °C.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Temperature it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Temperatūra, ko mezgls pats ziņo kanālā, vidēji dienā, no {from} līdz {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Temperature it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Temperatūra, ko mezgls pats ziņo kanālā, vidēji stundā, no {from} līdz {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Terrain": {
     "value": "Reljefs",
@@ -31826,6 +31931,11 @@
     "value": "Jautātājs retranslators plānoja šo ceļu saviem pieprasījumiem. Dati var iet citu ceļu. Lapa nevar noteikt, kuru.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The availability of {name} was {d} percentage points {word} than that of {other}.": {
+    "value": "{name} pieejamības līmenis bija par {d} procentpunktiem {word} nekā {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The average observer hears a noise floor of {avg}; the noisiest sits at {worst}.": {
     "value": "Vidējais novērotājs dzird trokšņa līmeni {avg}. Trokšņainākais ir pie {worst}.",
@@ -32381,6 +32491,11 @@
     "value": "Attēlā redzams top 5 vai viena retranslatora vieta. Saite atver šo tabulu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The interval comes from its own setting, or from the adverts of the last 7 days. An advert counts when anyone heard it.": {
+    "value": "Intervāls ņemts no tā paša iestatījuma vai no pēdējo 7 dienu advertiem. Advertu skaita, ja kāds to dzirdēja.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The key of any #channel": {
     "value": "Jebkura #kanāla atslēga",
@@ -37602,6 +37717,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Who hears it directly": {
+    "value": "Kas to dzird tieši",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who hears the most packets": {
     "value": "Kas dzird visvairāk pakešu",
     "_ai": true,
@@ -40343,6 +40463,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "from which channels": {
+    "value": "no kuriem kanāliem",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "from {from} to {to}": {
     "value": "no {from} uz {to}",
     "_ai": true,
@@ -40732,6 +40857,11 @@
     "value": "kā aprēķina lomu tīklā",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "how well each observer hears it": {
+    "value": "cik labi to dzird katrs novērotājs",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "how well it hears each neighbour": {
     "value": "cik labi tas dzird katru kaimiņu",
@@ -42118,6 +42248,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of the adverts": {
+    "value": "no advertiem",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of the adverts heard": {
+    "value": "no advertiem dzirdēja",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of the repeaters in {country} are at a confirmed spot": {
     "value": "no retranslatoriem valstī {country} ir apstiprinātā vietā",
     "_ai": true,
@@ -42654,6 +42794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "per region, per day": {
+    "value": "pa reģioniem, dienā",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per repeater, per day": {
     "value": "uz retranslatoru, dienā",
     "_ai": true,
@@ -42963,6 +43108,11 @@
     "value": "reģions",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "region unknown": {
+    "value": "reģions nezināms",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "regions": {
     "value": "reģioni",
@@ -43424,6 +43574,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "share of its adverts heard": {
+    "value": "cik no tā advertiem dzirdēja",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "share of the time it sends itself": {
     "value": "laika daļa, kad tas pats raida",
     "_ai": true,
@@ -43644,6 +43799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "temperature": {
+    "value": "temperatūra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "teksta noteikums",
     "_ai": true,
@@ -43679,6 +43839,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the highest availability": {
+    "value": "augstākā pieejamība",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest battery voltage": {
     "value": "visaugstāko akumulatora spriegumu",
     "_ai": true,
@@ -43713,6 +43878,11 @@
     "value": "visaugstāko signāla stiprumu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the highest temperature": {
+    "value": "augstākā temperatūra",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the highest two-way share": {
     "value": "vislielāko divvirzienu daļu",
@@ -44349,6 +44519,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "what a node measures and reports": {
+    "value": "ko mezgls mēra un ziņo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "what gets an answer and what does not": {
     "value": "kas saņem atbildi un kas nesaņem",
     "_ai": true,
@@ -44488,6 +44663,11 @@
     "value": "bez reģiona",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "without a repeater in between": {
+    "value": "bez retranslatora pa vidu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "worked out from paths": {
     "value": "aprēķināts no ceļiem",
@@ -45789,10 +45969,40 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} relayed messages from 1 channel in these {days} days: {top}.": {
+    "value": "{name} šajās {days} dienās pārsūtīja ziņas no 1 kanāla: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed messages from {n} channels in these {days} days, most often {top}.": {
+    "value": "Kanālu skaits, kuru ziņas {name} pārsūtīja šajās {days} dienās: {n}, visbiežāk {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed no messages in these {days} days.": {
+    "value": "{name} šajās {days} dienās nepārsūtīja nevienu ziņu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed no packets in these {days} days.": {
     "value": "{name} šajās {days} dienās nepārsūtīja nevienu paketi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} relayed only packets without a region in these {days} days, or of one we do not know.": {
+    "value": "{name} šajās {days} dienās pārsūtīja tikai paketes bez reģiona vai no reģiona, ko nepazīstam.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed packets of 1 region in these {days} days: {top}.": {
+    "value": "{name} šajās {days} dienās pārsūtīja paketes no 1 reģiona: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed packets of {n} regions in these {days} days, most often {top}.": {
+    "value": "Reģionu skaits, kuru paketes {name} pārsūtīja šajās {days} dienās: {n}, visbiežāk {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} relayed {d} {word} packets a day than {other}.": {
     "value": "{name} dienā pārsūtīja par {d} paketēm {word} nekā {other}.",
@@ -47249,6 +47459,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers heard {name} directly in these {days} days, none of them every day.": {
+    "value": "Novērotāju skaits, kas šajās {days} dienās tieši dzirdēja {name}: {n}, neviens no tiem katru dienu.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers heard {name} directly in these {days} days, {all} of them every day.": {
+    "value": "Novērotāju skaits, kas šajās {days} dienās tieši dzirdēja {name}: {n}, no tiem katru dienu {all}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers heard {name} in an average hour.": {
     "value": "{n} novērotāji vidējā stundā dzirdēja {name}.",
     "_ai": true,
@@ -48434,6 +48654,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{top} hears {name} at {v} dB on average, the only observer that hears it directly.": {
+    "value": "{top} dzird {name} ar vidēji {v} dB. Tas ir vienīgais novērotājs, kas to dzird tieši.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{top} hears {name} best: {v} dB on average.": {
+    "value": "{top} vislabāk dzird {name}: vidēji {v} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{total} neighbours · {queried} queried": {
     "value": "{total} kaimiņi · {queried} vaicāti",
     "_ai": true,
@@ -48508,6 +48738,11 @@
     "value": "{version} (būvējums {build})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{v} of the adverts of {name} were heard.": {
+    "value": "Dzirdēja {v} no {name} advertiem.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{v} on average": {
     "value": "{v} vidēji",
@@ -48828,6 +49063,11 @@
     "value": "~{n} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "°C": {
+    "value": "°C",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "± {m} m": {
     "value": "± {m} m",
