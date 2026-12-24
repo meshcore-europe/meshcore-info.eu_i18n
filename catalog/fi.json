@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Vastaukseton testi on silti voinut päästä perille: yksikään tarkkailija ei kuullut sen palaavan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Paksumpi viiva tarkoittaa enemmän vastaanottoja.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Windows- ja Linux-työkalu, joka yhdistyy companion-radioosi ja näyttää, kuinka paljon liikennettä lähelläsi olevat toistimet välittävät alueittain, viestityypeittäin ja kanavittain. Se löytää myös silmukoivat paketit ja piirtää reitit kartalle. Pakettitiedot pysyvät tietokoneellasi. Ilmainen yksityiseen, ei-kaupalliseen käyttöön.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Trace on testipaketti. Jokainen reitin toistin merkitsee, kuinka voimakkaasti se kuuli edellisen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Viritetty antenni ja lyhyt kaapeli tuovat enemmän kantamaa kuin lisäteho. Tarkista companion-laitteesi antenni sekä valitse, kytke ja asenna antenni toistimelle.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "Kaikki tämän solmun tracet →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Kaikki tyypit",
     "_ai": true,
@@ -2939,6 +2954,11 @@
     "value": "Tarkkailija saa sivun heti, kun se lähettää dataa, mutta sen solmusivu ilmestyy vasta, kun kuulemme sen lähettämän ilmoituksen. Ilmoitus on viesti, jolla solmu kertoo olevansa olemassa. Lähetä solmusta flood-ilmoitus ja tarkista tilanne muutaman minuutin päästä.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Tarkkailija kuuli tracen reitin viimeisen toistimen jälkeen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "Tarkkailija kuulee paketin radiossa.",
@@ -8388,6 +8408,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Jokainen palkki on yksi testi, vanhasta uuteen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Jokainen palkki on yksi testi, vanhasta uuteen: viimeiset {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Jokainen taulu laskee yhtä mittaria. Toistimen kokonaissija on sen sijojen keskiarvo muilla toistintauluilla. Saman numeron rivit jakavat sijan.",
     "_ai": true,
@@ -12593,6 +12623,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Kuinka voimakkaasti {to} kuuli lähettäjän.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Kuinka voimakkaasti {to} kuuli tämän: {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Miten paketti nimeää lähettäjänsä. 1 byte on lähettäjän avaimen ensimmäinen tavu, Key on koko julkinen avain. Voit yhdistellä vapaasti.",
     "_ai": true,
@@ -16124,6 +16164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "Traceilla mitattu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Mitattu, ei kuultu",
     "_ai": true,
@@ -18880,10 +18925,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Ei tämän tracen paketteja aikavälillä",
+    "value": "Ei tämän tracen paketteja viimeisten 14 päivän ajalta",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Tällä aikavälillä ei kuultu paketteja ilman reittiä",
@@ -19419,6 +19463,11 @@
     "value": "Tässä ikkunassa ei ole aikajanaa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "Ei traceja tällä aikavälillä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "Tässä ikkunassa ei ole transport-reititettyjä viestejä.",
@@ -21611,10 +21660,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Yksi rivi tracea kohden, päivittyy 30 s välein.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Yksi sekunti näyttää {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Yksi trace viimeisten 90 päivän ajalta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "Jokaisen tarkkailijan yksi arvo rinnakkain",
@@ -23740,6 +23799,11 @@
     "value": "Valitse suurempi alue kohdasta Lisää suodattimia tai toinen mittari.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Valitse pidempi aikaväli tai toinen paikka yläpalkista.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "Valitse nimi ja osoite. Aloitat konsolissasi, ja kävijät näkevät sivustosi vasta, kun julkaiset sen.",
@@ -31326,6 +31390,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "Testatut yhteydet",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Testataan. Tämä kestää enintään 15 sekuntia.",
     "_ai": true,
@@ -32501,6 +32570,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "{n} arvon mediaani.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Mesh",
     "_ai": true,
@@ -32636,6 +32710,11 @@
     "value": "Tämän aikaikkunan uusimmat kehykset koottuina sarjoiksi: saman lajin, saman lähettäjän ja saman lohkon kehykset. Avaa sarja nähdäksesi sen kehykset. Avaa kehys nähdäksesi, kuka sen kuuli.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Uusin arvo. Kun arvoja on vähintään 3, tässä on mediaani.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "Seuraava tapaaminen on {date}: {name}.",
@@ -33427,6 +33506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Avaimen alku. Siihen ei sovi tasan yksi toistin, joten nimeä ei ole.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Tila seuraa suodatintasi, kun raportti sen sallii. Muuten se laskee koko meshin. Joillakin raporteilla on oma ajanjaksonsa. ”näkymä” tarkoittaa, ettei raportti anna lukua. ”liian vähän dataa” tarkoittaa, että täällä kuultiin liian vähän arvioinnin tueksi.",
     "_ai": true,
@@ -33526,6 +33610,11 @@
     "value": "5 parasta",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Trace on silti voinut päästä perille: yksikään tarkkailija ei kuullut sen palaavan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Solmun {name} kaksisuuntainen osuus oli {d} prosenttiyksikköä {word} kuin solmun {other}.",
@@ -33781,6 +33870,11 @@
     "value": "Nämä pyynnöt eivät nimenneet toimittajaa, joten ne eivät kuulu mihinkään yhteyteen.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Nämä tracet jatkoivat toisen toistimen kautta, joten ne eivät palanneet suoraan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "He kantavat koko tuotantosivuston. Ja kiitos, pilovali, että isännöit palvelinta, jolla testaamme kaiken ensin. Ilman näitä kahta tätä sivustoa ei olisi.",
@@ -34397,6 +34491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "Tämä trace ei ole täällä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Tämä näkymä on suunniteltu, mutta sitä ei ole vielä tehty.",
     "_ai": true,
@@ -34947,10 +35046,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Jäljitykset",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Tracet säilyvät 90 päivää. Tyhjennä suodatin, niin näet uusimmat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "Jäljitetään reittiä...",
@@ -39442,6 +39551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "paluu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "paluu {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "akku",
     "_ai": true,
@@ -39594,6 +39713,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "tavua",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "palasi",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40662,6 +40786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "kuinka voimakkaasti ne kuulevat toisensa, traceilla mitattu, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "miten verkko kasvaa",
     "_ai": true,
@@ -41561,6 +41690,11 @@
     "value": "ei vastausta",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "no answer heard": {
+    "value": "vastausta ei kuultu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "ei omaa aluetta",
@@ -43198,6 +43332,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "reittiä ei voi lukea",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "reittiä",
     "_ai": true,
@@ -43613,6 +43752,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "testattu yhteen suuntaan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "tekstisääntö",
     "_ai": true,
@@ -43940,6 +44084,21 @@
   },
   "the {n} with the most": {
     "value": "ne {n}, joilla on eniten",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "meno",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "meno {there} · paluu {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "meno {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47377,6 +47536,11 @@
     "value": "{n}/{m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "{n}/{m} palasi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} / {total}",

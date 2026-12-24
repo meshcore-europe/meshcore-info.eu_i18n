@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "En test uten svar kan ha kommet fram likevel: ingen observatør hørte den komme tilbake.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "En tykkere linje betyr flere mottak.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Et verktøy for Windows og Linux som kobler seg til companion-radioen din og viser hvilke repeatere nær deg som har hvor mye trafikk, etter region, meldingstype og kanal. Det finner også pakker som går i sløyfe, og tegner ruter på et kart. Pakkedataene blir på datamaskinen din. Gratis for privat, ikke-kommersiell bruk.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "En trace er en testpakke. Hver repeater på ruten noterer hvor sterkt den hørte den forrige.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "En avstemt antenne og en kort kabel gir mer rekkevidde enn ekstra effekt. Sjekk antennen på companion-enheten din, og velg, koble til og monter en til en repeater.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "Alle traces for denne noden →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Alle typer",
     "_ai": true,
@@ -2939,6 +2954,11 @@
     "value": "En observatør får en side så snart den laster opp, men nodesiden dukker først opp når vi hører en advert den har sendt. En advert er meldingen en node sender for å si at den finnes. Send en flood-advert fra noden og sjekk igjen om noen minutter.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "En observatør hørte tracen etter den siste repeateren på ruten.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "En observatør hører en pakke på radioen.",
@@ -8388,6 +8408,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Hver blokk er en test, fra gammel til ny.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Hver blokk er en test, fra gammel til ny: de siste {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Hver liste teller ett mål. Totalplassen til en repeater er gjennomsnittet av plassene den har på de andre repeaterlistene. Rader med samme tall deler plass.",
     "_ai": true,
@@ -12593,6 +12623,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Hvor sterkt {to} hørte avsenderen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Hvor sterkt {to} hørte {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Hvordan pakken navngir avsenderen. 1 byte er første byte av avsenderens nøkkel, Nøkkel er hele den offentlige nøkkelen. Kombiner fritt.",
     "_ai": true,
@@ -16124,6 +16164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "Målt med traces",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Målt, ikke hørt",
     "_ai": true,
@@ -18880,10 +18925,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Ingen pakker for denne tracen i tidsvinduet",
+    "value": "Ingen pakker for denne tracen de siste 14 dagene",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Ingen pakker hørt uten sti i dette tidsvinduet",
@@ -19419,6 +19463,11 @@
     "value": "Ingen tidslinje i dette vinduet.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "Ingen traces i denne perioden",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "Ingen transportrutede meldinger i dette vinduet.",
@@ -21611,10 +21660,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "En rad per trace, oppdateres hvert 30. s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Ett sekund viser {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "En enkelt trace, fra de siste 90 dagene.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "Én verdi fra hver observatør, side om side",
@@ -23740,6 +23799,11 @@
     "value": "Velg et større område under Flere filtre, eller en annen måleverdi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Velg en lengre periode eller et annet sted i topplinjen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "Velg et navn og en adresse. Du starter i konsollen din, og besøkende ser nettstedet først når du publiserer det.",
@@ -31326,6 +31390,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "Testede lenker",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Tester. Dette tar maks 15 sekunder.",
     "_ai": true,
@@ -32501,6 +32570,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "Medianen av {n} verdier.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Meshen",
     "_ai": true,
@@ -32636,6 +32710,11 @@
     "value": "De nyeste rammene i dette tidsvinduet, samlet i serier: rammer av samme type, fra samme avsender og for samme blokk. Åpne en serie for å se rammene, og åpne en ramme for å se hvem som hørte den.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Den nyeste verdien. Fra 3 verdier og oppover vises medianen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "Neste treff er {date}: {name}.",
@@ -33427,6 +33506,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Starten på en nøkkel. Ingen repeater passer alene, så den har ikke noe navn.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Statusen følger filteret ditt der rapporten kan, ellers teller den hele meshet. Noen rapporter har en egen periode. «vis» betyr at denne rapporten ikke gir noe tall. «for lite data» betyr at for lite ble hørt her til å vurdere.",
     "_ai": true,
@@ -33526,6 +33610,11 @@
     "value": "Topp 5",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Tracen kan ha kommet fram likevel: ingen observatør hørte den komme tilbake.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Toveisandelen til {name} var {d} prosentpoeng {word} enn andelen til {other}.",
@@ -33781,6 +33870,11 @@
     "value": "Disse forespørslene nevnte ingen leverandør, så de hører ikke til noen forbindelse.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Disse tracene gikk videre via en annen repeater, så de kom ikke rett tilbake.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "De bærer hele produksjonsnettstedet. Og takk, pilovali, for at du drifter serveren vi tester alt på først. Uten disse to ville ikke dette nettstedet finnes.",
@@ -34397,6 +34491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "Denne tracen er ikke her",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Denne visningen er planlagt og ikke bygget ennå.",
     "_ai": true,
@@ -34947,10 +35046,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Sporinger",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Traces blir lagret i 90 dager. Fjern filteret for å se de nyeste.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "Sporer rute...",
@@ -39442,6 +39551,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "tilbake",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "tilbake {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "batteri",
     "_ai": true,
@@ -39594,6 +39713,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "byte",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "kom tilbake",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40662,6 +40786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "hvor sterkt de hører hverandre, målt med traces, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "hvordan nettverket vokser",
     "_ai": true,
@@ -41561,6 +41690,11 @@
     "value": "ingen svar",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "no answer heard": {
+    "value": "ingen svar hørt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "ikke noe eget område",
@@ -43198,6 +43332,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "ruten kan ikke leses",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "ruter",
     "_ai": true,
@@ -43613,6 +43752,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "testet én vei",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "tekstregel",
     "_ai": true,
@@ -43940,6 +44084,21 @@
   },
   "the {n} with the most": {
     "value": "de {n} med mest",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "fram",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "fram {there} · tilbake {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "fram {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47377,6 +47536,11 @@
     "value": "{n} av {m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "{n} av {m} kom tilbake",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} av {total}",

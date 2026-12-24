@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "ربما وصل اختبار بلا رد رغم ذلك: لم يسمعه أي مراقب وهو يعود.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "الخط الأثخن يعني استقبالات أكثر.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "أداة لنظامي Windows وLinux تتصل بجهازك المرافق وتعرض حجم الحركة التي ينقلها كل مكرّر قريب منك، حسب المنطقة ونوع الرسالة والقناة. وتعثر أيضًا على الحزم التي تدور في حلقة وترسم المسارات على خريطة. تبقى بيانات الحزم على حاسوبك. مجانية للاستخدام الشخصي غير التجاري.",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "التتبع حزمة اختبار. يسجّل كل مكرّر في مساره مدى قوة سماعه للمكرّر السابق.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "الهوائي المضبوط والكابل القصير يزيدان المدى أكثر من زيادة القدرة. افحص هوائي جهازك المرافق، واختر هوائيًا للمكرّر ووصّله وثبّته.",
@@ -2735,6 +2745,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All traces of this node →": {
+    "value": "كل تتبعات هذه العقدة ←",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "كل الأنواع",
     "_ai": true,
@@ -2949,6 +2964,11 @@
     "value": "يحصل المراقب على صفحة بمجرد أن يرفع البيانات، لكن صفحة عقدته لا تظهر إلا بعد أن نسمع إشعارًا أرسلته. الإشعار هو الرسالة التي ترسلها العقدة لتعلن وجودها. أرسل إشعار flood من العقدة وعد بعد بضع دقائق.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "سمع مراقبٌ التتبع بعد آخر مكرّر في مساره.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "An observer hears a packet on the radio.": {
     "value": "يسمع مراقب حزمة عبر الراديو.",
@@ -8422,6 +8442,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each block is a test, from old to new.": {
+    "value": "كل مربع اختبار، من الأقدم إلى الأحدث.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "كل مربع اختبار، من الأقدم إلى الأحدث: آخر {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "كل لوحة تعدّ مقياسًا واحدًا. المرتبة الإجمالية للمكرّر هي متوسط مراتبه في لوحات المكرّرات الأخرى. الصفوف ذات الرقم نفسه تتشارك المرتبة.",
     "_ai": true,
@@ -12632,6 +12662,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "مدى قوة سماع {to} للمرسِل.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "مدى قوة سماع {to} لـ {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "كيف تسمّي الحزمة مرسلها. 1 بايت هو أول بايت من مفتاح المرسل، والمفتاح هو المفتاح العام كاملًا. اجمع أيّها شئت.",
     "_ai": true,
@@ -16188,6 +16228,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured with traces": {
+    "value": "قيس بالتتبعات",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "مقيس، لم يُسمع",
     "_ai": true,
@@ -18944,10 +18989,9 @@
     "_seeded": "2026-12-23"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "لا توجد حزم لهذا التتبع في الفترة المعروضة",
+    "value": "لا توجد حزم لهذا التتبع في آخر 14 يومًا",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "لا توجد حزم سُمعت بلا مسار في هذه النافذة الزمنية",
@@ -19483,6 +19527,11 @@
     "value": "لا يوجد خط زمني في هذه الفترة.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No traces in this period": {
+    "value": "لا توجد تتبعات في هذه الفترة",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "No transport-routed messages in this window.": {
     "value": "لا توجد رسائل موجَّهة عبر النقل في هذه الفترة.",
@@ -21675,10 +21724,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "صف لكل تتبع، يتحدّث كل 30 s.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "تعرض الثانية الواحدة {amount}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "تتبع واحد، من آخر 90 يومًا.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One value of every observer, side by side": {
     "value": "قيمة واحدة لكل مراقب، جنبًا إلى جنب",
@@ -23809,6 +23868,11 @@
     "value": "اختر منطقة أكبر في المزيد من عوامل التصفية، أو مقياسًا آخر.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "اختر فترة أطول أو مكانًا آخر في الشريط العلوي.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Pick a name and an address. You start in your console, and visitors see your site only after you publish it.": {
     "value": "اختر اسمًا وعنوانًا. تبدأ في لوحة التحكم، ولا يرى الزوار موقعك إلا بعد أن تنشره.",
@@ -31430,6 +31494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Tested links": {
+    "value": "وصلات مختبرة",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "جارٍ الاختبار. يستغرق ذلك 15 ثانية على الأكثر.",
     "_ai": true,
@@ -32610,6 +32679,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The median of {n} values.": {
+    "value": "وسيط {n} قيم.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "الشبكة",
     "_ai": true,
@@ -32745,6 +32819,11 @@
     "value": "أحدث الإطارات في هذه الفترة، مجمّعة في سلاسل: إطارات من نوع واحد ومرسِل واحد وكتلة واحدة. افتح سلسلة لترى إطاراتها، وافتح إطارًا لترى من سمعه.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "أحدث قيمة. من 3 قيم فأكثر يظهر الوسيط.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The next meeting is on {date}: {name}.": {
     "value": "اللقاء القادم في {date}: {name}.",
@@ -33536,6 +33615,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "بداية مفتاح. لا يطابقها مكرّر واحد بعينه، لذلك لا اسم لها.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "تتبع الحالة الفلتر الذي اخترته حيث يسمح التقرير، وإلا فهي تعدّ الشبكة كلها. بعض التقارير تحتفظ بفترة خاصة بها. «عرض» تعني أن هذا التقرير لا يعطي عددًا. «بيانات قليلة جدًا» تعني أن ما سُمع هنا أقل من أن يُحكم عليه.",
     "_ai": true,
@@ -33635,6 +33719,11 @@
     "value": "أفضل 5",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "ربما وصل التتبع رغم ذلك: لم يسمعه أي مراقب وهو يعود.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "كانت نسبة الاتجاهين لدى {name} {word} بـ {d} نقطة مئوية من نسبة {other}.",
@@ -33890,6 +33979,11 @@
     "value": "لم تذكر هذه الطلبات مزوّدًا، لذا لا تنتمي إلى أي اتصال.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "تابعت هذه التتبعات طريقها عبر مكرّر آخر، لذلك لم تعد مباشرة.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "They carry the whole production site. And thank you, pilovali, for hosting the server we test everything on first. Without these two this site would not be here.": {
     "value": "يحملون موقع الإنتاج كله. وشكرًا لك يا pilovali على استضافة الخادم الذي نختبر عليه كل شيء أولًا. لولا هذين لما وُجد هذا الموقع.",
@@ -34506,6 +34600,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This trace is not here": {
+    "value": "هذا التتبع غير موجود هنا",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "هذا العرض مخطط له ولم يُبنَ بعد.",
     "_ai": true,
@@ -35056,10 +35155,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Trace {tag}": {
+    "value": "التتبع {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "التتبعات",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "تبقى التتبعات 90 يومًا. امسح المرشّح لترى أحدثها.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Tracing route...": {
     "value": "جارٍ تتبّع المسار...",
@@ -39551,6 +39660,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "back": {
+    "value": "إيابًا",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "إيابًا {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "البطارية",
     "_ai": true,
@@ -39703,6 +39822,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "بايت",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "عاد",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40771,6 +40895,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "مدى قوة سماع بعضها بعضًا، مقيسة بالتتبعات، {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "كيف تنمو الشبكة",
     "_ai": true,
@@ -41670,6 +41799,11 @@
     "value": "لا رد",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "no answer heard": {
+    "value": "لم يُسمع رد",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "ليست له منطقة خاصة",
@@ -43307,6 +43441,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "route cannot be read": {
+    "value": "تعذّرت قراءة المسار",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "مسارات",
     "_ai": true,
@@ -43722,6 +43861,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "مختبرة في اتجاه واحد",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "قاعدة النص",
     "_ai": true,
@@ -44049,6 +44193,21 @@
   },
   "the {n} with the most": {
     "value": "والـ {n} الأكثر",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "ذهابًا",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "ذهابًا {there} · إيابًا {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "ذهابًا {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47486,6 +47645,11 @@
     "value": "{n} من {m}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} of {m} came back": {
+    "value": "عاد {n} من {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{n} of {total}": {
     "value": "{n} من {total}",

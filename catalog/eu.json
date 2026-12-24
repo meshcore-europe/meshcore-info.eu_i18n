@@ -1610,6 +1610,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A test without an answer may still have arrived: no observer heard it come back.": {
+    "value": "Erantzunik gabeko proba bat ere iritsi zitekeen: behatzaile batek ere ez du itzultzen entzun.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A thicker line is more receptions.": {
     "value": "Lerro lodiagoak harrera gehiago esan nahi du.",
     "_ai": true,
@@ -1624,6 +1629,11 @@
     "value": "Windows eta Linuxerako tresna da: zure companion irratira konektatzen da eta zure inguruko errepikagailuek zenbat trafiko daramaten erakusten du. Eskualdeka, mezu motaka eta kanalka erakusten du. Begiztan dabiltzan paketeak ere aurkitzen ditu, eta ibilbideak mapa batean marrazten ditu. Paketeen datuak zure ordenagailuan geratzen dira. Doakoa da erabilera pribatu eta ez-komertzialerako.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
+    "value": "Trace bat proba-pakete bat da. Ibilbideko errepikagailu bakoitzak aurrekoa zer indarrekin entzun duen idazten du.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A tuned antenna and a short cable win more range than extra power. Check the antenna on your companion, and choose, connect and mount one for a repeater.": {
     "value": "Antena doitu batek eta kable labur batek potentzia gehigarriak baino irismen handiagoa ematen dute. Egiaztatu zure companion-aren antena, eta aukeratu, konektatu eta muntatu bat errepikagailu baterako.",
@@ -2730,6 +2740,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All traces of this node →": {
+    "value": "Nodo honen trace guztiak →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "All types": {
     "value": "Mota guztiak",
     "_ai": true,
@@ -2937,6 +2952,11 @@
   },
   "An observer has a page as soon as it uploads, but its node page appears only after we hear an advert it sent. An advert is the message a node sends to say it exists. Send a flood advert from the node and check back in a few minutes.": {
     "value": "Behatzaile batek orria du igotzen hasi bezain laster, baina bere nodo-orria bidali duen iragarki bat entzun ondoren baino ez da agertzen. Iragarkia nodo batek existitzen dela esateko bidaltzen duen mezua da. Bidali flood iragarki bat nodotik eta begiratu berriro minutu batzuk barru.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "An observer heard the trace after the last repeater of its route.": {
+    "value": "Behatzaile batek tracea entzun du ibilbideko azken errepikagailuaren ondoren.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -8383,6 +8403,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Each block is a test, from old to new.": {
+    "value": "Bloke bakoitza proba bat da, zaharretik berrira.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Each block is a test, from old to new: the last {n}.": {
+    "value": "Bloke bakoitza proba bat da, zaharretik berrira: azken {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Each board counts one measure. The overall place of a repeater is the average of its places on the other repeater boards. Rows with the same number share a place.": {
     "value": "Taula bakoitzak neurri bat zenbatzen du. Errepikagailu baten postu orokorra beste errepikagailu-tauletako postuen batez bestekoa da. Zenbaki bera duten errenkadek postua partekatzen dute.",
     "_ai": true,
@@ -12588,6 +12618,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How strongly {to} heard the sender.": {
+    "value": "Zer indarrekin entzun duen {to} nodoak igorlea.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How strongly {to} heard {from}.": {
+    "value": "Zer indarrekin entzun duen {to} nodoak {from}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "How the packet names its sender. 1 byte is the first byte of the sender's key, Key is the whole public key. Combine any.": {
     "value": "Paketeak nola izendatzen duen bere igorlea. 1 byte igorlearen gakoaren lehen bytea da, Gakoa gako publiko osoa da. Konbinatu nahi dituzunak.",
     "_ai": true,
@@ -16119,6 +16159,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured with traces": {
+    "value": "Traceekin neurtua",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Measured, not heard": {
     "value": "Neurtua, ez entzuna",
     "_ai": true,
@@ -18875,10 +18920,9 @@
     "_seeded": "2026-12-24"
   },
   "No packets for this trace in the last 14 days": {
-    "value": "Ez dago trace honetarako paketerik tartean",
+    "value": "Ez dago trace honen paketerik azken 14 egunetan",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "26f2344c"
+    "_seeded": "2026-12-24"
   },
   "No packets heard without a path in this window": {
     "value": "Ez da biderik gabeko paketerik entzun leiho honetan",
@@ -19412,6 +19456,11 @@
   },
   "No timeline in this window.": {
     "value": "Ez dago denbora-lerrorik leiho honetan.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "No traces in this period": {
+    "value": "Ez dago tracerik tarte honetan",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21606,8 +21655,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per trace, refreshed every 30 s.": {
+    "value": "Lerro bat trace bakoitzeko, 30 s-ro freskatua.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One second shows {amount}.": {
     "value": "Segundo batek {amount} erakusten du.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One trace, from the last 90 days.": {
+    "value": "Trace bakar bat, azken 90 egunetakoa.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -23733,6 +23792,11 @@
   },
   "Pick a larger area under More filters, or another metric.": {
     "value": "Aukeratu eremu handiago bat Iragazki gehiago atalean, edo beste metrika bat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Pick a longer period or another place in the top bar.": {
+    "value": "Aukeratu tarte luzeagoa edo beste leku bat goiko barran.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -31321,6 +31385,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Tested links": {
+    "value": "Probatutako loturak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Testing. This takes at most 15 seconds.": {
     "value": "Probatzen. Honek gehienez 15 segundo irauten ditu.",
     "_ai": true,
@@ -32496,6 +32565,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The median of {n} values.": {
+    "value": "{n} balioren mediana.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The mesh": {
     "value": "Mesh sarea",
     "_ai": true,
@@ -32629,6 +32703,11 @@
   },
   "The newest frames in this window, folded into runs: frames of one kind, one sender and one block. Open a run to see its frames, and open a frame to see who heard it.": {
     "value": "Leiho honetako frame berrienak, sortetan bilduta: mota, igorle eta bloke bereko frameak. Ireki sorta bat bere frameak ikusteko, eta ireki frame bat nork entzun zuen ikusteko.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The newest value. From 3 values on, this shows the median.": {
+    "value": "Balio berriena. 3 baliotik aurrera mediana erakusten du.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33422,6 +33501,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The start of a key. No single repeater fits it, so it has no name.": {
+    "value": "Gako baten hasiera. Ez dator bat errepikagailu bakar batekin, beraz ez du izenik.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The status follows your filter where the report can, otherwise it counts the whole mesh. Some reports keep a period of their own. “view” means this report gives no count. “too few data” means too little was heard here to judge.": {
     "value": "Egoerak zure iragazkia jarraitzen du txostenak ahal duenean. Bestela, mesh sare osoa zenbatzen du. Txosten batzuek beren aldia dute. “ikusi” esan nahi du txosten honek ez duela zenbaketarik ematen. “datu gutxiegi” esan nahi du hemen gutxiegi entzun dela epaitzeko.",
     "_ai": true,
@@ -33519,6 +33603,11 @@
   },
   "The top 5": {
     "value": "Lehen 5ak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The trace may still have arrived: no observer heard it come back.": {
+    "value": "Baliteke tracea iritsi izana: behatzaile batek ere ez du itzultzen entzun.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33774,6 +33863,11 @@
   },
   "These requests named no provider, so they belong to no connection.": {
     "value": "Eskaera hauek ez zuten hornitzailerik aipatu, beraz ez dagozkio inongo konexiori.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "These traces went on over another repeater, so they did not come straight back.": {
+    "value": "Trace hauek beste errepikagailu batetik jarraitu dute, beraz ez dira zuzenean itzuli.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -34392,6 +34486,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This trace is not here": {
+    "value": "Trace hau ez dago hemen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "This view is planned and not built yet.": {
     "value": "Ikuspegi hau aurreikusita dago, baina oraindik ez dago eginda.",
     "_ai": true,
@@ -34942,8 +35041,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Trace {tag}": {
+    "value": "Trace {tag}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Traces": {
     "value": "Arrastoak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Traces stay for 90 days. Clear the filter to see the newest ones.": {
+    "value": "Traceak 90 egunez gordetzen dira. Garbitu iragazkia berrienak ikusteko.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39437,6 +39546,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back": {
+    "value": "itzuli",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "back {v} dB": {
+    "value": "itzuli {v} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "battery": {
     "value": "bateria",
     "_ai": true,
@@ -39589,6 +39708,11 @@
   },
   "bytes\u0004nx_dl_axis_sizes": {
     "value": "byte",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "came back": {
+    "value": "itzuli da",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -40657,6 +40781,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how strongly they hear each other, measured with traces, {w}": {
+    "value": "zer indarrekin entzuten duten elkar, traceekin neurtua, {w}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "how the network grows": {
     "value": "sarea nola hazten den",
     "_ai": true,
@@ -41556,6 +41685,11 @@
     "value": "erantzunik ez",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "no answer heard": {
+    "value": "ez da erantzunik entzun",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "no area of its own": {
     "value": "eremu propiorik ez",
@@ -43193,6 +43327,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "route cannot be read": {
+    "value": "ezin da ibilbidea irakurri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "routes": {
     "value": "ibilbide",
     "_ai": true,
@@ -43608,6 +43747,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "tested one way": {
+    "value": "norabide bakarrean probatua",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "testu-araua",
     "_ai": true,
@@ -43935,6 +44079,21 @@
   },
   "the {n} with the most": {
     "value": "gehien duten {n}ak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there": {
+    "value": "joan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {there} · back {back} dB": {
+    "value": "joan {there} · itzuli {back} dB",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "there {v} dB": {
+    "value": "joan {v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47370,6 +47529,11 @@
   },
   "{n} of {m}": {
     "value": "{n} / {m}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} of {m} came back": {
+    "value": "{m}tik {n} itzuli dira",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
