@@ -281,7 +281,7 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": "Eine Zelle zählt 1-mal pro Mapper, egal wie oft du durchkommst. Ein Land oder eine Region zählt nur deine Zellen darin. Fährst du über eine Grenze, bekommst du also auf beiden Listen einen Platz. Eine Zelle zählt in der Region des nächsten Repeaters im Umkreis von 30 km, und nur in Europa, wenn es keinen gibt. Ein Upload, der mehr als 3 Tage zu spät kommt, zählt nicht. Mit Anonymous in KiekR gehen deine Zellen in denen aller anderen anonymen Mapper auf, daher stehen sie auf keiner Liste. Lade unter deinem eigenen Namen hoch, um hier zu stehen. Mapper mit gleicher Zahl teilen sich einen Platz.",
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": "Eine Zelle zählt 1-mal pro Mapper, egal wie oft du durchkommst. Ein Land oder eine Region zählt nur deine Zellen darin. Fährst du über eine Grenze, bekommst du also auf beiden Listen einen Platz. Eine Zelle zählt in der Region des nächsten Repeaters im Umkreis von 30 km, und nur in Europa, wenn es keinen gibt. Ein Upload, der mehr als 3 Tage zu spät kommt, zählt nicht. Mit Anonymous in KiekR gehen deine Zellen in denen aller anderen anonymen Mapper auf, daher stehen sie auf keiner Liste. Lade unter deinem eigenen Namen hoch, um hier zu stehen. Zellen des Mappers auf dieser Seite zählen nur, wenn du In der Rangliste mitzählen einschaltest. Mapper mit gleicher Zahl teilen sich einen Platz.",
   "A changed signature of a ready profile goes back to testing.": "Eine geänderte Signatur eines bereiten Profils geht zurück in den Test.",
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": "Ein Kanal-Hash ist 1 Byte groß. Mehrere private Kanäle können denselben Hash haben, daher kann diese Zeile mehr als einen Kanal enthalten.",
   "A channel is a name and a key. For a hashtag channel such as #nl, the key follows from the name, so the same name gives the same channel for everyone.": {
@@ -2345,7 +2345,7 @@
   "Connect your own radio in the browser.": "Verbinde dein eigenes Funkgerät im Browser.",
   "Connect your radio": "Verbinde dein Funkgerät",
   "Connect your radio\u0004nx_home_tip_dm_link": "Funkgerät verbinden",
-  "Connect your radio if you want these checks to count on Ranking.": "Verbinde dein Funkgerät, wenn diese Prüfungen in der Rangliste mitzählen sollen.",
+  "Connect your radio if you want this ride to count on Ranking.": "Verbinde dein Funkgerät, wenn diese Fahrt in der Rangliste mitzählen soll.",
   "Connect your radio to add a channel.": "Verbinde dein Funkgerät, um einen Kanal hinzuzufügen.",
   "Connect your radio to start mapping.": "Verbinde dein Funkgerät, um zu starten.",
   "Connect your repeater": {
@@ -7582,7 +7582,6 @@
   "Not a valid channel link": "Kein gültiger Kanallink",
   "Not a valid contact link": "Kein gültiger Kontaktlink",
   "Not advertised": "Nicht angekündigt",
-  "Not all checks count yet. Turn the switch off and on to try again.": "Noch zählen nicht alle Prüfungen mit. Schalte den Schalter aus und wieder ein, um es noch einmal zu versuchen.",
   "Not asked yet": "Noch nicht angefragt",
   "Not checked": "Nicht geprüft",
   "Not checked here, signed by the sending node": "Hier nicht geprüft, vom sendenden Node signiert",
@@ -7606,6 +7605,7 @@
   "Not enough hours with its own counters to compare yet.": "Noch zu wenige Stunden mit eigenen Zählern für einen Vergleich.",
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": "Nicht jede Zeile ist eine Internetbrücke. Ein Room-Server oder ein Bot neben dem Observer sieht genauso aus. Nur Zeilen mit \"Internetbrücke, bestätigt\" sind als Brücke bekannt.",
   "Not every spot was checked in time.": "Nicht jeder Standort wurde rechtzeitig geprüft.",
+  "Not everything counts yet. Turn the switch off and on to try again.": "Noch zählt nicht alles mit. Schalte den Schalter aus und wieder ein, um es noch einmal zu versuchen.",
   "Not found": "Nicht gefunden",
   "Not happy with our answer to your request or your objection? Then you can complain to the privacy authority in your country.": "Bist du mit unserer Antwort auf deine Anfrage oder deinen Widerspruch nicht einverstanden? Dann kannst du dich bei der Datenschutzbehörde deines Landes beschweren.",
   "Not heard": "Nicht gehört",
@@ -12250,7 +12250,7 @@
   "The middle, {unit}": "Die Mitte, {unit}",
   "The minute Play starts from, 10 minutes ago at the latest. The map shows the nodes at that moment.": "Die Minute, ab der Abspielen startet, spätestens vor 10 Minuten. Die Karte zeigt die Nodes zu diesem Zeitpunkt.",
   "The name of the TXT record starts with an underscore. Keep it.": "Der Name des TXT-Eintrags beginnt mit einem Unterstrich. Lass ihn stehen.",
-  "The name of your radio then shows on Repeaters checked.": "Dann steht der Name deines Funkgeräts bei den geprüften Repeatern.",
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": "Dann steht der Name deines Funkgeräts in der Rangliste, mit den Zellen, die du besuchst, und den Repeatern, die du prüfst.",
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": "Den Namen, den du hier siehst, sendet dein Node in seinem Advert mit. Du wählst ihn selbst, also nimm einen Namen, den jeder lesen darf.",
   "The name, place and role of the node come from what the mesh hears, so they cannot be edited here.": "Name, Ort und Rolle des Nodes kommen aus dem, was das Mesh hört; sie lassen sich hier nicht bearbeiten.",
   "The nearest group is {n} km away:": {
@@ -13077,7 +13077,7 @@
     "_seeded": "2026-10-26"
   },
   "Trying signatures on 30 days…": "Signaturen auf 30 Tagen testen…",
-  "Turn it on now, and the checks above count too.": "Schaltest du das jetzt ein, zählen auch die Prüfungen oben mit.",
+  "Turn it on now, and your last ride counts too.": "Schaltest du das jetzt ein, zählt auch deine letzte Fahrt mit.",
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Schalte das Advert aus, das nur deine direkten Nachbarn hören.",
     "_ai": true,
@@ -14386,6 +14386,7 @@
     "_seeded": "2026-11-04"
   },
   "Your cells are on the map": "Deine Zellen sind auf der Karte",
+  "Your cells now count on Ranking.": "Deine Zellen zählen jetzt in der Rangliste mit.",
   "Your change waits for the team. We read on with the old connection until then.": "Deine Änderung wartet auf das Team. Bis dahin lesen wir über die alte Verbindung weiter.",
   "Your checks count for Ranking.": "Deine Prüfungen zählen für die Rangliste.",
   "Your choice is kept in this browser.": "Deine Auswahl bleibt in diesem Browser gespeichert.",
@@ -14581,7 +14582,7 @@
   "Your radio heard {n} packets, and your phone had no position for them.": "Dein Funkgerät hat {n} Pakete gehört, und dein Handy hatte dazu keine Position.",
   "Your radio hears packets. Each one lands on the coverage map, in the cell where you heard it.": "Dein Funkgerät hört Pakete. Jedes landet auf der Abdeckungskarte, in der Zelle, in der du es gehört hast.",
   "Your radio is full": "Dein Funkgerät ist voll",
-  "Your radio is signing the checks.": "Dein Funkgerät signiert die Prüfungen.",
+  "Your radio is signing your ride.": "Dein Funkgerät signiert deine Fahrt.",
   "Your radio preset": {
     "value": "Dein Funk-Preset",
     "_ai": true,
@@ -14591,7 +14592,7 @@
   "Your radio settings": "Eure Funkeinstellungen",
   "Your radio settings decide which radios can talk to yours. Setup shows the ones to use.": "Deine Funkeinstellungen bestimmen, welche Funkgeräte mit deinem sprechen können. Unter Einrichten siehst du, welche du brauchst.",
   "Your radio stops showing {name}. You can add it again from this list.": "Dein Funkgerät zeigt {name} dann nicht mehr. Du kannst den Kanal aus dieser Liste wieder hinzufügen.",
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": "Der Name deines Funkgeräts und die Zahl deiner geprüften Repeater stehen dann in der Rangliste.",
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": "Der Name deines Funkgeräts und die Zahl deiner geprüften Repeater stehen dann in der Rangliste, ebenso die Zellen, die du mit Mapper besuchst.",
   "Your radio's own settings: {params}. They are written back when the scan stops.": "Eigene Einstellungen deines Funkgeräts: {params}. Sie werden zurückgeschrieben, wenn der Scan stoppt.",
   "Your receptions, when you send them to an MQTT server we read. They show in Packets and Observers.": "Deine Empfänge, wenn du sie an einen MQTT-Server schickst, den wir lesen. Sie erscheinen in Pakete und Observer.",
   "Your region": "Deine Region",

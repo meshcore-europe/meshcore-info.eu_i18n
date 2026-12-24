@@ -914,10 +914,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": {
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
     "value": "Rakk loeb kaardistaja kohta üks kord, olenemata sellest, kui tihti sa sellest läbi sõidad. Riik või piirkond loeb ainult sinu rakke enda sees, seega annab üle piiri sõit sulle koha mõlemas tabelis. Rakk loeb lähima repiiteri piirkonnas 30 km raadiuses ja Euroopas ainult siis, kui sellist pole. Üle 3 päeva hilinenud üleslaadimine ei loe. KiekR-i valikuga Anonymous ühinevad sinu rakud kõigi teiste anonüümsete kaardistajate omadega, seega pole need üheski tabelis. Siin näitamiseks laadi üles oma nime all. Sama loendusega kaardistajad jagavad kohta.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "8131b681"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Kanali räsi on 1 bait. Mitu privaatset kanalit võivad sama räsi jagada, nii et selles reas võib olla rohkem kui üks kanal.",
@@ -6355,10 +6356,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Connect your radio if you want these checks to count on Ranking.": {
+  "Connect your radio if you want this ride to count on Ranking.": {
     "value": "Ühenda oma raadio, kui soovid, et need kontrollid edetabelis arvesse läheksid.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "9e922804"
   },
   "Connect your radio to add a channel.": {
     "value": "Kanali lisamiseks ühenda oma raadio.",
@@ -20106,11 +20108,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not all checks count yet. Turn the switch off and on to try again.": {
-    "value": "Kõik kontrollid ei lähe veel arvesse. Lülita lüliti välja ja sisse, et uuesti proovida.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not asked yet": {
     "value": "Veel küsimata",
     "_ai": true,
@@ -20195,6 +20192,12 @@
     "value": "Kõiki kohti ei jõutud õigel ajal kontrollida.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not everything counts yet. Turn the switch off and on to try again.": {
+    "value": "Kõik kontrollid ei lähe veel arvesse. Lülita lüliti välja ja sisse, et uuesti proovida.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "4c80c790"
   },
   "Not found": {
     "value": "Ei leitud",
@@ -32781,10 +32784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "The name of your radio then shows on Repeaters checked.": {
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Sinu raadio nimi ilmub siis loendisse Kontrollitud repiiterid.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8f430c29"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Nimi, mida siin näed, on see, mille sinu sõlm oma kuulutuses saadab. Valid selle ise, seega vali nimi, mida kõik tohivad lugeda.",
@@ -35381,10 +35385,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Turn it on now, and the checks above count too.": {
+  "Turn it on now, and your last ride counts too.": {
     "value": "Lülita see kohe sisse ja ka ülalolevad kontrollid lähevad arvesse.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "dab59f01"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Lülita välja kuulutus, mida kuulevad ainult su otsesed naabrid.",
@@ -39093,10 +39098,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your radio is signing the checks.": {
+  "Your radio is signing your ride.": {
     "value": "Sinu raadio allkirjastab kontrolle.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e086270"
   },
   "Your radio preset": {
     "value": "Sinu raadio eelseadistus",
@@ -39118,10 +39124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": {
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
     "value": "Sinu raadio nimi ja kontrollitud repiiterite arv näidatakse siis Edetabelis.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "652b3dab"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Sinu raadio enda seaded: {params}. Need kirjutatakse tagasi, kui skannimine peatub.",

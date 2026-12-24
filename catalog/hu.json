@@ -914,10 +914,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": {
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
     "value": "Egy cella térképezőnként egyszer számít, akárhányszor haladsz át rajta. Egy ország vagy régió csak a benne lévő celláidat számolja, így egy határon átívelő út mindkét táblán helyet ad. Egy cella a 30 km-en belüli legközelebbi átjátszó régiójában számít, és csak akkor Európában, ha nincs ilyen. A több mint 3 nap késéssel érkező feltöltés nem számít. Az Anonymous beállítással a KiekR-ben a celláid összeolvadnak minden más névtelen térképezőével, így egyik táblán sem szerepelnek. Töltsd fel a saját neveden, hogy itt megjelenj. Az azonos számú térképezők osztoznak egy helyen.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "8131b681"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "A csatorna-hash 1 bájt. Több privát csatornának is lehet ugyanaz, ezért ebben a sorban több csatorna is lehet.",
@@ -6355,10 +6356,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Connect your radio if you want these checks to count on Ranking.": {
+  "Connect your radio if you want this ride to count on Ranking.": {
     "value": "Csatlakoztasd a rádiódat, ha azt szeretnéd, hogy ezek az ellenőrzések beszámítsanak a Rangsorba.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "9e922804"
   },
   "Connect your radio to add a channel.": {
     "value": "Csatlakoztasd a rádiódat a csatorna hozzáadásához.",
@@ -20106,11 +20108,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not all checks count yet. Turn the switch off and on to try again.": {
-    "value": "Még nem számít be minden ellenőrzés. Kapcsold ki és be a kapcsolót az újrapróbáláshoz.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not asked yet": {
     "value": "Még nincs kérve",
     "_ai": true,
@@ -20195,6 +20192,12 @@
     "value": "Nem minden pontot sikerült időben ellenőrizni.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not everything counts yet. Turn the switch off and on to try again.": {
+    "value": "Még nem számít be minden ellenőrzés. Kapcsold ki és be a kapcsolót az újrapróbáláshoz.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "4c80c790"
   },
   "Not found": {
     "value": "Nem található",
@@ -32781,10 +32784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "The name of your radio then shows on Repeaters checked.": {
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "A rádiód neve ekkor megjelenik az Ellenőrzött átjátszók között.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8f430c29"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Az itt látott név az, amelyet a csomópontod az advertjében küld. Te magad választod, ezért olyan nevet válassz, amelyet bárki olvashat.",
@@ -35381,10 +35385,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "Turn it on now, and the checks above count too.": {
+  "Turn it on now, and your last ride counts too.": {
     "value": "Kapcsold be most, és a fenti ellenőrzések is beszámítanak.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "dab59f01"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Kapcsold ki az advertet, amelyet csak a közvetlen szomszédaid hallanak.",
@@ -39093,10 +39098,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your radio is signing the checks.": {
+  "Your radio is signing your ride.": {
     "value": "A rádiód aláírja az ellenőrzéseket.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e086270"
   },
   "Your radio preset": {
     "value": "A rádiós előbeállításod",
@@ -39118,10 +39124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": {
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
     "value": "Ekkor a rádiód neve és az ellenőrzött átjátszóid száma megjelenik a Rangsoron.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "652b3dab"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "A rádiód saját beállításai: {params}. A szkennelés leállásakor visszaíródnak.",

@@ -914,10 +914,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": {
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
     "value": "Una cella conta una volta per mapper, per quante volte ci passi. Un paese o una regione conta solo le tue celle al suo interno, quindi attraversando un confine ottieni un posto in entrambe le classifiche. Una cella conta nella regione del ripetitore più vicino entro 30 km, e in Europa solo quando non ce n'è nessuno. Un caricamento con più di 3 giorni di ritardo non conta. Con Anonymous in KiekR le tue celle si uniscono a quelle di ogni altro mapper anonimo, quindi non sono in nessuna classifica. Carica con il tuo nome per comparire qui. I mapper con lo stesso conteggio condividono il posto.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "8131b681"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Un hash di canale è di 1 byte. Più canali privati possono condividerlo, quindi questa riga può contenere più di un canale.",
@@ -6355,10 +6356,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Connect your radio if you want these checks to count on Ranking.": {
+  "Connect your radio if you want this ride to count on Ranking.": {
     "value": "Collega la tua radio se vuoi che questi controlli contino nella Classifica.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "9e922804"
   },
   "Connect your radio to add a channel.": {
     "value": "Collega la tua radio per aggiungere un canale.",
@@ -20102,11 +20104,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not all checks count yet. Turn the switch off and on to try again.": {
-    "value": "Non tutti i controlli contano ancora. Spegni e riaccendi l'interruttore per riprovare.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not asked yet": {
     "value": "Non ancora richiesti",
     "_ai": true,
@@ -20191,6 +20188,12 @@
     "value": "Non tutti i punti sono stati controllati in tempo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not everything counts yet. Turn the switch off and on to try again.": {
+    "value": "Non tutti i controlli contano ancora. Spegni e riaccendi l'interruttore per riprovare.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "4c80c790"
   },
   "Not found": {
     "value": "Non trovato",
@@ -32777,10 +32780,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "The name of your radio then shows on Repeaters checked.": {
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Il nome della tua radio compare allora in Ripetitori controllati.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8f430c29"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Il nome che vedi qui è quello che il tuo nodo invia nel suo annuncio. Lo scegli tu, quindi scegli un nome che tutti possono leggere.",
@@ -35377,10 +35381,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "Turn it on now, and the checks above count too.": {
+  "Turn it on now, and your last ride counts too.": {
     "value": "Attivalo ora, e contano anche i controlli qui sopra.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "dab59f01"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Disattiva l'annuncio che sentono solo i tuoi vicini diretti.",
@@ -39089,10 +39094,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your radio is signing the checks.": {
+  "Your radio is signing your ride.": {
     "value": "La tua radio sta firmando i controlli.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e086270"
   },
   "Your radio preset": {
     "value": "Il preset della tua radio",
@@ -39114,10 +39120,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": {
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
     "value": "Il nome della tua radio e quanti ripetitori hai controllato appariranno poi nella Classifica.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "652b3dab"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Le impostazioni della tua radio: {params}. Vengono riscritte quando la scansione si ferma.",

@@ -914,10 +914,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": {
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
     "value": "Celica šteje enkrat na kartografa, ne glede na to, kolikokrat greš skoznjo. Država ali regija šteje samo tvoje celice v njej, zato ti vožnja čez mejo da mesto na obeh lestvicah. Celica šteje v regiji najbližjega repetitorja v 30 km, v Evropi pa samo, ko takega ni. Nalaganje, ki zamuja več kot 3 dni, ne šteje. Z Anonymous v KiekR se tvoje celice združijo s celicami vseh drugih anonimnih kartografov, zato niso na nobeni lestvici. Nalagaj pod svojim imenom, da se pojaviš tukaj. Kartografi z enakim številom si delijo mesto.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "8131b681"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Zgoščena vrednost kanala je 1 bajt. Več zasebnih kanalov si jo lahko deli, zato ta vrstica lahko zajema več kanalov.",
@@ -6355,10 +6356,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Connect your radio if you want these checks to count on Ranking.": {
+  "Connect your radio if you want this ride to count on Ranking.": {
     "value": "Poveži svoj radio, če želiš, da ta preverjanja štejejo na lestvici.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "9e922804"
   },
   "Connect your radio to add a channel.": {
     "value": "Poveži svoj radio, da dodaš kanal.",
@@ -20106,11 +20108,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not all checks count yet. Turn the switch off and on to try again.": {
-    "value": "Vsa preverjanja še ne štejejo. Izklopi in vklopi stikalo, da poskusiš znova.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not asked yet": {
     "value": "Še ni zahtevano",
     "_ai": true,
@@ -20195,6 +20192,12 @@
     "value": "Vseh točk ni bilo mogoče pravočasno preveriti.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not everything counts yet. Turn the switch off and on to try again.": {
+    "value": "Vsa preverjanja še ne štejejo. Izklopi in vklopi stikalo, da poskusiš znova.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "4c80c790"
   },
   "Not found": {
     "value": "Ni najdeno",
@@ -32781,10 +32784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "The name of your radio then shows on Repeaters checked.": {
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Ime tvojega radia se potem prikaže pod Preverjeni repetitorji.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8f430c29"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Ime, ki ga vidiš tukaj, je tisto, ki ga tvoje vozlišče pošilja v najavi. Izbereš ga sam, zato izberi ime, ki ga sme brati vsak.",
@@ -35381,10 +35385,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Turn it on now, and the checks above count too.": {
+  "Turn it on now, and your last ride counts too.": {
     "value": "Vklopi zdaj in štela bodo tudi zgornja preverjanja.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "dab59f01"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Izklopi najavo, ki jo slišijo samo tvoji neposredni sosedje.",
@@ -39093,10 +39098,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your radio is signing the checks.": {
+  "Your radio is signing your ride.": {
     "value": "Tvoj radio podpisuje preverjanja.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e086270"
   },
   "Your radio preset": {
     "value": "Tvoja radijska prednastavitev",
@@ -39118,10 +39124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": {
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
     "value": "Ime tvoje radijske postaje in število preverjenih repetitorjev bosta nato prikazana na Lestvici.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "652b3dab"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Lastne nastavitve tvojega radia: {params}. Zapišejo se nazaj, ko se pregled ustavi.",

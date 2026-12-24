@@ -914,10 +914,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": {
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
     "value": "Ċellola tgħodd darba għal kull mapper, tgħaddi minnha kemm tgħaddi. Pajjiż jew reġjun jgħodd biss iċ-ċelloli tiegħek li jinsabu fih, għalhekk vjaġġ bil-karozza minn fuq fruntiera jagħtik post fuq iż-żewġ tabelli. Ċellola tgħodd fir-reġjun tar-repeater l-eqreb fi ħdan 30 km, u fl-Ewropa biss meta m'hemm l-ebda wieħed. Upload aktar minn 3 ijiem tard ma jgħoddx. B'Anonymous f'KiekR, iċ-ċelloli tiegħek jingħaqdu ma' dawk ta' kull mapper anonimu ieħor, għalhekk ma jkunu fuq l-ebda tabella. Tella' taħt ismek biex tidher hawn. Mappers bl-istess għadd jaqsmu post.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8131b681"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Hash tal-kanal huwa byte 1. Diversi kanali privati jistgħu jaqsmu l-istess wieħed, allura din ir-ringiela tista' żżomm aktar minn kanal wieħed.",
@@ -6355,10 +6356,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Connect your radio if you want these checks to count on Ranking.": {
+  "Connect your radio if you want this ride to count on Ranking.": {
     "value": "Qabbad ir-radju tiegħek jekk trid li dawn il-verifiki jgħoddu fuq Ranking.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "9e922804"
   },
   "Connect your radio to add a channel.": {
     "value": "Qabbad ir-radju tiegħek biex iżżid kanal.",
@@ -20101,11 +20103,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not all checks count yet. Turn the switch off and on to try again.": {
-    "value": "Mhux il-verifiki kollha jgħoddu għalissa. Itfi s-swiċċ u erġa' ixgħlu biex terġa' tipprova.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not asked yet": {
     "value": "Għadhom mhux mitluba",
     "_ai": true,
@@ -20190,6 +20187,12 @@
     "value": "Mhux kull post ġie ċċekkjat fil-ħin.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not everything counts yet. Turn the switch off and on to try again.": {
+    "value": "Mhux il-verifiki kollha jgħoddu għalissa. Itfi s-swiċċ u erġa' ixgħlu biex terġa' tipprova.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "4c80c790"
   },
   "Not found": {
     "value": "Ma nstabx",
@@ -32776,10 +32779,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "The name of your radio then shows on Repeaters checked.": {
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Imbagħad l-isem tar-radju tiegħek jidher fuq Repeaters checked.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8f430c29"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "L-isem li tara hawn hu dak li n-node tiegħek jibgħat fl-advert tiegħu. Tagħżlu int, għalhekk agħżel isem li kulħadd jista' jaqra.",
@@ -35376,10 +35380,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Turn it on now, and the checks above count too.": {
+  "Turn it on now, and your last ride counts too.": {
     "value": "Ixgħlu issa, u l-verifiki ta' hawn fuq jgħoddu wkoll.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "dab59f01"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Itfi l-advert li jisimgħuh biss il-ġirien diretti tiegħek.",
@@ -39088,10 +39093,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio is signing the checks.": {
+  "Your radio is signing your ride.": {
     "value": "Ir-radju tiegħek qed jiffirma l-verifiki.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e086270"
   },
   "Your radio preset": {
     "value": "Il-preset tar-radju tiegħek",
@@ -39113,10 +39119,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": {
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
     "value": "L-isem tar-radju tiegħek u kemm iċċekkjajt repeaters imbagħad jidhru fuq Ranking.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "652b3dab"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Is-settings proprji tar-radju tiegħek: {params}. Jinkitbu lura meta l-iscan jieqaf.",

@@ -914,10 +914,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": {
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
     "value": "Šūna skaitās vienreiz uz kartētāju, lai cik bieži tu tai izbrauc cauri. Valsts vai reģions skaita tikai tavas šūnas tajā, tāpēc brauciens pāri robežai tev dod vietu abās tabulās. Šūna skaitās tuvākā retranslatora reģionā 30 km rādiusā, un Eiropā tikai tad, ja tāda nav. Augšupielāde, kas kavējas vairāk nekā 3 dienas, neskaitās. Ar Anonymous KiekR tavas šūnas saplūst ar visu pārējo anonīmo kartētāju šūnām, tāpēc tās nav nevienā tabulā. Augšupielādē ar savu vārdu, lai parādītos šeit. Kartētāji ar vienādu skaitu dala vietu.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "8131b681"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Kanāla hash ir 1 baits. Vairākiem privātiem kanāliem var būt viens hash, tāpēc šajā rindā var būt vairāki kanāli.",
@@ -6355,10 +6356,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Connect your radio if you want these checks to count on Ranking.": {
+  "Connect your radio if you want this ride to count on Ranking.": {
     "value": "Pievieno savu radio, ja vēlies, lai šīs pārbaudes tiek ieskaitītas Reitingā.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "9e922804"
   },
   "Connect your radio to add a channel.": {
     "value": "Savieno savu radio, lai pievienotu kanālu.",
@@ -20106,11 +20108,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not all checks count yet. Turn the switch off and on to try again.": {
-    "value": "Vēl ne visas pārbaudes ir ieskaitītas. Izslēdz un ieslēdz slēdzi, lai mēģinātu vēlreiz.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not asked yet": {
     "value": "Vēl nav jautāts",
     "_ai": true,
@@ -20195,6 +20192,12 @@
     "value": "Ne visas vietas paspēja pārbaudīt laikā.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not everything counts yet. Turn the switch off and on to try again.": {
+    "value": "Vēl ne visas pārbaudes ir ieskaitītas. Izslēdz un ieslēdz slēdzi, lai mēģinātu vēlreiz.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "4c80c790"
   },
   "Not found": {
     "value": "Nav atrasts",
@@ -32781,10 +32784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "The name of your radio then shows on Repeaters checked.": {
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Tad tava radio nosaukums parādās sadaļā Pārbaudītie retranslatori.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8f430c29"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Nosaukums, ko tu šeit redzi, ir tas, ko tavs mezgls sūta savā advert. Tu to izvēlies pats, tāpēc izvēlies nosaukumu, ko drīkst lasīt ikviens.",
@@ -35381,10 +35385,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Turn it on now, and the checks above count too.": {
+  "Turn it on now, and your last ride counts too.": {
     "value": "Ieslēdz to tagad, un augstāk redzamās pārbaudes arī tiks ieskaitītas.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "dab59f01"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Izslēdz advert, ko dzird tikai tavi tiešie kaimiņi.",
@@ -39093,10 +39098,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your radio is signing the checks.": {
+  "Your radio is signing your ride.": {
     "value": "Tavs radio paraksta pārbaudes.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e086270"
   },
   "Your radio preset": {
     "value": "Tavs radio priekšiestatījums",
@@ -39118,10 +39124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": {
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
     "value": "Tad tava radio nosaukums un pārbaudīto retranslatoru skaits būs redzams sadaļā Reitings.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "652b3dab"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Tava radio paša iestatījumi: {params}. Tie tiek ierakstīti atpakaļ, kad skenēšana apstājas.",

@@ -914,10 +914,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": {
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
     "value": "Comhairtear cill uair amháin in aghaidh an mhapálaí, is cuma cé chomh minic a théann tú tríthi. Ní chomhairíonn tír nó réigiún ach do chealla taobh istigh de, mar sin tugann turas thar theorainn áit duit ar an dá chlár. Comhairtear cill i réigiún an athsheoltóra is gaire laistigh de 30 km, agus san Eoraip nuair nach bhfuil ceann ar bith ann. Ní chomhairtear uaslódáil atá níos mó ná 3 lá déanach. Le Anonymous in KiekR, cumascann do chealla le cealla gach mapálaí anaithnid eile, mar sin níl siad ar aon chlár. Uaslódáil faoi d'ainm féin le bheith le feiceáil anseo. Tá an áit chéanna ag mapálaithe leis an gcomhaireamh céanna.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8131b681"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Is 1 bheart í haiseáil cainéil. Is féidir le roinnt cainéal príobháideach an ceann céanna a roinnt, mar sin is féidir níos mó ná cainéal amháin a bheith sa ró seo.",
@@ -6355,10 +6356,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Connect your radio if you want these checks to count on Ranking.": {
+  "Connect your radio if you want this ride to count on Ranking.": {
     "value": "Ceangail do raidió más mian leat go gcomhairfí na seiceálacha seo ar Ranking.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "9e922804"
   },
   "Connect your radio to add a channel.": {
     "value": "Ceangail do raidió chun cainéal a chur leis.",
@@ -20101,11 +20103,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not all checks count yet. Turn the switch off and on to try again.": {
-    "value": "Ní chomhairtear na seiceálacha go léir fós. Cas an lasc as agus air le triail arís.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not asked yet": {
     "value": "Gan iarraidh fós",
     "_ai": true,
@@ -20190,6 +20187,12 @@
     "value": "Níor seiceáladh gach ponc in am.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not everything counts yet. Turn the switch off and on to try again.": {
+    "value": "Ní chomhairtear na seiceálacha go léir fós. Cas an lasc as agus air le triail arís.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "4c80c790"
   },
   "Not found": {
     "value": "Gan aimsiú",
@@ -32776,10 +32779,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "The name of your radio then shows on Repeaters checked.": {
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Taispeántar ainm do raidió ansin ar Repeaters checked.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8f430c29"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Is é an t-ainm a fheiceann tú anseo an ceann a sheolann do nód ina fhógra. Roghnaíonn tú féin é, mar sin roghnaigh ainm atá ceart go leor do chách.",
@@ -35376,10 +35380,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Turn it on now, and the checks above count too.": {
+  "Turn it on now, and your last ride counts too.": {
     "value": "Cas air anois é, agus comhairtear na seiceálacha thuas freisin.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "dab59f01"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Cas as an fógra nach gcloiseann ach do chomharsana díreacha.",
@@ -39088,10 +39093,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio is signing the checks.": {
+  "Your radio is signing your ride.": {
     "value": "Tá do raidió ag síniú na seiceálacha.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e086270"
   },
   "Your radio preset": {
     "value": "Réamhshocrú do raidió",
@@ -39113,10 +39119,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": {
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
     "value": "Taispeánfar ainm do raidió agus líon na n-athsheoltóirí a sheiceáil tú ar Ranking ansin.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "652b3dab"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Socruithe do raidió féin: {params}. Scríobhtar ar ais iad nuair a stopann an scanadh.",

@@ -914,10 +914,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": {
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
     "value": "Mae cell yn cyfrif unwaith fesul mapiwr, pa mor aml bynnag rwyt ti'n mynd drwyddi. Mae gwlad neu ranbarth yn cyfrif dim ond dy gelloedd di y tu mewn iddi, felly mae taith ar draws ffin yn rhoi safle i ti ar y ddau fwrdd. Mae cell yn cyfrif yn rhanbarth yr ailadroddydd agosaf o fewn 30 km, ac yn Ewrop dim ond pan nad oes un. Dydy uwchlwythiad mwy na 3 diwrnod yn hwyr ddim yn cyfrif. Gydag Anonymous yn KiekR mae dy gelloedd yn uno â rhai pob mapiwr dienw arall, felly dydyn nhw ddim ar unrhyw fwrdd. Uwchlwytha dan dy enw dy hun i ymddangos yma. Mae mapwyr gyda'r un cyfrif yn rhannu safle.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8131b681"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Mae hash sianel yn 1 beit. Gall sawl sianel breifat rannu un, felly gall y rhes hon ddal mwy nag un sianel.",
@@ -6355,10 +6356,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Connect your radio if you want these checks to count on Ranking.": {
+  "Connect your radio if you want this ride to count on Ranking.": {
     "value": "Cysyllta dy radio os wyt ti eisiau i'r gwiriadau hyn gyfrif ar Ranking.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "9e922804"
   },
   "Connect your radio to add a channel.": {
     "value": "Cysyllta dy radio i ychwanegu sianel.",
@@ -20101,11 +20103,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not all checks count yet. Turn the switch off and on to try again.": {
-    "value": "Dydy pob gwiriad ddim yn cyfrif eto. Tro'r switsh i ffwrdd ac ymlaen i drio eto.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not asked yet": {
     "value": "Heb ofyn eto",
     "_ai": true,
@@ -20190,6 +20187,12 @@
     "value": "Ni wiriwyd pob man mewn pryd.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not everything counts yet. Turn the switch off and on to try again.": {
+    "value": "Dydy pob gwiriad ddim yn cyfrif eto. Tro'r switsh i ffwrdd ac ymlaen i drio eto.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "4c80c790"
   },
   "Not found": {
     "value": "Heb ei ganfod",
@@ -32776,10 +32779,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "The name of your radio then shows on Repeaters checked.": {
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Yna mae enw dy radio yn ymddangos ar Repeaters checked.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8f430c29"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Yr enw rwyt ti'n ei weld yma yw'r un mae dy nod yn ei anfon yn ei advert. Ti sy'n ei ddewis, felly dewis enw y caiff pawb ei ddarllen.",
@@ -35376,10 +35380,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Turn it on now, and the checks above count too.": {
+  "Turn it on now, and your last ride counts too.": {
     "value": "Tro fe ymlaen nawr, ac mae'r gwiriadau uchod yn cyfrif hefyd.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "dab59f01"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Diffodd yr advert y mae dy gymdogion uniongyrchol yn unig yn ei glywed.",
@@ -39088,10 +39093,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio is signing the checks.": {
+  "Your radio is signing your ride.": {
     "value": "Mae dy radio yn llofnodi'r gwiriadau.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e086270"
   },
   "Your radio preset": {
     "value": "Rhagosodiad dy radio",
@@ -39113,10 +39119,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": {
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
     "value": "Bydd enw dy radio a faint o ailadroddyddion a wiriaist ti wedyn yn ymddangos ar Ranking.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "652b3dab"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Gosodiadau dy radio dy hun: {params}. Maen nhw'n cael eu hysgrifennu'n ôl pan fydd y sgan yn stopio.",

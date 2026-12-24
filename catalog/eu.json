@@ -914,10 +914,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": {
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": {
     "value": "Gelaxka bat behin zenbatzen da mapatzaile bakoitzeko, edozenbat aldiz igaro arren. Herrialde edo eskualde batek bere barruko zure gelaxkak bakarrik zenbatzen ditu, beraz muga bat zeharkatuz bi tauletan lortzen duzu postua. Gelaxka bat 30 km barruko errepikagailu hurbilenaren eskualdean zenbatzen da, eta Europan bakarrik halakorik ez dagoenean. 3 egun baino beranduago igotakoa ez da zenbatzen. KiekR-en Anonymous erabiliz, zure gelaxkak beste mapatzaile anonimo guztienekin batzen dira, beraz ez daude inongo taulan. Igo zure izenarekin hemen agertzeko. Zenbaketa bera duten mapatzaileek postua partekatzen dute.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8131b681"
   },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Kanal-hash bat byte 1 da. Kanal pribatu batzuek hash bera izan dezakete, beraz errenkada honek kanal bat baino gehiago izan ditzake.",
@@ -6355,10 +6356,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Connect your radio if you want these checks to count on Ranking.": {
+  "Connect your radio if you want this ride to count on Ranking.": {
     "value": "Konektatu zure irratia egiaztapen hauek Ranking-en zenbatzea nahi baduzu.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "9e922804"
   },
   "Connect your radio to add a channel.": {
     "value": "Konektatu zure irratia kanal bat gehitzeko.",
@@ -20101,11 +20103,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not all checks count yet. Turn the switch off and on to try again.": {
-    "value": "Egiaztapen guztiak ez dira oraindik zenbatzen. Itzali eta piztu etengailua berriro saiatzeko.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Not asked yet": {
     "value": "Oraindik eskatu gabe",
     "_ai": true,
@@ -20190,6 +20187,12 @@
     "value": "Ez dira puntu guztiak garaiz egiaztatu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not everything counts yet. Turn the switch off and on to try again.": {
+    "value": "Egiaztapen guztiak ez dira oraindik zenbatzen. Itzali eta piztu etengailua berriro saiatzeko.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "4c80c790"
   },
   "Not found": {
     "value": "Ez da aurkitu",
@@ -32776,10 +32779,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "The name of your radio then shows on Repeaters checked.": {
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Orduan zure irratiaren izena Egiaztatutako errepikagailuak zerrendan agertzen da.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "8f430c29"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Hemen ikusten duzun izena zure nodoak bere iragarkian bidaltzen duena da. Zuk zeuk aukeratzen duzu, beraz aukeratu edonork irakur dezakeen izen bat.",
@@ -35376,10 +35380,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Turn it on now, and the checks above count too.": {
+  "Turn it on now, and your last ride counts too.": {
     "value": "Piztu orain, eta goiko egiaztapenak ere zenbatuko dira.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "dab59f01"
   },
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Itzali zure ondoko zuzenek bakarrik entzuten duten iragarkia.",
@@ -39088,10 +39093,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio is signing the checks.": {
+  "Your radio is signing your ride.": {
     "value": "Zure irratia egiaztapenak sinatzen ari da.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e086270"
   },
   "Your radio preset": {
     "value": "Zure irratiaren preseta",
@@ -39113,10 +39119,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": {
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
     "value": "Orduan zure irratiaren izena eta zenbat errepikagailu egiaztatu dituzun Ranking-en agertuko dira.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "652b3dab"
   },
   "Your radio's own settings: {params}. They are written back when the scan stops.": {
     "value": "Zure irratiaren berezko ezarpenak: {params}. Eskaneatzea gelditzean berridazten dira.",

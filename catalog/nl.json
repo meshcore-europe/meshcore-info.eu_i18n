@@ -281,7 +281,7 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Mappers with the same count share a place.": "Een cel telt 1 keer per mapper, hoe vaak je er ook doorheen komt. Een land of regio telt alleen je cellen daarbinnen. Rijd je over een grens, dan krijg je dus op beide borden een plek. Een cel telt in de regio van de dichtstbijzijnde repeater binnen 30 km, en alleen in Europa als die er niet is. Een upload die meer dan 3 dagen te laat komt, telt niet. Met Anonymous in KiekR gaan je cellen op in die van alle andere anonieme mappers, dus staan ze op geen enkel bord. Upload onder je eigen naam om hier te staan. Mappers met hetzelfde aantal delen een plek.",
+  "A cell counts once per mapper, however often you pass through it. A country or region counts only your cells inside it, so a drive across a border gives you a place on both boards. A cell counts in the region of the nearest repeater within 30 km, and in Europe only when there is none. An upload more than 3 days late does not count. With Anonymous in KiekR your cells merge with those of every other anonymous mapper, so they are on no board. Upload under your own name to appear here. Cells of the Mapper on this site count only when you turn on Count me on Ranking. Mappers with the same count share a place.": "Een cel telt 1 keer per mapper, hoe vaak je er ook doorheen komt. Een land of regio telt alleen je cellen daarbinnen. Rijd je over een grens, dan krijg je dus op beide borden een plek. Een cel telt in de regio van de dichtstbijzijnde repeater binnen 30 km, en alleen in Europa als die er niet is. Een upload die meer dan 3 dagen te laat komt, telt niet. Met Anonymous in KiekR gaan je cellen op in die van alle andere anonieme mappers, dus staan ze op geen enkel bord. Upload onder je eigen naam om hier te staan. Cellen van de Mapper op deze site tellen alleen als je Tel mee op de ranglijst aanzet. Mappers met hetzelfde aantal delen een plek.",
   "A changed signature of a ready profile goes back to testing.": "Een gewijzigde signature van een klaar profiel gaat terug naar testen.",
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": "Een kanaalhash is 1 byte. Meerdere privékanalen kunnen dezelfde hash hebben, dus deze rij kan meer dan één kanaal bevatten.",
   "A channel is a name and a key. For a hashtag channel such as #nl, the key follows from the name, so the same name gives the same channel for everyone.": {
@@ -2349,7 +2349,7 @@
   "Connect your own radio in the browser.": "Verbind je eigen radio in de browser.",
   "Connect your radio": "Verbind je radio",
   "Connect your radio\u0004nx_home_tip_dm_link": "Verbind je radio",
-  "Connect your radio if you want these checks to count on Ranking.": "Verbind je radio als je deze controles wilt laten meetellen op de ranglijst.",
+  "Connect your radio if you want this ride to count on Ranking.": "Verbind je radio als je deze rit wilt laten meetellen op de ranglijst.",
   "Connect your radio to add a channel.": "Verbind je radio om een kanaal toe te voegen.",
   "Connect your radio to start mapping.": "Verbind je radio om te beginnen.",
   "Connect your repeater": {
@@ -7586,7 +7586,6 @@
   "Not a valid channel link": "Geen geldige kanaallink",
   "Not a valid contact link": "Geen geldige contactlink",
   "Not advertised": "Niet geadverteerd",
-  "Not all checks count yet. Turn the switch off and on to try again.": "Nog niet alle controles tellen mee. Zet de schakelaar uit en weer aan om het opnieuw te proberen.",
   "Not asked yet": "Nog niet gevraagd",
   "Not checked": "Niet gecontroleerd",
   "Not checked here, signed by the sending node": "Hier niet gecontroleerd, ondertekend door de zendende node",
@@ -7610,6 +7609,7 @@
   "Not enough hours with its own counters to compare yet.": "Nog te weinig uren met eigen tellers om te vergelijken.",
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": "Niet elke rij is een internetbrug. Een roomserver of een bot naast de observer ziet er hetzelfde uit. Alleen rijen met \"Internetbrug, bevestigd\" zijn bekend als internetbrug.",
   "Not every spot was checked in time.": "Niet elke plek is op tijd bekeken.",
+  "Not everything counts yet. Turn the switch off and on to try again.": "Nog niet alles telt mee. Zet de schakelaar uit en weer aan om het opnieuw te proberen.",
   "Not found": "Niet gevonden",
   "Not happy with our answer to your request or your objection? Then you can complain to the privacy authority in your country.": "Ben je het niet eens met ons antwoord op je verzoek of je bezwaar? Dan kun je een klacht indienen bij de privacytoezichthouder in je land.",
   "Not heard": "Niet gehoord",
@@ -12254,7 +12254,7 @@
   "The middle, {unit}": "Het midden, {unit}",
   "The minute Play starts from, 10 minutes ago at the latest. The map shows the nodes at that moment.": "De minuut waar Afspelen mee begint, uiterlijk 10 minuten geleden. De kaart toont de nodes op dat moment.",
   "The name of the TXT record starts with an underscore. Keep it.": "De naam van het TXT-record begint met een liggend streepje. Laat dat staan.",
-  "The name of your radio then shows on Repeaters checked.": "Dan staat de naam van je radio op Gecontroleerde repeaters.",
+  "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": "Dan staat de naam van je radio op de ranglijst, met de cellen die je bezoekt en de repeaters die je controleert.",
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": "De naam die je hier ziet, stuurt je node mee in zijn advert. Je kiest hem zelf, dus neem een naam die iedereen mag lezen.",
   "The name, place and role of the node come from what the mesh hears, so they cannot be edited here.": "Naam, plek en rol van de node komen uit wat het netwerk hoort; die zijn hier niet te bewerken.",
   "The nearest group is {n} km away:": {
@@ -13081,7 +13081,7 @@
     "_seeded": "2026-10-26"
   },
   "Trying signatures on 30 days…": "Signatures testen op 30 dagen…",
-  "Turn it on now, and the checks above count too.": "Zet je dit nu aan, dan tellen de controles hierboven ook mee.",
+  "Turn it on now, and your last ride counts too.": "Zet je dit nu aan, dan telt je laatste rit ook mee.",
   "Turn off the advert that only your direct neighbours hear.": {
     "value": "Zet de advert uit die alleen je directe buren horen.",
     "_ai": true,
@@ -14390,6 +14390,7 @@
     "_seeded": "2026-11-04"
   },
   "Your cells are on the map": "Je cellen staan op de kaart",
+  "Your cells now count on Ranking.": "Je cellen tellen nu mee op de ranglijst.",
   "Your change waits for the team. We read on with the old connection until then.": "Je wijziging wacht op het team. Tot die tijd lezen we verder via de oude verbinding.",
   "Your checks count for Ranking.": "Je controles tellen mee voor de ranglijst.",
   "Your choice is kept in this browser.": "Je keuze blijft bewaard in deze browser.",
@@ -14585,7 +14586,7 @@
   "Your radio heard {n} packets, and your phone had no position for them.": "Je radio hoorde {n} pakketten, en je telefoon had er geen positie bij.",
   "Your radio hears packets. Each one lands on the coverage map, in the cell where you heard it.": "Je radio hoort pakketten. Elk pakket komt op de dekkingskaart, in de cel waar je het hoorde.",
   "Your radio is full": "Je radio zit vol",
-  "Your radio is signing the checks.": "Je radio ondertekent de controles.",
+  "Your radio is signing your ride.": "Je radio ondertekent je rit.",
   "Your radio preset": {
     "value": "Je radiopreset",
     "_ai": true,
@@ -14595,7 +14596,7 @@
   "Your radio settings": "Jullie radio-instellingen",
   "Your radio settings decide which radios can talk to yours. Setup shows the ones to use.": "Je radio-instellingen bepalen welke radio's met de jouwe kunnen praten. Op de pagina Instellen zie je welke je nodig hebt.",
   "Your radio stops showing {name}. You can add it again from this list.": "Je radio toont {name} dan niet meer. Je kunt het kanaal weer toevoegen vanuit deze lijst.",
-  "Your radio's name and how many repeaters you checked will then show on Ranking.": "De naam van je radio en je aantal gecontroleerde repeaters komen dan op de ranglijst.",
+  "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": "De naam van je radio en je aantal gecontroleerde repeaters komen dan op de ranglijst, en ook de cellen die je met Mapper bezoekt.",
   "Your radio's own settings: {params}. They are written back when the scan stops.": "Eigen instellingen van je radio: {params}. Die worden teruggezet als de scan stopt.",
   "Your receptions, when you send them to an MQTT server we read. They show in Packets and Observers.": "Je ontvangsten, als je ze naar een MQTT-server stuurt die wij lezen. Ze verschijnen in Pakketten en Observers.",
   "Your region": "Je regio",
