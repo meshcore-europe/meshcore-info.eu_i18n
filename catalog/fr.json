@@ -36526,6 +36526,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We also send the name, model, firmware and settings of your radio. Whether that name shows on Ranking is your choice, with a switch on this page.": {
+    "value": "Nous envoyons la case de la carte où tu te trouves, pas ton point GPS. Nous envoyons aussi le nom, le modèle, le micrologiciel et les réglages radio de ta radio. Une case est un hexagone d'environ 460 m de côté. Elle montre où tu étais quand tu as entendu un nœud, pas où se trouve le nœud. Avec la vérification activée, ta radio demande une réponse aux répéteurs que tu croises, et nous enregistrons quelles positions sont justes.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
+  },
   "We answered your feedback.": {
     "value": "Nous avons répondu à ton retour.",
     "_ai": true,
@@ -36880,12 +36886,6 @@
     "value": "On voit qu'il y a eu un paquet et quels observateurs l'ont entendu, et on le stocke. Au-delà, on ne voit qu'un hash de canal de 1 octet pour un canal privé. Pour un message direct, c'est 1 octet de la clé publique de l'expéditeur et du destinataire. On ne peut pas lire le texte.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
-    "value": "Nous envoyons la case de la carte où tu te trouves, pas ton point GPS. Nous envoyons aussi le nom, le modèle, le micrologiciel et les réglages radio de ta radio. Une case est un hexagone d'environ 460 m de côté. Elle montre où tu étais quand tu as entendu un nœud, pas où se trouve le nœud. Avec la vérification activée, ta radio demande une réponse aux répéteurs que tu croises, et nous enregistrons quelles positions sont justes.",
-    "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Nous t'envoyons un code pour démarrer ton site. Tu te connectes aussi avec cette adresse, sans mot de passe.",

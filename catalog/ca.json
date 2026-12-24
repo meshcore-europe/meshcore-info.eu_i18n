@@ -36436,6 +36436,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We also send the name, model, firmware and settings of your radio. Whether that name shows on Ranking is your choice, with a switch on this page.": {
+    "value": "Enviem la cel·la del mapa on ets, no el teu punt GPS. També enviem el nom, el model, el firmware i la configuració de ràdio de la teva ràdio. Una cel·la és un hexàgon amb costats d'uns 460 m. Mostra on eres quan vas sentir un node, no on és el node. Amb la comprovació activada, la teva ràdio demana una resposta als repetidors per on passes, i guardem quines posicions són correctes.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
+  },
   "We answered your feedback.": {
     "value": "Hem respost els teus comentaris.",
     "_ai": true,
@@ -36790,12 +36796,6 @@
     "value": "Veiem que hi ha hagut un paquet i quins observadors l'han sentit, i ho guardem. A més d'això, d'un canal privat només veiem un hash de canal d'1 byte. D'un missatge directe és 1 byte de la clau pública del remitent i del destinatari. No podem llegir el text.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
-    "value": "Enviem la cel·la del mapa on ets, no el teu punt GPS. També enviem el nom, el model, el firmware i la configuració de ràdio de la teva ràdio. Una cel·la és un hexàgon amb costats d'uns 460 m. Mostra on eres quan vas sentir un node, no on és el node. Amb la comprovació activada, la teva ràdio demana una resposta als repetidors per on passes, i guardem quines posicions són correctes.",
-    "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "T'enviem un codi per engegar el teu lloc. També inicies la sessió amb aquesta adreça, sense contrasenya.",

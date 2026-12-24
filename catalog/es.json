@@ -36436,6 +36436,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We also send the name, model, firmware and settings of your radio. Whether that name shows on Ranking is your choice, with a switch on this page.": {
+    "value": "Enviamos la celda del mapa en la que estás, no tu punto GPS. También enviamos el nombre, el modelo, el firmware y los ajustes de radio de tu radio. Una celda es un hexágono con lados de unos 460 m. Muestra dónde estabas cuando oíste un nodo, no dónde está el nodo. Con la comprobación activada, tu radio pide una respuesta a los repetidores por los que pasas, y guardamos qué posiciones son correctas.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
+  },
   "We answered your feedback.": {
     "value": "Respondimos a tus comentarios.",
     "_ai": true,
@@ -36790,12 +36796,6 @@
     "value": "Vemos que hubo un paquete y qué observadores lo oyeron, y lo guardamos. Aparte de eso, en un canal privado solo vemos un hash de canal de 1 byte. En un mensaje directo es 1 byte de la clave pública del remitente y del destinatario. No podemos leer el texto.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
-    "value": "Enviamos la celda del mapa en la que estás, no tu punto GPS. También enviamos el nombre, el modelo, el firmware y los ajustes de radio de tu radio. Una celda es un hexágono con lados de unos 460 m. Muestra dónde estabas cuando oíste un nodo, no dónde está el nodo. Con la comprobación activada, tu radio pide una respuesta a los repetidores por los que pasas, y guardamos qué posiciones son correctas.",
-    "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Te enviamos un código para iniciar tu sitio. También inicias sesión con esta dirección, sin contraseña.",

@@ -36436,6 +36436,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We also send the name, model, firmware and settings of your radio. Whether that name shows on Ranking is your choice, with a switch on this page.": {
+    "value": "Vi sender den kortcelle, du er i, ikke dit GPS-punkt. Vi sender også navn, model, firmware og radioindstillinger for din radio. En celle er en sekskant med sider på omkring 460 m. Den viser, hvor du var, da du hørte en node, ikke hvor noden er. Med kontrol slået til beder din radio de repeatere, du passerer, om et svar, og vi gemmer, hvilke positioner der er rigtige.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "2d4fe350"
+  },
   "We answered your feedback.": {
     "value": "Vi har svaret på din feedback.",
     "_ai": true,
@@ -36790,12 +36796,6 @@
     "value": "Vi ser, at der var en pakke, og hvilke observers der hørte den, og det gemmer vi. Ud over det ser vi kun en kanal-hash på 1 byte for en privat kanal. For en direkte besked er det 1 byte af afsenderens og modtagerens offentlige nøgle. Vi kan ikke læse teksten.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "We send the map cell you are in, not your GPS point. We also send the name, model, firmware and radio settings of your radio. A cell is a hexagon with sides of about 460 m. It shows where you were when you heard a node, not where the node is. With checking on, your radio asks every now and then which repeaters hear you, and we save which positions are right.": {
-    "value": "Vi sender den kortcelle, du er i, ikke dit GPS-punkt. Vi sender også navn, model, firmware og radioindstillinger for din radio. En celle er en sekskant med sider på omkring 460 m. Den viser, hvor du var, da du hørte en node, ikke hvor noden er. Med kontrol slået til beder din radio de repeatere, du passerer, om et svar, og vi gemmer, hvilke positioner der er rigtige.",
-    "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "2d4fe350"
   },
   "We send you a code to start your site. You sign in with this address too, without a password.": {
     "value": "Vi sender dig en kode, så du kan starte dit site. Du logger også ind med denne adresse, uden adgangskode.",
