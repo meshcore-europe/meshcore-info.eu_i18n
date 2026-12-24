@@ -6426,12 +6426,13 @@
     "_seeded": "2026-12-12"
   },
   "MeshCore sends a name, not which message this answers. This is the last message {name} sent in the hour before.": "MeshCore sendet einen Namen mit, aber nicht, auf welche Nachricht dies antwortet. Das ist die letzte Nachricht von {name} in der Stunde davor.",
-  "MeshCore sends messages by radio, without the internet or a subscription. Europe's meshes connect into one. Here, their communities share what they learn.": {
+  "MeshCore sends text by radio, from node to node, without internet.": "MeshCore sendet Text per Funk, von Node zu Node, ohne Internet.",
+  "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
     "value": "MeshCore sendet Nachrichten per Funk, ohne Internet und ohne Abo. Die Meshes in Europa verbinden sich zu einem. Hier teilen ihre Communities, was sie lernen.",
     "_ai": true,
-    "_seeded": "2026-10-21"
+    "_seeded": "2026-10-21",
+    "_source": "19ad0ab5"
   },
-  "MeshCore sends text by radio, from node to node, without internet.": "MeshCore sendet Text per Funk, von Node zu Node, ohne Internet.",
   "MeshCore serial console in your browser": {
     "value": "Serielle MeshCore-Konsole in deinem Browser",
     "_ai": true,
@@ -14436,10 +14437,11 @@
   "Your period hides {n} nodes": "Dein Zeitraum blendet {n} Nodes aus",
   "Your personal link to the answer:": "Dein persönlicher Link zur Antwort:",
   "Your phone does not know its place well enough yet. Wait a moment in the open and try again.": "Dein Telefon kennt seinen Ort noch nicht genau genug. Warte kurz im Freien und versuche es erneut.",
-  "Your phone or laptop sends a message to your companion, over Bluetooth or USB. The companion sends it by radio to a repeater on the roof. From there it hops from roof to roof.": {
+  "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
     "value": "Dein Handy oder Laptop schickt eine Nachricht an deinen Companion, per Bluetooth oder USB. Der Companion funkt sie an einen Repeater auf dem Dach. Von dort springt sie von Dach zu Dach.",
     "_ai": true,
-    "_seeded": "2026-10-21"
+    "_seeded": "2026-10-21",
+    "_source": "2af5006f"
   },
   "Your place": "Dein Platz",
   "Your position": "Deine Position",

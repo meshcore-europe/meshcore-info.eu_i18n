@@ -6430,12 +6430,13 @@
     "_seeded": "2026-12-12"
   },
   "MeshCore sends a name, not which message this answers. This is the last message {name} sent in the hour before.": "MeshCore stuurt een naam mee, niet op welk bericht dit een antwoord is. Dit is het laatste bericht van {name} in het uur ervoor.",
-  "MeshCore sends messages by radio, without the internet or a subscription. Europe's meshes connect into one. Here, their communities share what they learn.": {
+  "MeshCore sends text by radio, from node to node, without internet.": "MeshCore stuurt tekst via de radio, van node naar node, zonder internet.",
+  "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
     "value": "MeshCore stuurt berichten via radio, zonder internet of abonnement. De meshes van Europa vormen samen één netwerk. Hier delen hun communities wat ze leren.",
     "_ai": true,
-    "_seeded": "2026-10-21"
+    "_seeded": "2026-10-21",
+    "_source": "19ad0ab5"
   },
-  "MeshCore sends text by radio, from node to node, without internet.": "MeshCore stuurt tekst via de radio, van node naar node, zonder internet.",
   "MeshCore serial console in your browser": {
     "value": "Seriële MeshCore-console in je browser",
     "_ai": true,
@@ -14440,10 +14441,11 @@
   "Your period hides {n} nodes": "Je periode verbergt {n} nodes",
   "Your personal link to the answer:": "Je persoonlijke link naar het antwoord:",
   "Your phone does not know its place well enough yet. Wait a moment in the open and try again.": "Je telefoon weet zijn plek nog niet goed genoeg. Wacht even in de open lucht en probeer het opnieuw.",
-  "Your phone or laptop sends a message to your companion, over Bluetooth or USB. The companion sends it by radio to a repeater on the roof. From there it hops from roof to roof.": {
+  "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
     "value": "Je telefoon of laptop stuurt een bericht naar je companion, via Bluetooth of USB. De companion stuurt het per radio naar een repeater op het dak. Vandaar hopt het van dak naar dak.",
     "_ai": true,
-    "_seeded": "2026-10-21"
+    "_seeded": "2026-10-21",
+    "_source": "2af5006f"
   },
   "Your place": "Jouw plek",
   "Your position": "Je positie",

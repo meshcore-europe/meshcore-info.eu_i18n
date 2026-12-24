@@ -16556,15 +16556,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "MeshCore sends messages by radio, without the internet or a subscription. Europe's meshes connect into one. Here, their communities share what they learn.": {
-    "value": "MeshCore saadab sõnumeid raadio teel, ilma interneti ja tellimuseta. Euroopa mesh-võrgud ühenduvad üheks. Siin jagavad nende kogukonnad oma kogemusi.",
-    "_ai": true,
-    "_seeded": "2026-11-02"
-  },
   "MeshCore sends text by radio, from node to node, without internet.": {
     "value": "MeshCore saadab teksti raadio teel, sõlmelt sõlmele, ilma internetita.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
+    "value": "MeshCore saadab sõnumeid raadio teel, ilma interneti ja tellimuseta. Euroopa mesh-võrgud ühenduvad üheks. Siin jagavad nende kogukonnad oma kogemusi.",
+    "_ai": true,
+    "_seeded": "2026-11-02",
+    "_source": "19ad0ab5"
   },
   "MeshCore serial console in your browser": {
     "value": "MeshCore'i jadakonsool sinu brauseris",
@@ -38806,10 +38807,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your phone or laptop sends a message to your companion, over Bluetooth or USB. The companion sends it by radio to a repeater on the roof. From there it hops from roof to roof.": {
+  "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
     "value": "Sinu telefon või sülearvuti saadab sõnumi kaasseadmele Bluetoothi või USB kaudu. Kaasseade saadab selle raadio teel katusel olevale repiiterile. Sealt hüppab see katuselt katusele.",
     "_ai": true,
-    "_seeded": "2026-11-02"
+    "_seeded": "2026-11-02",
+    "_source": "2af5006f"
   },
   "Your place": {
     "value": "Sinu koht",

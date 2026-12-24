@@ -16556,15 +16556,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "MeshCore sends messages by radio, without the internet or a subscription. Europe's meshes connect into one. Here, their communities share what they learn.": {
-    "value": "MeshCore skickar meddelanden via radio, utan internet eller abonnemang. Europas mesh-nät kopplas ihop till ett. Här delar deras communityn vad de lär sig.",
-    "_ai": true,
-    "_seeded": "2026-10-21"
-  },
   "MeshCore sends text by radio, from node to node, without internet.": {
     "value": "MeshCore skickar text via radio, från nod till nod, utan internet.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
+    "value": "MeshCore skickar meddelanden via radio, utan internet eller abonnemang. Europas mesh-nät kopplas ihop till ett. Här delar deras communityn vad de lär sig.",
+    "_ai": true,
+    "_seeded": "2026-10-21",
+    "_source": "19ad0ab5"
   },
   "MeshCore serial console in your browser": {
     "value": "Seriell MeshCore-konsol i din webbläsare",
@@ -38806,10 +38807,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Your phone or laptop sends a message to your companion, over Bluetooth or USB. The companion sends it by radio to a repeater on the roof. From there it hops from roof to roof.": {
+  "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
     "value": "Din telefon eller laptop skickar ett meddelande till din companion, via Bluetooth eller USB. Companion-enheten skickar det med radio till en repeater på taket. Därifrån hoppar det från tak till tak.",
     "_ai": true,
-    "_seeded": "2026-10-21"
+    "_seeded": "2026-10-21",
+    "_source": "2af5006f"
   },
   "Your place": {
     "value": "Din placering",
