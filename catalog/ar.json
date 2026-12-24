@@ -10855,6 +10855,11 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "From the messages in channels we have the key of.": {
+    "value": "من الرسائل في القنوات التي لدينا مفتاحها.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the name the operator gave the node.": {
     "value": "من الاسم الذي أعطاه المشغّل للعقدة.",
     "_ai": true,
@@ -16742,6 +16747,11 @@
   },
   "Message length\u0004nx_dl_card_msglen": {
     "value": "طول الرسالة",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Message length\u0004nx_dl_m_msglen": {
+    "value": "طول الرسائل",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -28795,6 +28805,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the messages per length, {from} to {to}.": {
+    "value": "حصة الرسائل حسب الطول، من {from} إلى {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per RSSI, {from} to {to}.": {
     "value": "نسبة عمليات الاستقبال حسب RSSI، من {from} إلى {to}.",
     "_ai": true,
@@ -39835,6 +39850,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "characters": {
+    "value": "أحرف",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "characters per message": {
     "value": "حرفًا لكل رسالة",
     "_ai": true,
@@ -46155,6 +46175,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the messages are shorter than {half} characters, 9 in 10 shorter than {most}.": {
+    "value": "{name}: نصف الرسائل أقصر من {half} حرفًا، و9 من كل 10 أقصر من {most}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters, in {other} shorter than {d}.": {
+    "value": "{name}: نصف الرسائل أقصر من {half} حرفًا، وفي {other} أقصر من {d}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters.": {
+    "value": "{name}: نصف الرسائل أقصر من {half} حرفًا.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
     "value": "{name}: نصف الحزم المستلمة أصغر من {half} بايت، و9 من كل 10 أصغر من {most}.",
     "_ai": true,
@@ -46217,6 +46252,11 @@
   },
   "{name}: more than half of the links are {v} km or longer.": {
     "value": "{name}: أكثر من نصف الوصلات طولها {v} كم أو أكثر.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the messages have {v} characters or more.": {
+    "value": "{name}: أكثر من نصف الرسائل طولها {v} حرفًا أو أكثر.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

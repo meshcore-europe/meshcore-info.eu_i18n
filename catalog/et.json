@@ -10821,6 +10821,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "From the messages in channels we have the key of.": {
+    "value": "Sõnumitest kanalites, mille võti meil on.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the name the operator gave the node.": {
     "value": "Nime põhjal, mille operaator sõlmele andis.",
     "_ai": true,
@@ -16678,6 +16683,11 @@
   },
   "Message length\u0004nx_dl_card_msglen": {
     "value": "Sõnumi pikkus",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Message length\u0004nx_dl_m_msglen": {
+    "value": "Sõnumite pikkus",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -28726,6 +28736,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the messages per length, {from} to {to}.": {
+    "value": "Sõnumite osakaal pikkuse järgi, {from} kuni {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per RSSI, {from} to {to}.": {
     "value": "Vastuvõttude osa RSSI järgi, {from} kuni {to}.",
     "_ai": true,
@@ -39726,6 +39741,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "characters": {
+    "value": "märgid",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "characters per message": {
     "value": "märki sõnumi kohta",
     "_ai": true,
@@ -46046,6 +46066,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the messages are shorter than {half} characters, 9 in 10 shorter than {most}.": {
+    "value": "{name}: pooled sõnumid on lühemad kui {half} märki, 9 sõnumit 10-st lühemad kui {most}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters, in {other} shorter than {d}.": {
+    "value": "{name}: pooled sõnumid on lühemad kui {half} märki, kanalis {other} lühemad kui {d}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters.": {
+    "value": "{name}: pooled sõnumid on lühemad kui {half} märki.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
     "value": "{name}: pooled vastuvõetud paketid on väiksemad kui {half} baiti, 9 10-st väiksemad kui {most}.",
     "_ai": true,
@@ -46108,6 +46143,11 @@
   },
   "{name}: more than half of the links are {v} km or longer.": {
     "value": "{name}: üle poole ühendustest on {v} km või pikemad.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the messages have {v} characters or more.": {
+    "value": "{name}: üle poole sõnumitest on {v} märki või pikemad.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
