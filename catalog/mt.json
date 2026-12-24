@@ -21686,6 +21686,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Ringiela waħda għal kull kanal, ċellola waħda għal kull jum, minn {from} sa {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Ringiela waħda għal kull ġar, ċellola waħda għal kull jum bl-SNR medju, minn {from} sa {to}. Kulur aktar qawwi jfisser sinjal aħjar.",
     "_ai": true,
@@ -23633,11 +23638,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Il-hashes tal-peers huma ta' 1 byte: madwar 35 node magħruf jaqsmu kull valur, għalhekk dawn isemmu PAR li jagħmel polling, qatt node. Tweġiba hija flood PATH mill-byte tal-mira fi żmien 60 s. It-tweġibiet jinstemgħu bejn wieħed u ieħor daqs ir-requests, għalhekk tweġiba nieqsa kważi qatt mhi waħda li ma nstemgħetx.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Penultimate nodes": {
-    "value": "Nodes ta' qabel l-aħħar",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -43539,11 +43539,6 @@
   },
   "scopes": {
     "value": "skopijiet",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "il-hop ta' qabel l-aħħar, paths ta' 5+ hops",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

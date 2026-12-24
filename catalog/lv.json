@@ -21691,6 +21691,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Viena rinda katram kanālam, viena šūna katrai dienai, {from} līdz {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Viena rinda katram kaimiņam, viena šūna dienā ar vidējo SNR, no {from} līdz {to}. Spilgtāka krāsa ir labāks signāls.",
     "_ai": true,
@@ -23638,11 +23643,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Partneru jaucējvērtības ir 1 baits: katru vērtību dala aptuveni 35 zināmi mezgli, tāpēc tās nosauc aptaujas PĀRI, nekad mezglu. Atbilde ir flood PATH no mērķa baita 60 s laikā. Atbildes dzird aptuveni tikpat plaši kā pieprasījumus, tāpēc trūkstoša atbilde gandrīz nekad nav nepamanīta.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Penultimate nodes": {
-    "value": "Priekšpēdējie mezgli",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43544,11 +43544,6 @@
   },
   "scopes": {
     "value": "tvērumi",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "priekšpēdējais lēciens, ceļi ar 5+ lēcieniem",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

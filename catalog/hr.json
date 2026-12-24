@@ -21691,6 +21691,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Jedan redak po kanalu, jedna ćelija po danu, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Jedan red po susjedu, jedno polje po danu s prosječnim SNR-om, od {from} do {to}. Jača boja znači bolji signal.",
     "_ai": true,
@@ -23638,11 +23643,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Hashevi sudionika imaju 1 bajt: oko 35 poznatih čvorova dijeli svaku vrijednost, pa ovo imenuje PAR koji šalje zahtjeve, nikad čvor. Odgovor je flood PATH od ciljnog bajta unutar 60 s. Odgovori se čuju otprilike jednako široko kao zahtjevi, pa je odgovor koji nedostaje gotovo nikad samo propušten.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Penultimate nodes": {
-    "value": "Pretposljednji čvorovi",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43544,11 +43544,6 @@
   },
   "scopes": {
     "value": "opsezi",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "pretposljednji skok, putovi od 5+ skokova",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

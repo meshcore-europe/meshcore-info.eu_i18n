@@ -21691,6 +21691,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Jeden wiersz na kanał, jedna komórka na dzień, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Jeden wiersz na sąsiada, jedna komórka na dzień ze średnim SNR, od {from} do {to}. Mocniejszy kolor to lepszy sygnał.",
     "_ai": true,
@@ -23638,11 +23643,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Hasze stron mają 1 bajt: każdą wartość dzieli około 35 znanych węzłów, więc wskazują PARĘ odpytującą, nigdy węzeł. Odpowiedź to ścieżka PATH flood od bajtu celu w ciągu 60 s. Odpowiedzi słychać mniej więcej tak szeroko jak zapytania, więc brak odpowiedzi prawie nigdy nie oznacza przeoczonej.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Penultimate nodes": {
-    "value": "Przedostatnie węzły",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43544,11 +43544,6 @@
   },
   "scopes": {
     "value": "zakresy",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "przedostatni skok, ścieżki z 5+ skokami",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

@@ -21691,6 +21691,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Μία γραμμή ανά κανάλι, ένα κελί ανά ημέρα, {from} έως {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Μία γραμμή ανά γείτονα, ένα κελί ανά μέρα με το μέσο SNR, {from} έως {to}. Πιο έντονο χρώμα σημαίνει καλύτερο σήμα.",
     "_ai": true,
@@ -23638,11 +23643,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Τα hash των ομότιμων είναι 1 byte: περίπου 35 γνωστοί κόμβοι μοιράζονται κάθε τιμή. Έτσι αυτά κατονομάζουν ένα ΖΕΥΓΟΣ ερωτήσεων, ποτέ έναν κόμβο. Απάντηση είναι ένα PATH flood από το byte του στόχου μέσα σε 60 s. Οι απαντήσεις ακούγονται περίπου όσο ευρέως και τα αιτήματα, οπότε μια απάντηση που λείπει σχεδόν ποτέ δεν είναι απάντηση που χάθηκε.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Penultimate nodes": {
-    "value": "Προτελευταίοι κόμβοι",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43544,11 +43544,6 @@
   },
   "scopes": {
     "value": "εύρη",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "προτελευταίο άλμα, διαδρομές 5+ αλμάτων",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

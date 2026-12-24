@@ -21755,6 +21755,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "صف لكل قناة، وخلية لكل يوم، من {from} إلى {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "صف لكل جار، وخلية لكل يوم فيها متوسط SNR، من {from} إلى {to}. اللون الأقوى يعني إشارة أفضل.",
     "_ai": true,
@@ -23702,11 +23707,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "تجزئات الأطراف بحجم 1 byte: تشترك نحو 35 عقدة معروفة في كل قيمة، لذلك تسمّي هذه زوجًا مستعلِمًا، لا عقدة أبدًا. الرد هو PATH بـ flood من بايت الهدف خلال 60 s. تُسمع الردود على نطاق يقارب نطاق الطلبات، لذلك نادرًا ما يكون الرد الغائب ردًا فائتًا.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Penultimate nodes": {
-    "value": "العقد قبل الأخيرة",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43653,11 +43653,6 @@
   },
   "scopes": {
     "value": "نطاقات",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "القفزة قبل الأخيرة، مسارات من 5+ قفزات",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

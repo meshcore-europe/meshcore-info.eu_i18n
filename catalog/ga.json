@@ -21686,6 +21686,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Ró amháin in aghaidh an chainéil, cill amháin in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Ró amháin in aghaidh na comharsan, cill amháin in aghaidh an lae leis an meán-SNR, {from} go {to}. Ciallaíonn dath níos láidre comhartha níos fearr.",
     "_ai": true,
@@ -23633,11 +23638,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Is 1 bheart iad haiseanna piaraí: roinneann thart ar 35 nód aitheanta gach luach, mar sin ainmníonn siad seo PÉIRE ceistiúcháin, riamh nód. Is freagra é PATH tuile ón mbeart sprice laistigh de 60 s; cloistear freagraí chomh forleathan leis na hiarratais, mar sin is beag nach riamh a bhíonn freagra ar iarraidh ina fhreagra caillte.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Penultimate nodes": {
-    "value": "Nóid leathdheireanacha",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -43539,11 +43539,6 @@
   },
   "scopes": {
     "value": "scóipeanna",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "an léim leathdheireanach, conairí de 5+ léim",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

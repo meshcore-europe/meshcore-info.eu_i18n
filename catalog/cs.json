@@ -21691,6 +21691,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Jeden řádek na kanál, jedna buňka na den, {from} až {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Jeden řádek na souseda, jedna buňka na den s průměrným SNR, od {from} do {to}. Sytější barva znamená lepší signál.",
     "_ai": true,
@@ -23638,11 +23643,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Hashe protějšků mají 1 bajt: každou hodnotu sdílí asi 35 známých uzlů, takže označují dotazující DVOJICI, nikdy uzel. Odpověď je flood PATH z cílového bajtu do 60 s. Odpovědi jsou slyšet zhruba stejně daleko jako požadavky, takže chybějící odpověď skoro nikdy není jen přeslechnutá.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Penultimate nodes": {
-    "value": "Předposlední uzly",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43544,11 +43544,6 @@
   },
   "scopes": {
     "value": "rozsahy",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "předposlední skok, cesty s 5+ skoky",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

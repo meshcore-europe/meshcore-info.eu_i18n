@@ -21691,6 +21691,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Én rad per kanal, én celle per dag, {from} til {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Én rad per nabo, én celle per dag med gjennomsnittlig SNR, {from} til {to}. Sterkere farge er bedre signal.",
     "_ai": true,
@@ -23638,11 +23643,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Peer-hasher er 1 byte: omtrent 35 kjente noder deler hver verdi, så disse navngir et PAR som poller, aldri en node. Et svar er en flood-PATH fra målbyten innen 60 s. Svar høres omtrent like bredt som forespørslene, så et manglende svar er nesten aldri et svar som ble oversett.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Penultimate nodes": {
-    "value": "Nest siste noder",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43544,11 +43544,6 @@
   },
   "scopes": {
     "value": "scope",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "nest siste hopp, stier med 5+ hopp",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

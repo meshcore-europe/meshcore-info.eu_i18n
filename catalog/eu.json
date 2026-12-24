@@ -21686,6 +21686,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Errenkada bat kanal bakoitzeko, gelaxka bat egun bakoitzeko, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Errenkada bat auzokide bakoitzeko, gelaxka bat egun bakoitzeko SNR batez bestekoarekin, {from} eta {to} artean. Kolore biziagoa seinale hobea da.",
     "_ai": true,
@@ -23633,11 +23638,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Peer hash-ak 1 bytekoak dira: 35 nodo ezagun inguruk partekatzen dute balio bakoitza, beraz galdeketa-BIKOTE bat izendatzen dute, inoiz ez nodo bat. Erantzuna helburuko bytetik 60 s-ren barruan datorren flood PATH bat da. Erantzunak eskaerak bezain zabal entzuten dira gutxi gorabehera, beraz falta den erantzun bat ia inoiz ez da galdutako bat.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Penultimate nodes": {
-    "value": "Azken-aurreko nodoak",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -43539,11 +43539,6 @@
   },
   "scopes": {
     "value": "esparru",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "azken-aurreko jauzia, 5 jauzi edo gehiagoko bideak",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

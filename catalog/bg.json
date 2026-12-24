@@ -21691,6 +21691,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Един ред на канал, една клетка на ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Един ред на съсед, една клетка на ден със средния SNR, от {from} до {to}. По-силният цвят означава по-добър сигнал.",
     "_ai": true,
@@ -23638,11 +23643,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Хешовете на партньорите са 1 байт: около 35 известни възела споделят всяка стойност, затова те назовават запитваща ДВОЙКА, никога възел. Отговор е flood PATH от целевия байт до 60 s. Отговорите се чуват почти толкова широко, колкото заявките, затова липсващ отговор почти никога не е пропуснат отговор.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Penultimate nodes": {
-    "value": "Предпоследни възли",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43544,11 +43544,6 @@
   },
   "scopes": {
     "value": "обхвата",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "предпоследен hop, пътища от 5+ hop",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

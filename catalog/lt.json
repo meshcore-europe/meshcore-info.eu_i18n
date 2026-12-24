@@ -21691,6 +21691,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Viena eilutė kanalui, vienas langelis dienai, nuo {from} iki {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Viena eilutė kiekvienam kaimynui, vienas langelis kiekvienai dienai su vidutiniu SNR, {from}–{to}. Ryškesnė spalva reiškia geresnį signalą.",
     "_ai": true,
@@ -23638,11 +23643,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Partnerių maišos yra 1 baito: kiekvieną reikšmę turi apie 35 žinomi mazgai, todėl jos įvardija apklausos PORĄ, niekada ne mazgą. Atsakymas yra flood PATH iš tikslo baito per 60 s. Atsakymai girdimi maždaug taip pat plačiai kaip užklausos, todėl trūkstamas atsakymas beveik niekada nėra praleistas.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Penultimate nodes": {
-    "value": "Priešpaskutiniai mazgai",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43544,11 +43544,6 @@
   },
   "scopes": {
     "value": "sritys",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "priešpaskutinis šuolis, maršrutai iš 5+ šuolių",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

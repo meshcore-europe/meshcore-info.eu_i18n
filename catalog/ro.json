@@ -21691,6 +21691,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_nchans": {
+    "value": "Un rând pe canal, o celulă pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Un rând pe vecin, o celulă pe zi cu SNR-ul mediu, {from} – {to}. O culoare mai puternică înseamnă un semnal mai bun.",
     "_ai": true,
@@ -23638,11 +23643,6 @@
   },
   "Peer hashes are 1 byte: about 35 known nodes share each value, so these name a polling PAIR, never a node. An answer is a flood PATH from the target byte within 60 s; answers are heard about as widely as the requests, so a missing answer is almost never a missed one.": {
     "value": "Hash-urile pereche au 1 octet: aproximativ 35 de noduri cunoscute au aceeași valoare, așa că acestea numesc o PERECHE care interoghează, niciodată un nod. Un răspuns este un PATH flood de la octetul țintei în 60 s. Răspunsurile se aud cam la fel de larg ca cererile, deci un răspuns lipsă aproape niciodată nu e unul ratat.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Penultimate nodes": {
-    "value": "Noduri penultime",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43544,11 +43544,6 @@
   },
   "scopes": {
     "value": "arii",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "second-to-last hop, paths of 5+ hops": {
-    "value": "penultimul salt, rute de 5+ salturi",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
