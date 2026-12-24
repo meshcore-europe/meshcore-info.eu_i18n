@@ -949,6 +949,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Irratiz dabilen txat-aplikazio bat. Testu-mezu laburrak bidaltzen dizkiozu pertsona bati, edo edonork irakur dezakeen kanal batean.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Egiaztapen bat zenbatzen da errepikagailuak oraindik baliozko egiaztapenik ez zuenean, baita bere kokapena okerra zela gertatu denean ere. Errepikagailu bakoitza behin zenbatzen da irrati bakoitzeko. Herrialde edo eskualde batek bere barruko errepikagailuak bakarrik zenbatzen ditu. Irratiaren izena eta kopurua erakusten ditugu, inoiz ez zein errepikagailu edo noiz.",
     "_ai": true,
@@ -1573,6 +1578,11 @@
     "value": "Mesh sareko mezu-taula txiki bat. Saioa hasten duzunean, estaldurarik gabe zeundela galdutako mezuak jasotzen dituzu, azken 32ak arte. Berrabiarazte batek edo argindar-etete batek ezabatu egiten ditu.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Irrati txiki bat eta doako aplikazioa zure telefonoan. Irrati bat 15 eurotik aurrera lor dezakezu, eta on batek 25 eta 60 artean balio du.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Orban bat entzun gabekotzat hartzen da telefono batek errepikagailu hau errepikagailu bat baino gehiagori dagokion jauzi baten bidez entzun zuenean. 1 byteko jauzi batek beti egiten du hori.",
@@ -5354,6 +5364,11 @@
     "value": "Aukeratu herrialde bat lehenik.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Choose a radio": {
+    "value": "Aukeratu irrati bat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Aukeratu eskualde bat",
@@ -10375,6 +10390,11 @@
     "value": "Comunidad de Madrid-erako, eta Sierra de Guadarrama eta Montes de Toledo arteko Castilla-La Mancha eta Castilla y León-eko zatietarako. Tokiko taldeak es-centro aukeratu zuen eskualde lehenetsi gisa 2026ko abenduaren 1etik aurrera.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Ohiko sarea ez dagoenerako: mendian, uretan, ekitaldi batean edo argindarra joaten denean. Testua bakarrik: ez ahotsik, ez argazkirik, ez internetik.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Zuretzat",
@@ -16426,6 +16446,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore Europan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore Europan: ezarpenak, gidak, taldeak",
     "_ai": true,
@@ -16435,6 +16460,11 @@
     "value": "MeshCore argindar-etenaldi luze batean: prestatu orain",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore laburrean",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore kode irekiko softwarea da: irrati txiki eta berariazkoek mezuak mesh sare batean zehar pasatzen dituzte. Internetik edo hornitzaile komertzialik gabe dabil.",
@@ -16557,10 +16587,9 @@
     "_seeded": "2026-12-24"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "MeshCore-k mezuak irratiz bidaltzen ditu, internetik eta harpidetzarik gabe. Europako mesh sareak bakar batean lotzen dira. Hemen, haien komunitateek ikasitakoa partekatzen dute.",
+    "value": "MeshCore-k testu-mezuak irratiz bidaltzen ditu. Irrati txiki bat zure telefonoarekin parekatzen duzu, eta teilatuetako irratiek zure mezua aurrera pasatzen dute. Internetik, SIM txartelik eta harpidetzarik gabe dabil.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "MeshCore serie-kontsola zure nabigatzailean",
@@ -23536,6 +23565,11 @@
     "value": "Jendea",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Zure eskualdean irratia duten pertsonengana. Errepikagailuek, teilatuetako eta masta gaineko irratiek, zure mezua batetik bestera pasatzen dute.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Zure inguruko jendea",
@@ -36797,6 +36831,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "What MeshCore is": {
+    "value": "Zer da MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Zer den mesh sare bat, eta zer egin dezakeen eta ezin duen egin MeshCore-k.",
     "_ai": true,
@@ -36844,6 +36883,11 @@
   },
   "What did radios hear here?": {
     "value": "Zer entzun zuten irratiek hemen?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What do you need?": {
+    "value": "Zer behar duzu?",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36947,6 +36991,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Zertarako da?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Zer da?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Zer falta da Data lab-en?",
     "_ai": true,
@@ -36959,6 +37013,11 @@
   },
   "What it adds": {
     "value": "Zer gehitzen duen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What it can and cannot do": {
+    "value": "Zer egin dezakeen eta zer ez",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -37579,6 +37638,11 @@
   },
   "Who checked the most repeaters": {
     "value": "Nork egiaztatu ditu errepikagailu gehien",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Who do you reach?": {
+    "value": "Norengana iristen zara?",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -38803,10 +38867,9 @@
     "_seeded": "2026-12-24"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Zure telefonoak edo ordenagailu eramangarriak mezu bat bidaltzen dio zure companion-ari, Bluetooth edo USB bidez. Companion-ak irratiz bidaltzen dio teilatuko errepikagailu bati. Hortik teilatuz teilatu doa jauzika.",
+    "value": "Zure telefonoak edo ordenagailu eramangarriak mezu bat bidaltzen dio zure companion-ari, aldean daramazun irratiari, Bluetooth edo USB bidez. Companion-ak irratiz bidaltzen dio teilatu bateko errepikagailu bati. Hortik teilatuz teilatu doa jauzika.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "Zure postua",

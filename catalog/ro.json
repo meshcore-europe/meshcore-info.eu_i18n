@@ -949,6 +949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "O aplicație de chat care merge prin radio. Trimiți mesaje text scurte unei persoane sau pe un canal pe care îl poate citi oricine.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "O verificare contează când repetorul nu avea încă o verificare valabilă, și atunci când poziția lui s-a dovedit greșită. Fiecare repetor contează o dată pe radio. O țară sau o regiune numără doar repetoarele din interiorul ei. Arătăm numele radioului și numărul, niciodată ce repetoare sau când.",
     "_ai": true,
@@ -1573,6 +1578,11 @@
     "value": "Un mic panou de mesaje în mesh. Când te autentifici, primești postările pierdute cât ai fost în afara razei, până la ultimele 32. O repornire sau o pană de curent le șterge.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Un radio mic și aplicația gratuită pe telefon. Găsești un radio de la 15 euro, iar unul bun costă între 25 și 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Un punct contează ca neauzit când un telefon a auzit acest repetor printr-un salt care se potrivește cu mai multe repetoare. Un salt de 1 byte se potrivește mereu.",
@@ -5354,6 +5364,11 @@
     "value": "Alege mai întâi o țară.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Choose a radio": {
+    "value": "Alege un radio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Alege o regiune",
@@ -10380,6 +10395,11 @@
     "value": "Pentru Comunidad de Madrid și părțile din Castilla-La Mancha și Castilla y León dintre Sierra de Guadarrama și Montes de Toledo. Grupul local a ales es-centro ca regiune implicită de la 1 decembrie 2026.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Pentru când rețeaua obișnuită lipsește: pe munte, pe apă, la un eveniment sau la o pană de curent. Trimite doar text: fără voce, poze sau internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Pentru tine",
@@ -16431,6 +16451,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore în Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore în Europa: setări, ghiduri, grupuri",
     "_ai": true,
@@ -16440,6 +16465,11 @@
     "value": "MeshCore într-o pană lungă de curent: pregătește-te acum",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore pe scurt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore este un software open source prin care radiouri mici, dedicate, transmit mesaje într-o rețea mesh. Funcționează fără internet și fără un furnizor comercial.",
@@ -16562,10 +16592,9 @@
     "_seeded": "2026-12-23"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "MeshCore trimite mesaje prin radio, fără internet și fără abonament. Mesh-urile din Europa se leagă într-unul singur. Aici, comunitățile lor împărtășesc ce învață.",
+    "value": "MeshCore trimite mesaje text prin radio. Asociezi un radio mic cu telefonul tău, iar radiourile de pe acoperișuri dau mesajul mai departe. Merge fără internet, fără cartelă SIM și fără abonament.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "Consola serială MeshCore în browserul tău",
@@ -23541,6 +23570,11 @@
     "value": "Oameni",
     "_ai": true,
     "_seeded": "2026-10-27"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "La oameni din regiunea ta care au și ei un radio. Repetoarele, radiouri de pe acoperișuri și stâlpi, își dau mesajul tău de la unul la altul.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Oameni din apropierea ta",
@@ -36802,6 +36836,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "What MeshCore is": {
+    "value": "Ce este MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Ce este un mesh și ce poate și ce nu poate MeshCore.",
     "_ai": true,
@@ -36851,6 +36890,11 @@
     "value": "Ce au auzit radiourile aici?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What do you need?": {
+    "value": "Ce îți trebuie?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What do you want?": {
     "value": "Ce vrei să faci?",
@@ -36952,6 +36996,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "La ce folosește?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Ce este?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Ce lipsește din Data lab?",
     "_ai": true,
@@ -36966,6 +37020,11 @@
     "value": "Ce aduce",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What it can and cannot do": {
+    "value": "Ce poate și ce nu poate",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What it carries": {
     "value": "Ce transportă",
@@ -37586,6 +37645,11 @@
     "value": "Cine a verificat cele mai multe repetoare",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who do you reach?": {
+    "value": "La cine ajungi?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Cine a auzit un mesaj se păstrează {n} zile. Acesta e mai vechi, deci nu există hartă.",
@@ -38808,10 +38872,9 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Telefonul sau laptopul tău trimite un mesaj către companion, prin Bluetooth sau USB. Companionul îl trimite prin radio către un repetor de pe acoperiș. De acolo sare de pe un acoperiș pe altul.",
+    "value": "Telefonul sau laptopul tău trimite un mesaj către companion, radioul pe care îl ai la tine, prin Bluetooth sau USB. Companionul îl trimite prin radio către un repetor de pe un acoperiș. De acolo sare de pe un acoperiș pe altul.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "Locul tău",

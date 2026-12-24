@@ -949,6 +949,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "App taċ-chat li taħdem bir-radju. Tibgħat messaġġi qosra tat-test lil persuna waħda, jew f'kanal li kulħadd jista' jaqra.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Check jgħodd meta r-repeater ma kellux check validu s'issa, anke meta l-pożizzjoni tiegħu ħarġet żbaljata. Kull repeater jgħodd darba għal kull radju. Pajjiż jew reġjun jgħodd biss ir-repeaters li jinsabu fih. Nuru l-isem tar-radju u n-numru, qatt liema repeaters jew meta.",
     "_ai": true,
@@ -1573,6 +1578,11 @@
     "value": "Bord żgħir tal-messaġġi fuq il-mesh. Meta tidħol, tirċievi l-posts li tlift meta kont barra l-firxa, sal-aħħar 32. Restart jew qtugħ tad-dawl iħassarhom.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Radju żgħir u l-app b'xejn fuq it-telefon tiegħek. Issib radju minn 15-il ewro, u wieħed tajjeb jiswa bejn 25 u 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Tikka titqies mhux mismugħa meta telefown sema' dan ir-repeater fuq hop li jaqbel ma' aktar minn repeater wieħed. Hop ta' 1 byte dejjem jaqbel.",
@@ -5354,6 +5364,11 @@
     "value": "Agħżel pajjiż l-ewwel.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Choose a radio": {
+    "value": "Agħżel radju",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Agħżel reġjun",
@@ -10375,6 +10390,11 @@
     "value": "Għall-Comunidad de Madrid u l-partijiet ta' Castilla-La Mancha u Castilla y León bejn is-Sierra de Guadarrama u l-Montes de Toledo. Il-grupp lokali għażel es-centro bħala r-reġjun default mill-1 ta' Diċembru 2026.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Għal meta n-netwerk tas-soltu ma jkunx hemm: f'mixja, fuq il-baħar, f'avveniment jew meta jinqata' d-dawl. Test biss: la vuċi, la ritratti u lanqas internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Għalik",
@@ -16426,6 +16446,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore fl-Ewropa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore fl-Ewropa: settings, gwidi, gruppi",
     "_ai": true,
@@ -16435,6 +16460,11 @@
     "value": "MeshCore waqt qtugħ twil tad-dawl: ipprepara issa",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore fil-qosor",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore huwa software open source li jħalli radjijiet żgħar u apposta jgħaddu messaġġi f'netwerk mesh. Jaħdem mingħajr l-internet u mingħajr fornitur kummerċjali.",
@@ -16557,10 +16587,9 @@
     "_seeded": "2026-12-24"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "MeshCore jibgħat messaġġi bir-radju, mingħajr internet jew abbonament. Il-meshes tal-Ewropa jingħaqdu f'wieħed. Hawn, il-komunitajiet tagħhom jaqsmu dak li jitgħallmu.",
+    "value": "MeshCore jibgħat messaġġi tat-test bir-radju. Tqabbad radju żgħir mat-telefon tiegħek, u radjijiet fuq il-bjut jgħaddu l-messaġġ tiegħek. Jaħdem mingħajr internet, SIM card jew abbonament.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "Serial console ta' MeshCore fil-browser tiegħek",
@@ -23536,6 +23565,11 @@
     "value": "Nies",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Nies fir-reġjun tiegħek li għandhom radju wkoll. Ir-repeaters, radjijiet fuq bjut u arbli, jgħaddu l-messaġġ tiegħek minn wieħed għall-ieħor.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Nies qrib tiegħek",
@@ -36797,6 +36831,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "What MeshCore is": {
+    "value": "X'inhu MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "X'inhu mesh, u x'jista' u x'ma jistax jagħmel MeshCore.",
     "_ai": true,
@@ -36844,6 +36883,11 @@
   },
   "What did radios hear here?": {
     "value": "X'semgħu r-radji hawn?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What do you need?": {
+    "value": "X'għandek bżonn?",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36947,6 +36991,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Għalxiex inhu?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "X'inhu?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "X'jonqos fid-Data lab?",
     "_ai": true,
@@ -36959,6 +37013,11 @@
   },
   "What it adds": {
     "value": "X'iżid",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What it can and cannot do": {
+    "value": "X'jista' u x'ma jistax jagħmel",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -37579,6 +37638,11 @@
   },
   "Who checked the most repeaters": {
     "value": "Min iċċekkja l-aktar repeaters",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Who do you reach?": {
+    "value": "Lil min tilħaq?",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -38803,10 +38867,9 @@
     "_seeded": "2026-12-24"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "It-telefon jew il-laptop tiegħek jibgħat messaġġ lill-companion tiegħek, bil-Bluetooth jew bl-USB. Il-companion jibagħtu bir-radju lil repeater fuq il-bejt. Minn hemm jaqbeż minn bejt għal bejt.",
+    "value": "It-telefon jew il-laptop tiegħek jibgħat messaġġ lill-companion tiegħek, ir-radju li ġġorr miegħek, bil-Bluetooth jew bl-USB. Il-companion jibagħtu bir-radju lil repeater fuq bejt. Minn hemm jaqbeż minn bejt għal bejt.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "Il-post tiegħek",

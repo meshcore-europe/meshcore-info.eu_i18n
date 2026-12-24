@@ -949,6 +949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "تطبيق محادثة يعمل عبر الراديو. ترسل رسائل نصية قصيرة إلى شخص واحد، أو في قناة يستطيع الجميع قراءتها.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "يُحسب الفحص حين لا يكون للمكرّر فحص سارٍ بعد، وأيضًا حين يتبيّن أن موقعه خطأ. يُحسب كل مكرّر مرة واحدة لكل جهاز راديو. الدولة أو المنطقة تحسب فقط المكرّرات داخلها. نعرض اسم جهاز الراديو والعدد، ولا نعرض أبدًا أي المكرّرات أو متى.",
     "_ai": true,
@@ -1573,6 +1578,11 @@
     "value": "لوحة رسائل صغيرة على الشبكة. عند تسجيل الدخول تصلك المنشورات التي فاتتك وأنت خارج النطاق، حتى آخر 32 منشورًا. تمحوها إعادة التشغيل أو انقطاع الكهرباء.",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "راديو صغير والتطبيق المجاني على هاتفك. تجد راديو ابتداءً من 15 يورو، والجيد يكلّف من 25 إلى 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "تُعدّ البقعة غير مسموعة حين سمع هاتف هذا المكرّر عبر قفزة تناسب أكثر من مكرّر. القفزة بحجم 1 بايت تناسب دائمًا أكثر من مكرّر.",
@@ -5368,6 +5378,11 @@
     "value": "اختر بلدًا أولًا.",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "Choose a radio": {
+    "value": "اختر راديو",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "اختر منطقة",
@@ -10414,6 +10429,11 @@
     "value": "لمنطقة Comunidad de Madrid وأجزاء Castilla-La Mancha وCastilla y León الواقعة بين Sierra de Guadarrama وMontes de Toledo. اختارت المجموعة المحلية es-centro منطقة افتراضية اعتبارًا من 1 ديسمبر 2026.",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "لحين تغيب الشبكة المعتادة: في نزهة جبلية، على الماء، في فعالية أو عند انقطاع الكهرباء. يرسل النص فقط: بلا صوت ولا صور ولا إنترنت.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "لك",
@@ -16495,6 +16515,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore في أوروبا",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore في أوروبا: إعدادات وأدلة ومجموعات",
     "_ai": true,
@@ -16504,6 +16529,11 @@
     "value": "MeshCore عند انقطاع الكهرباء الطويل: استعد الآن",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore باختصار",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore برنامج مفتوح المصدر يتيح لأجهزة لاسلكية صغيرة ومخصصة تمرير الرسائل عبر شبكة متداخلة. يعمل من دون الإنترنت أو مزوّد تجاري.",
@@ -16626,10 +16656,9 @@
     "_seeded": "2026-12-23"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "يرسل MeshCore الرسائل عبر الراديو، بدون إنترنت أو اشتراك. تتصل شبكات أوروبا لتصبح شبكة واحدة. هنا تتشارك مجتمعاتها ما تتعلمه.",
+    "value": "يرسل MeshCore رسائل نصية عبر الراديو. تقرن راديو صغيرًا بهاتفك، وأجهزة الراديو على الأسطح تمرّر رسالتك. يعمل بدون إنترنت أو شريحة SIM أو اشتراك.",
     "_ai": true,
-    "_seeded": "2026-12-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "الطرفية التسلسلية لـ MeshCore في متصفحك",
@@ -23605,6 +23634,11 @@
     "value": "الناس",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "إلى أشخاص في منطقتك لديهم راديو أيضًا. المكرّرات، وهي أجهزة راديو على الأسطح والأبراج، تمرّر رسالتك من واحد إلى التالي.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "أشخاص بالقرب منك",
@@ -36911,6 +36945,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "What MeshCore is": {
+    "value": "ما هو MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "ما هي الشبكة، وما الذي يستطيع MeshCore فعله وما لا يستطيع.",
     "_ai": true,
@@ -36960,6 +36999,11 @@
     "value": "ماذا سمعت أجهزة الراديو هنا؟",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What do you need?": {
+    "value": "ماذا تحتاج؟",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What do you want?": {
     "value": "ماذا تريد؟",
@@ -37061,6 +37105,16 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "What is it for?": {
+    "value": "ما فائدته؟",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "ما هو؟",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "ما الذي ينقص مختبر البيانات؟",
     "_ai": true,
@@ -37075,6 +37129,11 @@
     "value": "ما يضيفه",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What it can and cannot do": {
+    "value": "ما يستطيع فعله وما لا يستطيع",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What it carries": {
     "value": "ما تحمله",
@@ -37695,6 +37754,11 @@
     "value": "من فحص أكثر المكرّرات",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who do you reach?": {
+    "value": "إلى من تصل؟",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "نحتفظ بمن سمع الرسالة لمدة {n} أيام. هذه الرسالة أقدم، لذا لا توجد خريطة.",
@@ -38917,10 +38981,9 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "يرسل هاتفك أو حاسوبك المحمول رسالة إلى مرافقك، عبر Bluetooth أو USB. يرسلها المرافق بالراديو إلى مكرّر على السطح. ومن هناك تقفز من سطح إلى سطح.",
+    "value": "يرسل هاتفك أو حاسوبك المحمول رسالة إلى مرافقك، وهو الراديو الذي تحمله معك، عبر Bluetooth أو USB. يرسلها المرافق بالراديو إلى مكرّر على أحد الأسطح. ومن هناك تقفز من سطح إلى سطح.",
     "_ai": true,
-    "_seeded": "2026-12-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "مرتبتك",

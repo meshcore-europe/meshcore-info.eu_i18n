@@ -949,6 +949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Uma app de chat que funciona por rádio. Envias mensagens de texto curtas a uma pessoa, ou num canal que todos podem ler.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Uma verificação conta quando o repetidor ainda não tinha uma verificação válida, também quando a sua posição se revelou errada. Cada repetidor conta uma vez por rádio. Um país ou região conta só os repetidores dentro dele. Mostramos o nome do rádio e o número, nunca quais repetidores nem quando.",
     "_ai": true,
@@ -1573,6 +1578,11 @@
     "value": "Um pequeno quadro de mensagens na mesh. Quando entras, recebes as publicações que perdeste fora de alcance, até às últimas 32. Um reinício ou um corte de energia apaga-as.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "De um pequeno rádio e da app gratuita no teu telemóvel. Há rádios a partir de 15 euros, e um bom custa de 25 a 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Um local conta como não ouvido quando um telemóvel ouviu este repetidor por um salto que corresponde a mais do que um repetidor. Um salto de 1 byte corresponde sempre.",
@@ -5354,6 +5364,11 @@
     "value": "Escolhe primeiro um país.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Choose a radio": {
+    "value": "Escolhe um rádio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Escolhe uma região",
@@ -10380,6 +10395,11 @@
     "value": "Para a Comunidad de Madrid e as partes de Castilla-La Mancha e Castilla y León entre a Sierra de Guadarrama e os Montes de Toledo. O grupo local escolheu es-centro como região predefinida a partir de 1 de dezembro de 2026.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Para quando a rede habitual não está lá: numa caminhada, na água, num evento ou numa falha de energia. Só envia texto: nem voz, nem fotos, nem internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Para ti",
@@ -16431,6 +16451,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore na Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore na Europa: definições, guias, grupos",
     "_ai": true,
@@ -16440,6 +16465,11 @@
     "value": "MeshCore num corte de energia longo: prepara-te já",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore em resumo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "O MeshCore é software de código aberto que permite a pequenos rádios dedicados passar mensagens numa rede mesh. Funciona sem internet e sem operador comercial.",
@@ -16562,10 +16592,9 @@
     "_seeded": "2026-12-23"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "O MeshCore envia mensagens por rádio, sem internet nem subscrição. As meshes da Europa ligam-se numa só. Aqui, as suas comunidades partilham o que aprendem.",
+    "value": "O MeshCore envia mensagens de texto por rádio. Emparelhas um pequeno rádio com o teu telemóvel, e os rádios nos telhados passam a tua mensagem. Funciona sem internet, sem cartão SIM e sem subscrição.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "Consola série MeshCore no teu navegador",
@@ -23541,6 +23570,11 @@
     "value": "Pessoas",
     "_ai": true,
     "_seeded": "2026-10-27"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "A pessoas da tua região que também têm um rádio. Os repetidores, rádios em telhados e mastros, passam a tua mensagem de um para o outro.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Pessoas perto de ti",
@@ -36802,6 +36836,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "What MeshCore is": {
+    "value": "O que é o MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "O que é uma mesh e o que o MeshCore pode e não pode fazer.",
     "_ai": true,
@@ -36851,6 +36890,11 @@
     "value": "O que ouviram os rádios aqui?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What do you need?": {
+    "value": "De que precisas?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What do you want?": {
     "value": "O que queres?",
@@ -36952,6 +36996,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Para que serve?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "O que é?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "O que falta no Data lab?",
     "_ai": true,
@@ -36966,6 +37020,11 @@
     "value": "O que acrescenta",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What it can and cannot do": {
+    "value": "O que pode e não pode fazer",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What it carries": {
     "value": "O que transporta",
@@ -37586,6 +37645,11 @@
     "value": "Quem verificou mais repetidores",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who do you reach?": {
+    "value": "A quem chegas?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Quem ouviu uma mensagem fica guardado durante {n} dias. Esta é mais antiga, por isso não há mapa.",
@@ -38800,10 +38864,9 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "O teu telemóvel ou portátil envia uma mensagem ao teu companion, por Bluetooth ou USB. O companion envia-a por rádio a um repetidor no telhado. Daí salta de telhado em telhado.",
+    "value": "O teu telemóvel ou portátil envia uma mensagem ao teu companion, o rádio que levas contigo, por Bluetooth ou USB. O companion envia-a por rádio a um repetidor num telhado. Daí salta de telhado em telhado.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "O teu lugar",

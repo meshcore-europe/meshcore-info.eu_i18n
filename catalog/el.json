@@ -949,6 +949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Μια εφαρμογή συνομιλίας που δουλεύει με ραδιοκύματα. Στέλνεις σύντομα μηνύματα κειμένου σε ένα άτομο ή σε ένα κανάλι που μπορεί να διαβάσει ο καθένας.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Ένας έλεγχος μετράει όταν ο αναμεταδότης δεν είχε ακόμη έγκυρο έλεγχο, ακόμη κι αν η θέση του αποδείχθηκε λάθος. Κάθε αναμεταδότης μετράει μία φορά ανά πομποδέκτη. Μια χώρα ή περιοχή μετράει μόνο τους αναμεταδότες μέσα σε αυτήν. Δείχνουμε το όνομα του πομποδέκτη και τον αριθμό, ποτέ ποιους αναμεταδότες ή πότε.",
     "_ai": true,
@@ -1573,6 +1578,11 @@
     "value": "Ένας μικρός πίνακας μηνυμάτων στο mesh. Όταν συνδέεσαι, παίρνεις τις αναρτήσεις που έχασες όσο ήσουν εκτός εμβέλειας, έως τις τελευταίες 32. Μια επανεκκίνηση ή μια διακοπή ρεύματος τις σβήνει.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Έναν μικρό ασύρματο και τη δωρεάν εφαρμογή στο κινητό σου. Βρίσκεις ασύρματο από 15 ευρώ, και ένας καλός κοστίζει 25 έως 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Ένα σημείο μετράει ως μη ακουσμένο όταν ένα κινητό άκουσε αυτόν τον αναμεταδότη μέσω άλματος που ταιριάζει σε περισσότερους από έναν αναμεταδότες. Ένα άλμα 1 byte ταιριάζει πάντα.",
@@ -5354,6 +5364,11 @@
     "value": "Διάλεξε πρώτα χώρα.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Choose a radio": {
+    "value": "Διάλεξε ασύρματο",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Διάλεξε περιοχή",
@@ -10380,6 +10395,11 @@
     "value": "Για την Comunidad de Madrid και τα μέρη της Castilla-La Mancha και της Castilla y León ανάμεσα στη Sierra de Guadarrama και τα Montes de Toledo. Η τοπική ομάδα επέλεξε το es-centro ως προεπιλεγμένη περιοχή από την 1 Δεκεμβρίου 2026.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Για όταν το συνηθισμένο δίκτυο λείπει: σε πεζοπορία, στη θάλασσα, σε μια εκδήλωση ή σε διακοπή ρεύματος. Στέλνει μόνο κείμενο: ούτε φωνή, ούτε φωτογραφίες, ούτε ίντερνετ.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Για σένα",
@@ -16431,6 +16451,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "MeshCore in Europe": {
+    "value": "Το MeshCore στην Ευρώπη",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore στην Ευρώπη: ρυθμίσεις, οδηγοί, ομάδες",
     "_ai": true,
@@ -16440,6 +16465,11 @@
     "value": "Το MeshCore σε μεγάλη διακοπή ρεύματος: προετοιμάσου τώρα",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "Το MeshCore με λίγα λόγια",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "Το MeshCore είναι λογισμικό ανοιχτού κώδικα για μικρούς, ειδικούς ασυρμάτους. Με αυτό οι ασύρματοι μεταφέρουν μηνύματα μέσα από ένα δίκτυο mesh. Λειτουργεί χωρίς internet και χωρίς εμπορικό πάροχο.",
@@ -16562,10 +16592,9 @@
     "_seeded": "2026-12-23"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "Το MeshCore στέλνει μηνύματα μέσω ραδιοκυμάτων, χωρίς ίντερνετ ή συνδρομή. Τα mesh της Ευρώπης ενώνονται σε ένα. Εδώ, οι κοινότητές τους μοιράζονται όσα μαθαίνουν.",
+    "value": "Το MeshCore στέλνει μηνύματα κειμένου μέσω ραδιοκυμάτων. Συζευγνύεις έναν μικρό ασύρματο με το κινητό σου, και ασύρματοι σε στέγες προωθούν το μήνυμά σου. Δουλεύει χωρίς ίντερνετ, κάρτα SIM ή συνδρομή.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "Σειριακή κονσόλα MeshCore στον browser σου",
@@ -23541,6 +23570,11 @@
     "value": "Άνθρωποι",
     "_ai": true,
     "_seeded": "2026-10-27"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Ανθρώπους στην περιοχή σου που έχουν κι αυτοί ασύρματο. Οι αναμεταδότες, ασύρματοι σε στέγες και ιστούς, δίνουν το μήνυμά σου ο ένας στον άλλον.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Άνθρωποι κοντά σου",
@@ -36802,6 +36836,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "What MeshCore is": {
+    "value": "Τι είναι το MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Τι είναι ένα mesh, και τι μπορεί και τι δεν μπορεί να κάνει το MeshCore.",
     "_ai": true,
@@ -36851,6 +36890,11 @@
     "value": "Τι άκουσαν οι ασύρματοι εδώ;",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What do you need?": {
+    "value": "Τι χρειάζεσαι;",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What do you want?": {
     "value": "Τι θέλεις;",
@@ -36952,6 +36996,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Σε τι χρησιμεύει;",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Τι είναι;",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Τι λείπει από το Data lab;",
     "_ai": true,
@@ -36966,6 +37020,11 @@
     "value": "Τι προσθέτει",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What it can and cannot do": {
+    "value": "Τι μπορεί και τι δεν μπορεί να κάνει",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What it carries": {
     "value": "Τι μεταφέρει",
@@ -37586,6 +37645,11 @@
     "value": "Ποιος έλεγξε τους περισσότερους αναμεταδότες",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who do you reach?": {
+    "value": "Ποιους φτάνεις;",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Το ποιος άκουσε ένα μήνυμα κρατιέται για {n} ημέρες. Αυτό είναι παλαιότερο, οπότε δεν υπάρχει χάρτης.",
@@ -38808,10 +38872,9 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Το κινητό ή το λάπτοπ σου στέλνει μήνυμα στο companion σου, μέσω Bluetooth ή USB. Το companion το στέλνει με ραδιοκύματα σε αναμεταδότη στη στέγη. Από εκεί πηδά από στέγη σε στέγη.",
+    "value": "Το κινητό ή το λάπτοπ σου στέλνει μήνυμα στο companion σου, τον ασύρματο που έχεις μαζί σου, μέσω Bluetooth ή USB. Το companion το στέλνει με ραδιοκύματα σε αναμεταδότη σε μια στέγη. Από εκεί πηδά από στέγη σε στέγη.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "Η θέση σου",
