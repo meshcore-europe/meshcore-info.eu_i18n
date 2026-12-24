@@ -459,6 +459,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 observer heard {name} directly in these {days} days.": {
+    "value": "1 παρατηρητής άκουσε το {name} απευθείας αυτές τις {days} ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 observer heard {name} in an average hour.": {
     "value": "1 παρατηρητής άκουσε τον {name} σε μια μέση ώρα.",
     "_ai": true,
@@ -2234,6 +2239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Adverts heard, as a share of what its interval says should have come, per day, {from} to {to}.": {
+    "value": "Adverts που ακούστηκαν, ως μέρος όσων έπρεπε να έρθουν σύμφωνα με το διάστημά του, ανά ημέρα, {from} έως {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Adverts heard, per slot": {
     "value": "Adverts που ακούστηκαν, ανά θέση",
     "_ai": true,
@@ -3650,6 +3660,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "At {name} it was {d} °C {word} than at {other}.": {
+    "value": "Στο {name} το θερμόμετρο ήταν {d} °C {word} από ό,τι στο {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} it was {v} °C on average.": {
+    "value": "Στο {name} είχε κατά μέσο όρο {v} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "At {name}, all {n} broker links worked every day.": {
     "value": "Στο {name}, και οι {n} συνδέσεις με broker λειτουργούσαν κάθε ημέρα.",
     "_ai": true,
@@ -3739,6 +3759,11 @@
     "value": "Αυτόματη κύλιση",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Availability": {
+    "value": "Διαθεσιμότητα",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Availability per week": {
     "value": "Διαθεσιμότητα ανά εβδομάδα",
@@ -5139,6 +5164,11 @@
     "value": "Κανάλια που ακούστηκαν στη χώρα σου",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Channels relayed": {
+    "value": "Κανάλια που αναμεταδίδει",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Channels whose messages you can read, heard in this region at any time. Encrypted channels are listed further down.": {
     "value": "Κανάλια που τα μηνύματά τους μπορείς να διαβάσεις, όσα ακούστηκαν ποτέ σε αυτή την περιοχή. Τα κρυπτογραφημένα κανάλια βρίσκονται πιο κάτω.",
@@ -10861,6 +10891,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the paths of floods. A channel we have no key for is shown by its code, such as 0x86.": {
+    "value": "Από τις διαδρομές των flood. Ένα κανάλι του οποίου δεν έχουμε το κλειδί εμφανίζεται με τον κωδικό του, όπως 0x86.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the paths of floods. A region with a single packet can be a mistake: the code of a region sometimes fits another name. Kept 90 days.": {
+    "value": "Από τις διαδρομές των flood. Μια περιοχή με ένα μόνο πακέτο μπορεί να είναι λάθος: ο κωδικός μιας περιοχής ταιριάζει μερικές φορές με άλλο όνομα. Διατηρείται 90 ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the power emoji in each node name.": {
     "value": "Από το emoji ενέργειας στο όνομα κάθε κόμβου.",
     "_ai": true,
@@ -13045,6 +13085,11 @@
     "value": "Στις {k} ώρες με {top}, 1 παρατηρητής άκουσε τον {name}, στις άλλες ώρες {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, it was {hi} °C at {name}, in the other hours {lo} °C.": {
+    "value": "Τις {k} ώρες με {top}, στο {name} είχε {hi} °C, τις άλλες ώρες {lo} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, the battery of {name} was at {hi} V, in the other hours at {lo} V.": {
     "value": "Στις {k} ώρες με {top}, η μπαταρία του {name} ήταν στα {hi} V, στις άλλες ώρες στα {lo} V.",
@@ -18806,6 +18851,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer heard {name} directly in these {days} days.": {
+    "value": "Κανένας παρατηρητής δεν άκουσε το {name} απευθείας αυτές τις {days} ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No observer heard {name} in these {days} days.": {
     "value": "Κανένας παρατηρητής δεν άκουσε το {name} σε αυτές τις {days} ημέρες.",
     "_ai": true,
@@ -21176,6 +21226,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, it was {hi} °C at {name}, on the other days {lo} °C.": {
+    "value": "Τις {k} ημέρες με {top}, στο {name} είχε {hi} °C, τις άλλες ημέρες {lo} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, observers heard 1 advert of {name} directly a day, on the other days {lo}.": {
     "value": "Τις {k} ημέρες με {top}, οι παρατηρητές άκουσαν απευθείας 1 advert του {name} την ημέρα, τις άλλες ημέρες {lo}.",
     "_ai": true,
@@ -21245,6 +21300,11 @@
     "value": "Τις {k} ημέρες με {top}, {hi} παρατηρητές άκουσαν το {name}, τις άλλες ημέρες {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {hi} of the adverts of {name} were heard, on the other days {lo}.": {
+    "value": "Τις {k} ημέρες με {top} ακούστηκε το {hi} των adverts του {name}, τις άλλες ημέρες το {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Τις {k} ημέρες με {top}, το {hi} των γειτόνων του {name} το άκουσε επίσης, τις άλλες ημέρες το {lo}.",
@@ -21611,6 +21671,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per observer, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Μία γραμμή ανά παρατηρητή, ένα κελί ανά ημέρα με το μέσο SNR, {from} έως {to}. Πιο έντονο χρώμα σημαίνει καλύτερο σήμα.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per observer, one cell per day, {from} to {to}.": {
     "value": "Μία σειρά ανά παρατηρητή, ένα κελί ανά ημέρα, {from} έως {to}.",
     "_ai": true,
@@ -21625,6 +21690,11 @@
     "value": "Μία σειρά ανά τύπο πακέτου, ένα κελί ανά ημέρα, {from} έως {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per region, one cell per day, {from} to {to}.": {
+    "value": "Μία γραμμή ανά περιοχή, ένα κελί ανά ημέρα, {from} έως {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One row per repeater, one cell per day, {from} to {to}.": {
     "value": "Μία σειρά ανά αναμεταδότη, ένα κελί ανά ημέρα, {from} έως {to}.",
@@ -21703,6 +21773,16 @@
   },
   "Only a number, no names. Who changes name counts twice.": {
     "value": "Μόνο ένας αριθμός, χωρίς ονόματα. Όποιος αλλάζει όνομα μετράει δύο φορές.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only adverts without a repeater in between.": {
+    "value": "Μόνο adverts χωρίς αναμεταδότη ενδιάμεσα.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only adverts without a repeater in between. 0 dB is a normal value.": {
+    "value": "Μόνο adverts χωρίς αναμεταδότη ενδιάμεσα. Τα 0 dB είναι κανονική τιμή.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -26446,6 +26526,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported by the node itself in a channel message. Only nodes with a sensor that report this way, and only when one node has that name.": {
+    "value": "Το αναφέρει ο ίδιος ο κόμβος σε μήνυμα καναλιού. Μόνο κόμβοι με αισθητήρα που αναφέρουν έτσι, και μόνο όταν ένας μοναδικός κόμβος έχει αυτό το όνομα.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Reported by {n} ({pct}%) of the fleet’s observers.": {
     "value": "Αναφέρεται από {n} ({pct}%) των παρατηρητών του δικτύου.",
     "_ai": true,
@@ -27260,6 +27345,11 @@
     "value": "SNR ανά γείτονα στον χρόνο",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR per observer": {
+    "value": "SNR ανά παρατηρητή",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR trend": {
     "value": "Τάση SNR",
@@ -31336,6 +31426,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Temperature": {
+    "value": "Θερμοκρασία",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Temperature (as reported)": {
     "value": "Θερμοκρασία (όπως αναφέρθηκε)",
     "_ai": true,
@@ -31350,6 +31445,16 @@
     "value": "Θερμοκρασία όπως την αναφέρει ο αποστολέας. Ελάχ. {min} °C, μέγ. {max} °C.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Temperature it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Θερμοκρασία που αναφέρει ο ίδιος ο κόμβος σε κανάλι, μέσος όρος ανά ημέρα, {from} έως {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Temperature it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Θερμοκρασία που αναφέρει ο ίδιος ο κόμβος σε κανάλι, μέσος όρος ανά ώρα, {from} έως {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Terrain": {
     "value": "Έδαφος",
@@ -31825,6 +31930,11 @@
     "value": "Ο αναμεταδότης που ζητά σχεδίασε αυτή τη διαδρομή για τα αιτήματά του. Τα δεδομένα μπορεί να πάρουν άλλο δρόμο. Η σελίδα δεν μπορεί να ξέρει ποιον.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The availability of {name} was {d} percentage points {word} than that of {other}.": {
+    "value": "Το επίπεδο διαθεσιμότητας του {name} ήταν {d} ποσοστιαίες μονάδες {word} από του {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The average observer hears a noise floor of {avg}; the noisiest sits at {worst}.": {
     "value": "Ο μέσος παρατηρητής ακούει στάθμη θορύβου {avg}. Ο πιο θορυβώδης βρίσκεται στα {worst}.",
@@ -32380,6 +32490,11 @@
     "value": "Η εικόνα δείχνει τους 5 πρώτους ή τη θέση ενός αναμεταδότη. Ο σύνδεσμος ανοίγει αυτόν τον πίνακα.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The interval comes from its own setting, or from the adverts of the last 7 days. An advert counts when anyone heard it.": {
+    "value": "Το διάστημα προέρχεται από τη δική του ρύθμιση ή από τα adverts των τελευταίων 7 ημερών. Ένα advert μετρά όταν το άκουσε κάποιος.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The key of any #channel": {
     "value": "Το κλειδί κάθε #καναλιού",
@@ -37601,6 +37716,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Who hears it directly": {
+    "value": "Ποιος το ακούει απευθείας",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who hears the most packets": {
     "value": "Ποιος ακούει τα περισσότερα πακέτα",
     "_ai": true,
@@ -40341,6 +40461,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "from which channels": {
+    "value": "από ποια κανάλια",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "from {from} to {to}": {
     "value": "από {from} σε {to}",
     "_ai": true,
@@ -40730,6 +40855,11 @@
     "value": "πώς υπολογίζεται ο ρόλος στο δίκτυο",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "how well each observer hears it": {
+    "value": "πόσο καλά το ακούει κάθε παρατηρητής",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "how well it hears each neighbour": {
     "value": "πόσο καλά ακούει κάθε γείτονα",
@@ -42116,6 +42246,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of the adverts": {
+    "value": "των adverts",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of the adverts heard": {
+    "value": "των adverts ακούστηκε",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of the repeaters in {country} are at a confirmed spot": {
     "value": "των αναμεταδοτών στη χώρα {country} βρίσκονται σε επιβεβαιωμένο σημείο",
     "_ai": true,
@@ -42652,6 +42792,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "per region, per day": {
+    "value": "ανά περιοχή, ανά ημέρα",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per repeater, per day": {
     "value": "ανά αναμεταδότη, ανά ημέρα",
     "_ai": true,
@@ -42961,6 +43106,11 @@
     "value": "περιοχή",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "region unknown": {
+    "value": "άγνωστη περιοχή",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "regions": {
     "value": "περιοχές",
@@ -43422,6 +43572,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "share of its adverts heard": {
+    "value": "ποιο μέρος των adverts του ακούστηκε",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "share of the time it sends itself": {
     "value": "ποσοστό του χρόνου που εκπέμπει ο ίδιος",
     "_ai": true,
@@ -43642,6 +43797,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "temperature": {
+    "value": "θερμοκρασία",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "κανόνας κειμένου",
     "_ai": true,
@@ -43677,6 +43837,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the highest availability": {
+    "value": "η υψηλότερη διαθεσιμότητα",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest battery voltage": {
     "value": "την υψηλότερη τάση μπαταρίας",
     "_ai": true,
@@ -43711,6 +43876,11 @@
     "value": "το υψηλότερο επίπεδο σήματος",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the highest temperature": {
+    "value": "η υψηλότερη θερμοκρασία",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the highest two-way share": {
     "value": "το υψηλότερο αμφίδρομο ποσοστό",
@@ -44347,6 +44517,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "what a node measures and reports": {
+    "value": "τι μετρά και αναφέρει ένας κόμβος",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "what gets an answer and what does not": {
     "value": "τι παίρνει απάντηση και τι όχι",
     "_ai": true,
@@ -44486,6 +44661,11 @@
     "value": "χωρίς περιοχή",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "without a repeater in between": {
+    "value": "χωρίς αναμεταδότη ενδιάμεσα",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "worked out from paths": {
     "value": "υπολογισμένο από διαδρομές",
@@ -45787,10 +45967,40 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} relayed messages from 1 channel in these {days} days: {top}.": {
+    "value": "Το {name} αναμετέδωσε μηνύματα από 1 κανάλι αυτές τις {days} ημέρες: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed messages from {n} channels in these {days} days, most often {top}.": {
+    "value": "Το {name} αναμετέδωσε μηνύματα από {n} κανάλια αυτές τις {days} ημέρες, πιο συχνά {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed no messages in these {days} days.": {
+    "value": "Το {name} δεν αναμετέδωσε μηνύματα αυτές τις {days} ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed no packets in these {days} days.": {
     "value": "Το {name} δεν αναμετέδωσε κανένα πακέτο σε αυτές τις {days} ημέρες.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} relayed only packets without a region in these {days} days, or of one we do not know.": {
+    "value": "Αυτές τις {days} ημέρες το {name} αναμετέδωσε μόνο πακέτα χωρίς περιοχή ή από περιοχή που δεν γνωρίζουμε.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed packets of 1 region in these {days} days: {top}.": {
+    "value": "Το {name} αναμετέδωσε πακέτα από 1 περιοχή αυτές τις {days} ημέρες: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed packets of {n} regions in these {days} days, most often {top}.": {
+    "value": "Το {name} αναμετέδωσε πακέτα από {n} περιοχές αυτές τις {days} ημέρες, πιο συχνά {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} relayed {d} {word} packets a day than {other}.": {
     "value": "Το {name} αναμετέδωσε {d} {word} πακέτα την ημέρα από το {other}.",
@@ -47247,6 +47457,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers heard {name} directly in these {days} days, none of them every day.": {
+    "value": "{n} παρατηρητές άκουσαν το {name} απευθείας αυτές τις {days} ημέρες, κανένας τους κάθε μέρα.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers heard {name} directly in these {days} days, {all} of them every day.": {
+    "value": "{n} παρατηρητές άκουσαν το {name} απευθείας αυτές τις {days} ημέρες, {all} από αυτούς κάθε μέρα.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers heard {name} in an average hour.": {
     "value": "{n} παρατηρητές άκουσαν τον {name} σε μια μέση ώρα.",
     "_ai": true,
@@ -48432,6 +48652,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{top} hears {name} at {v} dB on average, the only observer that hears it directly.": {
+    "value": "Το {top} ακούει το {name} με {v} dB κατά μέσο όρο. Είναι ο μόνος παρατηρητής που το ακούει απευθείας.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{top} hears {name} best: {v} dB on average.": {
+    "value": "Το {top} ακούει καλύτερα το {name}: {v} dB κατά μέσο όρο.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{total} neighbours · {queried} queried": {
     "value": "{total} γείτονες · {queried} ερωτήθηκαν",
     "_ai": true,
@@ -48506,6 +48736,11 @@
     "value": "{version} (build {build})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{v} of the adverts of {name} were heard.": {
+    "value": "Ακούστηκε το {v} των adverts του {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{v} on average": {
     "value": "{v} κατά μέσο όρο",
@@ -48826,6 +49061,11 @@
     "value": "~{n} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "°C": {
+    "value": "°C",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "± {m} m": {
     "value": "± {m} m",

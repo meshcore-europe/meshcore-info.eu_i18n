@@ -459,6 +459,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 observer heard {name} directly in these {days} days.": {
+    "value": "1 observer ha sentito {name} direttamente in questi {days} giorni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "1 observer heard {name} in an average hour.": {
     "value": "In un'ora media 1 observer ha sentito {name}.",
     "_ai": true,
@@ -2234,6 +2239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Adverts heard, as a share of what its interval says should have come, per day, {from} to {to}.": {
+    "value": "Annunci sentiti, come quota di quelli attesi secondo il suo intervallo, al giorno, dal {from} al {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Adverts heard, per slot": {
     "value": "Annunci sentiti, per intervallo",
     "_ai": true,
@@ -3650,6 +3660,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "At {name} it was {d} °C {word} than at {other}.": {
+    "value": "Da {name} il termometro era {d} °C {word} che da {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "At {name} it was {v} °C on average.": {
+    "value": "Da {name} c'erano in media {v} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "At {name}, all {n} broker links worked every day.": {
     "value": "Presso {name} tutti i {n} collegamenti al broker hanno funzionato ogni giorno.",
     "_ai": true,
@@ -3739,6 +3759,11 @@
     "value": "Scorrimento automatico",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Availability": {
+    "value": "Disponibilità",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Availability per week": {
     "value": "Disponibilità per settimana",
@@ -5139,6 +5164,11 @@
     "value": "Canali ascoltati nel tuo paese",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Channels relayed": {
+    "value": "Canali inoltrati",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Channels whose messages you can read, heard in this region at any time. Encrypted channels are listed further down.": {
     "value": "Canali di cui puoi leggere i messaggi, ricevuti in questa regione in qualsiasi momento. I canali cifrati sono elencati più in basso.",
@@ -10861,6 +10891,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the paths of floods. A channel we have no key for is shown by its code, such as 0x86.": {
+    "value": "Dai percorsi dei flood. Un canale di cui non abbiamo la chiave appare con il suo codice, come 0x86.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "From the paths of floods. A region with a single packet can be a mistake: the code of a region sometimes fits another name. Kept 90 days.": {
+    "value": "Dai percorsi dei flood. Una regione con un solo pacchetto può essere un errore: il codice di una regione a volte corrisponde a un altro nome. Conservato 90 giorni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the power emoji in each node name.": {
     "value": "Dall'emoji di alimentazione nel nome di ogni nodo.",
     "_ai": true,
@@ -13041,6 +13081,11 @@
     "value": "Nelle {k} ore con {top}, 1 observer ha sentito {name}, nelle altre ore {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In the {k} hours with {top}, it was {hi} °C at {name}, in the other hours {lo} °C.": {
+    "value": "Nelle {k} ore con {top}, da {name} c'erano {hi} °C, nelle altre ore {lo} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "In the {k} hours with {top}, the battery of {name} was at {hi} V, in the other hours at {lo} V.": {
     "value": "Nelle {k} ore con {top}, la batteria di {name} era a {hi} V, nelle altre ore a {lo} V.",
@@ -18802,6 +18847,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer heard {name} directly in these {days} days.": {
+    "value": "Nessun observer ha sentito {name} direttamente in questi {days} giorni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "No observer heard {name} in these {days} days.": {
     "value": "In questi {days} giorni nessun observer ha sentito {name}.",
     "_ai": true,
@@ -21172,6 +21222,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "On the {k} days with {top}, it was {hi} °C at {name}, on the other days {lo} °C.": {
+    "value": "Nei {k} giorni con {top}, da {name} c'erano {hi} °C, negli altri giorni {lo} °C.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "On the {k} days with {top}, observers heard 1 advert of {name} directly a day, on the other days {lo}.": {
     "value": "Nei {k} giorni con {top}, gli observer hanno sentito direttamente 1 annuncio di {name} al giorno, negli altri giorni {lo}.",
     "_ai": true,
@@ -21241,6 +21296,11 @@
     "value": "Nei {k} giorni con {top}, {hi} observer hanno sentito {name}, negli altri giorni {lo}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "On the {k} days with {top}, {hi} of the adverts of {name} were heard, on the other days {lo}.": {
+    "value": "Nei {k} giorni con {top} è stato sentito {hi} degli annunci di {name}, negli altri giorni {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Nei {k} giorni con {top}, {hi} dei vicini di {name} lo hanno sentito a loro volta, negli altri giorni {lo}.",
@@ -21607,6 +21667,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per observer, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Una riga per observer, una casella al giorno con il SNR medio, dal {from} al {to}. Un colore più forte è un segnale migliore.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per observer, one cell per day, {from} to {to}.": {
     "value": "Una riga per observer, una cella per giorno, dal {from} al {to}.",
     "_ai": true,
@@ -21621,6 +21686,11 @@
     "value": "Una riga per tipo di pacchetto, una cella per giorno, dal {from} al {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per region, one cell per day, {from} to {to}.": {
+    "value": "Una riga per regione, una casella al giorno, dal {from} al {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "One row per repeater, one cell per day, {from} to {to}.": {
     "value": "Una riga per ripetitore, una cella per giorno, dal {from} al {to}.",
@@ -21699,6 +21769,16 @@
   },
   "Only a number, no names. Who changes name counts twice.": {
     "value": "Solo un numero, nessun nome. Chi cambia nome conta due volte.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only adverts without a repeater in between.": {
+    "value": "Solo annunci senza ripetitore in mezzo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Only adverts without a repeater in between. 0 dB is a normal value.": {
+    "value": "Solo annunci senza ripetitore in mezzo. 0 dB è un valore normale.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -26442,6 +26522,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported by the node itself in a channel message. Only nodes with a sensor that report this way, and only when one node has that name.": {
+    "value": "Comunicato dal nodo stesso in un messaggio di canale. Solo nodi con un sensore che lo comunicano così, e solo quando un unico nodo ha quel nome.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Reported by {n} ({pct}%) of the fleet’s observers.": {
     "value": "Riportato da {n} ({pct}%) degli observer della rete.",
     "_ai": true,
@@ -27256,6 +27341,11 @@
     "value": "SNR per vicino nel tempo",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "SNR per observer": {
+    "value": "SNR per observer",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "SNR trend": {
     "value": "Andamento SNR",
@@ -31332,6 +31422,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Temperature": {
+    "value": "Temperatura",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Temperature (as reported)": {
     "value": "Temperatura (come riportata)",
     "_ai": true,
@@ -31346,6 +31441,16 @@
     "value": "Temperatura come la riporta il mittente. Min {min} °C, max {max} °C.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Temperature it reports itself on a channel, average per day, {from} to {to}.": {
+    "value": "Temperatura che il nodo stesso comunica su un canale, media al giorno, dal {from} al {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Temperature it reports itself on a channel, average per hour, {from} to {to}.": {
+    "value": "Temperatura che il nodo stesso comunica su un canale, media all'ora, dal {from} al {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Terrain": {
     "value": "Terreno",
@@ -31821,6 +31926,11 @@
     "value": "Il ripetitore richiedente ha pianificato questo percorso per le sue richieste. I dati possono prendere un'altra strada. La pagina non può sapere quale.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The availability of {name} was {d} percentage points {word} than that of {other}.": {
+    "value": "Il livello di disponibilità di {name} era di {d} punti percentuali {word} di quello di {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The average observer hears a noise floor of {avg}; the noisiest sits at {worst}.": {
     "value": "L'observer medio sente un rumore di fondo di {avg}; il più rumoroso arriva a {worst}.",
@@ -32376,6 +32486,11 @@
     "value": "L'immagine mostra i primi 5 o la posizione di un ripetitore. Il link apre questa classifica.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The interval comes from its own setting, or from the adverts of the last 7 days. An advert counts when anyone heard it.": {
+    "value": "L'intervallo viene dalla sua impostazione, o dagli annunci degli ultimi 7 giorni. Un annuncio conta quando qualcuno l'ha sentito.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "The key of any #channel": {
     "value": "La chiave di qualsiasi #canale",
@@ -37597,6 +37712,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Who hears it directly": {
+    "value": "Chi lo sente direttamente",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who hears the most packets": {
     "value": "Chi sente più pacchetti",
     "_ai": true,
@@ -40337,6 +40457,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "from which channels": {
+    "value": "da quali canali",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "from {from} to {to}": {
     "value": "da {from} a {to}",
     "_ai": true,
@@ -40726,6 +40851,11 @@
     "value": "come si calcola il ruolo nella rete",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "how well each observer hears it": {
+    "value": "quanto bene lo sente ogni observer",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "how well it hears each neighbour": {
     "value": "quanto bene sente ogni vicino",
@@ -42112,6 +42242,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "of the adverts": {
+    "value": "degli annunci",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "of the adverts heard": {
+    "value": "degli annunci sentiti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "of the repeaters in {country} are at a confirmed spot": {
     "value": "dei ripetitori in {country} è in un punto confermato",
     "_ai": true,
@@ -42648,6 +42788,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "per region, per day": {
+    "value": "per regione, al giorno",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "per repeater, per day": {
     "value": "per ripetitore, per giorno",
     "_ai": true,
@@ -42957,6 +43102,11 @@
     "value": "regione",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "region unknown": {
+    "value": "regione sconosciuta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "regions": {
     "value": "regioni",
@@ -43418,6 +43568,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "share of its adverts heard": {
+    "value": "quota dei suoi annunci sentita",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "share of the time it sends itself": {
     "value": "quota del tempo in cui trasmette da sé",
     "_ai": true,
@@ -43638,6 +43793,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "temperature": {
+    "value": "temperatura",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "text rule": {
     "value": "regola testo",
     "_ai": true,
@@ -43673,6 +43833,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "the highest availability": {
+    "value": "la disponibilità più alta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "the highest battery voltage": {
     "value": "la tensione della batteria più alta",
     "_ai": true,
@@ -43707,6 +43872,11 @@
     "value": "la potenza del segnale più alta",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the highest temperature": {
+    "value": "la temperatura più alta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "the highest two-way share": {
     "value": "la quota bidirezionale più alta",
@@ -44343,6 +44513,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "what a node measures and reports": {
+    "value": "ciò che un nodo misura e comunica",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "what gets an answer and what does not": {
     "value": "cosa riceve una risposta e cosa no",
     "_ai": true,
@@ -44482,6 +44657,11 @@
     "value": "senza regione",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "without a repeater in between": {
+    "value": "senza ripetitore in mezzo",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "worked out from paths": {
     "value": "ricavato dai percorsi",
@@ -45783,10 +45963,40 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} relayed messages from 1 channel in these {days} days: {top}.": {
+    "value": "{name} ha inoltrato messaggi di 1 canale in questi {days} giorni: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed messages from {n} channels in these {days} days, most often {top}.": {
+    "value": "{name} ha inoltrato messaggi di {n} canali in questi {days} giorni, più spesso {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed no messages in these {days} days.": {
+    "value": "{name} non ha inoltrato messaggi in questi {days} giorni.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name} relayed no packets in these {days} days.": {
     "value": "In questi {days} giorni {name} non ha inoltrato nessun pacchetto.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} relayed only packets without a region in these {days} days, or of one we do not know.": {
+    "value": "In questi {days} giorni {name} ha inoltrato solo pacchetti senza regione, o di una regione che non conosciamo.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed packets of 1 region in these {days} days: {top}.": {
+    "value": "{name} ha inoltrato pacchetti di 1 regione in questi {days} giorni: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name} relayed packets of {n} regions in these {days} days, most often {top}.": {
+    "value": "{name} ha inoltrato pacchetti di {n} regioni in questi {days} giorni, più spesso {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{name} relayed {d} {word} packets a day than {other}.": {
     "value": "{name} ha inoltrato {d} pacchetti {word} al giorno rispetto a {other}.",
@@ -47243,6 +47453,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observers heard {name} directly in these {days} days, none of them every day.": {
+    "value": "{n} observer hanno sentito {name} direttamente in questi {days} giorni, nessuno di loro ogni giorno.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{n} observers heard {name} directly in these {days} days, {all} of them every day.": {
+    "value": "{n} observer hanno sentito {name} direttamente in questi {days} giorni, {all} di loro ogni giorno.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} observers heard {name} in an average hour.": {
     "value": "In un'ora media {n} observer hanno sentito {name}.",
     "_ai": true,
@@ -48428,6 +48648,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{top} hears {name} at {v} dB on average, the only observer that hears it directly.": {
+    "value": "{top} sente {name} a {v} dB in media. È l'unico observer che lo sente direttamente.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{top} hears {name} best: {v} dB on average.": {
+    "value": "{top} sente {name} meglio di tutti: {v} dB in media.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{total} neighbours · {queried} queried": {
     "value": "{total} vicini · {queried} interrogati",
     "_ai": true,
@@ -48502,6 +48732,11 @@
     "value": "{version} (build {build})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{v} of the adverts of {name} were heard.": {
+    "value": "È stato sentito {v} degli annunci di {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "{v} on average": {
     "value": "{v} in media",
@@ -48822,6 +49057,11 @@
     "value": "~{n} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "°C": {
+    "value": "°C",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "± {m} m": {
     "value": "± {m} m",
