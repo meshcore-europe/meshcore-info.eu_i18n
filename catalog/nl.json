@@ -292,6 +292,11 @@
   "A channel name is required.": "Een kanaalnaam is verplicht.",
   "A channel or a search you star is added here too. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": "Een kanaal of zoekopdracht met een ster komt hier ook bij. Combineer woorden met OR, AND en NOT: repeater OR antenne NOT test.",
   "A channel whose key we do not have is listed there as a hash, without a name and without text.": "Een kanaal waarvan we de sleutel niet hebben, staat daar als hash, zonder naam en zonder tekst.",
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Een chat-app die via radio werkt. Je stuurt korte tekstberichten naar één persoon, of in een kanaal dat iedereen kan meelezen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": "Een controle telt als de repeater nog geen controle had die geldt, ook als de positie niet bleek te kloppen. Elke repeater telt 1 keer per radio. Een land of regio telt alleen de repeaters daarbinnen. We tonen de naam van de radio en het aantal, nooit welke repeaters het waren of wanneer.",
   "A club, a hackerspace or a name you want to show": {
     "value": "Een club, een hackerspace of een naam die je wilt tonen",
@@ -558,6 +563,11 @@
     "value": "Een klein prikbord op de mesh. Als je inlogt, krijg je de berichten die je buiten bereik miste, tot de laatste 32. Een herstart of stroomuitval wist ze.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Een klein radiootje en de gratis app op je telefoon. Een radio heb je vanaf 15 euro, een goede kost 25 tot 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A source passes its traffic on only after its operator agreed. A new source starts closed.": "Een bron geeft zijn verkeer pas door als de beheerder akkoord ging. Een nieuwe bron begint dicht.",
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": "Een plek telt als niet gehoord als een telefoon deze repeater hoorde via een hop die bij meer dan één repeater past. Een hop van 1 byte doet dat altijd.",
@@ -1939,6 +1949,11 @@
     "_seeded": "2026-10-31"
   },
   "Choose a page from the sidebar.": "Kies een pagina in de zijbalk.",
+  "Choose a radio": {
+    "value": "Kies een radio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Choose a region": "Kies een regio",
   "Choose a site for this account.": "Kies een site voor dit account.",
   "Choose a site...": "Kies een site...",
@@ -3917,6 +3932,11 @@
   },
   "For the console account {account}.": "Voor het consoleaccount {account}.",
   "For the team: add {host} as a custom hostname in Cloudflare, then copy its TXT records here: the ownership record, and the certificate records when the certificate uses TXT validation. Cloudflare sometimes gives two certificate records with the same name: enter both. The owner sees them in step 1.": "Voor het team: voeg {host} in Cloudflare toe als custom hostname en kopieer de TXT-records hierheen: het eigendomsrecord, en de certificaatrecords als het certificaat TXT-validatie gebruikt. Soms geeft Cloudflare twee certificaatrecords met dezelfde naam: vul ze allebei in. De eigenaar ziet ze in stap 1.",
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Voor als het gewone netwerk er niet is: op een wandeling, op het water, op een evenement of bij een stroomstoring. Alleen tekst: geen spraak, foto's of internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "For you": "Voor jou",
   "For your phone, computer or browser": {
     "value": "Voor je telefoon, computer of browser",
@@ -6317,6 +6337,11 @@
     "_seeded": "2026-12-12"
   },
   "MeshCore identifies a node by the first bytes of its public key. This tool generates random Ed25519 key pairs until one starts with your chosen prefix, which lets you pick a recognizable identifier and avoid collisions with neighbouring nodes.": "MeshCore identificeert een node aan de eerste bytes van de publieke sleutel. Dit hulpmiddel genereert willekeurige Ed25519-sleutelparen tot er een met jouw gekozen prefix begint, zodat je een herkenbare identifier kunt kiezen en botsingen met naburige nodes vermijdt.",
+  "MeshCore in Europe": {
+    "value": "MeshCore in Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore in Europa: instellingen, handleidingen, groepen",
     "_ai": true,
@@ -6326,6 +6351,11 @@
     "value": "MeshCore bij een lange stroomstoring: bereid je nu voor",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore in het kort",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": "MeshCore is open source software waarmee kleine, speciale radio's berichten doorgeven over een meshnetwerk. Dat werkt zonder internet of commerciële aanbieders.",
   "MeshCore key generator with prefix": {
@@ -6432,10 +6462,9 @@
   "MeshCore sends a name, not which message this answers. This is the last message {name} sent in the hour before.": "MeshCore stuurt een naam mee, niet op welk bericht dit een antwoord is. Dit is het laatste bericht van {name} in het uur ervoor.",
   "MeshCore sends text by radio, from node to node, without internet.": "MeshCore stuurt tekst via de radio, van node naar node, zonder internet.",
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "MeshCore stuurt berichten via radio, zonder internet of abonnement. De meshes van Europa vormen samen één netwerk. Hier delen hun communities wat ze leren.",
+    "value": "MeshCore stuurt tekstberichten via radio. Je koppelt een klein radiootje aan je telefoon, en radio's op daken geven je bericht door. Het werkt zonder internet, SIM-kaart of abonnement.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "Seriële MeshCore-console in je browser",
@@ -8569,6 +8598,11 @@
     "_seeded": "2026-10-27"
   },
   "People\u0004acx_g_people": "Mensen",
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Mensen in je regio die ook een radio hebben. Repeaters, radio's op daken en masten, geven je bericht aan elkaar door.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "People near you": {
     "value": "Mensen bij jou in de buurt",
     "_ai": true,
@@ -13613,6 +13647,11 @@
   "Weekend": "Weekend",
   "Weights: not replaceable 0.35, coverage 0.30, traffic 0.35.": "Wegingen: niet vervangbaar 0,35, dekking 0,30, verkeer 0,35.",
   "Welcome message": "Welkomstbericht",
+  "What MeshCore is": {
+    "value": "Wat MeshCore is",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Wat een mesh is, en wat MeshCore wel en niet kan.",
     "_ai": true,
@@ -13633,6 +13672,11 @@
   "What changed since the day before. Follows the region in the top bar.": "Wat er veranderde sinds de dag ervoor. Volgt de regio in de bovenbalk.",
   "What did radios hear here?": "Wat hoorden radio's hier?",
   "What do they get?": "Wat krijgt diegene?",
+  "What do you need?": {
+    "value": "Wat heb je nodig?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What do you tell visitors?": "Wat vertel je bezoekers?",
   "What do you want?": {
     "value": "Wat wil je?",
@@ -13710,10 +13754,25 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Waar is het voor?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Wat is het?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": "Wat mis je in Datalab?",
   "What is this?": "Wat is dit?",
   "What is waiting in your inbox?": "Wat wacht er in je inbox?",
   "What it adds": "Wat het toevoegt",
+  "What it can and cannot do": {
+    "value": "Wat het wel en niet kan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What it carries": "Wat hij doorgeeft",
   "What it holds": "Wat erin staat",
   "What it reports it forwards itself.": "Wat hij zelf meldt dat hij doorstuurt.",
@@ -13939,6 +13998,11 @@
   "Who can hear whom?": "Wie hoort wie?",
   "Who carried the mesh in {level}.": "Wie droeg de mesh in {level}.",
   "Who checked the most repeaters": "Wie controleerde de meeste repeaters",
+  "Who do you reach?": {
+    "value": "Wie bereik je?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": "Wie een bericht heeft gehoord, bewaren we {n} dagen. Dit bericht is ouder, dus er is geen kaart.",
   "Who heard it ({n})": "Wie heeft het gehoord ({n})",
   "Who hears it": "Wie hoort hem",
@@ -14442,10 +14506,9 @@
   "Your personal link to the answer:": "Je persoonlijke link naar het antwoord:",
   "Your phone does not know its place well enough yet. Wait a moment in the open and try again.": "Je telefoon weet zijn plek nog niet goed genoeg. Wacht even in de open lucht en probeer het opnieuw.",
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Je telefoon of laptop stuurt een bericht naar je companion, via Bluetooth of USB. De companion stuurt het per radio naar een repeater op het dak. Vandaar hopt het van dak naar dak.",
+    "value": "Je telefoon of laptop stuurt een bericht naar je companion, het radiootje dat je bij je hebt, via Bluetooth of USB. De companion stuurt het per radio naar een repeater op een dak. Vandaar hopt het van dak naar dak.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": "Jouw plek",
   "Your position": "Je positie",

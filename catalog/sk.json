@@ -954,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Četovacia aplikácia, ktorá funguje cez rádio. Posielaš krátke textové správy jednému človeku alebo do kanála, ktorý si môže prečítať každý.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Kontrola sa počíta, keď repeater ešte nemal platnú kontrolu, aj keď sa ukázalo, že jeho poloha bola nesprávna. Každý repeater sa počíta raz na rádio. Krajina alebo región počíta len repeatery v nich. Ukazujeme názov rádia a počet, nikdy ktoré repeatery ani kedy.",
     "_ai": true,
@@ -1578,6 +1583,11 @@
     "value": "Malá nástenka správ v mesh sieti. Keď sa prihlásiš, dostaneš príspevky, ktoré ti ušli mimo dosahu, najviac posledných 32. Reštart alebo výpadok napájania ich vymaže.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Malé rádio a bezplatnú aplikáciu v telefóne. Rádio zoženieš od 15 eur, dobré stojí 25 až 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Bod sa počíta ako nepočutý, keď telefón počul tento repeater cez hop, ktorý sedí na viac ako jeden repeater. 1-bajtový hop vždy sedí.",
@@ -5384,6 +5394,11 @@
     "value": "Najprv vyber krajinu.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Choose a radio": {
+    "value": "Vyber si rádio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Vyber región",
@@ -10410,6 +10425,11 @@
     "value": "Pre Comunidad de Madrid a časti Castilla-La Mancha a Castilla y León medzi Sierra de Guadarrama a Montes de Toledo. Miestna skupina zvolila es-centro ako predvolený región od 1. decembra 2026.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Na chvíle, keď bežná sieť nie je: na túre, na vode, na podujatí alebo pri výpadku prúdu. Posiela iba text: žiadny hlas, fotky ani internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Pre teba",
@@ -16476,6 +16496,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore v Európe",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore v Európe: nastavenia, návody, skupiny",
     "_ai": true,
@@ -16485,6 +16510,11 @@
     "value": "MeshCore pri dlhom výpadku prúdu: priprav sa teraz",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore v skratke",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore je open source softvér pre malé, špecializované rádiá. Tie si cez mesh sieť odovzdávajú správy. Funguje bez internetu a bez komerčného poskytovateľa.",
@@ -16607,10 +16637,9 @@
     "_seeded": "2026-12-23"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "MeshCore posiela správy rádiom, bez internetu a bez predplatného. Európske mesh siete sa spájajú do jednej. Ich komunity sa tu delia o to, čo sa naučili.",
+    "value": "MeshCore posiela textové správy rádiom. Spáruješ malé rádio s telefónom a rádiá na strechách pošlú tvoju správu ďalej. Funguje bez internetu, SIM karty aj predplatného.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "Sériová konzola MeshCore v tvojom prehliadači",
@@ -23621,6 +23650,11 @@
     "value": "Ľudia",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Ľudí vo svojom regióne, ktorí majú tiež rádio. Repeatery, rádiá na strechách a stožiaroch, si tvoju správu podávajú jeden druhému.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Ľudia v tvojom okolí",
@@ -36917,6 +36951,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "What MeshCore is": {
+    "value": "Čo je MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Čo je mesh sieť a čo MeshCore dokáže a čo nie.",
     "_ai": true,
@@ -36966,6 +37005,11 @@
     "value": "Čo tu rádiá počuli?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What do you need?": {
+    "value": "Čo potrebuješ?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What do you want?": {
     "value": "Čo chceš urobiť?",
@@ -37067,6 +37111,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Na čo to je?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Čo to je?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Čo chýba v Data lab?",
     "_ai": true,
@@ -37081,6 +37135,11 @@
     "value": "Čo prináša",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What it can and cannot do": {
+    "value": "Čo dokáže a čo nie",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What it carries": {
     "value": "Čo prenáša",
@@ -37701,6 +37760,11 @@
     "value": "Kto skontroloval najviac repeaterov",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who do you reach?": {
+    "value": "Koho zastihneš?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Kto zachytil správu, uchovávame {n} dní. Táto je staršia, preto mapa nie je.",
@@ -38928,10 +38992,9 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Tvoj telefón alebo laptop pošle správu tvojmu companionu cez Bluetooth alebo USB. Companion ju pošle rádiom repeateru na streche. Odtiaľ skáče zo strechy na strechu.",
+    "value": "Tvoj telefón alebo laptop pošle správu tvojmu companionu, rádiu, ktoré máš pri sebe, cez Bluetooth alebo USB. Companion ju pošle rádiom repeateru na streche. Odtiaľ skáče zo strechy na strechu.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "Tvoje miesto",

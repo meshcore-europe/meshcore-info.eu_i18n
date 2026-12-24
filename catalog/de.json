@@ -292,6 +292,11 @@
   "A channel name is required.": "Ein Kanalname ist erforderlich.",
   "A channel or a search you star is added here too. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": "Ein Kanal oder eine Suche mit Stern kommt hier auch dazu. Verbinde Wörter mit OR, AND und NOT: Repeater OR Antenne NOT Test.",
   "A channel whose key we do not have is listed there as a hash, without a name and without text.": "Ein Kanal, dessen Schlüssel wir nicht haben, steht dort als Hash, ohne Namen und ohne Text.",
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Eine Chat-App, die per Funk arbeitet. Du schickst kurze Textnachrichten an eine Person oder in einen Kanal, den alle mitlesen können.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": "Eine Prüfung zählt, wenn der Repeater noch keine gültige hatte, auch wenn sich seine Position als falsch herausstellte. Jeder Repeater zählt einmal pro Funkgerät. Ein Land oder eine Region zählt nur die Repeater darin. Wir zeigen den Namen des Funkgeräts und die Zahl, nie welche Repeater es waren oder wann.",
   "A club, a hackerspace or a name you want to show": {
     "value": "Ein Verein, ein Hackerspace oder ein Name, den du zeigen willst",
@@ -558,6 +563,11 @@
     "value": "Ein kleines schwarzes Brett im Mesh. Wenn du dich anmeldest, bekommst du die Beiträge, die du außer Reichweite verpasst hast, bis zu den letzten 32. Ein Neustart oder Stromausfall löscht sie.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Ein kleines Funkgerät und die kostenlose App auf deinem Handy. Ein Funkgerät gibt es ab 15 Euro, ein gutes kostet 25 bis 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A source passes its traffic on only after its operator agreed. A new source starts closed.": "Eine Quelle gibt ihren Verkehr erst weiter, wenn ihr Betreiber zugestimmt hat. Eine neue Quelle beginnt geschlossen.",
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": "Eine Stelle zählt als nicht gehört, wenn ein Handy diesen Repeater über einen Hop gehört hat, der zu mehr als einem Repeater passt. Ein 1-Byte-Hop tut das immer.",
@@ -1935,6 +1945,11 @@
     "_seeded": "2026-10-31"
   },
   "Choose a page from the sidebar.": "Wähle in der Seitenleiste einen Bereich.",
+  "Choose a radio": {
+    "value": "Funkgerät auswählen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Choose a region": "Region wählen",
   "Choose a site for this account.": "Wähle eine Website für dieses Konto.",
   "Choose a site...": "Eine Site wählen...",
@@ -3913,6 +3928,11 @@
   },
   "For the console account {account}.": "Für das Konsolenkonto {account}.",
   "For the team: add {host} as a custom hostname in Cloudflare, then copy its TXT records here: the ownership record, and the certificate records when the certificate uses TXT validation. Cloudflare sometimes gives two certificate records with the same name: enter both. The owner sees them in step 1.": "Für das Team: Füge {host} in Cloudflare als Custom Hostname hinzu und kopiere die TXT-Einträge hierher: den Eigentumseintrag und, wenn das Zertifikat TXT-Validierung nutzt, die Zertifikatseinträge. Manchmal gibt Cloudflare zwei Zertifikatseinträge mit demselben Namen: trage beide ein. Der Eigentümer sieht sie in Schritt 1.",
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Für Momente ohne das übliche Netz: beim Wandern, auf dem Wasser, bei einer Veranstaltung oder bei Stromausfall. Nur Text: keine Sprache, keine Fotos, kein Internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "For you": "Für dich",
   "For your phone, computer or browser": {
     "value": "Für Handy, Computer oder Browser",
@@ -6313,6 +6333,11 @@
     "_seeded": "2026-12-12"
   },
   "MeshCore identifies a node by the first bytes of its public key. This tool generates random Ed25519 key pairs until one starts with your chosen prefix, which lets you pick a recognizable identifier and avoid collisions with neighbouring nodes.": "MeshCore identifiziert einen Node über die ersten Bytes seines öffentlichen Schlüssels. Dieses Werkzeug erzeugt zufällige Ed25519-Schlüsselpaare, bis eines mit dem gewählten Prefix beginnt; so bekommst du eine wiedererkennbare Kennung und vermeidest Kollisionen mit Nachbar-Nodes.",
+  "MeshCore in Europe": {
+    "value": "MeshCore in Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore in Europa: Einstellungen, Anleitungen, Gruppen",
     "_ai": true,
@@ -6322,6 +6347,11 @@
     "value": "MeshCore bei einem langen Stromausfall: jetzt vorbereiten",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore kurz erklärt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": "MeshCore ist eine Open-Source-Software, welche es ermöglicht, über kleine spezielle Funkgeräte Nachrichten über ein Meshnetzwerk zu übertragen. Dies funktioniert ohne Internet oder kommerzielle Anbieter.",
   "MeshCore key generator with prefix": {
@@ -6428,10 +6458,9 @@
   "MeshCore sends a name, not which message this answers. This is the last message {name} sent in the hour before.": "MeshCore sendet einen Namen mit, aber nicht, auf welche Nachricht dies antwortet. Das ist die letzte Nachricht von {name} in der Stunde davor.",
   "MeshCore sends text by radio, from node to node, without internet.": "MeshCore sendet Text per Funk, von Node zu Node, ohne Internet.",
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "MeshCore sendet Nachrichten per Funk, ohne Internet und ohne Abo. Die Meshes in Europa verbinden sich zu einem. Hier teilen ihre Communities, was sie lernen.",
+    "value": "MeshCore sendet Textnachrichten per Funk. Du koppelst ein kleines Funkgerät mit deinem Handy, und Funkgeräte auf Dächern geben deine Nachricht weiter. Das geht ohne Internet, SIM-Karte oder Abo.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "Serielle MeshCore-Konsole in deinem Browser",
@@ -8565,6 +8594,11 @@
     "_seeded": "2026-10-27"
   },
   "People\u0004acx_g_people": "Personen",
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Leute in deiner Region, die auch ein Funkgerät haben. Repeater, Funkgeräte auf Dächern und Masten, reichen deine Nachricht von einem zum nächsten weiter.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "People near you": {
     "value": "Leute in deiner Nähe",
     "_ai": true,
@@ -13609,6 +13643,11 @@
   "Weekend": "Wochenende",
   "Weights: not replaceable 0.35, coverage 0.30, traffic 0.35.": "Gewichte: nicht ersetzbar 0,35, Abdeckung 0,30, Verkehr 0,35.",
   "Welcome message": "Willkommensnachricht",
+  "What MeshCore is": {
+    "value": "Was MeshCore ist",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Was ein Mesh ist und was MeshCore kann und nicht kann.",
     "_ai": true,
@@ -13629,6 +13668,11 @@
   "What changed since the day before. Follows the region in the top bar.": "Was sich seit dem Vortag geändert hat. Folgt der Region in der oberen Leiste.",
   "What did radios hear here?": "Was haben Funkgeräte hier gehört?",
   "What do they get?": "Was bekommt die Person?",
+  "What do you need?": {
+    "value": "Was brauchst du?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What do you tell visitors?": "Was erzählst du Besuchern?",
   "What do you want?": {
     "value": "Was willst du?",
@@ -13706,10 +13750,25 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Wofür ist es gedacht?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Was ist das?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": "Was fehlt dir im Datenlabor?",
   "What is this?": "Was ist das?",
   "What is waiting in your inbox?": "Was wartet in deinem Posteingang?",
   "What it adds": "Was es ergänzt",
+  "What it can and cannot do": {
+    "value": "Was es kann und was nicht",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What it carries": "Was er weiterleitet",
   "What it holds": "Was darin steht",
   "What it reports it forwards itself.": "Was er selbst als weitergeleitet meldet.",
@@ -13935,6 +13994,11 @@
   "Who can hear whom?": "Wer hört wen?",
   "Who carried the mesh in {level}.": "Wer das Mesh in {level} getragen hat.",
   "Who checked the most repeaters": "Wer hat die meisten Repeater geprüft",
+  "Who do you reach?": {
+    "value": "Wen erreichst du?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": "Wer eine Nachricht gehört hat, speichern wir {n} Tage lang. Diese ist älter, daher gibt es keine Karte.",
   "Who heard it ({n})": "Wer hat es gehört ({n})",
   "Who hears it": "Wer hört ihn",
@@ -14438,10 +14502,9 @@
   "Your personal link to the answer:": "Dein persönlicher Link zur Antwort:",
   "Your phone does not know its place well enough yet. Wait a moment in the open and try again.": "Dein Telefon kennt seinen Ort noch nicht genau genug. Warte kurz im Freien und versuche es erneut.",
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Dein Handy oder Laptop schickt eine Nachricht an deinen Companion, per Bluetooth oder USB. Der Companion funkt sie an einen Repeater auf dem Dach. Von dort springt sie von Dach zu Dach.",
+    "value": "Dein Handy oder Laptop schickt eine Nachricht an deinen Companion, das Funkgerät, das du dabeihast, per Bluetooth oder USB. Der Companion funkt sie an einen Repeater auf einem Dach. Von dort springt sie von Dach zu Dach.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": "Dein Platz",
   "Your position": "Deine Position",

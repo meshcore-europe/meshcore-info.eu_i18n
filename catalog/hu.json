@@ -954,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Csevegőalkalmazás, amely rádión működik. Rövid szöveges üzeneteket küldesz egy embernek, vagy egy csatornán, amelyet bárki olvashat.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Egy ellenőrzés akkor számít, ha az átjátszónak még nem volt érvényes ellenőrzése, akkor is, ha a pozíciója hibásnak bizonyult. Minden átjátszó rádiónként egyszer számít. Egy ország vagy régió csak a benne lévő átjátszókat számolja. A rádió nevét és a számot mutatjuk, soha nem azt, mely átjátszókat vagy mikor.",
     "_ai": true,
@@ -1578,6 +1583,11 @@
     "value": "Egy kis üzenőfal a mesh-en. Bejelentkezéskor megkapod a hatótávon kívül töltött idő alatt kihagyott bejegyzéseket, legfeljebb az utolsó 32-t. Újraindítás vagy áramszünet törli őket.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Egy kis rádióra és az ingyenes alkalmazásra a telefonodon. Rádiót már 15 eurótól kapsz, egy jó 25 és 60 között van.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Egy folt nem hallottnak számít, ha egy telefon olyan ugráson hallotta ezt az átjátszót, amely több átjátszóra is illik. Egy 1 bájtos ugrás mindig ilyen.",
@@ -5384,6 +5394,11 @@
     "value": "Először válassz országot.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Choose a radio": {
+    "value": "Válassz rádiót",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Válassz régiót",
@@ -10410,6 +10425,11 @@
     "value": "A Comunidad de Madrid, valamint Castilla-La Mancha és Castilla y León Sierra de Guadarrama és Montes de Toledo közötti részei számára. A helyi csoport 2026. december 1-jétől az es-centro régiót választotta alapértelmezettnek.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Arra az esetre, ha nincs meg a megszokott hálózat: túrán, vízen, rendezvényen vagy áramszünetkor. Csak szöveget küld: hangot, fotót és internetet nem.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Neked",
@@ -16476,6 +16496,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore Európában",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore Európában: beállítások, útmutatók, csoportok",
     "_ai": true,
@@ -16485,6 +16510,11 @@
     "value": "MeshCore hosszú áramszünetben: készülj fel most",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "A MeshCore röviden",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "A MeshCore nyílt forráskódú szoftver. Kicsi, erre szolgáló rádiók adják tovább vele az üzeneteket egy mesh hálózaton. Internet és kereskedelmi szolgáltató nélkül működik.",
@@ -16607,10 +16637,9 @@
     "_seeded": "2026-12-23"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "A MeshCore rádión küld üzeneteket, internet és előfizetés nélkül. Európa meshei egyetlen hálózattá kapcsolódnak össze. Itt a közösségeik megosztják, amit tanulnak.",
+    "value": "A MeshCore rádión küld szöveges üzeneteket. Egy kis rádiót párosítasz a telefonoddal, a tetőkön lévő rádiók pedig továbbadják az üzenetedet. Internet, SIM-kártya és előfizetés nélkül működik.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "MeshCore soros konzol a böngésződben",
@@ -23621,6 +23650,11 @@
     "value": "Emberek",
     "_ai": true,
     "_seeded": "2026-10-27"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "A régiódban élőket, akiknek szintén van rádiójuk. Az átjátszók, a tetőkön és tornyokon lévő rádiók, egymásnak adják tovább az üzenetedet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Emberek a közeledben",
@@ -36917,6 +36951,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "What MeshCore is": {
+    "value": "Mi a MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Mi az a mesh, és mire képes a MeshCore, mire nem.",
     "_ai": true,
@@ -36966,6 +37005,11 @@
     "value": "Mit hallottak itt a rádiók?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What do you need?": {
+    "value": "Mire van szükséged?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What do you want?": {
     "value": "Mit szeretnél?",
@@ -37067,6 +37111,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Mire való?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Mi ez?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Mi hiányzik az Adatlaborból?",
     "_ai": true,
@@ -37081,6 +37135,11 @@
     "value": "Mit ad hozzá",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What it can and cannot do": {
+    "value": "Mire képes és mire nem",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What it carries": {
     "value": "Mit visz",
@@ -37701,6 +37760,11 @@
     "value": "Ki ellenőrizte a legtöbb átjátszót",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who do you reach?": {
+    "value": "Kit érsz el?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Azt, hogy ki hallott egy üzenetet, {n} napig őrizzük. Ez régebbi, ezért nincs térkép.",
@@ -38928,10 +38992,9 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "A telefonod vagy laptopod Bluetooth-on vagy USB-n elküld egy üzenetet a companionodnak. A companion rádión továbbítja egy tetőn lévő átjátszónak. Onnan tetőről tetőre ugrik tovább.",
+    "value": "A telefonod vagy laptopod Bluetooth-on vagy USB-n elküld egy üzenetet a companionodnak, a nálad lévő rádiónak. A companion rádión továbbítja egy tetőn lévő átjátszónak. Onnan tetőről tetőre ugrik tovább.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "A helyezésed",

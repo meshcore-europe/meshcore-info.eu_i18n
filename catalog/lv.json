@@ -954,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Tērzēšanas lietotne, kas darbojas pa radio. Tu sūti īsas teksta ziņas vienam cilvēkam vai kanālā, ko var lasīt ikviens.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Pārbaude skaitās, ja retranslatoram vēl nebija spēkā esošas pārbaudes, arī tad, ja tā atrašanās vieta izrādījās nepareiza. Katrs retranslators skaitās vienreiz uz radio. Valsts vai reģions skaita tikai retranslatorus tajā. Mēs rādām radio nosaukumu un skaitu, nekad kurus retranslatorus vai kad.",
     "_ai": true,
@@ -1578,6 +1583,11 @@
     "value": "Neliels ziņojumu dēlis mesh tīklā. Kad tu piesakies, saņem ierakstus, kurus palaidi garām ārpus sniedzamības, līdz pēdējiem 32. Restartēšana vai strāvas pārtraukums tos izdzēš.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Mazs radio un bezmaksas lietotne tālrunī. Radio var dabūt no 15 eiro, un labs maksā no 25 līdz 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Punkts skaitās nedzirdēts, ja tālrunis dzirdēja šo retranslatoru pa lēcienu, kas atbilst vairāk nekā vienam retranslatoram. 1 baita lēciens vienmēr atbilst.",
@@ -5384,6 +5394,11 @@
     "value": "Vispirms izvēlies valsti.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Choose a radio": {
+    "value": "Izvēlies radio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Izvēlies reģionu",
@@ -10410,6 +10425,11 @@
     "value": "Madrides kopienai un tām Kastīlijas-La Mančas un Kastīlijas un Leonas daļām, kas atrodas starp Sierra de Guadarrama un Montes de Toledo. Vietējā grupa izvēlējās es-centro kā noklusējuma reģionu no 2026. gada 1. decembra.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Brīžiem, kad parastā tīkla nav: pārgājienā, uz ūdens, pasākumā vai elektrības pārrāvumā. Tikai teksts: bez balss, fotoattēliem un interneta.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Tev",
@@ -16476,6 +16496,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore Eiropā",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore Eiropā: iestatījumi, ceļveži, grupas",
     "_ai": true,
@@ -16485,6 +16510,11 @@
     "value": "MeshCore ilgā elektrības pārtraukumā: sagatavojies tagad",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore īsumā",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore ir atvērtā koda programmatūra, ar kuru mazi, īpaši radio nodod ziņas pa mesh tīklu. Tā darbojas bez interneta un bez komerciāla pakalpojumu sniedzēja.",
@@ -16607,10 +16637,9 @@
     "_seeded": "2026-12-23"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "MeshCore sūta ziņas pa radio, bez interneta vai abonementa. Eiropas mesh tīkli savienojas vienā. Šeit to kopienas dalās savā pieredzē.",
+    "value": "MeshCore sūta īsziņas pa radio. Tu savieno mazu radio ar savu tālruni, un radio uz jumtiem nodod tavu ziņu tālāk. Tas darbojas bez interneta, SIM kartes un abonementa.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "MeshCore seriālā konsole tavā pārlūkā",
@@ -23621,6 +23650,11 @@
     "value": "Cilvēki",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Cilvēkus tavā reģionā, kuriem arī ir radio. Retranslatori, radio uz jumtiem un mastiem, nodod tavu ziņu cits citam.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Cilvēki tavā tuvumā",
@@ -36917,6 +36951,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "What MeshCore is": {
+    "value": "Kas ir MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Kas ir mesh tīkls un ko MeshCore var un nevar.",
     "_ai": true,
@@ -36966,6 +37005,11 @@
     "value": "Ko radio šeit dzirdēja?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What do you need?": {
+    "value": "Kas tev vajadzīgs?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What do you want?": {
     "value": "Ko tu vēlies?",
@@ -37067,6 +37111,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Kam tas domāts?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Kas tas ir?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Kā trūkst Data lab?",
     "_ai": true,
@@ -37081,6 +37135,11 @@
     "value": "Ko tas dod",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What it can and cannot do": {
+    "value": "Ko tas var un ko nevar",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What it carries": {
     "value": "Ko tas nes",
@@ -37701,6 +37760,11 @@
     "value": "Kurš pārbaudīja visvairāk retranslatoru",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who do you reach?": {
+    "value": "Ko tu sasniedz?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "To, kas dzirdēja ziņu, glabā {n} dienas. Šī ir vecāka, tāpēc kartes nav.",
@@ -38928,10 +38992,9 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Tavs tālrunis vai klēpjdators nosūta ziņu tavai companion ierīcei pa Bluetooth vai USB. Companion ierīce to pa radio nosūta retranslatoram uz jumta. No turienes tā lec no jumta uz jumtu.",
+    "value": "Tavs tālrunis vai klēpjdators nosūta ziņu tavai companion ierīcei, radio, kas ir tev līdzi, pa Bluetooth vai USB. Companion ierīce to pa radio nosūta retranslatoram uz jumta. No turienes tā lec no jumta uz jumtu.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "Tava vieta",

@@ -954,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Vestlusrakendus, mis töötab raadio teel. Saadad lühikesi tekstsõnumeid ühele inimesele või kanalisse, mida kõik saavad lugeda.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Kontroll loeb, kui repiiteril polnud veel kehtivat kontrolli, ka siis, kui selle asukoht osutus valeks. Iga repiiter loeb raadio kohta üks kord. Riik või piirkond loeb ainult enda sees olevaid repiitereid. Näitame raadio nime ja arvu, mitte kunagi seda, milliseid repiitereid või millal.",
     "_ai": true,
@@ -1578,6 +1583,11 @@
     "value": "Väike teadetetahvel võrgus. Kui sisse logid, saad postitused, mis levialast väljas olles märkamata jäid, kuni viimased 32. Taaskäivitus või voolukatkestus kustutab need.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Väikest raadiot ja tasuta rakendust telefonis. Raadio saad alates 15 eurost ja hea maksab 25 kuni 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Laik loetakse kuulmata, kui telefon kuulis seda repiiterit hüppe kaudu, mis sobib mitmele repiiterile. 1-baidine hüpe sobib alati.",
@@ -5384,6 +5394,11 @@
     "value": "Vali kõigepealt riik.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Choose a radio": {
+    "value": "Vali raadio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Vali piirkond",
@@ -10410,6 +10425,11 @@
     "value": "Comunidad de Madridile ning Castilla-La Mancha ja Castilla y Leóni osadele Sierra de Guadarrama ja Montes de Toledo vahel. Kohalik grupp valis es-centro vaikepiirkonnaks alates 1. detsembrist 2026.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Olukordadeks, kus tavalist võrku pole: matkal, veel, üritusel või elektrikatkestuse ajal. Ainult tekst: ei häält, fotosid ega internetti.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Sulle",
@@ -16476,6 +16496,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore Euroopas",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore Euroopas: seaded, juhendid, grupid",
     "_ai": true,
@@ -16485,6 +16510,11 @@
     "value": "MeshCore pika elektrikatkestuse ajal: valmistu kohe",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore lühidalt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore on avatud lähtekoodiga tarkvara, millega väikesed spetsiaalsed raadiod edastavad sõnumeid läbi võrgu. See töötab ilma interneti ja kommertsteenuse pakkujata.",
@@ -16607,10 +16637,9 @@
     "_seeded": "2026-12-23"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "MeshCore saadab sõnumeid raadio teel, ilma interneti ja tellimuseta. Euroopa mesh-võrgud ühenduvad üheks. Siin jagavad nende kogukonnad oma kogemusi.",
+    "value": "MeshCore saadab tekstsõnumeid raadio teel. Seod väikese raadio oma telefoniga ja katustel olevad raadiod annavad su sõnumi edasi. See töötab ilma interneti, SIM-kaardi ja tellimuseta.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "MeshCore'i jadakonsool sinu brauseris",
@@ -23621,6 +23650,11 @@
     "value": "Inimesed",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Inimesteni sinu piirkonnas, kellel on samuti raadio. Repiiterid, katustel ja mastides olevad raadiod, annavad su sõnumi ühelt teisele edasi.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Inimesed sinu lähedal",
@@ -36917,6 +36951,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "What MeshCore is": {
+    "value": "Mis on MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Mis on mesh-võrk ning mida MeshCore suudab ja mida mitte.",
     "_ai": true,
@@ -36966,6 +37005,11 @@
     "value": "Mida raadiod siin kuulsid?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What do you need?": {
+    "value": "Mida sul vaja on?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What do you want?": {
     "value": "Mida sa soovid?",
@@ -37067,6 +37111,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Milleks see on?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Mis see on?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Mis Data labis puudu on?",
     "_ai": true,
@@ -37081,6 +37135,11 @@
     "value": "Mida see lisab",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What it can and cannot do": {
+    "value": "Mida see suudab ja mida mitte",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What it carries": {
     "value": "Mida see kannab",
@@ -37701,6 +37760,11 @@
     "value": "Kes kontrollis kõige rohkem repiitereid",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who do you reach?": {
+    "value": "Kelleni sa jõuad?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Seda, kes sõnumit kuulis, hoitakse {n} päeva. See sõnum on vanem, seega kaarti pole.",
@@ -38928,10 +38992,9 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Sinu telefon või sülearvuti saadab sõnumi kaasseadmele Bluetoothi või USB kaudu. Kaasseade saadab selle raadio teel katusel olevale repiiterile. Sealt hüppab see katuselt katusele.",
+    "value": "Sinu telefon või sülearvuti saadab sõnumi kaasseadmele, raadiole, mida kaasas kannad, Bluetoothi või USB kaudu. Kaasseade saadab selle raadio teel katusel olevale repiiterile. Sealt hüppab see katuselt katusele.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "Sinu koht",

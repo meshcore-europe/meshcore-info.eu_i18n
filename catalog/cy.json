@@ -954,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Ap sgwrsio sy'n gweithio dros radio. Rwyt ti'n anfon negeseuon testun byr at un person, neu mewn sianel y gall pawb ei darllen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Mae gwiriad yn cyfrif pan nad oedd gan yr ailadroddydd wiriad sy'n dal yn ddilys eto, hefyd pan drodd ei leoliad allan yn anghywir. Mae pob ailadroddydd yn cyfrif unwaith fesul radio. Mae gwlad neu ranbarth yn cyfrif dim ond yr ailadroddyddion y tu mewn iddi. Rydyn ni'n dangos enw'r radio a'r nifer, byth pa ailadroddyddion na phryd.",
     "_ai": true,
@@ -1578,6 +1583,11 @@
     "value": "Hysbysfwrdd bach ar y rhwyll. Pan fyddi di'n mewngofnodi, rwyt ti'n cael y negeseuon a gollaist ti tra oeddet ti allan o gyrraedd, hyd at y 32 olaf. Mae ailgychwyn neu doriad pŵer yn eu clirio.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Radio bach a'r ap am ddim ar dy ffôn. Mae radio ar gael o 15 ewro, ac mae un da'n costio 25 i 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Mae smotyn yn cyfrif fel heb ei glywed pan glywodd ffôn yr ailadroddydd hwn dros naid sy'n ffitio mwy nag un ailadroddydd. Mae naid 1 beit bob amser yn gwneud hynny.",
@@ -5384,6 +5394,11 @@
     "value": "Dewisa wlad yn gyntaf.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Choose a radio": {
+    "value": "Dewisa radio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Dewis ranbarth",
@@ -10405,6 +10420,11 @@
     "value": "Ar gyfer y Comunidad de Madrid a'r rhannau o Castilla-La Mancha a Castilla y León rhwng y Sierra de Guadarrama a'r Montes de Toledo. Dewisodd y grŵp lleol es-centro fel y rhanbarth diofyn o 1 Rhagfyr 2026.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Ar gyfer pan nad yw'r rhwydwaith arferol yno: ar daith gerdded, ar y dŵr, mewn digwyddiad neu mewn toriad pŵer. Testun yn unig: dim llais, lluniau na rhyngrwyd.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "I ti",
@@ -16471,6 +16491,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore yn Ewrop",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore yn Ewrop: gosodiadau, canllawiau, grwpiau",
     "_ai": true,
@@ -16480,6 +16505,11 @@
     "value": "MeshCore mewn toriad pŵer hir: paratoa nawr",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore yn gryno",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "Meddalwedd cod agored yw MeshCore. Gyda hi, mae radios bach pwrpasol yn pasio negeseuon ar draws rhwydwaith rhwyll. Mae'n gweithio heb y rhyngrwyd na darparwr masnachol.",
@@ -16602,10 +16632,9 @@
     "_seeded": "2026-12-24"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "Mae MeshCore yn anfon negeseuon dros radio, heb y rhyngrwyd na thanysgrifiad. Mae rhwydweithiau rhwyll Ewrop yn cysylltu'n un. Yma, mae eu cymunedau'n rhannu'r hyn maen nhw'n ei ddysgu.",
+    "value": "Mae MeshCore yn anfon negeseuon testun dros radio. Rwyt ti'n paru radio bach gyda dy ffôn, ac mae radios ar doeau'n pasio dy neges ymlaen. Mae'n gweithio heb y rhyngrwyd, cerdyn SIM na thanysgrifiad.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "Consol cyfresol MeshCore yn dy borwr",
@@ -23616,6 +23645,11 @@
     "value": "Pobl",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Pobl yn dy ranbarth sydd â radio hefyd. Mae ailadroddwyr, radios ar doeau a mastiau, yn pasio dy neges o'r naill i'r llall.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Pobl yn agos atat ti",
@@ -36912,6 +36946,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "What MeshCore is": {
+    "value": "Beth yw MeshCore",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Beth yw rhwyll, a beth gall MeshCore ei wneud a beth na all ei wneud.",
     "_ai": true,
@@ -36959,6 +36998,11 @@
   },
   "What did radios hear here?": {
     "value": "Beth glywodd radios yma?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What do you need?": {
+    "value": "Beth sydd ei angen arnat ti?",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -37062,6 +37106,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Beth yw ei bwrpas?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Beth yw e?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Beth sydd ar goll yn y Labordy data?",
     "_ai": true,
@@ -37074,6 +37128,11 @@
   },
   "What it adds": {
     "value": "Beth mae'n ei ychwanegu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What it can and cannot do": {
+    "value": "Beth all ac na all ei wneud",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -37694,6 +37753,11 @@
   },
   "Who checked the most repeaters": {
     "value": "Pwy wiriodd y nifer fwyaf o ailadroddyddion",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Who do you reach?": {
+    "value": "Pwy wyt ti'n eu cyrraedd?",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -38923,10 +38987,9 @@
     "_seeded": "2026-12-24"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Mae dy ffôn neu liniadur yn anfon neges at dy gydymaith, dros Bluetooth neu USB. Mae'r cydymaith yn ei hanfon drwy radio at ailadroddydd ar y to. Oddi yno mae'n neidio o do i do.",
+    "value": "Mae dy ffôn neu liniadur yn anfon neges at dy gydymaith, y radio rwyt ti'n ei gario, dros Bluetooth neu USB. Mae'r cydymaith yn ei hanfon drwy radio at ailadroddydd ar do. Oddi yno mae'n neidio o do i do.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "Dy safle di",

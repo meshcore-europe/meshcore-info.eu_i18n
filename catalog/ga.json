@@ -954,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Aip chomhrá a oibríonn ar raidió. Seolann tú teachtaireachtaí gearra téacs chuig duine amháin, nó i gcainéal is féidir le gach duine a léamh.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Comhairtear seiceáil nuair nach raibh seiceáil bhailí ag an athsheoltóir fós, fiú nuair a bhí a shuíomh mícheart. Comhairtear gach athsheoltóir uair amháin in aghaidh an raidió. Ní chomhairíonn tír nó réigiún ach na hathsheoltóirí taobh istigh de. Taispeánaimid ainm an raidió agus an líon, riamh cé na hathsheoltóirí ná cathain.",
     "_ai": true,
@@ -1578,6 +1583,11 @@
     "value": "Clár fógraí beag ar an mogalra. Nuair a logálann tú isteach, faigheann tú na postálacha a chaill tú agus tú as raon, suas leis an 32 deireanach. Glanann atosú nó briseadh cumhachta iad.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Raidió beag agus an aip saor in aisce ar do ghuthán. Tá raidió le fáil ó 15 euro, agus cosnaíonn ceann maith idir 25 agus 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Áirítear spota mar spota gan cloisteáil nuair a chuala fón an t-athsheoltóir seo thar léim a oireann do níos mó ná athsheoltóir amháin. Oireann léim 1 bheart i gcónaí.",
@@ -5384,6 +5394,11 @@
     "value": "Roghnaigh tír ar dtús.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Choose a radio": {
+    "value": "Roghnaigh raidió",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Roghnaigh réigiún",
@@ -10405,6 +10420,11 @@
     "value": "Do Comunidad de Madrid agus na codanna de Castilla-La Mancha agus Castilla y León idir an Sierra de Guadarrama agus na Montes de Toledo. Roghnaigh an grúpa áitiúil es-centro mar réigiún réamhshocraithe ón 1 Nollaig 2026.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Don uair nach bhfuil an gnáthlíonra ann: ar shiúlóid, ar an uisce, ag imeacht nó le linn gearradh cumhachta. Téacs amháin: gan ghuth, gan ghrianghraif, gan idirlíon.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Duitse",
@@ -16471,6 +16491,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore san Eoraip",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore san Eoraip: socruithe, treoracha, grúpaí",
     "_ai": true,
@@ -16480,6 +16505,11 @@
     "value": "MeshCore i gcliseadh fada cumhachta: ullmhaigh anois",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore go hachomair",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "Is bogearraí foinse oscailte é MeshCore. Ligeann sé do raidiónna beaga tiomnaithe teachtaireachtaí a sheoladh ar aghaidh thar líonra mogalra. Oibríonn sé gan an t-idirlíon agus gan soláthraí tráchtála.",
@@ -16602,10 +16632,9 @@
     "_seeded": "2026-12-24"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "Seolann MeshCore teachtaireachtaí ar raidió, gan idirlíon ná síntiús. Nascann mogalraí na hEorpa le chéile ina gceann amháin. Anseo, roinneann a bpobail a bhfoghlaimíonn siad.",
+    "value": "Seolann MeshCore teachtaireachtaí téacs ar raidió. Péireálann tú raidió beag le do ghuthán, agus cuireann raidiónna ar dhíonta do theachtaireacht ar aghaidh. Oibríonn sé gan idirlíon, gan chárta SIM agus gan síntiús.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "Consól sraitheach MeshCore i do bhrabhsálaí",
@@ -23616,6 +23645,11 @@
     "value": "Daoine",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Daoine i do réigiún a bhfuil raidió acu freisin. Cuireann athsheoltóirí, raidiónna ar dhíonta agus ar chrainn, do theachtaireacht ar aghaidh ó cheann go ceann.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Daoine in aice leat",
@@ -36912,6 +36946,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "What MeshCore is": {
+    "value": "Cad is MeshCore ann",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Cad is mogalra ann, agus cad is féidir le MeshCore a dhéanamh agus nach féidir.",
     "_ai": true,
@@ -36959,6 +36998,11 @@
   },
   "What did radios hear here?": {
     "value": "Cad a chuala raidiónna anseo?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What do you need?": {
+    "value": "Cad atá uait?",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -37062,6 +37106,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Cad chuige é?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Cad é?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Cad atá in easnamh sa tSaotharlann Sonraí?",
     "_ai": true,
@@ -37074,6 +37128,11 @@
   },
   "What it adds": {
     "value": "Cad a chuireann sé leis",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What it can and cannot do": {
+    "value": "Cad is féidir leis agus nach féidir",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -37694,6 +37753,11 @@
   },
   "Who checked the most repeaters": {
     "value": "Cé a sheiceáil an líon is mó athsheoltóirí",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Who do you reach?": {
+    "value": "Cé air a sroicheann tú?",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -38923,10 +38987,9 @@
     "_seeded": "2026-12-24"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Seolann do ghuthán nó do ríomhaire glúine teachtaireacht chuig do chompánach, thar Bluetooth nó USB. Seolann an compánach í ar raidió chuig athsheoltóir ar an díon. Ón áit sin léimeann sí ó dhíon go díon.",
+    "value": "Seolann do ghuthán nó do ríomhaire glúine teachtaireacht chuig do chompánach, an raidió a bhíonn leat, thar Bluetooth nó USB. Seolann an compánach í ar raidió chuig athsheoltóir ar dhíon. Ón áit sin léimeann sí ó dhíon go díon.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "D'áit",

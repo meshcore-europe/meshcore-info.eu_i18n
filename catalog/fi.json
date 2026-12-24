@@ -954,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "Radiolla toimiva keskustelusovellus. Lähetät lyhyitä tekstiviestejä yhdelle ihmiselle tai kanavalle, jota kaikki voivat lukea.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Tarkistus lasketaan, kun toistimella ei vielä ollut voimassa olevaa tarkistusta, myös silloin kun sen sijainti osoittautui vääräksi. Jokainen toistin lasketaan kerran radiota kohden. Maa tai alue laskee vain sen sisällä olevat toistimet. Näytämme radion nimen ja määrän, emme koskaan mitä toistimia tai milloin.",
     "_ai": true,
@@ -1578,6 +1583,11 @@
     "value": "Pieni ilmoitustaulu meshissä. Kun kirjaudut sisään, saat viestit, jotka menivät ohi ollessasi kantaman ulkopuolella, enintään 32 viimeisintä. Uudelleenkäynnistys tai sähkökatko tyhjentää ne.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "Pienen radion ja ilmaisen sovelluksen puhelimeesi. Radion saa 15 eurosta alkaen, ja hyvä maksaa 25–60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "Täplä lasketaan kuulemattomaksi, kun puhelin kuuli tämän toistimen hypyn kautta, joka sopii useampaan toistimeen. 1 tavun hyppy sopii aina.",
@@ -5384,6 +5394,11 @@
     "value": "Valitse ensin maa.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Choose a radio": {
+    "value": "Valitse radio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Valitse alue",
@@ -10410,6 +10425,11 @@
     "value": "Comunidad de Madridille sekä Castilla-La Manchan ja Castilla y Leónin osille Sierra de Guadarraman ja Montes de Toledon välissä. Paikallinen ryhmä valitsi es-centron oletusalueeksi 1. joulukuuta 2026 alkaen.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Tilanteisiin, joissa tavallista verkkoa ei ole: vaelluksella, vesillä, tapahtumassa tai sähkökatkossa. Vain tekstiä: ei puhetta, kuvia eikä internetiä.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Sinulle",
@@ -16476,6 +16496,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore Euroopassa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore Euroopassa: asetukset, oppaat, ryhmät",
     "_ai": true,
@@ -16485,6 +16510,11 @@
     "value": "MeshCore pitkässä sähkökatkossa: valmistaudu nyt",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore lyhyesti",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore on avoimen lähdekoodin ohjelmisto, jolla pienet erilliset radiot välittävät viestejä mesh-verkossa. Se toimii ilman internetiä tai kaupallista palveluntarjoajaa.",
@@ -16607,10 +16637,9 @@
     "_seeded": "2026-12-23"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "MeshCore lähettää viestit radiolla, ilman internetiä tai tilausta. Euroopan meshit yhdistyvät yhdeksi. Täällä niiden yhteisöt jakavat oppimaansa.",
+    "value": "MeshCore lähettää tekstiviestejä radiolla. Yhdistät pienen radion puhelimeesi, ja katoilla olevat radiot välittävät viestisi eteenpäin. Se toimii ilman internetiä, SIM-korttia tai tilausta.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "MeshCoren sarjakonsoli selaimessasi",
@@ -23621,6 +23650,11 @@
     "value": "Ihmiset",
     "_ai": true,
     "_seeded": "2026-10-27"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Alueesi ihmiset, joilla on myös radio. Toistimet, katoilla ja mastoissa olevat radiot, välittävät viestisi yhdeltä toiselle.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Ihmiset lähelläsi",
@@ -36917,6 +36951,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "What MeshCore is": {
+    "value": "Mikä MeshCore on",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Mikä mesh on, ja mitä MeshCore voi ja ei voi tehdä.",
     "_ai": true,
@@ -36966,6 +37005,11 @@
     "value": "Mitä radiot kuulivat täällä?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What do you need?": {
+    "value": "Mitä tarvitset?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What do you want?": {
     "value": "Mitä haluat tehdä?",
@@ -37067,6 +37111,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Mihin sitä käytetään?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Mikä se on?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Mitä Data labista puuttuu?",
     "_ai": true,
@@ -37081,6 +37135,11 @@
     "value": "Mitä se tuo",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What it can and cannot do": {
+    "value": "Mitä se voi ja ei voi tehdä",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What it carries": {
     "value": "Mitä se kantaa",
@@ -37701,6 +37760,11 @@
     "value": "Kuka tarkisti eniten toistimia",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who do you reach?": {
+    "value": "Kenet tavoitat?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Tieto siitä, kuka kuuli viestin, säilytetään {n} päivää. Tämä viesti on vanhempi, joten karttaa ei ole.",
@@ -38928,10 +38992,9 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Puhelimesi tai kannettavasi lähettää viestin kumppanilaitteellesi Bluetoothin tai USB:n kautta. Kumppanilaite lähettää sen radiolla katolla olevalle toistimelle. Sieltä se hyppää katolta katolle.",
+    "value": "Puhelimesi tai kannettavasi lähettää viestin kumppanilaitteellesi, mukanasi kulkevalle radiolle, Bluetoothin tai USB:n kautta. Kumppanilaite lähettää sen radiolla katolla olevalle toistimelle. Sieltä se hyppää katolta katolle.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "Sijasi",

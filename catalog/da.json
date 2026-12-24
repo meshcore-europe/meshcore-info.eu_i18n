@@ -954,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A chat app that works by radio. You send short text messages to one person, or in a channel that everyone can read.": {
+    "value": "En chat-app, der virker via radio. Du sender korte tekstbeskeder til én person eller i en kanal, som alle kan læse.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "A check counts when the repeater had no check that holds yet, also when its position turned out to be wrong. Each repeater counts once per radio. A country or region counts only the repeaters inside it. We show the radio's name and the number, never which repeaters or when.": {
     "value": "Et tjek tæller, når repeateren endnu ikke havde et gyldigt tjek, også når dens position viste sig at være forkert. Hver repeater tæller én gang pr. radio. Et land eller en region tæller kun repeaterne inden for det. Vi viser radioens navn og tallet, aldrig hvilke repeatere eller hvornår.",
     "_ai": true,
@@ -1578,6 +1583,11 @@
     "value": "En lille opslagstavle på mesh'et. Når du logger ind, får du de opslag, du gik glip af uden for rækkevidde, op til de seneste 32. En genstart eller et strømsvigt sletter dem.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "A small radio and the free app on your phone. You can get a radio from 15 euros, and a good one costs 25 to 60.": {
+    "value": "En lille radio og den gratis app på din telefon. Du kan få en radio fra 15 euro, og en god koster 25 til 60.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "A spot counts as not heard when a phone heard this repeater over a hop that fits more than one repeater. A 1-byte hop always does.": {
     "value": "En plet tæller som ikke hørt, når en telefon hørte denne repeater over et hop, der passer til mere end én repeater. Et hop på 1 byte gør det altid.",
@@ -5384,6 +5394,11 @@
     "value": "Vælg først et land.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Choose a radio": {
+    "value": "Vælg en radio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Choose a region": {
     "value": "Vælg en region",
@@ -10410,6 +10425,11 @@
     "value": "For Comunidad de Madrid og de dele af Castilla-La Mancha og Castilla y León, der ligger mellem Sierra de Guadarrama og Montes de Toledo. Den lokale gruppe valgte es-centro som standardregion fra 1. december 2026.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
+    "value": "Til når det sædvanlige net ikke er der: på vandretur, på vandet, til et arrangement eller under et strømsvigt. Kun tekst: ingen tale, billeder eller internet.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "For you": {
     "value": "Til dig",
@@ -16476,6 +16496,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "MeshCore in Europe": {
+    "value": "MeshCore i Europa",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "MeshCore in Europe: settings, guides, groups": {
     "value": "MeshCore i Europa: indstillinger, guides, grupper",
     "_ai": true,
@@ -16485,6 +16510,11 @@
     "value": "MeshCore under en lang strømafbrydelse: forbered dig nu",
     "_ai": true,
     "_seeded": "2026-12-18"
+  },
+  "MeshCore in short": {
+    "value": "MeshCore kort fortalt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore er open source-software, som lader små, dedikerede radioer sende beskeder videre gennem et mesh-netværk. Det virker uden internet og uden en kommerciel udbyder.",
@@ -16607,10 +16637,9 @@
     "_seeded": "2026-12-23"
   },
   "MeshCore sends text messages by radio. You pair a small radio with your phone, and radios on roofs pass your message on. It works without the internet, a SIM card or a subscription.": {
-    "value": "MeshCore sender beskeder via radio, uden internet eller abonnement. Europas mesh-netværk hænger sammen som ét. Her deler deres fællesskaber det, de lærer.",
+    "value": "MeshCore sender tekstbeskeder via radio. Du parrer en lille radio med din telefon, og radioer på tage sender din besked videre. Det virker uden internet, SIM-kort eller abonnement.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "19ad0ab5"
+    "_seeded": "2026-12-24"
   },
   "MeshCore serial console in your browser": {
     "value": "Seriel MeshCore-konsol i din browser",
@@ -23621,6 +23650,11 @@
     "value": "Mennesker",
     "_ai": true,
     "_seeded": "2026-10-27"
+  },
+  "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
+    "value": "Folk i din region, som også har en radio. Repeatere, radioer på tage og master, sender din besked videre fra den ene til den næste.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "People near you": {
     "value": "Folk nær dig",
@@ -36917,6 +36951,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "What MeshCore is": {
+    "value": "Hvad MeshCore er",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What a mesh is, and what MeshCore can and cannot do.": {
     "value": "Hvad et mesh er, og hvad MeshCore kan og ikke kan.",
     "_ai": true,
@@ -36966,6 +37005,11 @@
     "value": "Hvad hørte radioer her?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What do you need?": {
+    "value": "Hvad skal du bruge?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What do you want?": {
     "value": "Hvad vil du?",
@@ -37067,6 +37111,16 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "What is it for?": {
+    "value": "Hvad er det til?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "What is it?": {
+    "value": "Hvad er det?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "What is missing in the Data lab?": {
     "value": "Hvad mangler der i Datalaboratoriet?",
     "_ai": true,
@@ -37081,6 +37135,11 @@
     "value": "Hvad den tilføjer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What it can and cannot do": {
+    "value": "Hvad det kan og ikke kan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What it carries": {
     "value": "Hvad den bærer",
@@ -37701,6 +37760,11 @@
     "value": "Hvem har tjekket flest repeatere",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who do you reach?": {
+    "value": "Hvem når du?",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Hvem der hørte en besked, gemmes i {n} dage. Denne er ældre, så der er intet kort.",
@@ -38928,10 +38992,9 @@
     "_seeded": "2026-12-23"
   },
   "Your phone or laptop sends a message to your companion, the radio you carry, over Bluetooth or USB. The companion sends it by radio to a repeater on a roof. From there it hops from roof to roof.": {
-    "value": "Din telefon eller computer sender en besked til din companion via Bluetooth eller USB. Companion sender den med radio til en repeater på taget. Derfra hopper den fra tag til tag.",
+    "value": "Din telefon eller computer sender en besked til din companion, den radio du har med dig, via Bluetooth eller USB. Companion sender den med radio til en repeater på et tag. Derfra hopper den fra tag til tag.",
     "_ai": true,
-    "_seeded": "2026-10-21",
-    "_source": "2af5006f"
+    "_seeded": "2026-12-24"
   },
   "Your place": {
     "value": "Din plads",
