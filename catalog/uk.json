@@ -21596,6 +21596,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_chans": {
+    "value": "Один рядок на канал, одна клітинка на день, з {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Один рядок на сусіда, одна клітинка на день із середнім SNR, від {from} до {to}. Насиченіший колір означає кращий сигнал.",
     "_ai": true,
@@ -21607,6 +21612,11 @@
     "_seeded": "2026-12-23"
   },
   "One row per observer, one cell per day, {from} to {to}.": {
+    "value": "Один рядок на спостерігача, одна клітинка на день, з {from} по {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Один рядок на спостерігача, одна клітинка на день, з {from} по {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
@@ -25761,6 +25771,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Regions relayed\u0004nx_node_rr_title": {
+    "value": "Ретрансльовані регіони",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Regions round a repeater as rings: messages without a region outside, then a country, a province and the repeater's own region in the middle. When the repeater transmits more than 35% of the last minute, the outer rings stop one by one. Its own region keeps passing.": {
     "value": "Регіони навколо ретранслятора у вигляді кілець: зовні повідомлення без регіону, далі країна, область, а в центрі власний регіон ретранслятора. Коли ретранслятор передає понад 35% останньої хвилини, зовнішні кільця зупиняються одне за одним. Його власний регіон проходить і далі.",
     "_ai": true,
@@ -28185,11 +28200,6 @@
     "value": "Сенсор",
     "_ai": true,
     "_seeded": "2026-11-02"
-  },
-  "Sensor readings": {
-    "value": "Показники датчиків",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "Sensors": {
     "value": "Датчики",
@@ -39226,6 +39236,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "adverts heard\u0004nx_dl_low_adverts": {
+    "value": "почуті анонси",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "adverts heard\u0004nx_dl_u_hears": {
     "value": "почуті анонси",
     "_ai": true,
@@ -41161,11 +41176,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "last hop, dB": {
-    "value": "останній hop, dB",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "last hour": {
     "value": "остання година",
     "_ai": true,
@@ -42355,6 +42365,12 @@
     "value": "лише через цей ретранслятор",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "only without a repeater in between, dB": {
+    "value": "останній hop, dB",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "08491f5d"
   },
   "opens the CLI guide": {
     "value": "відкриває посібник з CLI",
@@ -43623,11 +43639,6 @@
   },
   "target {target}": {
     "value": "ціль {target}",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "temperature and more": {
-    "value": "температура та інше",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

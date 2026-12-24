@@ -21591,6 +21591,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_chans": {
+    "value": "Ró amháin in aghaidh an chainéil, cill amháin in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Ró amháin in aghaidh na comharsan, cill amháin in aghaidh an lae leis an meán-SNR, {from} go {to}. Ciallaíonn dath níos láidre comhartha níos fearr.",
     "_ai": true,
@@ -21602,6 +21607,11 @@
     "_seeded": "2026-12-24"
   },
   "One row per observer, one cell per day, {from} to {to}.": {
+    "value": "Ró amháin in aghaidh an bhreathnóra, cill amháin in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Ró amháin in aghaidh an bhreathnóra, cill amháin in aghaidh an lae, {from} go {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -25756,6 +25766,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Regions relayed\u0004nx_node_rr_title": {
+    "value": "Réigiúin athsheolta",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Regions round a repeater as rings: messages without a region outside, then a country, a province and the repeater's own region in the middle. When the repeater transmits more than 35% of the last minute, the outer rings stop one by one. Its own region keeps passing.": {
     "value": "Réigiúin thart ar athsheoltóir mar fháinní: teachtaireachtaí gan réigiún amuigh, ansin tír, cúige agus réigiún an athsheoltóra féin sa lár. Nuair a tharchuireann an t-athsheoltóir níos mó ná 35% den nóiméad deireanach, stopann na fáinní seachtracha ceann ar cheann. Leanann a réigiún féin ag dul tríd.",
     "_ai": true,
@@ -28180,11 +28195,6 @@
     "value": "Braiteoir",
     "_ai": true,
     "_seeded": "2026-11-02"
-  },
-  "Sensor readings": {
-    "value": "Léamha braiteora",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Sensors": {
     "value": "Braiteoirí",
@@ -39221,6 +39231,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "adverts heard\u0004nx_dl_low_adverts": {
+    "value": "fógraí a chualathas",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "adverts heard\u0004nx_dl_u_hears": {
     "value": "fógraí a chualathas",
     "_ai": true,
@@ -41156,11 +41171,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "last hop, dB": {
-    "value": "léim dheireanach, dB",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "last hour": {
     "value": "an uair dheireanach",
     "_ai": true,
@@ -42350,6 +42360,12 @@
     "value": "tríd an athsheoltóir seo amháin",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "only without a repeater in between, dB": {
+    "value": "léim dheireanach, dB",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "08491f5d"
   },
   "opens the CLI guide": {
     "value": "osclaíonn an treoir CLI",
@@ -43618,11 +43634,6 @@
   },
   "target {target}": {
     "value": "sprioc {target}",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "temperature and more": {
-    "value": "teocht agus tuilleadh",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

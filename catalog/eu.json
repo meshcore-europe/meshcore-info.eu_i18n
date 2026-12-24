@@ -21591,6 +21591,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_chans": {
+    "value": "Errenkada bat kanal bakoitzeko, gelaxka bat egun bakoitzeko, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Errenkada bat auzokide bakoitzeko, gelaxka bat egun bakoitzeko SNR batez bestekoarekin, {from} eta {to} artean. Kolore biziagoa seinale hobea da.",
     "_ai": true,
@@ -21602,6 +21607,11 @@
     "_seeded": "2026-12-24"
   },
   "One row per observer, one cell per day, {from} to {to}.": {
+    "value": "Errenkada bat behatzaile bakoitzeko, gelaxka bat egun bakoitzeko, {from} eta {to} artean.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Errenkada bat behatzaile bakoitzeko, gelaxka bat egun bakoitzeko, {from} eta {to} artean.",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -25756,6 +25766,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Regions relayed\u0004nx_node_rr_title": {
+    "value": "Errelebatutako eskualdeak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Regions round a repeater as rings: messages without a region outside, then a country, a province and the repeater's own region in the middle. When the repeater transmits more than 35% of the last minute, the outer rings stop one by one. Its own region keeps passing.": {
     "value": "Errepikagailu baten inguruko eskualdeak eraztun gisa: kanpoan eskualderik gabeko mezuak, gero herrialde bat, probintzia bat eta erdian errepikagailuaren eskualdea. Errepikagailuak azken minutuaren %35 baino gehiago igortzen duenean, kanpoko eraztunak banan-banan gelditzen dira. Bere eskualdeak pasatzen jarraitzen du.",
     "_ai": true,
@@ -28180,11 +28195,6 @@
     "value": "Sentsorea",
     "_ai": true,
     "_seeded": "2026-11-02"
-  },
-  "Sensor readings": {
-    "value": "Sentsore-irakurketak",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Sensors": {
     "value": "Sentsoreak",
@@ -39221,6 +39231,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "adverts heard\u0004nx_dl_low_adverts": {
+    "value": "entzundako iragarkiak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "adverts heard\u0004nx_dl_u_hears": {
     "value": "entzundako iragarki",
     "_ai": true,
@@ -41156,11 +41171,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "last hop, dB": {
-    "value": "azken jauzia, dB",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "last hour": {
     "value": "azken ordua",
     "_ai": true,
@@ -42350,6 +42360,12 @@
     "value": "errepikagailu honen bidez soilik",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "only without a repeater in between, dB": {
+    "value": "azken jauzia, dB",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "08491f5d"
   },
   "opens the CLI guide": {
     "value": "CLI gida irekitzen du",
@@ -43618,11 +43634,6 @@
   },
   "target {target}": {
     "value": "helburua {target}",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "temperature and more": {
-    "value": "tenperatura eta gehiago",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

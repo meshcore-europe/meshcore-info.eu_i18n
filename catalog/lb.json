@@ -21591,6 +21591,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_chans": {
+    "value": "Eng Rei pro Kanal, eng Zell pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Eng Rei pro Noper, eng Zell pro Dag mam duerchschnëttleche SNR, {from} bis {to}. Eng méi staark Faarf ass e bessert Signal.",
     "_ai": true,
@@ -21602,6 +21607,11 @@
     "_seeded": "2026-12-24"
   },
   "One row per observer, one cell per day, {from} to {to}.": {
+    "value": "Eng Rei pro Observer, eng Zell pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Eng Rei pro Observer, eng Zell pro Dag, {from} bis {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -25756,6 +25766,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Regions relayed\u0004nx_node_rr_title": {
+    "value": "Weidergeleet Regiounen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Regions round a repeater as rings: messages without a region outside, then a country, a province and the repeater's own region in the middle. When the repeater transmits more than 35% of the last minute, the outer rings stop one by one. Its own region keeps passing.": {
     "value": "Regiounen ëm e Repeater alsRéng: dobausse Messagen ouni Regioun, dann e Land, eng Provënz an an der Mëtt d'eege Regioun vum Repeater. Wann de Repeater méi wéi 35% vun der leschter Minutt sendt, stoppen déi baussenzeg Réng een nom aneren. Seng eege Regioun geet weider duerch.",
     "_ai": true,
@@ -28180,11 +28195,6 @@
     "value": "Sensor",
     "_ai": true,
     "_seeded": "2026-11-02"
-  },
-  "Sensor readings": {
-    "value": "Sensorwäerter",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Sensors": {
     "value": "Sensoren",
@@ -39221,6 +39231,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "adverts heard\u0004nx_dl_low_adverts": {
+    "value": "Adverts héieren",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "adverts heard\u0004nx_dl_u_hears": {
     "value": "Adverts héieren",
     "_ai": true,
@@ -41156,11 +41171,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "last hop, dB": {
-    "value": "leschten Hop, dB",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "last hour": {
     "value": "lescht Stonn",
     "_ai": true,
@@ -42350,6 +42360,12 @@
     "value": "nëmmen iwwer dëse Repeater",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "only without a repeater in between, dB": {
+    "value": "leschten Hop, dB",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "08491f5d"
   },
   "opens the CLI guide": {
     "value": "mécht de CLI-Guide op",
@@ -43618,11 +43634,6 @@
   },
   "target {target}": {
     "value": "Zil {target}",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "temperature and more": {
-    "value": "Temperatur a méi",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

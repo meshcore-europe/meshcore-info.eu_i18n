@@ -21591,6 +21591,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_chans": {
+    "value": "Ringiela waħda għal kull kanal, ċellola waħda għal kull jum, minn {from} sa {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Ringiela waħda għal kull ġar, ċellola waħda għal kull jum bl-SNR medju, minn {from} sa {to}. Kulur aktar qawwi jfisser sinjal aħjar.",
     "_ai": true,
@@ -21602,6 +21607,11 @@
     "_seeded": "2026-12-24"
   },
   "One row per observer, one cell per day, {from} to {to}.": {
+    "value": "Ringiela waħda għal kull observer, ċellola waħda għal kull jum, minn {from} sa {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Ringiela waħda għal kull observer, ċellola waħda għal kull jum, minn {from} sa {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -25756,6 +25766,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Regions relayed\u0004nx_node_rr_title": {
+    "value": "Reġjuni mgħoddija",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Regions round a repeater as rings: messages without a region outside, then a country, a province and the repeater's own region in the middle. When the repeater transmits more than 35% of the last minute, the outer rings stop one by one. Its own region keeps passing.": {
     "value": "Ir-reġjuni madwar repeater jidhru bħala ċrieki: il-messaġġi mingħajr reġjun barra, imbagħad pajjiż, provinċja u r-reġjun tar-repeater stess fin-nofs. Meta r-repeater jittrasmetti aktar minn 35% tal-aħħar minuta, iċ-ċrieki ta' barra jieqfu wieħed wieħed. Ir-reġjun tiegħu stess jibqa' jgħaddi.",
     "_ai": true,
@@ -28180,11 +28195,6 @@
     "value": "Sensor",
     "_ai": true,
     "_seeded": "2026-11-02"
-  },
-  "Sensor readings": {
-    "value": "Qari tas-sensuri",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Sensors": {
     "value": "Sensuri",
@@ -39221,6 +39231,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "adverts heard\u0004nx_dl_low_adverts": {
+    "value": "adverts li nstemgħu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "adverts heard\u0004nx_dl_u_hears": {
     "value": "adverts li nstemgħu",
     "_ai": true,
@@ -41156,11 +41171,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "last hop, dB": {
-    "value": "l-aħħar hop, dB",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "last hour": {
     "value": "l-aħħar siegħa",
     "_ai": true,
@@ -42350,6 +42360,12 @@
     "value": "permezz ta' dan ir-repeater biss",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "only without a repeater in between, dB": {
+    "value": "l-aħħar hop, dB",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "08491f5d"
   },
   "opens the CLI guide": {
     "value": "jiftaħ il-gwida CLI",
@@ -43618,11 +43634,6 @@
   },
   "target {target}": {
     "value": "mira {target}",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "temperature and more": {
-    "value": "temperatura u aktar",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

@@ -21596,6 +21596,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_chans": {
+    "value": "Един ред на канал, една клетка на ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Един ред на съсед, една клетка на ден със средния SNR, от {from} до {to}. По-силният цвят означава по-добър сигнал.",
     "_ai": true,
@@ -21607,6 +21612,11 @@
     "_seeded": "2026-12-23"
   },
   "One row per observer, one cell per day, {from} to {to}.": {
+    "value": "Един ред за всеки наблюдател, една клетка за всеки ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Един ред за всеки наблюдател, една клетка за всеки ден, от {from} до {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
@@ -25761,6 +25771,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Regions relayed\u0004nx_node_rr_title": {
+    "value": "Препращани региони",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Regions round a repeater as rings: messages without a region outside, then a country, a province and the repeater's own region in the middle. When the repeater transmits more than 35% of the last minute, the outer rings stop one by one. Its own region keeps passing.": {
     "value": "Регионите около ретранслатор като пръстени: отвън съобщенията без регион, после държава, област и в средата собственият регион на ретранслатора. Когато ретранслаторът предава повече от 35% от последната минута, външните пръстени спират един по един. Собственият му регион продължава да минава.",
     "_ai": true,
@@ -28185,11 +28200,6 @@
     "value": "Сензор",
     "_ai": true,
     "_seeded": "2026-11-02"
-  },
-  "Sensor readings": {
-    "value": "Показания на сензори",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "Sensors": {
     "value": "Сензори",
@@ -39226,6 +39236,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "adverts heard\u0004nx_dl_low_adverts": {
+    "value": "чути обявления",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "adverts heard\u0004nx_dl_u_hears": {
     "value": "чути обявления",
     "_ai": true,
@@ -41161,11 +41176,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "last hop, dB": {
-    "value": "последен hop, dB",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "last hour": {
     "value": "последния час",
     "_ai": true,
@@ -42355,6 +42365,12 @@
     "value": "само през този ретранслатор",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "only without a repeater in between, dB": {
+    "value": "последен hop, dB",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "08491f5d"
   },
   "opens the CLI guide": {
     "value": "отваря ръководството за CLI",
@@ -43623,11 +43639,6 @@
   },
   "target {target}": {
     "value": "цел {target}",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "temperature and more": {
-    "value": "температура и други",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

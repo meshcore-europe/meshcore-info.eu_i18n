@@ -21660,6 +21660,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_chans": {
+    "value": "صف لكل قناة، وخلية لكل يوم، من {from} إلى {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "صف لكل جار، وخلية لكل يوم فيها متوسط SNR، من {from} إلى {to}. اللون الأقوى يعني إشارة أفضل.",
     "_ai": true,
@@ -21671,6 +21676,11 @@
     "_seeded": "2026-12-23"
   },
   "One row per observer, one cell per day, {from} to {to}.": {
+    "value": "صف لكل مراقب، وخلية لكل يوم، من {from} إلى {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "صف لكل مراقب، وخلية لكل يوم، من {from} إلى {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
@@ -25830,6 +25840,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Regions relayed\u0004nx_node_rr_title": {
+    "value": "المناطق الممرّرة",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Regions round a repeater as rings: messages without a region outside, then a country, a province and the repeater's own region in the middle. When the repeater transmits more than 35% of the last minute, the outer rings stop one by one. Its own region keeps passing.": {
     "value": "المناطق حول مكرّر على شكل حلقات: الرسائل بلا منطقة في الخارج، ثم بلد، ثم مقاطعة، ومنطقة المكرّر نفسه في الوسط. عندما يرسل المكرّر لأكثر من 35% من الدقيقة الأخيرة، تتوقف الحلقات الخارجية واحدة تلو الأخرى. تستمر منطقته في المرور.",
     "_ai": true,
@@ -28254,11 +28269,6 @@
     "value": "مستشعر",
     "_ai": true,
     "_seeded": "2026-12-21"
-  },
-  "Sensor readings": {
-    "value": "قراءات المستشعرات",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "Sensors": {
     "value": "المستشعرات",
@@ -39335,6 +39345,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "adverts heard\u0004nx_dl_low_adverts": {
+    "value": "الإشعارات المسموعة",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "adverts heard\u0004nx_dl_u_hears": {
     "value": "إشعارات مسموعة",
     "_ai": true,
@@ -41270,11 +41285,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "last hop, dB": {
-    "value": "آخر قفزة، dB",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "last hour": {
     "value": "آخر ساعة",
     "_ai": true,
@@ -42464,6 +42474,12 @@
     "value": "عبر هذا المكرّر فقط",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "only without a repeater in between, dB": {
+    "value": "آخر قفزة، dB",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "08491f5d"
   },
   "opens the CLI guide": {
     "value": "يفتح دليل CLI",
@@ -43732,11 +43748,6 @@
   },
   "target {target}": {
     "value": "الهدف {target}",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "temperature and more": {
-    "value": "درجة الحرارة وغيرها",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

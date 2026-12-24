@@ -21596,6 +21596,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_chans": {
+    "value": "Én rad per kanal, én celle per dag, {from} til {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Én rad per nabo, én celle per dag med gjennomsnittlig SNR, {from} til {to}. Sterkere farge er bedre signal.",
     "_ai": true,
@@ -21607,6 +21612,11 @@
     "_seeded": "2026-12-23"
   },
   "One row per observer, one cell per day, {from} to {to}.": {
+    "value": "Én rad per observatør, én celle per dag, {from} til {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Én rad per observatør, én celle per dag, {from} til {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
@@ -25761,6 +25771,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Regions relayed\u0004nx_node_rr_title": {
+    "value": "Videresendte regioner",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Regions round a repeater as rings: messages without a region outside, then a country, a province and the repeater's own region in the middle. When the repeater transmits more than 35% of the last minute, the outer rings stop one by one. Its own region keeps passing.": {
     "value": "Regioner ligger rundt en repeater som ringer: meldinger uten region ytterst, så et land, et fylke og repeaterens egen region i midten. Når repeateren sender mer enn 35 % av siste minutt, stopper de ytre ringene én etter én. Dens egen region slipper fortsatt gjennom.",
     "_ai": true,
@@ -28185,11 +28200,6 @@
     "value": "Sensor",
     "_ai": true,
     "_seeded": "2026-10-26"
-  },
-  "Sensor readings": {
-    "value": "Sensoravlesninger",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "Sensors": {
     "value": "Sensorer",
@@ -39226,6 +39236,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "adverts heard\u0004nx_dl_low_adverts": {
+    "value": "adverts hørt",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "adverts heard\u0004nx_dl_u_hears": {
     "value": "adverts hørt",
     "_ai": true,
@@ -41161,11 +41176,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "last hop, dB": {
-    "value": "siste hopp, dB",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "last hour": {
     "value": "siste time",
     "_ai": true,
@@ -42355,6 +42365,12 @@
     "value": "bare gjennom denne repeateren",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "only without a repeater in between, dB": {
+    "value": "siste hopp, dB",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "08491f5d"
   },
   "opens the CLI guide": {
     "value": "åpner CLI-guiden",
@@ -43623,11 +43639,6 @@
   },
   "target {target}": {
     "value": "mål {target}",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "temperature and more": {
-    "value": "temperatur og mer",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

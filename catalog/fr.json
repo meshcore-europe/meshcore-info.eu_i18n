@@ -21651,6 +21651,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per channel, one cell per day, {from} to {to}.\u0004nx_dl_sub_chans": {
+    "value": "Une ligne par canal, une case par jour, du {from} au {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "One row per neighbour, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
     "value": "Une ligne par voisin, une case par jour avec le SNR moyen, du {from} au {to}. Une couleur plus forte indique un meilleur signal.",
     "_ai": true,
@@ -21662,6 +21667,11 @@
     "_seeded": "2026-12-23"
   },
   "One row per observer, one cell per day, {from} to {to}.": {
+    "value": "Une ligne par observateur, une cellule par jour, du {from} au {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Une ligne par observateur, une cellule par jour, du {from} au {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
@@ -25821,6 +25831,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Regions relayed\u0004nx_node_rr_title": {
+    "value": "Régions relayées",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Regions round a repeater as rings: messages without a region outside, then a country, a province and the repeater's own region in the middle. When the repeater transmits more than 35% of the last minute, the outer rings stop one by one. Its own region keeps passing.": {
     "value": "Les régions entourent un répéteur comme des anneaux : à l'extérieur les messages sans région, puis un pays, une province et, au centre, la région propre du répéteur. Quand le répéteur émet plus de 35% de la dernière minute, les anneaux extérieurs s'arrêtent un par un. Sa propre région continue de passer.",
     "_ai": true,
@@ -28245,11 +28260,6 @@
     "value": "Capteur",
     "_ai": true,
     "_seeded": "2026-10-26"
-  },
-  "Sensor readings": {
-    "value": "Relevés de capteurs",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "Sensors": {
     "value": "Capteurs",
@@ -39316,6 +39326,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "adverts heard\u0004nx_dl_low_adverts": {
+    "value": "annonces entendues",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "adverts heard\u0004nx_dl_u_hears": {
     "value": "annonces entendues",
     "_ai": true,
@@ -41251,11 +41266,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "last hop, dB": {
-    "value": "dernier saut, dB",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "last hour": {
     "value": "dernière heure",
     "_ai": true,
@@ -42445,6 +42455,12 @@
     "value": "uniquement via ce répéteur",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "only without a repeater in between, dB": {
+    "value": "dernier saut, dB",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "08491f5d"
   },
   "opens the CLI guide": {
     "value": "ouvre le guide CLI",
@@ -43713,11 +43729,6 @@
   },
   "target {target}": {
     "value": "cible {target}",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "temperature and more": {
-    "value": "température et plus",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
