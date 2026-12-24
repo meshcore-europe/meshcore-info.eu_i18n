@@ -754,11 +754,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "30 days (UTC)": {
-    "value": "30 dies (UTC)",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "3D arcs": {
     "value": "Arcs 3D",
     "_ai": true,
@@ -3923,11 +3918,6 @@
   },
   "Back to my map": {
     "value": "Torna al meu mapa",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Back to the 30 days": {
-    "value": "Torna als 30 dies",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -8244,11 +8234,6 @@
   },
   "Drag to move this column": {
     "value": "Arrossega per moure aquesta columna",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Drag to move through time. Slow down to zoom in on the hours and minutes. Drag fast or press Escape to zoom out. Arrow keys step, the up arrow zooms in.": {
-    "value": "Arrossega per moure't pel temps. Alenteix per apropar-te a les hores i els minuts. Arrossega ràpid o prem Escape per allunyar-te. Les fletxes avancen pas a pas, la fletxa amunt apropa.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -14923,11 +14908,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Live, Play (10 minutes of packets) and a 30-day scrubber at the bottom of the map": {
-    "value": "Live, Play (10 minuts de paquets) i una barra de 30 dies a la part de baix del mapa",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Live, updates on every packet": {
     "value": "En directe, s'actualitza amb cada paquet",
     "_ai": true,
@@ -15155,11 +15135,6 @@
   },
   "Loading the packet": {
     "value": "Carregant el paquet",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Loading the packets from {from} to {to}": {
-    "value": "Carregant els paquets de {from} a {to}",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -15462,6 +15437,12 @@
     "value": "Mira la cobertura real, el terreny al voltant d'un lloc i els repetidors propers abans de pujar al terrat.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Look back over the last 30 days, with a bar at the bottom of the map": {
+    "value": "Live, Play (10 minuts de paquets) i una barra de 30 dies a la part de baix del mapa",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "03316e38"
   },
   "Look up a board or a network": {
     "value": "Busca una placa o una xarxa",
@@ -16935,16 +16916,6 @@
   },
   "Min link count": {
     "value": "Mínim d'enllaços",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Minute {n} did not load (error {status}). Press Play to try again.": {
-    "value": "El minut {n} no s'ha carregat (error {status}). Prem Play per tornar-ho a provar.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Minute {n} did not load. Press Play to try again.": {
-    "value": "El minut {n} no s'ha carregat. Prem Play per tornar-ho a provar.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -18990,11 +18961,6 @@
   },
   "No packets in this category.": {
     "value": "No hi ha paquets en aquesta categoria.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "No packets in this minute.": {
-    "value": "Cap paquet en aquest minut.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -24116,16 +24082,6 @@
   },
   "Play how the message spread, in the order the observers heard it": {
     "value": "Reprodueix com s'ha escampat el missatge, en l'ordre en què l'han sentit els observadors",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Played {from} to {to}. Press Live to see the mesh now.": {
-    "value": "S'ha reproduït de {from} a {to}. Prem Live per veure la malla ara.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Playing {from} to {to}, minute {n} of {total}.": {
-    "value": "Reproduint de {from} a {to}, minut {n} de {total}.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -30679,11 +30635,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Start time": {
-    "value": "Hora d'inici",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Start unknown": {
     "value": "Origen desconegut",
     "_ai": true,
@@ -30916,11 +30867,6 @@
   },
   "Stopped a campaign it held": {
     "value": "Ha aturat una campanya que tenia",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Stopped while the tab was hidden. Press Play to start again.": {
-    "value": "S'ha aturat mentre la pestanya estava amagada. Prem Play per tornar a començar.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -31944,11 +31890,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "The bars did not load. You can still pick a moment.": {
-    "value": "Les barres no s'han carregat. Encara pots triar un moment.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "The battery of {name} was at {v} V in an average hour.": {
     "value": "La bateria de {name} era a {v} V en una hora mitjana.",
     "_ai": true,
@@ -32738,11 +32679,6 @@
     "value": "El mig, {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "The minute Play starts from, 10 minutes ago at the latest. The map shows the nodes at that moment.": {
-    "value": "El minut des del qual comença Play, com a molt tard fa 10 minuts. El mapa mostra els nodes en aquell moment.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Llavors el nom de la teva ràdio surt a Repetidors comprovats.",
@@ -34210,16 +34146,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "This minute has {cap} packets or more. Only {cap} play.": {
-    "value": "Aquest minut té {cap} paquets o més. Només se'n reprodueixen {cap}.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "This minute is older than 14 days, so it shows fewer routes.": {
-    "value": "Aquest minut té més de 14 dies, així que mostra menys rutes.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "Aquest node s'anuncia com a Companion però retransmet el trànsit d'altres nodes com un repetidor ({n} retransmissions / 24 h). A MeshCore, els companions no repeteixen per defecte: així l'encaminament es manté net i s'eviten bucles d'inundació. L'únic cas admès és Off-Grid Repeat: convertir temporalment un companion en repetidor per cobrir buits on no hi ha cap repetidor dedicat. En un node permanent, només inunda la malla.",
     "_ai": true,
@@ -34677,11 +34603,6 @@
   },
   "Timeline": {
     "value": "Cronologia",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Timeline, last 30 days": {
-    "value": "Cronologia, últims 30 dies",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -45066,11 +44987,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "{day} · hours (UTC)": {
-    "value": "{day} · hores (UTC)",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "{day}: middle {mid}, half between {low} and {high}": {
     "value": "{day}: mig {mid}, la meitat entre {low} i {high}",
     "_ai": true,
@@ -45128,11 +45044,6 @@
   },
   "{from} to {to}": {
     "value": "de {from} a {to}",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "{from} to {to} UTC · minutes": {
-    "value": "{from} a {to} UTC · minuts",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -48768,11 +48679,6 @@
   },
   "{when}, one hour": {
     "value": "{when}, una hora",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "{when}, {n} packets": {
-    "value": "{when}, {n} paquets",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

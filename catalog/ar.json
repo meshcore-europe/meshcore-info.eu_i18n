@@ -754,11 +754,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "30 days (UTC)": {
-    "value": "30 يومًا (UTC)",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "3D arcs": {
     "value": "أقواس 3D",
     "_ai": true,
@@ -3932,11 +3927,6 @@
   },
   "Back to my map": {
     "value": "العودة إلى خريطتي",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Back to the 30 days": {
-    "value": "العودة إلى الـ 30 يومًا",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -8278,11 +8268,6 @@
   },
   "Drag to move this column": {
     "value": "اسحب لنقل هذا العمود",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Drag to move through time. Slow down to zoom in on the hours and minutes. Drag fast or press Escape to zoom out. Arrow keys step, the up arrow zooms in.": {
-    "value": "اسحب لتتنقل عبر الزمن. أبطئ لتكبّر على الساعات والدقائق. اسحب بسرعة أو اضغط Escape لتصغّر. مفاتيح الأسهم تتقدّم خطوة، والسهم العلوي يكبّر.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -14977,11 +14962,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Live, Play (10 minutes of packets) and a 30-day scrubber at the bottom of the map": {
-    "value": "Live وPlay (10 دقائق من الحزم) وشريط تمرير لـ 30 يومًا أسفل الخريطة",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Live, updates on every packet": {
     "value": "مباشر، يتحدّث مع كل حزمة",
     "_ai": true,
@@ -15209,11 +15189,6 @@
   },
   "Loading the packet": {
     "value": "جارٍ تحميل الحزمة",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Loading the packets from {from} to {to}": {
-    "value": "جارٍ تحميل الحزم من {from} إلى {to}",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -15526,6 +15501,12 @@
     "value": "اطّلع على التغطية الفعلية، والتضاريس حول الموقع، والمكرّرات القريبة منه قبل أن تصعد إلى السطح.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Look back over the last 30 days, with a bar at the bottom of the map": {
+    "value": "Live وPlay (10 دقائق من الحزم) وشريط تمرير لـ 30 يومًا أسفل الخريطة",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "03316e38"
   },
   "Look up a board or a network": {
     "value": "ابحث عن لوحة أو شبكة",
@@ -16999,16 +16980,6 @@
   },
   "Min link count": {
     "value": "أدنى عدد للرابط",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Minute {n} did not load (error {status}). Press Play to try again.": {
-    "value": "لم تُحمَّل الدقيقة {n} (خطأ {status}). اضغط Play لتحاول مرة أخرى.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Minute {n} did not load. Press Play to try again.": {
-    "value": "لم تُحمَّل الدقيقة {n}. اضغط Play لتحاول مرة أخرى.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -19054,11 +19025,6 @@
   },
   "No packets in this category.": {
     "value": "لا توجد حزم في هذه الفئة.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "No packets in this minute.": {
-    "value": "لا توجد حزم في هذه الدقيقة.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -24185,16 +24151,6 @@
   },
   "Play how the message spread, in the order the observers heard it": {
     "value": "شغّل انتشار الرسالة، بالترتيب الذي سمعها به المراقبون",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Played {from} to {to}. Press Live to see the mesh now.": {
-    "value": "تم تشغيل {from} إلى {to}. اضغط Live لترى الشبكة الآن.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Playing {from} to {to}, minute {n} of {total}.": {
-    "value": "تشغيل {from} إلى {to}، الدقيقة {n} من {total}.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -30778,11 +30734,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Start time": {
-    "value": "وقت البدء",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Start unknown": {
     "value": "نقطة البداية مجهولة",
     "_ai": true,
@@ -31015,11 +30966,6 @@
   },
   "Stopped a campaign it held": {
     "value": "أوقف حملة كان يحملها",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Stopped while the tab was hidden. Press Play to start again.": {
-    "value": "توقف التشغيل أثناء إخفاء علامة التبويب. اضغط Play لتبدأ من جديد.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -32053,11 +31999,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "The bars did not load. You can still pick a moment.": {
-    "value": "لم تُحمَّل الأعمدة. يمكنك مع ذلك اختيار لحظة.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "The battery of {name} was at {v} V in an average hour.": {
     "value": "كانت بطارية {name} عند {v} V في الساعة المتوسطة.",
     "_ai": true,
@@ -32847,11 +32788,6 @@
     "value": "الوسط، {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "The minute Play starts from, 10 minutes ago at the latest. The map shows the nodes at that moment.": {
-    "value": "الدقيقة التي يبدأ منها Play، قبل 10 دقائق على الأكثر. تعرض الخريطة العقد في تلك اللحظة.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "عندها يظهر اسم راديوك في المكرّرات المتحقَّق منها.",
@@ -34319,16 +34255,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "This minute has {cap} packets or more. Only {cap} play.": {
-    "value": "في هذه الدقيقة {cap} حزمة أو أكثر. تُشغَّل {cap} فقط.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "This minute is older than 14 days, so it shows fewer routes.": {
-    "value": "هذه الدقيقة أقدم من 14 يومًا، لذا تعرض مسارات أقل.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "تعلن هذه العقدة عن نفسها كـ Companion، لكنها تمرّر حركة عقد أخرى مثل مكرّر ({n} تمريرات / 24 h). في MeshCore لا تكرّر أجهزة المرافق افتراضيًا. هذا يُبقي التوجيه نظيفًا ويمنع حلقات flood. الحالة الوحيدة المقبولة هي Off-Grid Repeat: تحوّل مرافقًا مؤقتًا إلى مكرّر لسدّ فجوات التغطية حيث لا يوجد مكرّر مخصّص. على عقدة دائمة يُغرق الشبكة فقط.",
     "_ai": true,
@@ -34786,11 +34712,6 @@
   },
   "Timeline": {
     "value": "الخط الزمني",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Timeline, last 30 days": {
-    "value": "الخط الزمني، آخر 30 يومًا",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -45175,11 +45096,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "{day} · hours (UTC)": {
-    "value": "{day} · الساعات (UTC)",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "{day}: middle {mid}, half between {low} and {high}": {
     "value": "{day}: الوسط {mid}، والنصف بين {low} و{high}",
     "_ai": true,
@@ -45237,11 +45153,6 @@
   },
   "{from} to {to}": {
     "value": "من {from} إلى {to}",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "{from} to {to} UTC · minutes": {
-    "value": "{from} إلى {to} UTC · الدقائق",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -48877,11 +48788,6 @@
   },
   "{when}, one hour": {
     "value": "{when}، ساعة واحدة",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "{when}, {n} packets": {
-    "value": "{when}، {n} حزم",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
