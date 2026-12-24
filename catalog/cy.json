@@ -5440,6 +5440,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Christmas and New Year": {
+    "value": "Y Nadolig a'r Flwyddyn Newydd",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Christmas messages": {
     "value": "Negeseuon Nadolig",
     "_ai": true,
@@ -9031,6 +9036,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Every node the mesh hears, on one map": {
+    "value": "Pob nod mae'r rhwyll yn ei glywed, ar un map",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Every node whose key starts with {hash}. None of them is known to forward packets.": {
     "value": "Pob nod y mae ei allwedd yn dechrau gyda {hash}. Does dim un ohonyn nhw'n hysbys am anfon pecynnau ymlaen.",
     "_ai": true,
@@ -9091,6 +9101,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Every packet the observers hear": {
+    "value": "Pob pecyn mae'r arsyllwyr yn ei glywed",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Every packet your radio hears goes to every broker you add.": {
     "value": "Mae pob pecyn mae dy radio'n ei glywed yn mynd i bob brocer rwyt ti'n ei ychwanegu.",
     "_ai": true,
@@ -9138,6 +9153,11 @@
   },
   "Every unanswered request means the poller never learns a route and floods the whole mesh again on retry.": {
     "value": "Gyda phob cais heb ateb, nid yw'r holwr byth yn dysgu llwybr. Mae'n gorlifo'r rhwyll gyfan eto wrth ailgeisio.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every wish the mesh hears, as a light on the map": {
+    "value": "Pob dymuniad mae'r rhwyll yn ei glywed, fel golau ar y map",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -9791,6 +9811,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Find any radio, and who hears it": {
+    "value": "Dod o hyd i unrhyw radio, a phwy sy'n ei glywed",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Find channels": {
     "value": "Dod o hyd i sianeli",
     "_ai": true,
@@ -10302,7 +10327,7 @@
     "_seeded": "2026-12-24"
   },
   "For a chat with 1 person, send a direct message. Your radio encrypts it for the other radio, and only that one can open it. You do need to have added each other as contacts, or it will not work.": {
-    "value": "I sgwrsio gydag 1 person, anfona neges uniongyrchol. Mae dy radio'n ei hamgryptio ar gyfer y radio arall, a dim ond honno all ei hagor. Rhaid i chi fod wedi ychwanegu eich gilydd fel cysylltiadau, neu fydd e ddim yn gweithio.",
+    "value": "I sgwrsio gydag 1 person, anfona neges uniongyrchol. Mae dy radio'n ei hamgryptio ar gyfer y radio arall, a dim ond honno all ei hagor. Rhaid i'r ddwy ochr fod wedi ychwanegu ei gilydd fel cysylltiadau, neu fydd e ddim yn gweithio.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -10790,6 +10815,11 @@
     "value": "O'r mesh ledled Ewrop",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "From the messages in channels we have the key of.": {
+    "value": "O'r negeseuon mewn sianeli y mae eu hallwedd gennym.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the name the operator gave the node.": {
     "value": "O'r enw a roddodd y gweithredwr i'r nod.",
@@ -12358,6 +12388,11 @@
   },
   "How big the mesh is and how its traffic grows over time": {
     "value": "Pa mor fawr yw'r rhwyll a sut mae ei thraffig yn tyfu dros amser",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How big the mesh is, and how busy": {
+    "value": "Pa mor fawr yw'r rhwyll, a pha mor brysur",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -16646,6 +16681,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Message length\u0004nx_dl_m_msglen": {
+    "value": "Hyd y negeseuon",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Message length is in characters of decrypted text, so only readable channels count.": {
     "value": "Caiff hyd neges ei fesur mewn nodau o destun wedi'i ddadgryptio, felly dim ond sianeli darllenadwy sy'n cyfrif.",
     "_ai": true,
@@ -19626,6 +19666,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes\u0004picture.page_nodes": {
+    "value": "Nodau",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes and links": {
     "value": "Nodau a chysylltiadau",
     "_ai": true,
@@ -19668,6 +19713,11 @@
   },
   "Nodes heard directly": {
     "value": "Nodau a glywyd yn uniongyrchol",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Nodes heard in the last 24 h: {n}": {
+    "value": "Nodau a glywyd yn y 24 h diwethaf: {n}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20031,6 +20081,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not counted in the 7 days before": {
+    "value": "Heb ei gyfrif yn y 7 diwrnod cynt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Not counted in the 7 days before, so there is no change to show.": {
     "value": "Heb ei gyfrif yn y 7 diwrnod cynt, felly does dim newid i'w ddangos.",
     "_ai": true,
@@ -20188,6 +20243,11 @@
   },
   "Not more than {km} km apart on any day, or a position is missing. Each row shows its distance.": {
     "value": "Dim mwy na {km} km ar wahân ar unrhyw ddiwrnod, neu mae safle ar goll. Mae pob rhes yn dangos ei phellter.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Not on the board 7 days earlier": {
+    "value": "Ddim ar y bwrdd 7 diwrnod ynghynt",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -22587,7 +22647,7 @@
     "_seeded": "2026-12-24"
   },
   "Own domain and DNS": {
-    "value": "Parth eich hun a DNS",
+    "value": "Dy barth dy hun a DNS",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -25041,6 +25101,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Ranking\u0004picture.rank_label": {
+    "value": "Safle",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Ranking the chirps": {
     "value": "Rhestru'r trydar",
     "_ai": true,
@@ -26886,6 +26951,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Room server\u0004picture.node_role_roomserver": {
+    "value": "Gweinydd ystafell",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Room server\u0004role_room_server": {
     "value": "Gweinydd ystafell",
     "_ai": true,
@@ -28658,6 +28728,11 @@
   },
   "Share of the messages in channels that is meant for a region, per hour, {from} to {to}.": {
     "value": "Cyfran y negeseuon mewn sianeli sydd wedi'i bwriadu ar gyfer rhanbarth, fesul awr, {from} i {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the messages per length, {from} to {to}.": {
+    "value": "Cyfran y negeseuon yn ôl hyd, {from} i {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -30610,6 +30685,11 @@
     "value": "Ystadegau",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Statistics\u0004picture.page_stats": {
+    "value": "Ystadegau",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Statistics tabs": {
     "value": "Tabiau ystadegau",
@@ -32741,6 +32821,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The observers that listen to the mesh": {
+    "value": "Yr arsyllwyr sy'n gwrando ar y rhwyll",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The official MeshCore firmware and routing library for LoRa boards, with companion, repeater, room server and sensor roles.": {
     "value": "Y gadarnwedd MeshCore swyddogol a'r llyfrgell lwybro ar gyfer byrddau LoRa, gyda rolau cydymaith, ailadroddydd, gweinydd ystafell a synhwyrydd.",
     "_ai": true,
@@ -33563,6 +33648,11 @@
   },
   "The woods in the map picture on Overview.": {
     "value": "Y coedwigoedd yn llun y map ar Overview.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The year of the mesh: the busiest channels, the repeaters and the longest trip of a message.": {
+    "value": "Blwyddyn y rhwyll: y sianeli prysuraf, yr ailadroddyddion a thaith hiraf neges.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -34391,6 +34481,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Through repeaters": {
+    "value": "Drwy ailadroddyddion",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Ticket": {
     "value": "Tocyn",
     "_ai": true,
@@ -34793,6 +34888,11 @@
   },
   "Top {n} →": {
     "value": "Y {n} uchaf →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Top {n}: {what}, {level}": {
+    "value": "{n} uchaf: {what}, {level}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36905,6 +37005,11 @@
     "value": "Beth mae'r hidlydd yn ei wneud",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "What the mesh says, channel by channel": {
+    "value": "Beth mae'r rhwyll yn ei ddweud, sianel wrth sianel",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What the observers hear": {
     "value": "Yr hyn mae'r arsyllwyr yn ei glywed",
@@ -39631,6 +39736,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "characters": {
+    "value": "nodau",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "characters per message": {
     "value": "nodau fesul neges",
     "_ai": true,
@@ -41246,6 +41356,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "mappers": {
+    "value": "mapwyr",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "mapping": {
     "value": "yn mapio",
     "_ai": true,
@@ -41643,6 +41758,11 @@
   },
   "nodes heard per hour": {
     "value": "nodau a glywyd yr awr",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "nodes in this area, all time": {
+    "value": "nodau yn yr ardal hon, ers y dechrau",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42681,6 +42801,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "radios\u0004picture.rank_kind_radio": {
+    "value": "radio",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "radios linked both ways": {
     "value": "radio wedi'u cysylltu'r ddwy ffordd",
     "_ai": true,
@@ -43338,6 +43463,11 @@
   },
   "since New Year's Eve": {
     "value": "ers Nos Galan",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "since {date}": {
+    "value": "ers {date}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45931,6 +46061,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the messages are shorter than {half} characters, 9 in 10 shorter than {most}.": {
+    "value": "{name}: mae hanner y negeseuon yn fyrrach na {half} nod, 9 o bob 10 yn fyrrach na {most}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters, in {other} shorter than {d}.": {
+    "value": "{name}: mae hanner y negeseuon yn fyrrach na {half} nod, yn {other} yn fyrrach na {d}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters.": {
+    "value": "{name}: mae hanner y negeseuon yn fyrrach na {half} nod.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
     "value": "{name}: mae hanner y pecynnau a dderbyniwyd yn llai na {half} beit, 9 o bob 10 yn llai na {most}.",
     "_ai": true,
@@ -45993,6 +46138,11 @@
   },
   "{name}: more than half of the links are {v} km or longer.": {
     "value": "{name}: mae mwy na hanner y cysylltiadau yn {v} km neu'n hirach.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the messages have {v} characters or more.": {
+    "value": "{name}: mae gan fwy na hanner y negeseuon {v} nod neu fwy.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -46168,6 +46318,16 @@
   },
   "{name}: on the {k} days with {top}, {hi} of the messages had a region, on the other days {lo}.": {
     "value": "{name}: ar y {k} diwrnod gyda {top}, roedd gan {hi} o'r negeseuon ranbarth, ar y diwrnodau eraill {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: place {ord} of {n} ({whatOf}, {level})": {
+    "value": "{name}: safle {ord} o {n} ({whatOf}, {level})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: shares place {ord} of {n} ({whatOf}, {level})": {
+    "value": "{name}: safle {ord} ar y cyd o {n} ({whatOf}, {level})",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47661,6 +47821,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} through other repeaters": {
+    "value": "{n} drwy ailadroddyddion eraill",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} times": {
     "value": "{n} gwaith",
     "_ai": true,
@@ -47928,6 +48093,11 @@
   },
   "{pct}% of {n} checked packets are intact over the last 7 d. Could not be decoded: {undecodable}. Broken advert signature: {sig}. Damaged copy of a known key: {clone}.": {
     "value": "Mae {pct}% o {n} pecyn a wiriwyd yn gyfan dros y 7 d diwethaf. Methu eu datgodio: {undecodable}. Llofnod advert wedi torri: {sig}. Copi wedi'i ddifrodi o allwedd hysbys: {clone}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{placed} of {n} have a position": {
+    "value": "Mae gan {placed} o {n} safle",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

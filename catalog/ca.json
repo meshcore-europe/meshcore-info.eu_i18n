@@ -10821,6 +10821,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "From the messages in channels we have the key of.": {
+    "value": "Dels missatges en canals dels quals tenim la clau.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the name the operator gave the node.": {
     "value": "Segons el nom que l'operador ha donat al node.",
     "_ai": true,
@@ -16678,6 +16683,11 @@
   },
   "Message length\u0004nx_dl_card_msglen": {
     "value": "Longitud del missatge",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Message length\u0004nx_dl_m_msglen": {
+    "value": "Longitud dels missatges",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -28726,6 +28736,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the messages per length, {from} to {to}.": {
+    "value": "Proporció dels missatges per longitud, del {from} al {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per RSSI, {from} to {to}.": {
     "value": "Part de les recepcions per RSSI, de {from} a {to}.",
     "_ai": true,
@@ -39726,6 +39741,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "characters": {
+    "value": "caràcters",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "characters per message": {
     "value": "caràcters per missatge",
     "_ai": true,
@@ -46046,6 +46066,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the messages are shorter than {half} characters, 9 in 10 shorter than {most}.": {
+    "value": "{name}: la meitat dels missatges té menys de {half} caràcters, 9 de cada 10 menys de {most}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters, in {other} shorter than {d}.": {
+    "value": "{name}: la meitat dels missatges té menys de {half} caràcters, a {other} menys de {d}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters.": {
+    "value": "{name}: la meitat dels missatges té menys de {half} caràcters.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
     "value": "{name}: la meitat dels paquets rebuts fan menys de {half} bytes, 9 de cada 10 menys de {most}.",
     "_ai": true,
@@ -46108,6 +46143,11 @@
   },
   "{name}: more than half of the links are {v} km or longer.": {
     "value": "{name}: més de la meitat dels enllaços fan {v} km o més.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the messages have {v} characters or more.": {
+    "value": "{name}: més de la meitat dels missatges té {v} caràcters o més.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

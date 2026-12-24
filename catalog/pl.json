@@ -10821,6 +10821,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "From the messages in channels we have the key of.": {
+    "value": "Z wiadomości na kanałach, do których mamy klucz.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the name the operator gave the node.": {
     "value": "Na podstawie nazwy, którą operator nadał węzłowi.",
     "_ai": true,
@@ -16677,6 +16682,11 @@
     "_seeded": "2026-12-23"
   },
   "Message length\u0004nx_dl_card_msglen": {
+    "value": "Długość wiadomości",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Message length\u0004nx_dl_m_msglen": {
     "value": "Długość wiadomości",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -28726,6 +28736,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the messages per length, {from} to {to}.": {
+    "value": "Udział wiadomości według długości, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per RSSI, {from} to {to}.": {
     "value": "Udział odbiorów według RSSI, od {from} do {to}.",
     "_ai": true,
@@ -39726,6 +39741,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "characters": {
+    "value": "znaki",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "characters per message": {
     "value": "znaków na wiadomość",
     "_ai": true,
@@ -46046,6 +46066,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the messages are shorter than {half} characters, 9 in 10 shorter than {most}.": {
+    "value": "{name}: połowa wiadomości ma mniej niż {half} znaków, 9 na 10 mniej niż {most}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters, in {other} shorter than {d}.": {
+    "value": "{name}: połowa wiadomości ma mniej niż {half} znaków, na {other} mniej niż {d}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters.": {
+    "value": "{name}: połowa wiadomości ma mniej niż {half} znaków.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
     "value": "{name}: połowa odebranych pakietów jest mniejsza niż {half} bajtów, 9 na 10 mniejsze niż {most}.",
     "_ai": true,
@@ -46108,6 +46143,11 @@
   },
   "{name}: more than half of the links are {v} km or longer.": {
     "value": "{name}: ponad połowa łączy ma {v} km lub więcej.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the messages have {v} characters or more.": {
+    "value": "{name}: ponad połowa wiadomości ma co najmniej {v} znaków.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

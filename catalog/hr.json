@@ -10821,6 +10821,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "From the messages in channels we have the key of.": {
+    "value": "Iz poruka na kanalima za koje imamo ključ.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the name the operator gave the node.": {
     "value": "Iz imena koje je operater dao čvoru.",
     "_ai": true,
@@ -16678,6 +16683,11 @@
   },
   "Message length\u0004nx_dl_card_msglen": {
     "value": "Duljina poruke",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Message length\u0004nx_dl_m_msglen": {
+    "value": "Duljina poruka",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -28726,6 +28736,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the messages per length, {from} to {to}.": {
+    "value": "Udio poruka po duljini, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per RSSI, {from} to {to}.": {
     "value": "Udio prijema po RSSI-ju, od {from} do {to}.",
     "_ai": true,
@@ -39726,6 +39741,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "characters": {
+    "value": "znakovi",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "characters per message": {
     "value": "znakova po poruci",
     "_ai": true,
@@ -46046,6 +46066,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the messages are shorter than {half} characters, 9 in 10 shorter than {most}.": {
+    "value": "{name}: polovica poruka ima manje od {half} znakova, 9 od 10 manje od {most}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters, in {other} shorter than {d}.": {
+    "value": "{name}: polovica poruka ima manje od {half} znakova, u {other} manje od {d}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters.": {
+    "value": "{name}: polovica poruka ima manje od {half} znakova.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
     "value": "{name}: polovica primljenih paketa manja je od {half} bajtova, 9 od 10 manje od {most}.",
     "_ai": true,
@@ -46108,6 +46143,11 @@
   },
   "{name}: more than half of the links are {v} km or longer.": {
     "value": "{name}: više od polovice veza dugo je {v} km ili više.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the messages have {v} characters or more.": {
+    "value": "{name}: više od polovice poruka ima {v} ili više znakova.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

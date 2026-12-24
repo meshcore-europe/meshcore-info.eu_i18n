@@ -455,7 +455,7 @@
     "_seeded": "2026-12-24"
   },
   "1 observer heard this message": {
-    "value": "Behatzaile batek entzun du mezu hau",
+    "value": "1 behatzailek entzun du mezu hau",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -500,7 +500,7 @@
     "_seeded": "2026-12-24"
   },
   "1 packet used 1-byte hops and could not be checked.": {
-    "value": "Pakete batek 1 byteko jauziak erabili ditu eta ezin izan da egiaztatu.",
+    "value": "1 paketek 1 byteko jauziak erabili ditu eta ezin izan da egiaztatu.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -560,7 +560,7 @@
     "_seeded": "2026-12-24"
   },
   "1 repeater passed this message on": {
-    "value": "Errepikagailu batek birbidali du mezu hau",
+    "value": "1 errepikagailuk birbidali du mezu hau",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -600,7 +600,7 @@
     "_seeded": "2026-12-24"
   },
   "1 shown node has no known radio setting.": {
-    "value": "Erakutsitako nodo batek ez du irrati-ezarpen ezagunik.",
+    "value": "Erakutsitako 1 nodok ez du irrati-ezarpen ezagunik.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -5440,6 +5440,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Christmas and New Year": {
+    "value": "Gabonak eta Urteberri",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Christmas messages": {
     "value": "Gabonetako mezuak",
     "_ai": true,
@@ -7831,7 +7836,7 @@
     "_seeded": "2026-11-02"
   },
   "Direct messages, requests, responses, returned paths and anonymous requests name their sender and receiver with 1 byte each. Adverts, group messages and acknowledgements do not, so they never match. A byte can belong to other nodes too: add an observer near you to narrow it down.": {
-    "value": "Mezu zuzenek, eskaerek, erantzunek, itzulitako bideek eta eskaera anonimoek byte bana erabiltzen dute igorlea eta hartzailea izendatzeko. Iragarkiek, talde-mezuek eta berrespenek ez, beraz ez datoz inoiz bat. Byte bat beste nodo batzuena ere izan daiteke: gehitu zure inguruko behatzaile bat zehazteko.",
+    "value": "Mezu zuzenek, eskaerek, erantzunek, itzulitako bideek eta eskaera anonimoek 1 byte bana erabiltzen dute igorlea eta hartzailea izendatzeko. Iragarkiek, talde-mezuek eta berrespenek ez, beraz ez datoz inoiz bat. Byte bat beste nodo batzuena ere izan daiteke: gehitu zure inguruko behatzaile bat zehazteko.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -9031,6 +9036,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Every node the mesh hears, on one map": {
+    "value": "Mesh sareak entzuten dituen nodo guztiak, mapa bakarrean",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Every node whose key starts with {hash}. None of them is known to forward packets.": {
     "value": "Gakoa {hash}-rekin hasten zaion nodo oro. Horietako bat ere ez da paketeak birbidaltzen dituela ezagutzen.",
     "_ai": true,
@@ -9091,6 +9101,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Every packet the observers hear": {
+    "value": "Behatzaileek entzuten dituzten pakete guztiak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Every packet your radio hears goes to every broker you add.": {
     "value": "Zure irratiak entzuten duen pakete oro gehitzen duzun broker guztietara doa.",
     "_ai": true,
@@ -9138,6 +9153,11 @@
   },
   "Every unanswered request means the poller never learns a route and floods the whole mesh again on retry.": {
     "value": "Erantzunik gabeko eskaera bakoitzean, galdetzaileak ez du biderik ikasten eta mesh sare osoa flood bidez betetzen du berriro saiatzean.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every wish the mesh hears, as a light on the map": {
+    "value": "Mesh sareak entzuten duen desio bakoitza, argi bat mapan",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -9788,6 +9808,11 @@
   },
   "Find an observer or repeater": {
     "value": "Bilatu behatzaile bat edo errepikagailu bat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Find any radio, and who hears it": {
+    "value": "Aurkitu edozein irrati eta nork entzuten duen",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -10791,6 +10816,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "From the messages in channels we have the key of.": {
+    "value": "Gakoa dugun kanaletako mezuetatik.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the name the operator gave the node.": {
     "value": "Operadoreak nodoari emandako izenetik.",
     "_ai": true,
@@ -11757,7 +11787,7 @@
     "_seeded": "2026-12-24"
   },
   "Heard in 1 area": {
-    "value": "Eremu batean entzuna",
+    "value": "1 eremutan entzuna",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -12358,6 +12388,11 @@
   },
   "How big the mesh is and how its traffic grows over time": {
     "value": "Mesh sarea zein handia den eta bere trafikoa denboran zehar nola hazten den",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How big the mesh is, and how busy": {
+    "value": "Zenbaterainokoa den mesh sarea eta zenbat trafiko duen",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -14308,6 +14343,11 @@
   },
   "Leaves out stops only a 1-byte hash places": {
     "value": "1 byteko hash batek bakarrik kokatzen dituen geldialdiak kanpoan uzten ditu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Left on SF7": {
+    "value": "SF7-n geratzen dena",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -16637,6 +16677,11 @@
     "_seeded": "2026-12-24"
   },
   "Message length\u0004nx_dl_card_msglen": {
+    "value": "Mezuen luzera",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Message length\u0004nx_dl_m_msglen": {
     "value": "Mezuen luzera",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -19621,6 +19666,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes\u0004picture.page_nodes": {
+    "value": "Nodoak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes and links": {
     "value": "Nodoak eta loturak",
     "_ai": true,
@@ -19663,6 +19713,11 @@
   },
   "Nodes heard directly": {
     "value": "Zuzenean entzundako nodoak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Nodes heard in the last 24 h: {n}": {
+    "value": "Azken 24 h-tan entzundako nodoak: {n}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20026,6 +20081,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not counted in the 7 days before": {
+    "value": "Aurreko 7 egunetan ez da zenbatu",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Not counted in the 7 days before, so there is no change to show.": {
     "value": "Aurreko 7 egunetan ez zen zenbatu, beraz ez dago aldaketarik erakusteko.",
     "_ai": true,
@@ -20183,6 +20243,11 @@
   },
   "Not more than {km} km apart on any day, or a position is missing. Each row shows its distance.": {
     "value": "Ez dago {km} km baino gehiagoko tarterik inongo egunetan, edo kokapen bat falta da. Errenkada bakoitzak bere distantzia erakusten du.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Not on the board 7 days earlier": {
+    "value": "Duela 7 egun ez zegoen taulan",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -21010,6 +21075,11 @@
     "value": "ESP32 plaketan erlojuak berrabiarazteari eusten dio, eta nRF52 plaka gehienek ez dute gehiago uko egiten bateria baxuarekin abiarazteari.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "On SF7": {
+    "value": "SF7-n",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "On a channel": {
     "value": "Kanal batean",
@@ -25031,6 +25101,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Ranking\u0004picture.rank_label": {
+    "value": "Sailkapena",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Ranking the chirps": {
     "value": "Txioen sailkapena",
     "_ai": true,
@@ -26876,6 +26951,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Room server\u0004picture.node_role_roomserver": {
+    "value": "Room server",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Room server\u0004role_room_server": {
     "value": "Gela-zerbitzaria",
     "_ai": true,
@@ -28648,6 +28728,11 @@
   },
   "Share of the messages in channels that is meant for a region, per hour, {from} to {to}.": {
     "value": "Kanaletako mezuetatik eskualde baterako direnen proportzioa, ordu bakoitzeko, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Share of the messages per length, {from} to {to}.": {
+    "value": "Mezuen zatia luzeraren arabera, {from} - {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -30601,6 +30686,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Statistics\u0004picture.page_stats": {
+    "value": "Estatistikak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Statistics tabs": {
     "value": "Estatistiken fitxak",
     "_ai": true,
@@ -31627,7 +31717,7 @@
     "_seeded": "2026-12-24"
   },
   "The adverts of {name} made 1 {word} hop on average than those of {other}.": {
-    "value": "{name}(r)en iragarkiek batez beste jauzi 1 {word} egin zuten {other}(r)enek baino.",
+    "value": "Batezbestekoan, {name}(r)en iragarkiek jauzi 1 {word} egin zuten {other}(r)enek baino.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -32237,7 +32327,7 @@
     "_seeded": "2026-12-24"
   },
   "The hash usage matrix counts repeaters only, since path hops resolve against relaying nodes. In the 1-byte view every repeater sits under its first byte, including those configured for 2 or 3 bytes, because a 1-byte hop collides on that byte whatever the repeater uses. The 2- and 3-byte views only hold repeaters configured that wide.": {
-    "value": "Hash erabileraren matrizeak errepikagailuak soilik zenbatzen ditu, bideko jauziak birbidaltzen duten nodoen aurka ebazten baitira. Byte bateko ikuspegian errepikagailu bakoitza bere lehen bytearen azpian dago, 2 edo 3 byterako konfiguratutakoak barne, byte bateko jauzi batek byte horretan talka egiten baitu errepikagailuak edozein erabilita ere. 2 eta 3 byteko ikuspegiek zabalera horretarako konfiguratutako errepikagailuak soilik dituzte.",
+    "value": "Hash erabileraren matrizeak errepikagailuak soilik zenbatzen ditu, bideko jauziak birbidaltzen duten nodoen aurka ebazten baitira. 1 byteko ikuspegian errepikagailu bakoitza bere lehen bytearen azpian dago, 2 edo 3 byterako konfiguratutakoak barne, 1 byteko jauzi batek byte horretan talka egiten baitu errepikagailuak edozein erabilita ere. 2 eta 3 byteko ikuspegiek zabalera horretarako konfiguratutako errepikagailuak soilik dituzte.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -32728,6 +32818,11 @@
   },
   "The observer's radio reports the signal alone, without noise.": {
     "value": "Behatzailearen irratiak seinalea bakarrik jakinarazten du, zaratarik gabe.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The observers that listen to the mesh": {
+    "value": "Mesh sarea entzuten duten behatzaileak",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33556,6 +33651,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The year of the mesh: the busiest channels, the repeaters and the longest trip of a message.": {
+    "value": "Mesh sarearen urtea: kanal biziena, errepikagailuak eta mezu baten bidaiarik luzeena.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The year of the mesh: {level}.": {
     "value": "Mesh sarearen urtea: {level}.",
     "_ai": true,
@@ -34381,6 +34481,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Through repeaters": {
+    "value": "Errepikagailuen bidez",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Ticket": {
     "value": "Txartela",
     "_ai": true,
@@ -34783,6 +34888,11 @@
   },
   "Top {n} →": {
     "value": "Lehen {n} →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Top {n}: {what}, {level}": {
+    "value": "Top {n}: {what}, {level}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36895,6 +37005,11 @@
     "value": "Iragazkiak zer egiten duen",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "What the mesh says, channel by channel": {
+    "value": "Zer dioen mesh sareak, kanalez kanal",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What the observers hear": {
     "value": "Behatzaileek entzuten dutena",
@@ -39621,6 +39736,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "characters": {
+    "value": "karaktere",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "characters per message": {
     "value": "karaktere mezuko",
     "_ai": true,
@@ -41236,6 +41356,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "mappers": {
+    "value": "mapatzaileak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "mapping": {
     "value": "mapatzen",
     "_ai": true,
@@ -41633,6 +41758,11 @@
   },
   "nodes heard per hour": {
     "value": "orduko entzundako nodoak",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "nodes in this area, all time": {
+    "value": "nodo eremu honetan, guztira",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42671,6 +42801,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "radios\u0004picture.rank_kind_radio": {
+    "value": "irrati",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "radios linked both ways": {
     "value": "bi norabideetan lotutako irrati",
     "_ai": true,
@@ -43331,6 +43466,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "since {date}": {
+    "value": "hasiera: {date}",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "single point of failure": {
     "value": "hutsegite-puntu bakarra",
     "_ai": true,
@@ -43908,6 +44048,11 @@
   },
   "too old": {
     "value": "zaharregia",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "too weak for SF7": {
+    "value": "SF7 erabiltzeko ahulegi",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45916,6 +46061,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the messages are shorter than {half} characters, 9 in 10 shorter than {most}.": {
+    "value": "{name}: mezuen erdiak {half} karaktere baino laburragoak dira, 10etik 9 {most} baino laburragoak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters, in {other} shorter than {d}.": {
+    "value": "{name}: mezuen erdiak {half} karaktere baino laburragoak dira, {other} kanalean {d} baino laburragoak.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters.": {
+    "value": "{name}: mezuen erdiak {half} karaktere baino laburragoak dira.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
     "value": "{name}: jasotako paketeen erdiak {half} byte baino txikiagoak dira, 10etik 9 {most} baino txikiagoak.",
     "_ai": true,
@@ -45978,6 +46138,11 @@
   },
   "{name}: more than half of the links are {v} km or longer.": {
     "value": "{name}: loturen erdiak baino gehiago {v} km edo luzeagoak dira.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the messages have {v} characters or more.": {
+    "value": "{name}: mezuen erdiak baino gehiagok {v} karaktere edo gehiago dituzte.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -46153,6 +46318,16 @@
   },
   "{name}: on the {k} days with {top}, {hi} of the messages had a region, on the other days {lo}.": {
     "value": "{name}: {top} izan zuten {k} egunetan, mezuen {hi}k eskualde bat zuen, beste egunetan {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: place {ord} of {n} ({whatOf}, {level})": {
+    "value": "{name}: {ord}. postua, guztira {n} ({whatOf}, {level})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: shares place {ord} of {n} ({whatOf}, {level})": {
+    "value": "{name}: {ord}. postu partekatua, guztira {n} ({whatOf}, {level})",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47646,6 +47821,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} through other repeaters": {
+    "value": "{n} beste errepikagailu batzuen bidez",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} times": {
     "value": "{n} aldiz",
     "_ai": true,
@@ -47913,6 +48093,11 @@
   },
   "{pct}% of {n} checked packets are intact over the last 7 d. Could not be decoded: {undecodable}. Broken advert signature: {sig}. Damaged copy of a known key: {clone}.": {
     "value": "Egiaztatutako {n} paketetatik % {pct} osorik daude azken 7 egunetan. Ezin izan dira deskodetu: {undecodable}. Iragarki-sinadura hautsia: {sig}. Gako ezagun baten kopia hondatua: {clone}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{placed} of {n} have a position": {
+    "value": "Kokapena dute: {placed} / {n}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

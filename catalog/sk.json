@@ -10821,6 +10821,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "From the messages in channels we have the key of.": {
+    "value": "Zo správ v kanáloch, ku ktorým máme kľúč.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "From the name the operator gave the node.": {
     "value": "Z mena, ktoré uzlu dal prevádzkovateľ.",
     "_ai": true,
@@ -16678,6 +16683,11 @@
   },
   "Message length\u0004nx_dl_card_msglen": {
     "value": "Dĺžka správy",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Message length\u0004nx_dl_m_msglen": {
+    "value": "Dĺžka správ",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -28726,6 +28736,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the messages per length, {from} to {to}.": {
+    "value": "Podiel správ podľa dĺžky, {from} až {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per RSSI, {from} to {to}.": {
     "value": "Podiel príjmov podľa RSSI, od {from} do {to}.",
     "_ai": true,
@@ -39726,6 +39741,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "characters": {
+    "value": "znaky",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "characters per message": {
     "value": "znakov na správu",
     "_ai": true,
@@ -46046,6 +46066,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the messages are shorter than {half} characters, 9 in 10 shorter than {most}.": {
+    "value": "{name}: polovica správ má menej ako {half} znakov, 9 z 10 menej ako {most}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters, in {other} shorter than {d}.": {
+    "value": "{name}: polovica správ má menej ako {half} znakov, v {other} menej ako {d}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters.": {
+    "value": "{name}: polovica správ má menej ako {half} znakov.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
     "value": "{name}: polovica prijatých paketov je menšia ako {half} bajtov, 9 z 10 menších ako {most}.",
     "_ai": true,
@@ -46108,6 +46143,11 @@
   },
   "{name}: more than half of the links are {v} km or longer.": {
     "value": "{name}: viac ako polovica spojení má {v} km alebo viac.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the messages have {v} characters or more.": {
+    "value": "{name}: viac ako polovica správ má {v} alebo viac znakov.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

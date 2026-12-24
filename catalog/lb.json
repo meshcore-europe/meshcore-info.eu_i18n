@@ -1095,7 +1095,7 @@
     "_seeded": "2026-12-24"
   },
   "A link is two nodes seen next to each other in a packet path. The window shows links last seen inside it; a link's count is receptions since it was first seen and never shrinks with the window.": {
-    "value": "Eng Verbindung sinn 2 Nodes, déi an engem Paketwee niewenteneen gesi goufen. D'Zäitspan weist Verbindungen, déi zulescht dobanne gesi goufen. D'Zuel vun enger Verbindung sinn Empfäng zënter se fir d'éischt gesi gouf, a si gëtt mat der Zäitspan ni méi kleng.",
+    "value": "Eng Verbindung besteet aus Nodes, déi an engem Paketwee niewenteneen gesi goufen. D'Zäitspan weist Verbindungen, déi zulescht dobanne gesi goufen. D'Zuel vun enger Verbindung sinn Empfäng zënter se fir d'éischt gesi gouf, a si gëtt mat der Zäitspan ni méi kleng.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -1310,7 +1310,7 @@
     "_seeded": "2026-12-24"
   },
   "A path hop names a repeater by the first 1, 2 or 3 bytes of its key. Two repeaters with the same prefix are indistinguishable in a path.": {
-    "value": "En Hop am Wee nennt e Repeater no den éischten 1, 2 oder 3 Byte vu sengem Schlëssel. 2 Repeatere mam selwechte Präfix kann een an engem Wee net auserneenhalen.",
+    "value": "En Hop am Wee nennt e Repeater no den éischten 1, 2 oder 3 Byte vu sengem Schlëssel. Repeatere mam selwechte Präfix kann een an engem Wee net auserneenhalen.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -1550,7 +1550,7 @@
     "_seeded": "2026-11-30"
   },
   "A single point of failure is a bridge in the graph: remove it and the two sides lose their only connection.": {
-    "value": "En eenzele Feelerpunkt ass eng Bréck am Graph: fält se ewech, verléieren déi 2 Säiten hir eenzeg Verbindung.",
+    "value": "En eenzele Feelerpunkt ass eng Bréck am Graph: fält se ewech, verléieren déi béid Säiten hir eenzeg Verbindung.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -5440,6 +5440,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Christmas and New Year": {
+    "value": "Chrëschtdag an Neit Joer",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Christmas messages": {
     "value": "Chrëschtmessagen",
     "_ai": true,
@@ -9031,6 +9036,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Every node the mesh hears, on one map": {
+    "value": "All Node, deen de Mesh héiert, op enger Kaart",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Every node whose key starts with {hash}. None of them is known to forward packets.": {
     "value": "All Node, deem säi Schlëssel mat {hash} ufänkt. Vu kengem dovun ass bekannt, datt en Paketen weidergëtt.",
     "_ai": true,
@@ -9091,6 +9101,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Every packet the observers hear": {
+    "value": "All Pak, deen d'Observer héieren",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Every packet your radio hears goes to every broker you add.": {
     "value": "All Paket, deen däi Radio héiert, geet un all Broker, deen s du derbäisetz.",
     "_ai": true,
@@ -9138,6 +9153,11 @@
   },
   "Every unanswered request means the poller never learns a route and floods the whole mesh again on retry.": {
     "value": "Bei all Ufro ouni Äntwert léiert de Poller ni e Wee a flutt beim Widderhuelen erëm de ganze Mesh.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Every wish the mesh hears, as a light on the map": {
+    "value": "All Wonsch, deen de Mesh héiert, als Luucht op der Kaart",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -9791,6 +9811,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Find any radio, and who hears it": {
+    "value": "Fann all Funkgerät a wien et héiert",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Find channels": {
     "value": "Kanäl fannen",
     "_ai": true,
@@ -10302,7 +10327,7 @@
     "_seeded": "2026-12-24"
   },
   "For a chat with 1 person, send a direct message. Your radio encrypts it for the other radio, and only that one can open it. You do need to have added each other as contacts, or it will not work.": {
-    "value": "Fir e Gespréich mat 1 Persoun, schéck eng Direktmessage. Däi Radio verschlësselt se fir deen anere Radio, an nëmmen deen kann se opmaachen. Dir musst iech awer géigesäiteg als Kontakter derbäigesat hunn, soss geet et net.",
+    "value": "Fir e Gespréich mat 1 Persoun, schéck eng Direktmessage. Däi Radio verschlësselt se fir deen anere Radio, an nëmmen deen kann se opmaachen. Béid Säite mussen awer déi aner als Kontakt derbäigesat hunn, soss geet et net.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -10790,6 +10815,11 @@
     "value": "Aus dem Mesh uechter Europa",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "From the messages in channels we have the key of.": {
+    "value": "Aus de Messagen a Kanäl, vun deene mir de Schlëssel hunn.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "From the name the operator gave the node.": {
     "value": "Aus dem Numm, deen den Operateur dem Node ginn huet.",
@@ -12358,6 +12388,11 @@
   },
   "How big the mesh is and how its traffic grows over time": {
     "value": "Wéi grouss de Mesh ass a wéi säin Traffic mat der Zäit wiisst",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "How big the mesh is, and how busy": {
+    "value": "Wéi grouss de Mesh ass a wéi vill dorop lass ass",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -14327,7 +14362,7 @@
     "_seeded": "2026-12-24"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
-    "value": "D'Längt ass d'Groussrees-Distanz tëscht de verëffentlechte Positioune vun deenen 2 Nodes. Verbindunge mat engem Enn ouni Positioun falen aus den Distanzen eraus.",
+    "value": "D'Längt ass d'Groussrees-Distanz tëscht de verëffentlechte Positioune vun deene béiden Nodes. Verbindunge mat engem Enn ouni Positioun falen aus den Distanzen eraus.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -16642,6 +16677,11 @@
     "_seeded": "2026-12-24"
   },
   "Message length\u0004nx_dl_card_msglen": {
+    "value": "Längt vun de Messagen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Message length\u0004nx_dl_m_msglen": {
     "value": "Längt vun de Messagen",
     "_ai": true,
     "_seeded": "2026-12-24"
@@ -19626,6 +19666,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes\u0004picture.page_nodes": {
+    "value": "Nodes",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Nodes and links": {
     "value": "Noden a Verbindungen",
     "_ai": true,
@@ -19668,6 +19713,11 @@
   },
   "Nodes heard directly": {
     "value": "Direkt héiert Nodes",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Nodes heard in the last 24 h: {n}": {
+    "value": "Noden, déi an de leschte 24 h héieren goufen: {n}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -20031,6 +20081,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not counted in the 7 days before": {
+    "value": "An de 7 Deeg virdrun net gezielt",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Not counted in the 7 days before, so there is no change to show.": {
     "value": "An de 7 Deeg virdrun net gezielt, dofir gëtt et keng Ännerung ze weisen.",
     "_ai": true,
@@ -20188,6 +20243,11 @@
   },
   "Not more than {km} km apart on any day, or a position is missing. Each row shows its distance.": {
     "value": "Op kengem Dag méi wéi {km} km auserneen, oder eng Positioun feelt. All Zeil weist hir Distanz.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Not on the board 7 days earlier": {
+    "value": "Virun 7 Deeg net op der Lëscht",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -25041,6 +25101,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Ranking\u0004picture.rank_label": {
+    "value": "Ranking",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Ranking the chirps": {
     "value": "Ranglëscht vum Gepipps",
     "_ai": true,
@@ -26886,6 +26951,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Room server\u0004picture.node_role_roomserver": {
+    "value": "Room Server",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Room server\u0004role_room_server": {
     "value": "Room Server",
     "_ai": true,
@@ -28661,6 +28731,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Share of the messages per length, {from} to {to}.": {
+    "value": "Undeel vun de Messagen no Längt, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Share of the receptions per RSSI, {from} to {to}.": {
     "value": "Undeel vun den Empfäng pro RSSI, {from} bis {to}.",
     "_ai": true,
@@ -29851,6 +29926,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Since {since} neighbours hear {name} {d} dB weaker, while it hears them as before.": {
+    "value": "Zanter dem {since} héieren d'Nopere {name} {d} dB méi schwaach, wärend et si héiert wéi virdrun.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Since {since} neighbours hear {name} {d} dB weaker.": {
     "value": "Zënter {since} héieren d'Noperen {name} {d} dB méi schwaach.",
     "_ai": true,
@@ -30357,12 +30437,12 @@
     "_seeded": "2026-12-24"
   },
   "Stable infra-to-infra links over {hours} h: a link is a single point of failure when no other path joins its two sides.": {
-    "value": "Stabil Verbindungen tëscht Infrastruktur-Nodes iwwer {hours} h: eng Verbindung ass en eenzele Feelerpunkt, wa keen anere Wee hir 2 Säite verbënnt.",
+    "value": "Stabil Verbindungen tëscht Infrastruktur-Nodes iwwer {hours} h: eng Verbindung ass en eenzele Feelerpunkt, wa keen anere Wee hir béid Säite verbënnt.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
   "Stable infra-to-infra links: a link is a single point of failure when no other path joins its two sides.": {
-    "value": "Stabil Verbindungen tëscht Infrastruktur-Nodes: eng Verbindung ass en eenzele Feelerpunkt, wa keen anere Wee hir 2 Säite verbënnt.",
+    "value": "Stabil Verbindungen tëscht Infrastruktur-Nodes: eng Verbindung ass en eenzele Feelerpunkt, wa keen anere Wee hir béid Säite verbënnt.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -30605,6 +30685,11 @@
     "value": "Statistiken",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Statistics\u0004picture.page_stats": {
+    "value": "Statistiken",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "Statistics tabs": {
     "value": "Statistik-Tabs",
@@ -32232,7 +32317,7 @@
     "_seeded": "2026-12-24"
   },
   "The graph draws only nodes with a stable link; the map draws only links with a position at both ends.": {
-    "value": "De Graph weist nëmmen Nodes mat enger stabiller Verbindung. D'Kaart weist nëmme Verbindunge mat enger Positioun un allen 2 Enner.",
+    "value": "De Graph weist nëmmen Nodes mat enger stabiller Verbindung. D'Kaart weist nëmme Verbindunge mat enger Positioun op béide Säiten.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -32736,6 +32821,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The observers that listen to the mesh": {
+    "value": "D'Observer, déi dem Mesh nolauschteren",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "The official MeshCore firmware and routing library for LoRa boards, with companion, repeater, room server and sensor roles.": {
     "value": "Déi offiziell MeshCore-Firmware a Routing-Bibliothéik fir LoRa-Boards, mat de Rolle Companion, Repeater, Room Server a Sensor.",
     "_ai": true,
@@ -32767,7 +32857,7 @@
     "_seeded": "2026-12-24"
   },
   "The one-byte tier holds every repeater by its first byte; the two- and three-byte tiers only repeaters configured for that size.": {
-    "value": "D'Stuf vun 1 Byte enthält all Repeater no sengem éischte Byte. D'Stufe vun 2 an 3 Byte enthalen nëmme Repeateren, déi fir déi Gréisst agestallt sinn.",
+    "value": "D'Stuf vun engem Byte enthält all Repeater no sengem éischte Byte. D'Stufe vun zwee an dräi Byte enthalen nëmme Repeateren, déi fir déi Gréisst agestallt sinn.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -33558,6 +33648,11 @@
   },
   "The woods in the map picture on Overview.": {
     "value": "D'Bëscher am Kaartebild op Overview.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "The year of the mesh: the busiest channels, the repeaters and the longest trip of a message.": {
+    "value": "D'Joer vum Mesh: déi aktiivst Kanäl, d'Repeater an déi längst Rees vun engem Message.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -34386,6 +34481,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Through repeaters": {
+    "value": "Iwwer Repeater",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Ticket": {
     "value": "Ticket",
     "_ai": true,
@@ -34788,6 +34888,11 @@
   },
   "Top {n} →": {
     "value": "Top {n} →",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "Top {n}: {what}, {level}": {
+    "value": "Top {n}: {what}, {level}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -36900,6 +37005,11 @@
     "value": "Wat de Filter mécht",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "What the mesh says, channel by channel": {
+    "value": "Wat de Mesh seet, Kanal fir Kanal",
+    "_ai": true,
+    "_seeded": "2026-12-24"
   },
   "What the observers hear": {
     "value": "Wat d'Observer héieren",
@@ -39626,6 +39736,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "characters": {
+    "value": "Zeechen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "characters per message": {
     "value": "Zeechen pro Message",
     "_ai": true,
@@ -41241,6 +41356,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "mappers": {
+    "value": "Mapper",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "mapping": {
     "value": "kartéieren",
     "_ai": true,
@@ -41638,6 +41758,11 @@
   },
   "nodes heard per hour": {
     "value": "Noden héieren pro Stonn",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "nodes in this area, all time": {
+    "value": "Noden an dësem Gebitt, am Ganzen",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -42676,6 +42801,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "radios\u0004picture.rank_kind_radio": {
+    "value": "Radioen",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "radios linked both ways": {
     "value": "Radioen a béid Richtunge verbonnen",
     "_ai": true,
@@ -43333,6 +43463,11 @@
   },
   "since New Year's Eve": {
     "value": "zënter Silvester",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "since {date}": {
+    "value": "zënter dem {date}",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45167,7 +45302,7 @@
     "_seeded": "2026-12-24"
   },
   "{name} carries the most relayed airtime, {share}; the top five relays carry {top5}.": {
-    "value": "{name} dréit déi meeschte weidergeleet Airtime, {share}. Déi 5 Top-Relaisen droen {top5}.",
+    "value": "{name} dréit déi meeschte weidergeleet Airtime, {share}. Déi fënnef Top-Relaisen droen {top5}.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -45926,6 +46061,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: half of the messages are shorter than {half} characters, 9 in 10 shorter than {most}.": {
+    "value": "{name}: d'Hallschent vun de Messagen ass méi kuerz wéi {half} Zeechen, 9 vun 10 méi kuerz wéi {most}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters, in {other} shorter than {d}.": {
+    "value": "{name}: d'Hallschent vun de Messagen ass méi kuerz wéi {half} Zeechen, an {other} méi kuerz wéi {d}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: half of the messages are shorter than {half} characters.": {
+    "value": "{name}: d'Hallschent vun de Messagen ass méi kuerz wéi {half} Zeechen.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{name}: half of the packets received are smaller than {half} bytes, 9 in 10 smaller than {most}.": {
     "value": "{name}: d'Hallschent vun den empfaangene Pakete si méi kleng wéi {half} Bytes, 9 vun 10 méi kleng wéi {most}.",
     "_ai": true,
@@ -45988,6 +46138,11 @@
   },
   "{name}: more than half of the links are {v} km or longer.": {
     "value": "{name}: méi wéi d'Hallschent vun de Verbindunge sinn {v} km oder méi laang.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: more than half of the messages have {v} characters or more.": {
+    "value": "{name}: méi wéi d'Hallschent vun de Messagen huet {v} Zeechen oder méi.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -46163,6 +46318,16 @@
   },
   "{name}: on the {k} days with {top}, {hi} of the messages had a region, on the other days {lo}.": {
     "value": "{name}: un de {k} Deeg mat {top} haten {hi} vun de Messagen eng Regioun, un deenen aneren Deeg {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: place {ord} of {n} ({whatOf}, {level})": {
+    "value": "{name}: Plaz {ord} vun {n} ({whatOf}, {level})",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{name}: shares place {ord} of {n} ({whatOf}, {level})": {
+    "value": "{name}: gedeelt Plaz {ord} vun {n} ({whatOf}, {level})",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47152,7 +47317,7 @@
     "_seeded": "2026-12-24"
   },
   "{n} of 256 one-byte prefixes are shared by two or more repeaters. Check a prefix or let this page pick a free one below.": {
-    "value": "{n} vun 256 Präfixe vun 1 Byte gi vun 2 oder méi Repeateren gedeelt. Préif e Präfix oder looss dës Säit hei ënnendrënner e fräien eraussichen.",
+    "value": "{n} vun 256 Präfixe mat engem Byte gi vu méi wéi engem Repeater gedeelt. Préif e Präfix oder looss dës Säit hei ënnendrënner e fräien eraussichen.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -47656,6 +47821,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} through other repeaters": {
+    "value": "{n} iwwer aner Repeater",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "{n} times": {
     "value": "{n} Mol",
     "_ai": true,
@@ -47923,6 +48093,11 @@
   },
   "{pct}% of {n} checked packets are intact over the last 7 d. Could not be decoded: {undecodable}. Broken advert signature: {sig}. Damaged copy of a known key: {clone}.": {
     "value": "{pct}% vu {n} gepréiften Paketen sinn an de leschten 7 D. intakt. Konnten net decodéiert ginn: {undecodable}. Futti Advert-Signatur: {sig}. Beschiedegt Kopie vun engem bekannte Schlëssel: {clone}.",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
+  "{placed} of {n} have a position": {
+    "value": "{placed} vun {n} hunn eng Positioun",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
