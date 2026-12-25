@@ -37575,10 +37575,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Käytämme sitä vain tähän tarkistukseen, ja se pysyy puhelimessasi. Selaimesi pyytää lupaa.",
+    "value": "Käytämme sitä vain tähän tarkistukseen. Se pysyy puhelimessasi, paitsi jos solmu on yli 1 km päässä ilmoittamastaan paikasta: silloin sijaintisi lähetetään mukana, pyöristettynä 100 metriin. Selaimesi pyytää lupaa.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Käytämme sähköpostiosoitettasi vain kirjautumiseesi.",
@@ -38254,6 +38253,11 @@
     "value": "Missä uusi toistin ja/tai tarkkailija auttaisi eniten?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Nykyinen sijaintisi lähetetään mukana, pyöristettynä 100 metriin. Sivu näyttää sitten, missä tämä solmu on.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Missä tarkkailijasi näkyy ja mitä tehdä, kun se ei näy.",
@@ -40131,10 +40135,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "tarkkuus {n} m, pysyy puhelimessasi",
+    "value": "tarkkuus {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "aktiiviset tarkkailijat",
@@ -49650,6 +49653,11 @@
     "value": "{pool} eri hyppyä, joka kerta eri.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, löydetty paikan päältä",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} vastaanotoista",

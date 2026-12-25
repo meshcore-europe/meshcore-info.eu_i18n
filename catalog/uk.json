@@ -37575,10 +37575,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Ми використовуємо її лише для цієї перевірки, і вона лишається на твоєму телефоні. Браузер попросить дозволу.",
+    "value": "Ми використовуємо її лише для цієї перевірки. Вона лишається на твоєму телефоні, якщо тільки вузол не стоїть далі ніж за 1 км від місця, яке повідомляє: тоді надсилається місце, де ти стоїш, округлене до 100 м. Браузер попросить дозволу.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Твою адресу електронної пошти ми використовуємо лише для входу.",
@@ -38254,6 +38253,11 @@
     "value": "Де новий ретранслятор та/або спостерігач допоможе найбільше?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Надсилається місце, де ти зараз стоїш, округлене до 100 м. Тоді сторінка показує, де стоїть цей вузол.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Де з'являється твій спостерігач і що робити, коли його немає.",
@@ -40131,10 +40135,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "точність {n} м, лишається на твоєму телефоні",
+    "value": "точність {n} м",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "активні спостерігачі",
@@ -49650,6 +49653,11 @@
     "value": "{pool} різних, щоразу інші.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, знайдено на місці",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} прийомів",

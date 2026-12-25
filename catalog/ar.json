@@ -37665,10 +37665,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "نستخدمه لهذا التحقق فقط ويبقى على هاتفك. يطلب متصفحك الإذن.",
+    "value": "نستخدمه لهذا التحقق فقط. يبقى على هاتفك، إلا إذا كانت العقدة على بعد أكثر من 1 كم من الموقع الذي تعلنه: عندها يُرسَل مكانك، مقرَّبًا إلى 100 م. يطلب متصفحك الإذن.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "نستخدم بريدك الإلكتروني لتسجيل دخولك فقط.",
@@ -38344,6 +38343,11 @@
     "value": "أين يفيد مكرّر و/أو مراقب جديد أكثر؟",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "يُرسَل مكانك الحالي، مقرَّبًا إلى 100 م. عندها تعرض الصفحة مكان هذه العقدة.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "أين يظهر مراقبك، وماذا تفعل إذا لم يظهر.",
@@ -40221,10 +40225,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "بدقة {n} م، يبقى على هاتفك",
+    "value": "بدقة {n} م",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "المراقبون النشطون",
@@ -49740,6 +49743,11 @@
     "value": "{pool} مختلفة، تتغيّر في كل مرة.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}، وُجد في الموقع",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} من الاستقبالات",

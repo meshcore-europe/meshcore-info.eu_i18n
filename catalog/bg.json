@@ -37575,10 +37575,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Използваме я само за тази проверка и тя остава на телефона ти. Браузърът ти ще поиска разрешение.",
+    "value": "Използваме я само за тази проверка. Тя остава на телефона ти, освен ако възелът е на повече от 1 km от мястото, което съобщава: тогава се изпраща къде си, закръглено до 100 m. Браузърът ти ще поиска разрешение.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Използваме имейл адреса ти само за вход.",
@@ -38254,6 +38253,11 @@
     "value": "Къде нов ретранслатор и/или наблюдател би помогнал най-много?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Мястото, на което си сега, се изпраща, закръглено до 100 m. Тогава страницата показва къде е този възел.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Къде се появява наблюдателят ти и какво да правиш, когато не се появява.",
@@ -40131,10 +40135,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "точност {n} m, остава на телефона ти",
+    "value": "точност {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "активни наблюдатели",
@@ -49650,6 +49653,11 @@
     "value": "{pool} различни, които се сменят всеки път.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, намерен на място",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} от приеманията",

@@ -37665,10 +37665,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Nous l'utilisons seulement pour cette vérification et elle reste sur ton téléphone. Ton navigateur te demande l'autorisation.",
+    "value": "Nous l'utilisons seulement pour cette vérification. Elle reste sur ton téléphone, sauf si le nœud se trouve à plus de 1 km de l'endroit qu'il indique : l'endroit où tu te trouves est alors envoyé, arrondi à 100 m. Ton navigateur te demande l'autorisation.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Nous utilisons ton adresse e-mail seulement pour te connecter.",
@@ -38344,6 +38343,11 @@
     "value": "Où un nouveau répéteur et/ou observateur aiderait-il le plus ?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "L'endroit où tu te trouves est envoyé, arrondi à 100 m. La page montre alors où se trouve ce nœud.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Où ton observateur apparaît, et que faire quand il n'apparaît pas.",
@@ -40221,10 +40225,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "précise à {n} m, reste sur ton téléphone",
+    "value": "précise à {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "observateurs actifs",
@@ -49740,6 +49743,11 @@
     "value": "{pool} différents, qui changent à chaque fois.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, trouvé sur place",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} des réceptions",

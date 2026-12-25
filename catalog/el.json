@@ -37575,10 +37575,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Τη χρησιμοποιούμε μόνο για αυτόν τον έλεγχο και μένει στο κινητό σου. Ο browser σου ζητά άδεια.",
+    "value": "Τη χρησιμοποιούμε μόνο για αυτόν τον έλεγχο. Μένει στο κινητό σου, εκτός αν ο κόμβος βρίσκεται πάνω από 1 km μακριά από τη θέση που δηλώνει: τότε στέλνεται το σημείο όπου βρίσκεσαι, στρογγυλεμένο στα 100 m. Ο browser σου ζητά άδεια.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Χρησιμοποιούμε τη διεύθυνση email σου μόνο για τη σύνδεσή σου.",
@@ -38254,6 +38253,11 @@
     "value": "Πού θα βοηθούσε περισσότερο ένας νέος αναμεταδότης ή/και παρατηρητής;",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Το σημείο όπου βρίσκεσαι τώρα στέλνεται, στρογγυλεμένο στα 100 m. Η σελίδα δείχνει τότε πού βρίσκεται αυτός ο κόμβος.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Πού εμφανίζεται ο παρατηρητής σου και τι κάνεις όταν δεν εμφανίζεται.",
@@ -40131,10 +40135,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "ακρίβεια {n} m, μένει στο κινητό σου",
+    "value": "ακρίβεια {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "ενεργοί παρατηρητές",
@@ -49650,6 +49653,11 @@
     "value": "{pool} διαφορετικά, που αλλάζουν κάθε φορά.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, βρέθηκε επί τόπου",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} των λήψεων",

@@ -37575,10 +37575,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Mēs to izmantojam tikai šai pārbaudei, un tā paliek tavā tālrunī. Pārlūks prasa atļauju.",
+    "value": "Mēs to izmantojam tikai šai pārbaudei. Tā paliek tavā tālrunī, ja vien mezgls neatrodas vairāk nekā 1 km no vietas, ko tas ziņo: tad tiek nosūtīts, kur tu atrodies, noapaļojot līdz 100 m. Pārlūks prasa atļauju.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Tavu e-pasta adresi mēs izmantojam tikai pieteikšanās vajadzībām.",
@@ -38254,6 +38253,11 @@
     "value": "Kur jauns retranslators un/vai novērotājs palīdzētu visvairāk?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Tiek nosūtīts, kur tu tagad atrodies, noapaļojot līdz 100 m. Tad lapa rāda, kur atrodas šis mezgls.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Kur parādās tavs novērotājs un ko darīt, ja tas neparādās.",
@@ -40131,10 +40135,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "precizitāte {n} m, paliek tavā tālrunī",
+    "value": "precizitāte {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "aktīvie novērotāji",
@@ -49650,6 +49653,11 @@
     "value": "{pool} dažādi, katru reizi citi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, atrasts uz vietas",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} no uztveršanām",

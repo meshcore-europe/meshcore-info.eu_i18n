@@ -37575,10 +37575,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Koristimo je samo za ovu proveru i ostaje na tvom telefonu. Tvoj pregledač traži dozvolu.",
+    "value": "Koristimo je samo za ovu proveru. Ostaje na tvom telefonu, osim ako je čvor više od 1 km od mesta koje javlja: tada se šalje gde se nalaziš, zaokruženo na 100 m. Tvoj pregledač traži dozvolu.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Tvoju email adresu koristimo samo za prijavu.",
@@ -38254,6 +38253,11 @@
     "value": "Gde bi novi repetitor i/ili observer najviše pomogao?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Šalje se gde se sada nalaziš, zaokruženo na 100 m. Stranica tada pokazuje gde se ovaj čvor nalazi.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Gde se tvoj observer pojavljuje i šta da radiš kad se ne pojavi.",
@@ -40131,10 +40135,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "tačno do {n} m, ostaje na tvom telefonu",
+    "value": "tačno do {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "aktivni observeri",
@@ -49650,6 +49653,11 @@
     "value": "{pool} različitih, svaki put drugi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, pronađen na licu mesta",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} prijema",

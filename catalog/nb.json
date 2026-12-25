@@ -37575,10 +37575,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Vi bruker den bare til denne sjekken, og den blir på telefonen din. Nettleseren din ber om tillatelse.",
+    "value": "Vi bruker den bare til denne sjekken. Den blir på telefonen din, med mindre noden står mer enn 1 km fra stedet den oppgir: da sendes det med hvor du står, avrundet til 100 m. Nettleseren din ber om tillatelse.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Vi bruker e-postadressen din bare til å logge deg inn.",
@@ -38254,6 +38253,11 @@
     "value": "Hvor ville en ny repeater og/eller observatør hjelpe mest?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Hvor du står nå, sendes med, avrundet til 100 m. Da viser siden hvor denne noden står.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Hvor observatøren din dukker opp, og hva du gjør når den ikke gjør det.",
@@ -40131,10 +40135,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "nøyaktig til {n} m, blir på telefonen din",
+    "value": "nøyaktig til {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "aktive observatører",
@@ -49650,6 +49653,11 @@
     "value": "{pool} forskjellige, som endrer seg hver gang.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, funnet på stedet",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} av mottakene",

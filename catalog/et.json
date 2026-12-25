@@ -37575,10 +37575,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Kasutame seda ainult selleks kontrolliks ja see jääb sinu telefoni. Brauser küsib selleks luba.",
+    "value": "Kasutame seda ainult selleks kontrolliks. See jääb sinu telefoni, välja arvatud juhul, kui sõlm asub rohkem kui 1 km kaugusel kohast, mida ta teatab: siis saadetakse kaasa, kus sa oled, ümardatuna 100 m täpsuseni. Brauser küsib selleks luba.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Kasutame sinu e-posti aadressi ainult sisselogimiseks.",
@@ -38254,6 +38253,11 @@
     "value": "Kus aitaks uus repiiter ja/või vaatleja kõige rohkem?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Sinu praegune asukoht saadetakse kaasa, ümardatuna 100 m täpsuseni. Siis näitab leht, kus see sõlm asub.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Kus su vaatleja ilmub ja mida teha, kui see ei ilmu.",
@@ -40131,10 +40135,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "täpsusega {n} m, jääb sinu telefoni",
+    "value": "täpsusega {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "aktiivsed vaatlejad",
@@ -49650,6 +49653,11 @@
     "value": "{pool} erinevat, iga kord muutuvad.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, kohapeal leitud",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} vastuvõttudest",
