@@ -13092,7 +13092,7 @@
   },
   "To confirm a group, tell a system admin. The distance uses the position stored for each day.": "Willst du eine Gruppe bestätigen lassen, sag es einem Systemadmin. Die Entfernung nutzt die Position, die für jeden Tag gespeichert ist.",
   "To fix it, add a second path around the repeater. The Placement Advisor suggests sites for a new repeater.": "Um es zu beheben, füge einen zweiten Weg um den Repeater hinzu. Der Standortberater schlägt Standorte für einen neuen Repeater vor.",
-  "To get started, all you need is a companion (MeshCore's name for the role of the radio at the receiving end). You can get one from 15 euros, and a good one usually costs about 40. There are no running costs such as a subscription, and you do not need to register.": "Um zu starten, reicht ein Companion (Rollenbezeichnung bei MeshCore für das Funkgerät beim Empfänger) aus. Diese sind ab 15 Euro erhältlich, ein gutes Gerät kostet meist etwa 40 Euro. Laufende Kosten wie Abos oder eine Registrierung sind nicht erforderlich.",
+  "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": "Um zu starten, reicht ein Companion (Rollenbezeichnung bei MeshCore für das Funkgerät beim Empfänger) aus. Diese sind ab 15 Euro erhältlich, ein gutes Gerät kostet meist etwa 40 Euro. Laufende Kosten wie Abos oder eine Registrierung sind nicht erforderlich.",
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": "Damit ein solcher Node gehört wird, sende seinen Advert als Flood, oder stell einen Repeater in seine Reichweite. Der Standortberater schlägt Standorte vor.",
   "To give someone the role for a broker we already read, open All users and pick Broker role.": "Um jemandem die Rolle für einen Broker zu geben, den wir schon lesen, öffne Alle Nutzer und wähle Broker-Rolle.",
   "To now": "Zu jetzt",
@@ -14313,10 +14313,11 @@
   "Will this radio link work?": "Funktioniert diese Funkverbindung?",
   "Wind": "Wind",
   "Window": "Zeitraum",
-  "Wipes the file system of the node, including its settings and identity, from serial only. Use it for a factory reset, because you cannot undo it.": {
+  "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
     "value": "Löscht das Dateisystem des Knotens, samt Einstellungen und Identität, nur über seriell. Nutze ihn für einen Werksreset, denn du kannst ihn nicht rückgängig machen.",
     "_ai": true,
-    "_seeded": "2026-10-26"
+    "_seeded": "2026-10-26",
+    "_source": "e781518d"
   },
   "Wire + learned": "Wire + gelernt",
   "Wire only": "Nur Wire",
@@ -15602,7 +15603,7 @@
   "median of the direct hearers we can read, per day": "Median der direkten Hörer, die wir lesen können, pro Tag",
   "median of {n} of {m} direct hearers": "Median von {n} von {m} direkten Hörern",
   "medium confidence": "mittlere Konfidenz",
-  "meshcore-info.eu explains MeshCore for Europe, in 33 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": "meshcore-info.eu erklärt MeshCore für Europa, in 33 Sprachen: die Einstellungen, Anleitungen und Tools, die die lokalen Meshes teilen. Freiwillige pflegen die Seite, und Hilfe ist willkommen.",
+  "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": "meshcore-info.eu erklärt MeshCore für Europa, in 33 Sprachen: die Einstellungen, Anleitungen und Tools, die die lokalen Meshes teilen. Freiwillige pflegen die Seite, und Hilfe ist willkommen.",
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": "meshcore-info.eu gibt es in 34 Sprachen. Lies deine eigene Sprache gegen; programmieren musst du nicht.",
   "meshcore-info.eu is run by volunteers and is not affiliated with the MeshCore firmware developers.": {
     "value": "meshcore-info.eu wird von Freiwilligen betrieben und ist nicht mit den Entwicklern der MeshCore-Firmware verbunden.",
