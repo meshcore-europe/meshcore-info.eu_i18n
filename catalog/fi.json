@@ -39855,10 +39855,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage.": {
-    "value": "Radiosi kysyy silloin tällöin, mitkä toistimet kuulevat sinut. Kun ohitat sellaisen ja sen sijainti on oikein, tallennamme sen. Kun jokin vastaa suoraan, vaikka se ilmoittaa sijainnin yli 100 km:n päässä, lähetämme sen etäisyyden, emme sinun sijaintiasi.",
+    "value": "Radiosi kysyy silloin tällöin, mitkä toistimet kuulevat sinut. Kun ohitat sellaisen ja sen sijainti on oikein, tallennamme sen. Kun jokin vastaa suoraan, vaikka se ilmoittaa sijainnin yli 100 km:n päässä, lähetämme sen etäisyyden ja solun, jossa olet, saman kuin kuuluvuutta varten.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "9aff26f8"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Radiovalintasi piilottaa {n} solmua",

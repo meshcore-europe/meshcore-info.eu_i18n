@@ -39855,10 +39855,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage.": {
-    "value": "A rádiód időnként megkérdezi, mely átjátszók hallanak téged. Ha elhaladsz egy mellett, és a helye pontos, azt elmentjük. Ha egy közvetlenül válaszol, miközben több mint 100 km-re lévő helyet jelent, ezt a távolságot küldjük el, nem azt, hogy hol vagy.",
+    "value": "A rádiód időnként megkérdezi, mely átjátszók hallanak téged. Ha elhaladsz egy mellett, és a helye pontos, azt elmentjük. Ha egy közvetlenül válaszol, miközben több mint 100 km-re lévő helyet jelent, ezt a távolságot és azt a cellát küldjük el, amelyben vagy, ugyanazt, mint a lefedettséghez.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "9aff26f8"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "A rádióválasztásod {n} csomópontot rejt el",
