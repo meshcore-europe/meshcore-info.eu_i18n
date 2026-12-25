@@ -3299,6 +3299,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Répond fort : {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Répond, encore faible : {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "L'antenne de {a} pointe vers",
     "_ai": true,
@@ -10749,6 +10759,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Trouvé à {km} km de là où il l’annonce. L’endroit est enregistré, arrondi à 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Trouvé. Il est ici, pas là où il l’annonce.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Site suisse en quatre langues avec des conseils sur les appareils, les régions et les canaux, et un forum communautaire pour questions et demandes.",
     "_ai": true,
@@ -13834,6 +13854,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Répond",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Pas de réponse. Il est peut-être éteint, donc cela ne dit rien de sa position. Nous n'avons rien enregistré.",
     "_ai": true,
@@ -14573,6 +14598,16 @@
     "value": "Dernier test : {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "La dernière fois {v} dBm. Tu te rapproches.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "La dernière fois {v} dBm. Tu t’éloignes.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Dernier envoi",
@@ -25784,6 +25819,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Des radios l’entendent dans cette zone de ± {r} km. Lui annonce une position à {km} km. Quand tu es ici avec le Mapper allumé, ta radio écoute s’il répond.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Radios entendues",
     "_ai": true,
@@ -31143,6 +31183,11 @@
     "value": "Trié selon ce que chaque observateur signale maintenant.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Recherché",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Son",
@@ -39349,6 +39394,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Tu es dans la zone de {name}. Pas encore de réponse.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Tu es à plus de 250 m de la position déclarée. La page indiquera qu'elle est approximative, sans distance.",
     "_ai": true,
@@ -39985,10 +40035,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Ta radio demande de temps en temps quels répéteurs t'entendent. Quand tu en croises un et que sa position est juste, nous l'enregistrons. Quand l'un d'eux répond directement alors qu'il indique une position à plus de 100 km, nous envoyons cette distance et la cellule où tu es, la même que pour la couverture.",
+    "value": "Ta radio demande de temps en temps quels répéteurs t'entendent. Quand tu en croises un et que sa position est juste, nous l'enregistrons. Quand l'un d'eux répond directement alors qu'il indique une position à plus de 100 km, nous envoyons cette distance et la cellule où tu es, la même que pour la couverture. Si l’un répond très fort à plus de 1 km de là où il l’annonce, nous enregistrons l’endroit où tu l’as trouvé, arrondi à 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Ton choix de radio masque {n} nœuds",
@@ -41674,6 +41723,11 @@
     "value": "entendus",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "entendu par ici",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "captées avant, pas cette semaine",

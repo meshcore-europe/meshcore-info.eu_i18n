@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Ozen erantzuten du: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Erantzuten du, oraindik ahul: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "{a}-ko antenak hona begiratzen du",
     "_ai": true,
@@ -10714,6 +10724,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Berak dioen lekutik {km} km-ra aurkitu da. Lekua gorde da, 100 m-ra biribilduta.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Aurkituta. Hemen dago, ez berak dioen lekuan.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Suitzako webgunea lau hizkuntzatan, gailu, eskualde eta kanalei buruzko aholkuekin eta galdera eta eskaeretarako komunitate-foroarekin.",
     "_ai": true,
@@ -13794,6 +13814,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Erantzuten du",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Ez du erantzun. Agian itzalita dago, beraz honek ez du ezer esaten haren kokapenaz. Ez dugu ezer gorde.",
     "_ai": true,
@@ -14523,6 +14548,16 @@
     "value": "Azken proba: {time}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Aurrekoan {v} dBm. Hurbiltzen ari zara.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Aurrekoan {v} dBm. Urruntzen ari zara.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Azken igoera",
@@ -25719,6 +25754,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Irratiek ± {r} km-ko eremu honetan entzuten dute. Berak {km} km-ra dagoen kokapena ematen du. Hemen zaudenean Mapper piztuta, zure irratiak erantzuten duen entzuten du.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Entzundako irratiak",
     "_ai": true,
@@ -31058,6 +31098,11 @@
     "value": "Behatzaile bakoitzak orain ematen duenaren arabera ordenatuta.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Bilatzen da",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Soinua",
@@ -39254,6 +39299,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "{name} gailuaren eremuan zaude. Erantzunik ez oraindik.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Jakinarazitako posiziotik 250 m baino urrunago zaude. Orriak gutxi gorabeherakoa dela esango du, distantziarik gabe.",
     "_ai": true,
@@ -39890,10 +39940,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Zure irratiak noizean behin galdetzen du zein errepikagailuk entzuten zaituzten. Baten ondotik pasatzean haren kokapena zuzena bada, gorde egiten dugu. Batek zuzenean erantzuten badu 100 km baino urrunago dagoen kokapen bat adierazten duen arren, distantzia hori eta zauden gelaxka bidaltzen ditugu, estaldurarako erabiltzen den bera.",
+    "value": "Zure irratiak noizean behin galdetzen du zein errepikagailuk entzuten zaituzten. Baten ondotik pasatzean haren kokapena zuzena bada, gorde egiten dugu. Batek zuzenean erantzuten badu 100 km baino urrunago dagoen kokapen bat adierazten duen arren, distantzia hori eta zauden gelaxka bidaltzen ditugu, estaldurarako erabiltzen den bera. Batek oso ozen erantzuten badu berak dioen lekutik 1 km baino gehiagora, non aurkitu duzun gordetzen dugu, 100 m-ra biribilduta.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Zure irrati-aukerak {n} nodo ezkutatzen ditu",
@@ -41579,6 +41628,11 @@
     "value": "entzunda",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "heard around here": {
+    "value": "hemen inguruan entzuna",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "lehen entzunak, ez aste honetan",

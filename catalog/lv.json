@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Atbild skaļi: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Atbild, vēl vāji: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Antena pie {a} vērsta uz",
     "_ai": true,
@@ -10719,6 +10729,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Atrasts {km} km no vietas, ko tas ziņo. Vieta ir saglabāta, noapaļota līdz 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Atrasts. Tas stāv šeit, nevis tur, kur ziņo.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Šveices vietne četrās valodās ar padomiem par ierīcēm, reģioniem un kanāliem un kopienas forumu jautājumiem un pieprasījumiem.",
     "_ai": true,
@@ -13799,6 +13819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Atbild",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Tas neatbildēja. Tas var būt izslēgts, tāpēc tas neko nepasaka par tā vietu. Mēs neko nesaglabājām.",
     "_ai": true,
@@ -14528,6 +14553,16 @@
     "value": "Pēdējā pārbaude: {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Iepriekšējā reizē {v} dBm. Tu tuvojies.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Iepriekšējā reizē {v} dBm. Tu attālinies.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Pēdējā augšupielāde",
@@ -25724,6 +25759,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Radio to dzird šajā ± {r} km apgabalā. Pats tas ziņo vietu {km} km attālumā. Kad esi šeit ar ieslēgtu Mapper, tavs radio klausās, vai tas atbild.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Dzirdētie radio",
     "_ai": true,
@@ -31063,6 +31103,11 @@
     "value": "Sakārtots pēc tā, ko katrs novērotājs ziņo tagad.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Meklēts",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Skaņa",
@@ -39259,6 +39304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Tu esi {name} apgabalā. Atbildes vēl nav.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Tu esi vairāk nekā 250 m no paziņotās pozīcijas. Lapā būs norādīts, ka tā ir aptuvena, bez attāluma.",
     "_ai": true,
@@ -39895,10 +39945,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Tavs radio laiku pa laikam jautā, kuri retranslatori tevi dzird. Kad brauc garām kādam un tā vieta ir pareiza, mēs to saglabājam. Kad kāds atbild tieši, lai gan ziņo vietu, kas ir tālāk par 100 km, mēs nosūtām šo attālumu un šūnu, kurā tu esi, to pašu, ko pārklājumam.",
+    "value": "Tavs radio laiku pa laikam jautā, kuri retranslatori tevi dzird. Kad brauc garām kādam un tā vieta ir pareiza, mēs to saglabājam. Kad kāds atbild tieši, lai gan ziņo vietu, kas ir tālāk par 100 km, mēs nosūtām šo attālumu un šūnu, kurā tu esi, to pašu, ko pārklājumam. Ja kāds atbild ļoti skaļi vairāk nekā 1 km no vietas, ko tas ziņo, mēs saglabājam, kur tu to atradi, noapaļojot līdz 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Tava radio izvēle paslēpj {n} mezglus",
@@ -41584,6 +41633,11 @@
     "value": "dzirdēti",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "dzirdēts kaut kur šeit",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "dzirdēts agrāk, ne šonedēļ",

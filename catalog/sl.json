@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Odgovarja glasno: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Odgovarja, še šibko: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Antena pri {a} kaže",
     "_ai": true,
@@ -10719,6 +10729,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Najden {km} km od mesta, ki ga sporoča. Mesto je shranjeno, zaokroženo na 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Najden. Stoji tukaj, ne tam, kjer sporoča.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Štirijezično švicarsko spletno mesto z nasveti o napravah, regijah in kanalih ter skupnostnim forumom za vprašanja in prošnje.",
     "_ai": true,
@@ -13799,6 +13819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Odgovarja",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Ni odgovoril. Morda je izklopljen, zato to o njegovem položaju ne pove ničesar. Ničesar nismo shranili.",
     "_ai": true,
@@ -14528,6 +14553,16 @@
     "value": "Zadnji preizkus: {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Zadnjič {v} dBm. Približuješ se.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Zadnjič {v} dBm. Oddaljuješ se.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Zadnje nalaganje",
@@ -25724,6 +25759,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Radii ga slišijo na tem območju ± {r} km. Sam sporoča položaj {km} km stran. Ko si tukaj z vklopljenim Mapperjem, tvoj radio posluša, ali odgovori.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Slišani radii",
     "_ai": true,
@@ -31063,6 +31103,11 @@
     "value": "Razvrščeno po tem, kar vsak opazovalec sporoča zdaj.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Iskan",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Zvok",
@@ -39259,6 +39304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Si na območju naprave {name}. Odgovora še ni.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Si več kot 250 m od sporočenega položaja. Stran bo navedla, da je približen, brez razdalje.",
     "_ai": true,
@@ -39895,10 +39945,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Tvoj radio občasno vpraša, kateri repetitorji te slišijo. Ko greš mimo katerega in je njegov položaj pravilen, to shranimo. Ko kateri odgovori neposredno, čeprav javlja položaj, oddaljen več kot 100 km, pošljemo to razdaljo in celico, v kateri si, isto kot za pokritost.",
+    "value": "Tvoj radio občasno vpraša, kateri repetitorji te slišijo. Ko greš mimo katerega in je njegov položaj pravilen, to shranimo. Ko kateri odgovori neposredno, čeprav javlja položaj, oddaljen več kot 100 km, pošljemo to razdaljo in celico, v kateri si, isto kot za pokritost. Če kateri odgovori zelo glasno več kot 1 km od mesta, ki ga sporoča, shranimo, kje si ga našel, zaokroženo na 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Tvoja izbira radia skrije toliko vozlišč: {n}",
@@ -41584,6 +41633,11 @@
     "value": "slišanih",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "slišan nekje tukaj",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "slišani prej, ne ta teden",

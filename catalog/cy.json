@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Yn ateb yn gryf: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Yn ateb, yn wan o hyd: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Mae'r antena yn {a} yn pwyntio",
     "_ai": true,
@@ -10714,6 +10724,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Wedi'i ganfod {km} km o'r lle mae'n adrodd. Mae'r lle wedi'i gadw, wedi'i dalgrynnu i 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Wedi'i ganfod. Mae'n sefyll yma, nid lle mae'n adrodd.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Gwefan o'r Swistir mewn pedair iaith gyda chyngor ar ddyfeisiau, rhanbarthau a sianeli, a fforwm cymunedol i gwestiynau a cheisiadau.",
     "_ai": true,
@@ -13794,6 +13814,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Yn ateb",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Wnaeth e ddim ateb. Efallai ei fod wedi'i ddiffodd, felly dydy hyn yn dweud dim am ei safle. Wnaethon ni ddim cadw dim byd.",
     "_ai": true,
@@ -14523,6 +14548,16 @@
     "value": "Prawf olaf: {time}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Y tro diwethaf {v} dBm. Rwyt ti'n agosáu.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Y tro diwethaf {v} dBm. Rwyt ti'n symud i ffwrdd.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Uwchlwythiad olaf",
@@ -25719,6 +25754,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Mae radios yn ei glywed yn yr ardal hon o ± {r} km. Mae'n adrodd safle {km} km i ffwrdd. Pan fyddi di yma gyda'r Mapper ymlaen, mae dy radio'n gwrando am ei ateb.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Radios a glywyd",
     "_ai": true,
@@ -31058,6 +31098,11 @@
     "value": "Wedi'u trefnu yn ôl yr hyn mae pob arsylwr yn ei adrodd nawr.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Chwilir amdano",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Sain",
@@ -39254,6 +39299,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Rwyt ti yn ardal {name}. Dim ateb eto.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Rwyt ti fwy na 250 m o'r safle a adroddwyd. Bydd y dudalen yn dweud ei fod yn fras, heb bellter.",
     "_ai": true,
@@ -39890,10 +39940,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Mae dy radio yn gofyn bob hyn a hyn pa ailadroddwyr sy'n dy glywed di. Pan wyt ti'n pasio un a'i safle'n gywir, rydyn ni'n cadw hynny. Pan fydd un yn ateb yn uniongyrchol tra'n adrodd safle dros 100 km i ffwrdd, rydyn ni'n anfon y pellter hwnnw a'r gell rwyt ti ynddi, yr un un ag ar gyfer y ddarpariaeth.",
+    "value": "Mae dy radio yn gofyn bob hyn a hyn pa ailadroddwyr sy'n dy glywed di. Pan wyt ti'n pasio un a'i safle'n gywir, rydyn ni'n cadw hynny. Pan fydd un yn ateb yn uniongyrchol tra'n adrodd safle dros 100 km i ffwrdd, rydyn ni'n anfon y pellter hwnnw a'r gell rwyt ti ynddi, yr un un ag ar gyfer y ddarpariaeth. Pan fydd un yn ateb yn gryf iawn fwy nag 1 km o'r lle mae'n adrodd, rydym yn cadw lle gwnest ti ei ganfod, wedi'i dalgrynnu i 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Mae dy ddewis radio'n cuddio {n} nod",
@@ -41579,6 +41628,11 @@
     "value": "wedi'u clywed",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "heard around here": {
+    "value": "wedi'i glywed o gwmpas fan hyn",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "clywyd o'r blaen, nid yr wythnos hon",

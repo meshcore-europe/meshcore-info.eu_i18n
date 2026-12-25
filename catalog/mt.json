@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Iwieġeb qawwi: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Iwieġeb, għadu dgħajjef: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "L-antenna f'{a} tipponta",
     "_ai": true,
@@ -10714,6 +10724,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Instab {km} km minn fejn jirrapporta. Il-post ġie ssejvjat, imqarreb għal 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Instab. Qiegħed hawn, mhux fejn jirrapporta.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Sit Żvizzeru b'erba' lingwi b'gwida dwar apparati, reġjuni u channels u forum komunitarju għal domandi u talbiet.",
     "_ai": true,
@@ -13794,6 +13814,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Iwieġeb",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Ma wieġebx. Jista' jkun mitfi, għalhekk dan ma jgħid xejn dwar il-post tiegħu. Ma salvajna xejn.",
     "_ai": true,
@@ -14523,6 +14548,16 @@
     "value": "L-aħħar test: {time}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "L-aħħar darba {v} dBm. Qed tersaq eqreb.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "L-aħħar darba {v} dBm. Qed titbiegħed.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "L-aħħar upload",
@@ -25719,6 +25754,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Ir-radjijiet jisimgħuh f’din iż-żona ta’ ± {r} km. Hu jirrapporta post {km} km ’il bogħod. Meta tkun hawn bil-Mapper mixgħul, ir-radju tiegħek jisma’ jekk iwiġibx.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Radjijiet mismugħa",
     "_ai": true,
@@ -31058,6 +31098,11 @@
     "value": "Issortjati skont dak li kull observer jirrapporta issa.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Imfittex",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Ħoss",
@@ -39254,6 +39299,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Qiegħed fiż-żona ta’ {name}. Għad m’hemmx tweġiba.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Tinsab iktar minn 250 m mill-pożizzjoni rrappurtata. Il-paġna se tgħid li hi approssimattiva, mingħajr distanza.",
     "_ai": true,
@@ -39890,10 +39940,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Ir-radju tiegħek kultant jistaqsi liema repeaters jisimgħuk. Meta tgħaddi minn ħdejn wieħed u l-post tiegħu jkun korrett, nissalvaw dan. Meta wieħed iwieġeb direttament waqt li jirrapporta post aktar minn 100 km 'il bogħod, nibagħtu dik id-distanza u ċ-ċella li qiegħed fiha, l-istess waħda bħal għall-kopertura.",
+    "value": "Ir-radju tiegħek kultant jistaqsi liema repeaters jisimgħuk. Meta tgħaddi minn ħdejn wieħed u l-post tiegħu jkun korrett, nissalvaw dan. Meta wieħed iwieġeb direttament waqt li jirrapporta post aktar minn 100 km 'il bogħod, nibagħtu dik id-distanza u ċ-ċella li qiegħed fiha, l-istess waħda bħal għall-kopertura. Jekk wieħed iwieġeb qawwi ħafna aktar minn 1 km minn fejn jirrapporta, nissejvjaw fejn sibtu, imqarreb għal 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "L-għażla tar-radju tiegħek taħbi {n} nodes",
@@ -41579,6 +41628,11 @@
     "value": "mismugħa",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "heard around here": {
+    "value": "instema’ madwar hawn",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "instemgħu qabel, mhux din il-ġimgħa",

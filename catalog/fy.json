@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Antwurdet hurd: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Antwurdet, noch swak: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Antenne by {a} wiist",
     "_ai": true,
@@ -10719,6 +10729,16 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Fûn op {km} km fan wêr’t er meldt. It plak is bewarre, ôfrûne op 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Fûn. Hy stiet hjir, net wêr’t er meldt.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Switserske side yn fjouwer talen mei help oer apparaten, regio's en kanalen, en in mienskipsforum foar fragen en fersiken.",
     "_ai": true,
@@ -13799,6 +13819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Antwurdet",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Gjin antwurd. Miskien stiet er út, dus dit seit neat oer syn plak. Wy hawwe neat bewarre.",
     "_ai": true,
@@ -14528,6 +14553,16 @@
     "value": "Lêste test: {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Foarige kear {v} dBm. Do komst tichterby.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Foarige kear {v} dBm. Do giest fierder fuort.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Lêste upload",
@@ -25724,6 +25759,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Radio’s hearre him yn dit gebiet fan ± {r} km. Sels meldt er in plak {km} km fierderop. Bisto hjir mei de Mapper oan, dan harket dyn radio oft er antwurdet.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Radio's heard",
     "_ai": true,
@@ -31063,6 +31103,11 @@
     "value": "Sortearre op wat elke observer no meldt.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Socht",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Lûd",
@@ -39259,6 +39304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Do bist yn it gebiet fan {name}. Noch gjin antwurd.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Do bist mear as 250 m fan de meldde posysje. De side sil sizze dat dy likernôch is, sûnder ôfstân.",
     "_ai": true,
@@ -39895,10 +39945,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Dyn radio freget no en dan hokker repeaters dy hearre. Komst by ien lâns en kloppet syn plak, dan bewarje wy dat. Antwurdet der ien streekrjocht wylst er in plak op mear as 100 km meldt, dan stjoere wy dy ôfstân troch en de sel dêrst yn bist, deselde as foar de dekking.",
+    "value": "Dyn radio freget no en dan hokker repeaters dy hearre. Komst by ien lâns en kloppet syn plak, dan bewarje wy dat. Antwurdet der ien streekrjocht wylst er in plak op mear as 100 km meldt, dan stjoere wy dy ôfstân troch en de sel dêrst yn bist, deselde as foar de dekking. Antwurdet der ien hiel hurd op mear as 1 km fan wêr’t er meldt, dan bewarje wy wêr’tsto him fûn hast, ôfrûne op 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Dyn radiokeuze ferberget {n} nodes",
@@ -41584,6 +41633,11 @@
     "value": "heard",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "hjir earne heard",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "earder heard, dizze wike net",
