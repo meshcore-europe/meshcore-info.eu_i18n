@@ -5660,6 +5660,7 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "List of made-up hops": "Lijst van verzonnen hops",
   "Listen": "Luisteren",
   "Listening to": "Luistert naar",
   "Listening · {n} heard": "Luistert · {n} gehoord",
@@ -12255,6 +12256,7 @@
   "The groups are scopes: the MeshCore setting that limits how far a flood travels. The Filter menu picks observers by airport code or country, not by scope.": "De groepen zijn scopes: de MeshCore-instelling die bepaalt hoe ver een flood reikt. Het menu Filter kiest observers op luchthavencode of land, niet op scope.",
   "The hash of the repeater the sender really uses, 2 or 3 bytes in hex, such as c337. Matches a message whose path starts with hops that do not fit the network and then begins at that repeater. The analyser reads this about a minute after a message arrives, for the last 7 days.": "De hash van de repeater die de afzender echt gebruikt, 2 of 3 bytes in hex, zoals c337. Vangt een bericht waarvan het pad begint met hops die niet in het netwerk passen en daarna bij die repeater begint. De analyzer leest dit ongeveer een minuut nadat een bericht binnenkomt, voor de laatste 7 dagen.",
   "The hash usage matrix counts repeaters only, since path hops resolve against relaying nodes. In the 1-byte view every repeater sits under its first byte, including those configured for 2 or 3 bytes, because a 1-byte hop collides on that byte whatever the repeater uses. The 2- and 3-byte views only hold repeaters configured that wide.": "De hash-gebruiksmatrix telt alleen repeaters, omdat pad-hops naar doorsturende nodes verwijzen. In de 1-byte weergave staat elke repeater onder zijn eerste byte, ook die voor 2 of 3 bytes zijn ingesteld, want een 1-byte hop botst op die byte wat de repeater ook gebruikt. De 2- en 3-byte weergaven bevatten alleen repeaters die zo breed zijn ingesteld.",
+  "The hashes a spammer puts in front of the real path, 2 or 3 bytes in hex, with a space between them. At least 3. Matches a message when its first 3 hops are all in this list, whatever the name, the text or the repeater. The analyser reads the last 30 days once after you save, which takes a few minutes.": "De hashes die een spammer voor het echte pad zet, 2 of 3 bytes in hex, met een spatie ertussen. Minstens 3. Vangt een bericht als de eerste 3 hops allemaal in deze lijst staan, welke naam, tekst of repeater het ook heeft. De analyzer leest na het opslaan één keer de laatste 30 dagen, dat duurt een paar minuten.",
   "The high-power version transmits up to 28 dBm, above the European limit with most antennas: the repeater guide shows how to stay within it. The basic version costs under 25 euros, the high-power version more. The R8 version has more memory and needs its own firmware build.": {
     "value": "De high-power versie zendt tot 28 dBm, boven de Europese limiet met de meeste antennes: de repeatergids laat zien hoe je eronder blijft. De basisversie kost minder dan 25 euro, de high-power versie meer. De R8-versie heeft meer geheugen en heeft een eigen firmwarebuild nodig.",
     "_ai": true,
@@ -16149,6 +16151,7 @@
   "star one in its ⋯ menu to follow it here": "geef er een ster aan in het ⋯-menu om hem hier te volgen",
   "starred in this browser": "met een ster in deze browser",
   "starred in your account": "met een ster in je account",
+  "starts with 3 hops from a list of {n}": "begint met 3 hops uit een lijst van {n}",
   "status event {got}, want 1 to 7": "statusgebeurtenis {got}, verwacht 1 tot 7",
   "status format {got}, want 1": "statusformaat {got}, verwacht 1",
   "status is sent as a flood, not as payload type 0x0e": "status wordt als flood verstuurd, niet als payloadtype 0x0e",
