@@ -13799,6 +13799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "It is heard far from the position it reports.": {
+    "value": "Jest słyszany daleko od pozycji, którą zgłasza.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Żeby awansować, potrzebuje więcej sąsiadów połączonych w obie strony.",
     "_ai": true,
@@ -13853,6 +13858,11 @@
     "value": "Sąsiedzi słyszą go tak jak w poprzednich tygodniach.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "Sąsiedzi słyszą go gdzie indziej",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "Sąsiedzi słyszą go tam, gdzie mówi, że jest",
@@ -16464,6 +16474,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured position": {
+    "value": "Zmierzona pozycja",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "Mierzone od {since}.",
     "_ai": true,
@@ -17489,6 +17504,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "Większość radii, które słyszą go bezpośrednio, stoi ponad 100 km dalej. To może być prawda, na przykład na szczycie góry.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "Najnowsze",
     "_ai": true,
@@ -17818,6 +17838,16 @@
     "value": "Najbliższy cel",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Needs a check": {
+    "value": "Do sprawdzenia",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "Do sprawdzenia",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "Wymaga działania",
@@ -19184,6 +19214,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer hears it directly": {
+    "value": "Żaden obserwator nie słyszy go bezpośrednio",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "Żaden obserwator tutaj nie pasuje do {q}.",
     "_ai": true,
@@ -19253,6 +19288,11 @@
     "value": "Brak obserwatora o tej nazwie, ale jest:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "Żaden obserwator w promieniu 1000 km go nie słyszy",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "Żaden obserwator w promieniu 20 km nie usłyszał kanału z hashtagiem w ciągu ostatnich 7 dni. Obserwator w twojej okolicy by to zmienił.",
@@ -24698,6 +24738,11 @@
     "value": "Beacony pozycji obejmują najwyżej ostatnie 30 d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position wrong": {
+    "value": "Błędna pozycja",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "Możliwe dopasowanie, sprawdź je",
@@ -31139,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "Stoisz obok? Ustal jego miejsce swoim radiem",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "Oznacz gwiazdką",
     "_ai": true,
@@ -35538,6 +35588,11 @@
     "value": "Za mało obserwatorów zgłosiło dane i pierwszego, i ostatniego dnia, żeby coś powiedzieć: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "Zbyt mało radii słyszy go bezpośrednio, żeby ustalić jego miejsce. To nic nie mówi o tym, czy pozycja jest poprawna.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "Za mało odczytów w tym okresie.",
@@ -40304,6 +40359,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "w okolicy {pos}, do {km} km, według {n} sąsiadów",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "stan na {date}",
     "_ai": true,
@@ -41193,6 +41253,11 @@
     "value": "przekazuje zapytania ({relayed} z {requests}): nie może ich odszyfrować, więc albo to nie cel, albo nadawcy nie ma na jego liście dostępu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "found on site, within {n} m": {
+    "value": "znaleziono na miejscu, do {n} m",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "fragment",
@@ -42109,6 +42174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "ostatnie 3 dni, najbliższy obserwator stoi {km} km dalej",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "ostatnie 30 dni",
     "_ai": true,
@@ -42193,6 +42263,11 @@
     "value": "ostatni cały dzień",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "ostatnie {days} dni, potrzeba {need}",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "ostatnie {range}",
@@ -45654,6 +45729,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "do {km} km, według {n} sąsiadów",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "bez regionu",
     "_ai": true,
@@ -46213,6 +46293,11 @@
     "value": "{km} km dalej",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "{km} km dalej, {n} sąsiadów, ostatnie {days} dni",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "{km} km od miejsca, gdzie słyszy go {n} sąsiadów. Popraw pozycję w ustawieniach węzła. Jego następne ogłoszenie przeniesie nową.",
@@ -48379,6 +48464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} neighbour hears it directly": {
+    "value": "{n} sąsiad słyszy go bezpośrednio",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "Nie pokazano {n} sąsiada bez współrzędnych",
     "_ai": true,
@@ -48388,6 +48478,11 @@
     "value": "Sąsiedzi: {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "{n} sąsiadów słyszy go bezpośrednio",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "Nie pokazano {n} sąsiadów bez współrzędnych",
@@ -48549,6 +48644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "{n} obserwator słyszy go bezpośrednio, z daleka",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "Obserwatorzy: {n}",
     "_ai": true,
@@ -48568,6 +48668,11 @@
     "value": "Obserwatorzy w całej Europie ({n}) wysyłają teraz do tych samych danych. Pakiet, który przekracza granicę, pozostaje jednym pakietem.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "{n} obserwatorów słyszy go bezpośrednio, z daleka",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "Obserwatorzy, którzy słyszeli go bezpośrednio: {n}",

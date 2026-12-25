@@ -13786,6 +13786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "It is heard far from the position it reports.": {
+    "value": "Чува се далеч от позицията, която обявява.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Нужни са му още съседи с двупосочна връзка, за да се изкачи.",
     "_ai": true,
@@ -13840,6 +13845,11 @@
     "value": "Съседите го чуват както през предишните седмици.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "Съседите му го чуват другаде",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "Съседите му го чуват там, където казва, че е",
@@ -16451,6 +16461,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured position": {
+    "value": "Измерена позиция",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "Измерва се от {since}.",
     "_ai": true,
@@ -17476,6 +17491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "Повечето радиа, които го чуват директно, са на повече от 100 km. Това може да е вярно, например на планински връх.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "Най-скорошни",
     "_ai": true,
@@ -17805,6 +17825,16 @@
     "value": "Най-близка цел",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Needs a check": {
+    "value": "За проверка",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "За проверка",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "Изисква действие",
@@ -19171,6 +19201,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer hears it directly": {
+    "value": "Нито един наблюдател не го чува директно",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "Тук няма наблюдател, който отговаря на {q}.",
     "_ai": true,
@@ -19240,6 +19275,11 @@
     "value": "Няма наблюдател с това име, но има:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "Нито един наблюдател в рамките на 1000 km не го чува",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "Нито един наблюдател в радиус 20 km не е чул hashtag канал през последните 7 дни. Наблюдател близо до теб би променил това.",
@@ -24685,6 +24725,11 @@
     "value": "Позиционните сигнали показват най-много последните 30 d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position wrong": {
+    "value": "Позицията не е вярна",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "Възможно съвпадение, провери го",
@@ -31116,6 +31161,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "До него ли си? Определи мястото му с радиото си",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "Отбележи",
     "_ai": true,
@@ -35516,6 +35566,11 @@
     "value": "Твърде малко наблюдатели са отчели и в първия, и в последния ден, за да се каже нещо: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "Твърде малко радиа го чуват директно, за да се определи мястото му. Това не казва нищо за това дали позицията е вярна.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "Твърде малко измервания в този период.",
@@ -40283,6 +40338,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "около {pos}, в рамките на {km} km, според {n} съседи",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "към {date}",
     "_ai": true,
@@ -41172,6 +41232,11 @@
     "value": "препраща заявките ({relayed} от {requests}): не може да ги дешифрира, значи или не е целта, или подателят не е в списъка му за достъп",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "found on site, within {n} m": {
+    "value": "намерен на място, в рамките на {n} m",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "фрагмент",
@@ -42088,6 +42153,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "последните 3 дни, най-близкият наблюдател е на {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "последните 30 дни",
     "_ai": true,
@@ -42172,6 +42242,11 @@
     "value": "последният цял ден",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "последните {days} дни, нужни са {need}",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "последните {range}",
@@ -45629,6 +45704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "в рамките на {km} km, според {n} съседи",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "без регион",
     "_ai": true,
@@ -46188,6 +46268,11 @@
     "value": "на {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "на {km} km, {n} съседи, последните {days} дни",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "На {km} km от мястото, където го чуват {n} съседи. Поправи позицията в настройките на възела; следващото му обявление ще носи новата.",
@@ -48354,6 +48439,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} neighbour hears it directly": {
+    "value": "{n} съсед го чува директно",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "{n} съсед без координати не е показан",
     "_ai": true,
@@ -48363,6 +48453,11 @@
     "value": "{n} съседи",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "{n} съседи го чуват директно",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "{n} съседи без координати не са показани",
@@ -48524,6 +48619,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "{n} наблюдател го чува директно, отдалеч",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "{n} наблюдатели",
     "_ai": true,
@@ -48543,6 +48643,11 @@
     "value": "{n} наблюдатели в цяла Европа качват сега в едни и същи данни. Пакет, който минава граница, остава един пакет.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "{n} наблюдатели го чуват директно, отдалеч",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "{n} наблюдатели са го чули директно",

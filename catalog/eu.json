@@ -13781,6 +13781,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It is heard far from the position it reports.": {
+    "value": "Jakinarazten duen kokapenetik urrun entzuten da.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Bi norabideetan lotzen diren auzokide gehiago behar ditu gora egiteko.",
     "_ai": true,
@@ -13835,6 +13840,11 @@
     "value": "Auzokideek aurreko asteetan bezala entzuten dute.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "Auzokideek beste nonbait entzuten dute",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "Auzokideek dioen lekuan entzuten dute",
@@ -16446,6 +16456,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured position": {
+    "value": "Neurtutako kokapena",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "{since}-tik neurtua.",
     "_ai": true,
@@ -17471,6 +17486,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "Zuzenean entzuten duten irrati gehienak 100 km baino urrunago daude. Zuzena izan daiteke, mendi tontor batean adibidez.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "Berrienak",
     "_ai": true,
@@ -17800,6 +17820,16 @@
     "value": "Helburu hurbilena",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Needs a check": {
+    "value": "Egiaztatu beharra",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "Egiaztatu beharra",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "Ekintza behar du",
@@ -19166,6 +19196,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No observer hears it directly": {
+    "value": "Behatzaile batek ere ez du zuzenean entzuten",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "Hemen ez dago {q}(r)ekin bat datorren behatzailerik.",
     "_ai": true,
@@ -19235,6 +19270,11 @@
     "value": "Ez dago izen hau duen behatzailerik, baina hau dago:",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "1000 km-ko tartean behatzaile batek ere ez du entzuten",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "20 km-ko tartean ez du behatzaile batek ere hashtag kanalik entzun azken 7 egunetan. Zure inguruko behatzaile batek hori aldatuko luke.",
@@ -24680,6 +24720,11 @@
     "value": "Posizio beacon-ek gehienez azken 30 egunak erakusten dituzte.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Position wrong": {
+    "value": "Kokapena okerra da",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "Bat-etortze posiblea, egiaztatu",
@@ -31111,6 +31156,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "Bere ondoan zaude? Finkatu bere lekua zure irratiarekin",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "Izarra jarri",
     "_ai": true,
@@ -35511,6 +35561,11 @@
     "value": "Behatzaile gutxiegik eman dute datua lehen eta azken egunean ezer esateko: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "Irrati gutxiegik entzuten dute zuzenean bere lekua zehazteko. Horrek ez du ezer esaten kokapena zuzena den ala ez.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "Irakurketa gutxiegi aldi honetan.",
@@ -40278,6 +40333,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "{pos} inguruan, {km} km-ra gehienez, {n} auzokideren arabera",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "{date} egunean",
     "_ai": true,
@@ -41167,6 +41227,11 @@
     "value": "eskaerak birbidaltzen ditu ({requests}tik {relayed}): ezin ditu deszifratu, beraz edo ez da helburua edo igorlea ez dago bere sarbide-zerrendan",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "found on site, within {n} m": {
+    "value": "lekuan aurkitua, {n} m-ra gehienez",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "zati",
@@ -42083,6 +42148,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "azken 3 egunak, behatzaile hurbilena {km} km-ra dago",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "azken 30 egunak",
     "_ai": true,
@@ -42167,6 +42237,11 @@
     "value": "azken egun osoa",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "azken {days} egunak, {need} behar dira",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "azken {range}",
@@ -45624,6 +45699,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "{km} km-ra gehienez, {n} auzokideren arabera",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "eskualderik gabe",
     "_ai": true,
@@ -46183,6 +46263,11 @@
     "value": "{km} km-ra",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "{km} km-ra, {n} auzokide, azken {days} egunak",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "{n} auzokidek entzuten duten lekutik {km} km-ra. Zuzendu posizioa nodoaren ezarpenetan; bere hurrengo iragarkiak berria eramango du.",
@@ -48349,6 +48434,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} neighbour hears it directly": {
+    "value": "{n} auzokidek zuzenean entzuten du",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "Koordenaturik gabeko {n} auzokide ez da agertzen",
     "_ai": true,
@@ -48358,6 +48448,11 @@
     "value": "{n} bizilagun",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "{n} auzokidek zuzenean entzuten dute",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "Koordenaturik gabeko {n} auzokide ez dira agertzen",
@@ -48519,6 +48614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "{n} behatzailek zuzenean entzuten du, urrunetik",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "{n} behatzaile",
     "_ai": true,
@@ -48538,6 +48638,11 @@
     "value": "Europa osoko {n} behatzailek datu berberetara igotzen dute orain. Muga bat zeharkatzen duen paketea pakete bakarra izaten jarraitzen du.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "{n} behatzailek zuzenean entzuten dute, urrunetik",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "{n} behatzailek zuzenean entzun dute",

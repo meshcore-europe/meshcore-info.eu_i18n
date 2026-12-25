@@ -13781,6 +13781,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It is heard far from the position it reports.": {
+    "value": "Mae'n cael ei glywed ymhell o'r lleoliad y mae'n ei adrodd.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Mae angen mwy o gymdogion sy'n cysylltu'r ddwy ffordd arno i symud i fyny.",
     "_ai": true,
@@ -13835,6 +13840,11 @@
     "value": "Mae ei gymdogion yn ei glywed fel yn yr wythnosau cynt.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "Mae ei gymdogion yn ei glywed yn rhywle arall",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "Mae ei gymdogion yn ei glywed lle mae'n dweud ei fod",
@@ -16446,6 +16456,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured position": {
+    "value": "Lleoliad a fesurwyd",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "Wedi'i fesur ers {since}.",
     "_ai": true,
@@ -17471,6 +17486,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "Mae'r rhan fwyaf o'r radios sy'n ei glywed yn uniongyrchol fwy na 100 km i ffwrdd. Gall hynny fod yn gywir, ar gopa mynydd er enghraifft.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "Mwyaf diweddar",
     "_ai": true,
@@ -17800,6 +17820,16 @@
     "value": "Targed agosaf",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Needs a check": {
+    "value": "Angen ei wirio",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "Angen ei wirio",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "Angen gweithredu",
@@ -19166,6 +19196,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No observer hears it directly": {
+    "value": "Nid oes arsylwr yn ei glywed yn uniongyrchol",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "Does dim arsylwr yma yn cyfateb i {q}.",
     "_ai": true,
@@ -19235,6 +19270,11 @@
     "value": "Dim arsylwr gyda'r enw hwn, ond mae:",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "Nid oes arsylwr o fewn 1000 km yn ei glywed",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "Wnaeth dim arsylwr o fewn 20 km glywed sianel hashnod yn y 7 diwrnod diwethaf. Byddai arsylwr yn agos atat ti'n newid hynny.",
@@ -24680,6 +24720,11 @@
     "value": "Mae bannau safle'n dangos y 30 d diwethaf ar y mwyaf.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Position wrong": {
+    "value": "Lleoliad anghywir",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "Cyfatebiaeth bosib, gwiria hi",
@@ -31111,6 +31156,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "Wyt ti wrth ei ymyl? Gosoda ei le gyda dy radio",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "Seren",
     "_ai": true,
@@ -35511,6 +35561,11 @@
     "value": "Adroddodd rhy ychydig o arsylwyr ar y diwrnod cyntaf a'r olaf i ddweud dim: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "Mae rhy ychydig o radios yn ei glywed yn uniongyrchol i'w leoli. Nid yw hynny'n dweud dim am a yw'r lleoliad yn gywir.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "Rhy ychydig o ddarlleniadau yn y cyfnod hwn.",
@@ -40278,6 +40333,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "o gwmpas {pos}, o fewn {km} km, yn ôl {n} cymydog",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "ar {date}",
     "_ai": true,
@@ -41167,6 +41227,11 @@
     "value": "yn anfon y ceisiadau ymlaen ({relayed} o {requests}): ni all eu dadgryptio, felly naill ai nid y targed yw e neu nid yw'r anfonwr ar ei restr mynediad",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "found on site, within {n} m": {
+    "value": "wedi'i ganfod ar y safle, o fewn {n} m",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "darn",
@@ -42083,6 +42148,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "3 diwrnod diwethaf, mae'r arsylwr agosaf {km} km i ffwrdd",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "30 diwrnod diwethaf",
     "_ai": true,
@@ -42167,6 +42237,11 @@
     "value": "diwrnod cyfan diwethaf",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "{days} diwrnod diwethaf, mae angen {need}",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "{range} diwethaf",
@@ -45624,6 +45699,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "o fewn {km} km, yn ôl {n} cymydog",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "heb ranbarth",
     "_ai": true,
@@ -46183,6 +46263,11 @@
     "value": "{km} km i ffwrdd",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "{km} km i ffwrdd, {n} cymydog, {days} diwrnod diwethaf",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "{km} km o'r man lle mae {n} cymydog yn ei glywed. Cywira'r safle yng ngosodiadau'r nod; mae ei advert nesaf yn cario'r un newydd.",
@@ -48349,6 +48434,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} neighbour hears it directly": {
+    "value": "Mae {n} cymydog yn ei glywed yn uniongyrchol",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "{n} cymydog heb gyfesurynnau heb ei ddangos",
     "_ai": true,
@@ -48358,6 +48448,11 @@
     "value": "{n} cymydog",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "Mae {n} o gymdogion yn ei glywed yn uniongyrchol",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "{n} cymydog heb gyfesurynnau heb eu dangos",
@@ -48519,6 +48614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "Mae {n} arsylwr yn ei glywed yn uniongyrchol, o bell",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "{n} arsylwr",
     "_ai": true,
@@ -48538,6 +48638,11 @@
     "value": "Mae {n} arsylwr ledled Ewrop yn uwchlwytho i'r un data nawr. Mae pecyn sy'n croesi ffin yn aros yn un pecyn.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "Mae {n} arsylwr yn ei glywed yn uniongyrchol, o bellter",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "Clywodd {n} arsylwr fe'n uniongyrchol",

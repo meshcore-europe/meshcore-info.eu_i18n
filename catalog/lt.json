@@ -13786,6 +13786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "It is heard far from the position it reports.": {
+    "value": "Jis girdimas toli nuo vietos, kurią praneša.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Kad pakiltų, jam reikia daugiau kaimynų, susietų abiem kryptimis.",
     "_ai": true,
@@ -13840,6 +13845,11 @@
     "value": "Kaimynai jį girdi kaip ir ankstesnėmis savaitėmis.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "Kaimynai jį girdi kitur",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "Kaimynai jį girdi ten, kur jis sako esantis",
@@ -16451,6 +16461,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured position": {
+    "value": "Išmatuota vieta",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "Matuojama nuo {since}.",
     "_ai": true,
@@ -17476,6 +17491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "Dauguma radijų, kurie jį girdi tiesiogiai, stovi toliau nei už 100 km. Tai gali būti teisinga, pavyzdžiui, kalno viršūnėje.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "Naujausi",
     "_ai": true,
@@ -17805,6 +17825,16 @@
     "value": "Artimiausias tikslas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Needs a check": {
+    "value": "Reikia patikrinti",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "Reikia patikrinti",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "Reikia veiksmų",
@@ -19171,6 +19201,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer hears it directly": {
+    "value": "Joks stebėtojas jo negirdi tiesiogiai",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "Čia nė vienas stebėtojas neatitinka {q}.",
     "_ai": true,
@@ -19240,6 +19275,11 @@
     "value": "Stebėtojo tokiu pavadinimu nėra, bet yra:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "Joks stebėtojas 1000 km spinduliu jo negirdi",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "Joks stebėtojas iki 20 km per paskutines 7 dienas negirdėjo grotažymių kanalo. Stebėtojas netoli tavęs tai pakeistų.",
@@ -24685,6 +24725,11 @@
     "value": "Padėties švyturiai rodo daugiausia paskutines 30 d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position wrong": {
+    "value": "Vieta neteisinga",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "Galimas atitikmuo, patikrink",
@@ -31116,6 +31161,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "Stovi šalia jo? Nustatyk jo vietą savo radiju",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "Pažymėti žvaigždute",
     "_ai": true,
@@ -35516,6 +35566,11 @@
     "value": "Ir pirmą, ir paskutinę dieną pranešė per mažai stebėtojų, kad būtų galima ką nors pasakyti: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "Per mažai radijų girdi jį tiesiogiai, kad būtų galima nustatyti jo vietą. Tai nieko nesako apie tai, ar vieta teisinga.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "Šiuo laikotarpiu per mažai matavimų.",
@@ -40283,6 +40338,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "apie {pos}, ne toliau nei {km} km, pagal {n} kaimynų",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "{date} duomenimis",
     "_ai": true,
@@ -41172,6 +41232,11 @@
     "value": "persiunčia užklausas ({relayed} iš {requests}): negali jų iššifruoti, todėl arba nėra tikslas, arba siuntėjo nėra jo prieigos sąraše",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "found on site, within {n} m": {
+    "value": "rasta vietoje, ne toliau nei {n} m",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "fragmentas",
@@ -42088,6 +42153,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "paskutinės 3 dienos, artimiausias stebėtojas stovi už {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "paskutinės 30 dienų",
     "_ai": true,
@@ -42172,6 +42242,11 @@
     "value": "paskutinė visa diena",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "paskutinės {days} dienos, reikia {need}",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "paskutinės {range}",
@@ -45629,6 +45704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "ne toliau nei {km} km, pagal {n} kaimynų",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "be regiono",
     "_ai": true,
@@ -46188,6 +46268,11 @@
     "value": "už {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "už {km} km, {n} kaimynų, paskutinės {days} dienos",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "{km} km nuo vietos, kur jį girdi {n} kaimynai. Pataisyk poziciją mazgo nustatymuose; kitas jo skelbimas perduos naują.",
@@ -48354,6 +48439,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} neighbour hears it directly": {
+    "value": "{n} kaimynas jį girdi tiesiogiai",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "{n} kaimynas be koordinačių nerodomas",
     "_ai": true,
@@ -48363,6 +48453,11 @@
     "value": "Kaimynų: {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "{n} kaimynų jį girdi tiesiogiai",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "{n} kaimynai be koordinačių nerodomi",
@@ -48524,6 +48619,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "{n} stebėtojas jį girdi tiesiogiai, iš toli",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "Stebėtojų: {n}",
     "_ai": true,
@@ -48543,6 +48643,11 @@
     "value": "Šiuo metu į tuos pačius duomenis įkelia stebėtojų visoje Europoje: {n}. Sieną kertantis paketas lieka vienu paketu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "{n} stebėtojų jį girdi tiesiogiai, iš toli",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "Stebėtojų, girdėjusių jį tiesiogiai: {n}",

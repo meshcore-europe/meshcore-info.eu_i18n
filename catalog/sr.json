@@ -13786,6 +13786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "It is heard far from the position it reports.": {
+    "value": "Čuje se daleko od pozicije koju prijavljuje.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Treba mu više suseda povezanih u oba smera da bi napredovao.",
     "_ai": true,
@@ -13840,6 +13845,11 @@
     "value": "Susedi ga čuju kao i prethodnih nedelja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "Susedi ga čuju negde drugde",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "Susedi ga čuju tamo gde kaže da jeste",
@@ -16451,6 +16461,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured position": {
+    "value": "Izmerena pozicija",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "Meri se od {since}.",
     "_ai": true,
@@ -17476,6 +17491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "Većina radija koji ga čuju direktno stoji više od 100 km dalje. To može biti tačno, na primer na vrhu planine.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "Najnovije",
     "_ai": true,
@@ -17805,6 +17825,16 @@
     "value": "Najbliži cilj",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Needs a check": {
+    "value": "Treba proveriti",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "Treba proveriti",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "Potrebna akcija",
@@ -19171,6 +19201,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer hears it directly": {
+    "value": "Nijedan observer ga ne čuje direktno",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "Nijedan observer ovde ne odgovara upitu {q}.",
     "_ai": true,
@@ -19240,6 +19275,11 @@
     "value": "Nema observera s ovim imenom, ali postoji:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "Nijedan observer unutar 1000 km ga ne čuje",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "Nijedan observer u krugu od 20 km nije čuo hashtag kanal u poslednjih 7 dana. Observer blizu tebe bi to promenio.",
@@ -24685,6 +24725,11 @@
     "value": "Beaconi pozicije prikazuju najviše poslednjih 30 d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position wrong": {
+    "value": "Pozicija nije tačna",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "Moguće poklapanje, proveri ga",
@@ -31116,6 +31161,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "Stojiš pored njega? Odredi mu mesto svojim radiom",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "Označi zvezdicom",
     "_ai": true,
@@ -35516,6 +35566,11 @@
     "value": "Premalo observera je prijavilo i prvog i poslednjeg dana da bi se nešto zaključilo: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "Premalo radija ga čuje direktno da bi mu se odredilo mesto. To ne govori ništa o tome da li je pozicija tačna.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "Premalo merenja u ovom periodu.",
@@ -40283,6 +40338,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "oko {pos}, unutar {km} km, prema {n} suseda",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "stanje na dan {date}",
     "_ai": true,
@@ -41172,6 +41232,11 @@
     "value": "prosleđuje zahteve ({relayed} od {requests}): ne može da ih dešifruje, pa ili nije cilj ili pošiljalac nije na njegovoj listi pristupa",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "found on site, within {n} m": {
+    "value": "pronađen na licu mesta, unutar {n} m",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "fragment",
@@ -42088,6 +42153,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "poslednja 3 dana, najbliži observer stoji {km} km dalje",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "poslednjih 30 dana",
     "_ai": true,
@@ -42172,6 +42242,11 @@
     "value": "poslednji ceo dan",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "poslednjih {days} dana, potrebno je {need}",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "poslednjih {range}",
@@ -45629,6 +45704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "unutar {km} km, prema {n} suseda",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "bez regiona",
     "_ai": true,
@@ -46188,6 +46268,11 @@
     "value": "udaljeno {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "{km} km dalje, {n} suseda, poslednjih {days} dana",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "{km} km od mesta gde ga čuje {n} suseda. Ispravi poziciju u podešavanjima čvora; njegov sledeći advert nosi novu.",
@@ -48354,6 +48439,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} neighbour hears it directly": {
+    "value": "{n} sused ga čuje direktno",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "{n} sused bez koordinata nije prikazan",
     "_ai": true,
@@ -48363,6 +48453,11 @@
     "value": "Suseda: {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "{n} suseda ga čuje direktno",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "{n} suseda bez koordinata nije prikazano",
@@ -48524,6 +48619,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "{n} observer ga čuje direktno, izdaleka",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "Observera: {n}",
     "_ai": true,
@@ -48543,6 +48643,11 @@
     "value": "{n} observera širom Evrope sada otprema u iste podatke. Paket koji pređe granicu ostaje jedan paket.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "{n} observera ga čuje direktno, izdaleka",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "Observera koji su ga čuli direktno: {n}",

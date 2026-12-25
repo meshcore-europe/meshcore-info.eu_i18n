@@ -13834,6 +13834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "It is heard far from the position it reports.": {
+    "value": "Il est entendu loin de la position qu'il signale.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Il lui faut plus de voisins reliés dans les deux sens pour monter.",
     "_ai": true,
@@ -13888,6 +13893,11 @@
     "value": "Ses voisins l'entendent comme les semaines précédentes.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "Ses voisins l'entendent ailleurs",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "Ses voisins l'entendent là où il dit être",
@@ -16519,6 +16529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured position": {
+    "value": "Position mesurée",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "Mesuré depuis le {since}.",
     "_ai": true,
@@ -17544,6 +17559,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "La plupart des radios qui l'entendent directement se trouvent à plus de 100 km. C'est possible, par exemple au sommet d'une montagne.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "Les plus récents",
     "_ai": true,
@@ -17873,6 +17893,16 @@
     "value": "Cible la plus proche",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Needs a check": {
+    "value": "À vérifier",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "À vérifier",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "Action requise",
@@ -19239,6 +19269,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer hears it directly": {
+    "value": "Aucun observateur ne l'entend directement",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "Aucun observateur ici ne correspond à {q}.",
     "_ai": true,
@@ -19308,6 +19343,11 @@
     "value": "Aucun observateur avec ce nom, mais il y a :",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "Aucun observateur à moins de 1000 km ne l'entend",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "Aucun observateur dans un rayon de 20 km n'a entendu de canal hashtag ces 7 derniers jours. Un observateur près de chez toi changerait cela.",
@@ -24758,6 +24798,11 @@
     "value": "Les balises de position couvrent au plus les 30 derniers jours.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position wrong": {
+    "value": "Position incorrecte",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "Correspondance possible, vérifie-la",
@@ -31219,6 +31264,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "Tu es juste à côté ? Enregistre son emplacement avec ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "Favori",
     "_ai": true,
@@ -35628,6 +35678,11 @@
     "value": "Trop peu d'observateurs ont fait un rapport le premier et le dernier jour pour en tirer quoi que ce soit : {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "Trop peu de radios l'entendent directement pour le situer. Cela ne dit rien sur l'exactitude de la position.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "Trop peu de mesures sur cette période.",
@@ -40394,6 +40449,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "autour de {pos}, à moins de {km} km, d'après {n} voisins",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "au {date}",
     "_ai": true,
@@ -41283,6 +41343,11 @@
     "value": "transmet les requêtes ({relayed} sur {requests}) : ne peut pas les déchiffrer, donc soit ce n'est pas la cible, soit l'expéditeur n'est pas dans sa liste d'accès",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "found on site, within {n} m": {
+    "value": "trouvé sur place, à moins de {n} m",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "fragment",
@@ -42199,6 +42264,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "ces 3 derniers jours, l'observateur le plus proche se trouve à {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "30 derniers jours",
     "_ai": true,
@@ -42283,6 +42353,11 @@
     "value": "dernier jour complet",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "ces {days} derniers jours, il en faut {need}",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "{range} derniers",
@@ -45744,6 +45819,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "à moins de {km} km, d'après {n} voisins",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "sans région",
     "_ai": true,
@@ -46303,6 +46383,11 @@
     "value": "à {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "à {km} km, {n} voisins, ces {days} derniers jours",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "À {km} km de l'endroit où {n} voisins l'entendent. Corrige la position dans les réglages du nœud ; sa prochaine annonce transmet la nouvelle.",
@@ -48469,6 +48554,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} neighbour hears it directly": {
+    "value": "{n} voisin l'entend directement",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "{n} voisin sans coordonnées non affiché",
     "_ai": true,
@@ -48478,6 +48568,11 @@
     "value": "{n} voisins",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "{n} voisins l'entendent directement",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "{n} voisins sans coordonnées non affichés",
@@ -48639,6 +48734,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "{n} observateur l'entend directement, de loin",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "{n} observateurs",
     "_ai": true,
@@ -48658,6 +48758,11 @@
     "value": "{n} observateurs dans toute l'Europe envoient actuellement vers les mêmes données. Un paquet qui passe une frontière reste un seul paquet.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "{n} observateurs l'entendent directement, de loin",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "{n} observateurs l'ont capté directement",
