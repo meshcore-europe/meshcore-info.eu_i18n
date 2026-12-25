@@ -721,6 +721,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Gib den vollständigen Link zur Anmeldeseite an, beginnend mit https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the login": "Login hinzufügen",
   "Add the name of your group.": {
     "value": "Gib den Namen deiner Gruppe an.",
@@ -1037,6 +1042,11 @@
   "All {n} hops resolved": "Alle {n} Hops aufgelöst",
   "All {n} links between repeaters in {place}, {when}.": "Alle {n} Verbindungen zwischen Repeatern in {place}, {when}.",
   "All {n} links of {name}, {when}.": "Alle {n} Verbindungen von {name}, {when}.",
+  "All {n} meetings": {
+    "value": "Alle {n} Treffen",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} sites follow this.": "Alle {n} Seiten folgen diesem Wert.",
   "All {n} →": "Alle {n} →",
   "Allow again": "Wieder erlauben",
@@ -1181,10 +1191,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Jeder kann ohne Einladung an diesem Treffen teilnehmen.",
+    "value": "Jeder kann zu diesem Treffen kommen, ohne Einladung. Eine Anmeldung vorab ist in Ordnung.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can open the page at /#content?slug={slug}. Unticked, it shows nowhere.": "Jeder kann die Seite unter /#content?slug={slug} öffnen. Ohne Haken erscheint sie nirgends.",
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": "Nachrichten im öffentlichen Kanal und in Hashtag-Kanälen wie #privacy kann jeder lesen. Bei einem Hashtag-Kanal ist der Name der Schlüssel: Wer den Namen kennt, liest mit, am eigenen Funkgerät und hier. Stell es dir vor wie ein öffentliches Forum oder einen Leserbrief in einer gedruckten Zeitung.",
@@ -3230,10 +3239,9 @@
   "E": "O",
   "EU community list": "EU-Community-Liste",
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Jede Gegend unten hat ihre eigenen Funkeinstellungen. Wähle deine.",
+    "value": "Jede Gegend hat ihre eigenen Funkeinstellungen. Wähle deine.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": "Jede Achse wird am stärksten Node der Vergleichsgruppe gemessen, 100 % ist also dieser Node. Die Verkehrsachse nennt zusätzlich den rohen Anteil an der Summe für seinen Flughafencode, das ist die kleinere Zahl.",
   "Each bar covers {span}.": "Jeder Balken deckt {span} ab.",
@@ -4752,6 +4760,11 @@
   "Hours of this observer": "Stunden dieses Observers",
   "Hours with uploads": "Stunden mit Uploads",
   "How FUOTA frames were sent": "Wie FUOTA-Frames gesendet wurden",
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Wie MeshCore private Nachrichten, Kanäle und Repeater-Logins verschlüsselt, für Leute, die Tools bauen: der Paketaufbau, die Schlüssel und Python-Beispiele. Geschrieben im Januar 2026 für die damalige Firmware, also prüfe Details im aktuellen Quellcode.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "How a group's calendar link works": {
     "value": "So funktioniert der Kalender-Link einer Gruppe",
     "_ai": true,
@@ -9003,10 +9016,9 @@
   },
   "Posted a new button message on Discord": "Neue Button-Nachricht auf Discord gepostet",
   "Posters, a booklet, colouring pages and wallpapers": {
-    "value": "Poster, eine Broschüre und ein Text, um das Mesh zu zeigen",
+    "value": "Poster, ein Heft, Ausmalbilder und Hintergrundbilder",
     "_ai": true,
-    "_seeded": "2026-12-18",
-    "_source": "15182a32"
+    "_seeded": "2026-12-25"
   },
   "Posts": "Nachrichten",
   "Posts a message in the room as the room server itself. Everyone in the room receives it like any other post.": {
@@ -11219,8 +11231,18 @@
   "Sign in with a password": "Mit Passwort anmelden",
   "Sign in with your account to administer this site.": "Melde dich mit deinem Konto an, um diese Website zu verwalten.",
   "Sign out": "Abmelden",
+  "Sign up first": {
+    "value": "Vorher anmelden",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Sign-in unlocked": "Anmeldung freigegeben",
   "Sign-up": "Anmeldung",
+  "Sign-up page, if people must sign up first": {
+    "value": "Anmeldeseite, falls man sich vorher anmelden muss",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Sign-ups for the SF7 test week in Berlin and Brandenburg. Nobody checks whether a node belongs to the person who signed it up, so this is where you remove spam. Removing a sign-up also removes its votes.": "Anmeldungen zur SF7-Testwoche in Berlin und Brandenburg. Niemand prüft, ob ein Node der anmeldenden Person gehört. Spam entfernst du deshalb hier. Mit einer Anmeldung verschwinden auch ihre Stimmen.",
   "Signal": {
     "value": "Signal",
@@ -13093,7 +13115,7 @@
   },
   "To confirm a group, tell a system admin. The distance uses the position stored for each day.": "Willst du eine Gruppe bestätigen lassen, sag es einem Systemadmin. Die Entfernung nutzt die Position, die für jeden Tag gespeichert ist.",
   "To fix it, add a second path around the repeater. The Placement Advisor suggests sites for a new repeater.": "Um es zu beheben, füge einen zweiten Weg um den Repeater hinzu. Der Standortberater schlägt Standorte für einen neuen Repeater vor.",
-  "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": "Um zu starten, reicht ein Companion (Rollenbezeichnung bei MeshCore für das Funkgerät beim Empfänger) aus. Diese sind ab 15 Euro erhältlich, ein gutes Gerät kostet meist etwa 40 Euro. Laufende Kosten wie Abos oder eine Registrierung sind nicht erforderlich.",
+  "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": "Um zu starten, reicht ein Companion aus: das kleine Funkgerät, mit dem du deine Nachrichten sendest. Diese sind ab 15 Euro erhältlich, ein gutes Gerät kostet 25 bis 60 Euro. Laufende Kosten wie Abos oder eine Registrierung sind nicht erforderlich.",
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": "Damit ein solcher Node gehört wird, sende seinen Advert als Flood, oder stell einen Repeater in seine Reichweite. Der Standortberater schlägt Standorte vor.",
   "To give someone the role for a broker we already read, open All users and pick Broker role.": "Um jemandem die Rolle für einen Broker zu geben, den wir schon lesen, öffne Alle Nutzer und wähle Broker-Rolle.",
   "To now": "Zu jetzt",
@@ -14315,10 +14337,9 @@
   "Wind": "Wind",
   "Window": "Zeitraum",
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Löscht das Dateisystem des Knotens, samt Einstellungen und Identität, nur über seriell. Nutze ihn für einen Werksreset, denn du kannst ihn nicht rückgängig machen.",
+    "value": "Löscht den Speicher des Knotens, samt Einstellungen und Identität. Das geht nur über USB. Nutze ihn für einen Werksreset, denn du kannst ihn nicht rückgängig machen.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": "Wire + gelernt",
   "Wire only": "Nur Wire",
@@ -15600,7 +15621,7 @@
   "median of the direct hearers we can read, per day": "Median der direkten Hörer, die wir lesen können, pro Tag",
   "median of {n} of {m} direct hearers": "Median von {n} von {m} direkten Hörern",
   "medium confidence": "mittlere Konfidenz",
-  "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": "meshcore-info.eu erklärt MeshCore für Europa, in 33 Sprachen: die Einstellungen, Anleitungen und Tools, die die lokalen Meshes teilen. Freiwillige pflegen die Seite, und Hilfe ist willkommen.",
+  "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": "meshcore-info.eu erklärt MeshCore für Europa, in 34 Sprachen: die Einstellungen, Anleitungen und Tools, die die lokalen Meshes teilen. Freiwillige pflegen die Seite, und Hilfe ist willkommen.",
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": "meshcore-info.eu gibt es in 34 Sprachen. Lies deine eigene Sprache gegen; programmieren musst du nicht.",
   "meshcore-info.eu is run by volunteers and is not affiliated with the MeshCore firmware developers.": {
     "value": "meshcore-info.eu wird von Freiwilligen betrieben und ist nicht mit den Entwicklern der MeshCore-Firmware verbunden.",
@@ -15697,6 +15718,11 @@
   "nodes cut off by one repeater": "Nodes, die ein Repeater abschneidet",
   "nodes ever heard": "jemals gehörte Nodes",
   "nodes heard directly": "direkt gehörte Nodes",
+  "nodes heard in the last 7 days": {
+    "value": "Knoten in den letzten 7 Tagen gehört",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "nodes heard per hour": "gehörte Nodes pro Stunde",
   "nodes in this area, all time": "Nodes in dieser Fläche, insgesamt",
   "nodes in view": "Nodes im Bild",
@@ -17171,6 +17197,11 @@
   "{n} picked": "{n} gewählt",
   "{n} places ahead of {name} on average": "Im Schnitt {n} Plätze vor {name}",
   "{n} places in this period": "{n} Orte in diesem Zeitraum",
+  "{n} planned": {
+    "value": "{n} geplant",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} published": "{n} gesendet",
   "{n} px": "{n} px",
   "{n} quiet for more than 60 min": "{n} still seit mehr als 60 min",

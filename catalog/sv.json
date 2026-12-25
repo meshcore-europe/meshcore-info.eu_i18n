@@ -1949,6 +1949,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Lägg till hela länken till anmälningssidan, som börjar med https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Lägg till din grupps namn.",
     "_ai": true,
@@ -2824,6 +2829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Alla {n} träffar",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Alla {n} →",
     "_ai": true,
@@ -3345,10 +3355,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Vem som helst kan delta i träffen, utan inbjudan.",
+    "value": "Vem som helst får komma till den här träffen, utan inbjudan. Det går bra att anmäla sig först.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Vem som helst kan läsa meddelanden i den offentliga kanalen och i hashtag-kanaler som #privacy. I en hashtag-kanal är namnet nyckeln: den som känner till namnet läser med, på sin egen radio och här. Se det som ett offentligt forum, eller en insändare i en tryckt tidning.",
@@ -8561,10 +8570,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Varje område nedan har egna radioinställningar. Välj ditt.",
+    "value": "Varje område har sina egna radioinställningar. Välj dina.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Varje axel mäts mot den starkaste noden i jämförelsegruppen, så 100% är den noden. Trafikaxeln visar också den råa andelen av totalen för sin flygplatskod, vilket är det mindre talet.",
@@ -12580,6 +12588,11 @@
     "value": "Hur FUOTA-ramar skickades",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Hur MeshCore krypterar privata meddelanden, kanaler och inloggningar på repeatrar, för den som bygger verktyg: paketets uppbyggnad, nycklarna och exempel i Python. Skriven i januari 2026 för dåvarande firmware, så kontrollera detaljerna mot den aktuella källkoden.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Så fungerar en grupps kalenderlänk",
@@ -30366,6 +30379,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Anmäl dig först",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Anmälningssida, om man måste anmäla sig först",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35412,10 +35435,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "För att komma igång behöver du bara en companion (MeshCores namn på rollen för radion i mottagarens ände). Du får en från 15 euro, och en bra kostar oftast runt 40. Det finns inga löpande kostnader som abonnemang, och du behöver inte registrera dig.",
+    "value": "För att börja räcker det med en companion: den lilla radion du skickar dina meddelanden med. Du får en från 15 euro, och en bra kostar 25 till 60. Det finns inga löpande kostnader som ett abonnemang, och du behöver inte registrera dig.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "För att få en sådan nod hörd skickar du dess advert som flood, eller sätter en repeater inom dess räckvidd. Placement Advisor föreslår platser.",
@@ -38618,10 +38640,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Raderar nodens filsystem, inklusive inställningar och identitet, bara från seriekonsolen. Använd det för en fabriksåterställning, eftersom du inte kan ångra det.",
+    "value": "Raderar nodens lagring, inklusive inställningar och identitet. Fungerar bara över USB. Använd det för en fabriksåterställning, eftersom det inte går att ångra.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Wire + inlärda",
@@ -42349,10 +42370,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu förklarar MeshCore för Europa på 33 språk: inställningarna, guiderna och verktygen som de lokala mesh-näten delar. Frivilliga håller webbplatsen igång, och hjälp är välkommen.",
+    "value": "meshcore-info.eu förklarar MeshCore för Europa, på 34 språk: inställningarna, guiderna och verktygen som lokala meshar delar. Volontärer håller sajten igång, och hjälp är välkommen.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu finns på 34 språk. Läs igenom ditt eget språk; du behöver inte programmera.",
@@ -42713,6 +42733,11 @@
     "value": "noder hörda direkt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "noder hörda de senaste 7 dagarna",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "hörda noder per timme",
@@ -48818,6 +48843,11 @@
     "value": "{n} platser under den här perioden",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} planerade",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} publicerade",

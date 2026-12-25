@@ -1949,6 +1949,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Tilføj det fulde link til tilmeldingssiden, som begynder med https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Tilføj din gruppes navn.",
     "_ai": true,
@@ -2824,6 +2829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Alle {n} møder",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Alle {n} →",
     "_ai": true,
@@ -3345,10 +3355,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Alle kan deltage i dette møde uden invitation.",
+    "value": "Alle må komme til dette møde, uden invitation. Det er fint at tilmelde sig først.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Alle kan læse beskeder i den offentlige kanal og i hashtag-kanaler som #privacy. I en hashtag-kanal er navnet nøglen: den, der kender navnet, læser med, på sin egen radio og her. Tænk på det som et offentligt forum eller et læserbrev i en trykt avis.",
@@ -8561,10 +8570,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Hvert område herunder har sine egne radioindstillinger. Vælg dit.",
+    "value": "Hvert område har sine egne radioindstillinger. Vælg dine.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Hver akse måles mod den stærkeste node i sammenligningsgruppen, så 100% er den node. Trafikaksen viser også den rå andel af totalen for dens lufthavnskode, som er det mindste tal.",
@@ -12580,6 +12588,11 @@
     "value": "Sådan blev FUOTA-frames sendt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Hvordan MeshCore krypterer private beskeder, kanaler og logins på repeatere, til folk der bygger værktøjer: pakkens opbygning, nøglerne og eksempler i Python. Skrevet i januar 2026 til den daværende firmware, så tjek detaljerne i den aktuelle kildekode.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Sådan virker en gruppes kalenderlink",
@@ -30366,6 +30379,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Tilmeld dig først",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Tilmeldingsside, hvis man skal tilmelde sig først",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35412,10 +35435,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "For at komme i gang skal du kun bruge en companion (MeshCores navn for radioens rolle i den modtagende ende). Du kan få en fra 15 euro, og en god koster normalt omkring 40. Der er ingen løbende udgifter som et abonnement, og du behøver ikke registrere dig.",
+    "value": "For at begynde er en companion nok: den lille radio, du sender dine beskeder med. Du kan få en fra 15 euro, og en god koster 25 til 60. Der er ingen løbende udgifter som et abonnement, og du behøver ikke registrere dig.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Vil du have sådan en node hørt, så send dens advert som flood, eller sæt en repeater inden for dens rækkevidde. Placement Advisor foreslår steder.",
@@ -38618,10 +38640,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Sletter nodens filsystem, inklusive indstillinger og identitet, kun via seriel. Brug den til en fabriksnulstilling, for du kan ikke fortryde den.",
+    "value": "Sletter nodens lager, inklusive indstillinger og identitet. Virker kun over USB. Brug den til en fabriksnulstilling, for du kan ikke fortryde den.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Wire + lærte",
@@ -42349,10 +42370,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu forklarer MeshCore for Europa på 33 sprog: de indstillinger, guider og værktøjer, som de lokale mesh-netværk deler. Frivillige holder siden kørende, og hjælp er velkommen.",
+    "value": "meshcore-info.eu forklarer MeshCore for Europa, på 34 sprog: de indstillinger, guider og værktøjer, lokale meshes deler. Frivillige holder sitet i gang, og hjælp er velkommen.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu findes på 34 sprog. Læs dit eget sprog igennem; du behøver ikke at programmere.",
@@ -42713,6 +42733,11 @@
     "value": "noder hørt direkte",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "noder hørt de seneste 7 dage",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "noder hørt pr. time",
@@ -48818,6 +48843,11 @@
     "value": "{n} steder i denne periode",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} planlagt",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} udgivet",
