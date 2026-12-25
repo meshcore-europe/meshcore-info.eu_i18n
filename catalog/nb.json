@@ -39894,10 +39894,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage.": {
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
     "value": "Radioen din spør av og til hvilke repeatere som hører deg. Når du passerer en og posisjonen stemmer, lagrer vi det. Når en svarer direkte mens den melder en posisjon mer enn 100 km unna, sender vi den avstanden og cellen du er i, den samme som for dekningen.",
     "_ai": true,
-    "_seeded": "2026-12-25"
+    "_seeded": "2026-12-25",
+    "_source": "df49f2df"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Radiovalget ditt skjuler {n} noder",

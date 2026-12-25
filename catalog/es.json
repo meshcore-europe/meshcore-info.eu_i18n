@@ -39894,10 +39894,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage.": {
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
     "value": "Tu radio pregunta de vez en cuando qué repetidores te oyen. Cuando pasas junto a uno y su posición es correcta, lo guardamos. Cuando uno responde directamente aunque indica una posición a más de 100 km, enviamos esa distancia y la celda en la que estás, la misma que para la cobertura.",
     "_ai": true,
-    "_seeded": "2026-12-25"
+    "_seeded": "2026-12-25",
+    "_source": "df49f2df"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Tu elección de radio oculta {n} nodos",

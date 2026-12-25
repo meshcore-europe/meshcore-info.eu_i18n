@@ -39889,10 +39889,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage.": {
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
     "value": "Fiafraíonn do raidió ó am go chéile cé na hathsheoltóirí a chloiseann thú. Nuair a théann tú thar cheann agus a shuíomh ceart, sábhálaimid é sin. Nuair a fhreagraíonn ceann go díreach agus suíomh níos mó ná 100 km uait á thuairisciú aige, seolaimid an fad sin agus an chill ina bhfuil tú, an ceann céanna leis an gclúdach.",
     "_ai": true,
-    "_seeded": "2026-12-25"
+    "_seeded": "2026-12-25",
+    "_source": "df49f2df"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Cuireann do rogha raidió {n} nód i bhfolach",
