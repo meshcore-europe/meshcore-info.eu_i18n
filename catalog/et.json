@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Lisa registreerumislehe täielik link, mis algab tekstiga https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Lisa oma grupi nimi.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Kõik {n} kohtumist",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Kõik {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Selle kohtumisega saab liituda igaüks, ilma kutseta.",
+    "value": "Sellele kohtumisele võib tulla igaüks, kutset ei ole vaja. Ette registreerumine sobib.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Igaüks saab lugeda sõnumeid avalikus kanalis ja räsimärgiga kanalites, nagu #privacy. Räsimärgiga kanalis on nimi ise võti: kes nime teab, loeb kaasa, oma raadios ja siin. Mõtle sellest kui avalikust foorumist või lugejakirjast trükitud ajalehes.",
@@ -8571,10 +8580,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Igal allpool toodud piirkonnal on oma raadioseaded. Vali enda oma.",
+    "value": "Igal kandil on oma raadioseaded. Vali enda omad.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Iga telge mõõdetakse võrdlusrühma tugevaima sõlme suhtes, seega 100% on see sõlm. Liikluse telg näitab ka toorest osa oma lennujaamakoodi koguliiklusest, see on väiksem arv.",
@@ -12590,6 +12598,11 @@
     "value": "Kuidas FUOTA kaadreid saadeti",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Kuidas MeshCore krüptib privaatsõnumeid, kanaleid ja repiiteritesse sisselogimist, tööriistade tegijatele: paketi ülesehitus, võtmed ja Pythoni näited. Kirjutatud 2026. aasta jaanuaris tolleaegse püsivara kohta, seega kontrolli üksikasju praegusest lähtekoodist.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Kuidas grupi kalendrilink töötab",
@@ -30441,6 +30454,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Registreeru enne",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Registreerumisleht, kui enne tuleb registreeruda",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35497,10 +35520,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Alustamiseks on sul vaja ainult companion'i (nii nimetab MeshCore vastuvõtva otsa raadio rolli). Selle saad alates 15 eurost, hea maksab tavaliselt umbes 40. Jooksvaid kulusid nagu kuutasu pole ja registreerima ei pea.",
+    "value": "Alustamiseks piisab companion-sõlmest: väikesest raadiost, millega saadad oma sõnumeid. Selle leiad alates 15 eurost ja hea maksab 25 kuni 60. Püsikulusid, näiteks kuutasu, ei ole ja registreeruda ei ole vaja.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Et sellist sõlme kuuldaks, saada selle kuulutus üleujutusena või pane repiiter selle levialasse. Placement Advisor pakub asukohti.",
@@ -38708,10 +38730,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Kustutab sõlme failisüsteemi koos seadete ja identiteediga, ainult jadaühenduse kaudu. Kasuta seda tehaseseadete taastamiseks, sest seda ei saa tagasi võtta.",
+    "value": "Kustutab sõlme mälu, sealhulgas seaded ja identiteedi. Töötab ainult USB kaudu. Kasuta seda tehaseseadete taastamiseks, sest seda ei saa tagasi võtta.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Otseandmed + õpitud",
@@ -42459,10 +42480,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu tutvustab MeshCore'i Euroopas 33 keeles: seadeid, juhendeid ja tööriistu, mida kohalikud võrgud jagavad. Lehte hoiavad üleval vabatahtlikud ja abi on teretulnud.",
+    "value": "meshcore-info.eu selgitab MeshCore'i Euroopa jaoks, 34 keeles: seaded, juhendid ja tööriistad, mida kohalikud võrgud jagavad. Saiti hoiavad üleval vabatahtlikud ja iga abi on teretulnud.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu on 34 keeles. Loe oma keelt läbi; programmeerida pole vaja.",
@@ -42823,6 +42843,11 @@
     "value": "otse kuuldud sõlmed",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "sõlme kuuldud viimase 7 päeva jooksul",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "tunnis kuuldud sõlmed",
@@ -48963,6 +48988,11 @@
     "value": "{n} kohta selles perioodis",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} tulemas",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} avaldatud",

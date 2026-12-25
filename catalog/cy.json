@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Ychwanega'r ddolen lawn i'r dudalen gofrestru, gan ddechrau gyda https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Ychwanega enw dy grŵp.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Pob un o'r {n} cyfarfod",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Pob un o'r {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Gall unrhyw un ymuno â'r cyfarfod hwn, heb wahoddiad.",
+    "value": "Gall unrhyw un ddod i'r cyfarfod hwn, heb wahoddiad. Mae cofrestru ymlaen llaw yn iawn hefyd.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Gall unrhyw un ddarllen negeseuon yn y sianel gyhoeddus ac mewn sianeli hashnod fel #privacy. Mewn sianel hashnod, yr enw yw'r allwedd: mae pwy bynnag sy'n gwybod yr enw yn darllen, ar ei radio ei hun ac yma. Meddylia amdano fel fforwm cyhoeddus, neu lythyr at y golygydd mewn papur newydd printiedig.",
@@ -8566,10 +8575,9 @@
     "_seeded": "2026-12-24"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Mae gan bob ardal isod ei gosodiadau radio ei hun. Dewisa dy un di.",
+    "value": "Mae gan bob ardal ei gosodiadau radio ei hun. Dewisa dy rai di.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Mae pob echelin yn cael ei mesur yn erbyn y nod cryfaf yn y grŵp cymheiriaid, felly'r nod hwnnw yw 100%. Mae echelin y traffig hefyd yn nodi'r gyfran amrwd o'r cyfanswm ar gyfer ei god maes awyr, sef y rhif lleiaf.",
@@ -12585,6 +12593,11 @@
     "value": "Sut yr anfonwyd fframiau FUOTA",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Sut mae MeshCore yn amgryptio negeseuon preifat, sianeli a mewngofnodi i ailadroddyddion, i bobl sy'n adeiladu offer: strwythur y pecyn, yr allweddi ac enghreifftiau Python. Ysgrifennwyd ym mis Ionawr 2026 ar gyfer cadarnwedd y cyfnod hwnnw, felly gwiria'r manylion yn erbyn y cod ffynhonnell presennol.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Sut mae dolen calendr grŵp yn gweithio",
@@ -30436,6 +30449,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Sign up first": {
+    "value": "Cofrestra yn gyntaf",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Tudalen gofrestru, os oes rhaid cofrestru yn gyntaf",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35492,10 +35515,9 @@
     "_seeded": "2026-12-24"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "I ddechrau, y cyfan sydd ei angen arnat ti yw cydymaith (enw MeshCore ar rôl y radio ym mhen derbyn y neges). Gelli di gael un o 15 ewro, ac mae un da fel arfer yn costio tua 40. Does dim costau parhaus fel tanysgrifiad, a does dim rhaid i ti gofrestru.",
+    "value": "I ddechrau, mae companion yn ddigon: y radio bach rwyt ti'n anfon dy negeseuon ohono. Mae un ar gael o 15 ewro, ac mae un da yn costio 25 i 60. Does dim costau parhaus, fel tanysgrifiad, a does dim rhaid i ti gofrestru.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "I gael nod o'r fath wedi'i glywed, anfona ei advert fel gorlif, neu rho ailadroddydd o fewn ei gyrhaeddiad. Mae'r Placement Advisor yn awgrymu safleoedd.",
@@ -38703,10 +38725,9 @@
     "_seeded": "2026-12-24"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Mae'n dileu system ffeiliau'r nod, gan gynnwys ei osodiadau a'i hunaniaeth, dros y cysylltiad cyfresol yn unig. Defnyddia hwn i ailosod i osodiadau'r ffatri, oherwydd ni elli di ei ddadwneud.",
+    "value": "Yn dileu storfa'r nod, gan gynnwys y gosodiadau a'r hunaniaeth. Dim ond dros USB mae'n gweithio. Defnyddia fe i ailosod i osodiadau'r ffatri, gan nad oes modd ei ddadwneud.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Gwifren + a ddysgwyd",
@@ -42454,10 +42475,9 @@
     "_seeded": "2026-12-24"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "Mae meshcore-info.eu yn esbonio MeshCore ar gyfer Ewrop, mewn 33 iaith: y gosodiadau, y canllawiau a'r offer y mae'r rhwyllau lleol yn eu rhannu. Gwirfoddolwyr sy'n cynnal y wefan, ac mae croeso i help.",
+    "value": "Mae meshcore-info.eu yn esbonio MeshCore ar gyfer Ewrop, mewn 34 iaith: y gosodiadau, y canllawiau a'r offer mae rhwydweithiau mesh lleol yn eu rhannu. Gwirfoddolwyr sy'n cynnal y wefan ac mae croeso i bob cymorth.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "Mae meshcore-info.eu mewn 34 iaith. Darllen dy iaith dy hun; does dim rhaid i ti raglennu.",
@@ -42818,6 +42838,11 @@
     "value": "nodau a glywyd yn uniongyrchol",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "nod wedi'u clywed yn y 7 diwrnod diwethaf",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "nodau a glywyd yr awr",
@@ -48958,6 +48983,11 @@
     "value": "{n} lle yn y cyfnod hwn",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} planned": {
+    "value": "{n} ar y gweill",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} wedi'u cyhoeddi",

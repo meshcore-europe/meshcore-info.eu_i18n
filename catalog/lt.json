@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Pridėk visą registracijos puslapio nuorodą, prasidedančią https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Įrašyk savo grupės pavadinimą.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Visi susitikimai ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Visi {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Prie šio susitikimo gali prisijungti bet kas, be kvietimo.",
+    "value": "Į šį susitikimą gali ateiti kiekvienas, be kvietimo. Galima ir užsiregistruoti iš anksto.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Žinutes viešame kanale ir grotažymės kanaluose, pavyzdžiui, #privacy, gali skaityti bet kas. Grotažymės kanale pavadinimas yra raktas: kas žino pavadinimą, tas skaito savo radiju ir čia. Įsivaizduok tai kaip viešą forumą arba laišką redakcijai spausdintame laikraštyje.",
@@ -8571,10 +8580,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Kiekviena žemiau esanti vietovė turi savo radijo nustatymus. Pasirink savąją.",
+    "value": "Kiekviena apylinkė turi savo radijo nustatymus. Pasirink savuosius.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Kiekviena ašis matuojama pagal stipriausią mazgą palyginamojoje grupėje, todėl 100% yra tas mazgas. Srauto ašis taip pat rodo tikrąją dalį nuo viso jos oro uosto kodo srauto, tai mažesnis skaičius.",
@@ -12590,6 +12598,11 @@
     "value": "Kaip buvo siųsti FUOTA kadrai",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Kaip MeshCore šifruoja asmenines žinutes, kanalus ir prisijungimus prie retransliatorių, žmonėms, kuriantiems įrankius: paketo sandara, raktai ir Python pavyzdžiai. Parašyta 2026 m. sausį to meto programinei įrangai, todėl detales patikrink dabartiniame išeities kode.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Kaip veikia grupės kalendoriaus nuoroda",
@@ -30441,6 +30454,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Pirmiausia užsiregistruok",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Registracijos puslapis, jei pirmiausia reikia užsiregistruoti",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35497,10 +35520,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Pradžiai tau reikia tik kompaniono (taip MeshCore vadina radijo įrenginio vaidmenį priimančioje pusėje). Jį gali įsigyti nuo 15 eurų, o geras paprastai kainuoja apie 40. Nėra jokių nuolatinių išlaidų, pavyzdžiui, abonemento, ir tau nereikia registruotis.",
+    "value": "Pradžiai pakanka kompaniono: mažo radijo, kuriuo siunti savo žinutes. Tokį rasi nuo 15 eurų, o geras kainuoja nuo 25 iki 60. Nėra nuolatinių išlaidų, tokių kaip abonementas, ir registruotis nereikia.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Kad toks mazgas būtų girdimas, siųsk jo skelbimą kaip flood arba pastatyk retransliatorių jo veikimo zonoje. Placement Advisor siūlo vietas.",
@@ -38708,10 +38730,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Ištrina mazgo failų sistemą su nustatymais ir tapatybe, veikia tik per nuoseklųjį ryšį. Naudok gamykliniam atstatymui, nes atšaukti negalėsi.",
+    "value": "Ištrina mazgo saugyklą, įskaitant nustatymus ir tapatybę. Veikia tik per USB. Naudok gamykliniams nustatymams atkurti, nes to negalima atšaukti.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Iš paketų + išmokti",
@@ -42459,10 +42480,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu aiškina MeshCore Europai 33 kalbomis: nustatymus, vadovus ir įrankius, kuriais dalijasi vietiniai mesh tinklai. Svetainę palaiko savanoriai, ir pagalba laukiama.",
+    "value": "meshcore-info.eu paaiškina MeshCore Europai, 34 kalbomis: nustatymus, vadovus ir įrankius, kuriais dalijasi vietiniai mesh tinklai. Svetainę prižiūri savanoriai, ir kiekviena pagalba laukiama.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu yra 34 kalbomis. Peržiūrėk savo kalbą; programuoti nereikia.",
@@ -42823,6 +42843,11 @@
     "value": "tiesiogiai išgirsti mazgai",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "mazgai, išgirsti per pastarąsias 7 dienas",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "girdėti mazgai per valandą",
@@ -48963,6 +48988,11 @@
     "value": "{n} vietos šiuo laikotarpiu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} artėja",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "Paskelbta: {n}",

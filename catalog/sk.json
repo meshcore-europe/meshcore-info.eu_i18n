@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Pridaj celý odkaz na stránku prihlasovania, ktorý sa začína na https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Doplň názov svojej skupiny.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Všetky stretnutia ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Všetkých {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Na toto stretnutie môže prísť ktokoľvek, bez pozvánky.",
+    "value": "Na toto stretnutie môže prísť každý, bez pozvánky. Prihlásiť sa vopred je v poriadku.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Správy vo verejnom kanáli a v hashtag kanáloch ako #privacy si môže prečítať ktokoľvek. V hashtag kanáli je kľúčom názov: kto pozná názov, číta s nami, na vlastnom rádiu aj tu. Ber to ako verejné fórum alebo list redakcii v tlačených novinách.",
@@ -8571,10 +8580,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Každá oblasť nižšie má vlastné rádiové nastavenia. Vyber si tú svoju.",
+    "value": "Každé okolie má vlastné rádiové nastavenia. Vyber si svoje.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Každá os sa meria voči najsilnejšiemu uzlu v porovnávacej skupine, takže 100 % je ten uzol. Os prevádzky uvádza aj surový podiel z celku pre svoj letiskový kód, čo je menšie číslo.",
@@ -12590,6 +12598,11 @@
     "value": "Ako sa FUOTA rámce posielali",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Ako MeshCore šifruje súkromné správy, kanály a prihlásenia do repeaterov, pre ľudí, ktorí tvoria nástroje: stavba paketu, kľúče a príklady v Pythone. Napísané v januári 2026 pre vtedajší firmvér, preto si podrobnosti over v aktuálnom zdrojovom kóde.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Ako funguje odkaz na kalendár skupiny",
@@ -30441,6 +30454,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Najprv sa prihlás",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Stránka prihlasovania, ak sa treba najprv prihlásiť",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35497,10 +35520,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Na začiatok potrebuješ iba companion (tak MeshCore nazýva rolu rádia na prijímacej strane). Zoženieš ho od 15 eur, dobrý zvyčajne stojí okolo 40. Nemáš žiadne priebežné náklady, napríklad predplatné, a nemusíš sa registrovať.",
+    "value": "Na začiatok ti stačí companion: malé rádio, ktorým posielaš správy. Zoženieš ho od 15 eur a dobrý stojí 25 až 60. Nie sú tu žiadne priebežné náklady, ako predplatné, a nemusíš sa registrovať.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Aby si taký uzol bolo počuť, pošli jeho advert ako flood alebo umiestni repeater v jeho dosahu. Placement Advisor navrhne miesta.",
@@ -38708,10 +38730,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Vymaže súborový systém uzla vrátane nastavení a identity, len cez sériovú konzolu. Použi ho na obnovu továrenských nastavení, lebo sa to nedá vrátiť späť.",
+    "value": "Vymaže úložisko uzla vrátane nastavení a identity. Funguje iba cez USB. Použi ho na obnovenie výrobných nastavení, lebo sa nedá vrátiť späť.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Z paketov + naučené",
@@ -42459,10 +42480,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu vysvetľuje MeshCore pre Európu v 33 jazykoch: nastavenia, návody a nástroje, ktoré miestne mesh siete zdieľajú. Web prevádzkujú dobrovoľníci a pomoc je vítaná.",
+    "value": "meshcore-info.eu vysvetľuje MeshCore pre Európu, v 34 jazykoch: nastavenia, návody a nástroje, ktoré miestne siete mesh zdieľajú. Stránku udržiavajú dobrovoľníci a každá pomoc je vítaná.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu je v 34 jazykoch. Skontroluj svoj jazyk. Programovať nemusíš.",
@@ -42823,6 +42843,11 @@
     "value": "priamo počuté uzly",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "uzlov počutých za posledných 7 dní",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "počuté uzly za hodinu",
@@ -48963,6 +48988,11 @@
     "value": "{n} miest v tomto období",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} nadchádzajúcich",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} publikovaných",

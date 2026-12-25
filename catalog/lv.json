@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Pievieno pilnu saiti uz pieteikšanās lapu, kas sākas ar https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Pievieno savas grupas nosaukumu.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Visas {n} tikšanās",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Visi {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Šai tikšanās var pievienoties ikviens, bez ielūguma.",
+    "value": "Uz šo tikšanos var nākt ikviens, bez ielūguma. Var arī pieteikties iepriekš.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Ziņas publiskajā kanālā un hashtag kanālos, piemēram, #privacy, var lasīt ikviens. Hashtag kanālā nosaukums ir atslēga: kas zina nosaukumu, lasa līdzi, savā radio un šeit. Uztver to kā publisku forumu vai vēstuli redakcijai drukātā avīzē.",
@@ -8571,10 +8580,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Katram zemāk redzamajam apvidum ir savi radio iestatījumi. Izvēlies savējo.",
+    "value": "Katrai apkārtnei ir savi radio iestatījumi. Izvēlies savējos.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Katru asi mēra pret spēcīgāko mezglu salīdzināmajā grupā, tāpēc 100% ir šis mezgls. Satiksmes ass rāda arī tiešo daļu no kopapjoma tās lidostas kodam, tas ir mazākais skaitlis.",
@@ -12590,6 +12598,11 @@
     "value": "Kā FUOTA kadri tika nosūtīti",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Kā MeshCore šifrē privātās ziņas, kanālus un pieteikšanos retranslatoros, cilvēkiem, kas veido rīkus: paketes uzbūve, atslēgas un Python piemēri. Rakstīts 2026. gada janvārī tā laika programmaparatūrai, tāpēc pārbaudi detaļas pašreizējā pirmkodā.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Kā darbojas grupas kalendāra saite",
@@ -30441,6 +30454,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Vispirms piesakies",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Pieteikšanās lapa, ja vispirms jāpiesakās",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35497,10 +35520,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Lai sāktu, tev vajag tikai companion (tā MeshCore sauc radio lomu saņēmēja pusē). Tādu var dabūt no 15 eiro, un labs parasti maksā ap 40. Nav pastāvīgu izmaksu, piemēram, abonementa, un tev nav jāreģistrējas.",
+    "value": "Sākumam pietiek ar companion: mazo radio, ar ko sūti savas ziņas. Tādu var atrast, sākot no 15 eiro, un labs maksā 25 līdz 60. Nav pastāvīgu izmaksu, piemēram, abonementa, un nav jāreģistrējas.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Lai šādu mezglu sadzirdētu, sūti tā advert kā flood vai novieto retranslatoru tā sniedzamībā. Placement Advisor iesaka vietas.",
@@ -38708,10 +38730,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Izdzēš mezgla failu sistēmu, arī iestatījumus un identitāti, un darbojas tikai pa seriālo savienojumu. Izmanto to rūpnīcas atiestatei, jo atsaukt to tu nevari.",
+    "value": "Izdzēš mezgla krātuvi, ieskaitot iestatījumus un identitāti. Darbojas tikai pa USB. Lieto to rūpnīcas iestatījumu atjaunošanai, jo to nevar atsaukt.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Ēters + apgūtie",
@@ -42459,10 +42480,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu skaidro MeshCore Eiropai 33 valodās: iestatījumus, ceļvežus un rīkus, ko izmanto vietējie mesh tīkli. Vietni uztur brīvprātīgie, un palīdzība ir gaidīta.",
+    "value": "meshcore-info.eu izskaidro MeshCore Eiropai, 34 valodās: iestatījumus, ceļvežus un rīkus, ko kopīgo vietējie mesh tīkli. Vietni uztur brīvprātīgie, un jebkura palīdzība ir gaidīta.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu ir pieejama 34 valodās. Pārlasi savu valodu; programmēt tev nav jāprot.",
@@ -42823,6 +42843,11 @@
     "value": "tieši dzirdētie mezgli",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "mezgli dzirdēti pēdējās 7 dienās",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "stundā dzirdētie mezgli",
@@ -48963,6 +48988,11 @@
     "value": "{n} vietas šajā periodā",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} gaidāmas",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} publicētas",

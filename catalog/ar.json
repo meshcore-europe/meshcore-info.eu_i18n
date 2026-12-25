@@ -2839,6 +2839,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "كل اللقاءات: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "الكل ({n}) ←",
     "_ai": true,
@@ -8605,10 +8610,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "لكل منطقة أدناه إعدادات راديو خاصة بها. اختر منطقتك.",
+    "value": "لكل مكان إعدادات الراديو الخاصة به. اختر إعداداتك.",
     "_ai": true,
-    "_seeded": "2026-12-21",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "يُقاس كل محور مقارنةً بأقوى عقدة في مجموعة النظراء، فتكون 100% هي تلك العقدة. يذكر محور الحركة أيضًا الحصة الخام من إجمالي رمز المطار الخاص به، وهي الرقم الأصغر.",
@@ -35606,10 +35610,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "لتبدأ، كل ما تحتاج إليه هو مرافق (اسم MeshCore لدور الجهاز اللاسلكي عند الطرف المستقبِل). يمكنك الحصول على واحد ابتداءً من 15 يورو، والجيد منها يكلّف عادةً نحو 40. لا توجد تكاليف جارية مثل الاشتراك، ولا تحتاج إلى التسجيل.",
+    "value": "لتبدأ يكفيك مرافق: الراديو الصغير الذي ترسل منه رسائلك. تجد واحدًا من 15 يورو، والجيد يكلّف من 25 إلى 60. لا تكاليف دورية، كالاشتراك، ولا تحتاج إلى تسجيل.",
     "_ai": true,
-    "_seeded": "2026-12-21",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "لتجعل عقدة كهذه مسموعة، أرسل إشعارها كـ flood، أو ضع مكرّرًا ضمن مداها. يقترح Placement Advisor مواقع.",
@@ -38817,10 +38820,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "يمسح نظام ملفات العقدة، بما فيه إعداداتها وهويتها، عبر المنفذ التسلسلي فقط. استخدمه لإعادة ضبط المصنع، لأنك لا تستطيع التراجع عنه.",
+    "value": "يمحو تخزين العقدة، بما فيه الإعدادات والهوية. يعمل عبر USB فقط. استخدمه لإعادة ضبط المصنع، فلا يمكن التراجع عنه.",
     "_ai": true,
-    "_seeded": "2026-12-21",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "السلك + المتعلَّمة",
@@ -42568,10 +42570,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "يشرح meshcore-info.eu نظام MeshCore لأوروبا، بـ 33 لغة: الإعدادات والأدلة والأدوات التي تتشاركها الشبكات المحلية. يدير متطوعون الموقع، والمساعدة مرحّب بها.",
+    "value": "يشرح meshcore-info.eu نظام MeshCore لأوروبا، بـ 34 لغة: الإعدادات والأدلة والأدوات التي تتشاركها الشبكات المحلية. يدير الموقع متطوعون، وكل مساعدة مرحّب بها.",
     "_ai": true,
-    "_seeded": "2026-12-21",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "موقع meshcore-info.eu متاح بـ 34 لغة. راجع لغتك؛ لا تحتاج إلى البرمجة.",
@@ -42932,6 +42933,11 @@
     "value": "العُقد المسموعة مباشرة",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "عقدة سُمعت في آخر 7 أيام",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "العقد المسموعة في الساعة",
@@ -49072,6 +49078,11 @@
     "value": "{n} أماكن في هذه الفترة",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} قادمة",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "نُشر {n}",

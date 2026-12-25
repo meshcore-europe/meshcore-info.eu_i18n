@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Πρόσθεσε τον πλήρη σύνδεσμο της σελίδας εγγραφής, που αρχίζει με https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Πρόσθεσε το όνομα της ομάδας σου.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Και οι {n} συναντήσεις",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Όλοι οι {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Ο καθένας μπορεί να έρθει σε αυτή τη συνάντηση, χωρίς πρόσκληση.",
+    "value": "Οποιοσδήποτε μπορεί να έρθει σε αυτή τη συνάντηση, χωρίς πρόσκληση. Μπορείς να γραφτείς από πριν.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Όλοι μπορούν να διαβάσουν μηνύματα στο δημόσιο κανάλι και σε hashtag κανάλια όπως το #privacy. Σε ένα hashtag κανάλι το όνομα είναι το κλειδί: όποιος ξέρει το όνομα διαβάζει, στον δικό του πομποδέκτη και εδώ. Σκέψου το σαν δημόσιο φόρουμ ή επιστολή αναγνώστη σε έντυπη εφημερίδα.",
@@ -8571,10 +8580,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Κάθε περιοχή παρακάτω έχει τις δικές της ρυθμίσεις ραδιοεπικοινωνίας. Διάλεξε τη δική σου.",
+    "value": "Κάθε τόπος έχει τις δικές του ρυθμίσεις ραδιοφώνου. Διάλεξε τις δικές σου.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Κάθε άξονας μετριέται σε σχέση με τον ισχυρότερο κόμβο της ομάδας ομοίων, οπότε το 100% είναι αυτός ο κόμβος. Ο άξονας κίνησης δείχνει και το ακατέργαστο μερίδιο επί του συνόλου για τον κωδικό αεροδρομίου του, που είναι ο μικρότερος αριθμός.",
@@ -12590,6 +12598,11 @@
     "value": "Πώς στάλθηκαν τα πλαίσια FUOTA",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Πώς το MeshCore κρυπτογραφεί ιδιωτικά μηνύματα, κανάλια και συνδέσεις σε αναμεταδότες, για όσους φτιάχνουν εργαλεία: η δομή του πακέτου, τα κλειδιά και παραδείγματα σε Python. Γράφτηκε τον Ιανουάριο του 2026 για το υλικολογισμικό της εποχής, οπότε έλεγξε τις λεπτομέρειες στον τρέχοντα πηγαίο κώδικα.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Πώς λειτουργεί ο σύνδεσμος ημερολογίου μιας ομάδας",
@@ -30441,6 +30454,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Κάνε πρώτα εγγραφή",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Σελίδα εγγραφής, αν χρειάζεται πρώτα εγγραφή",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35497,10 +35520,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Για να ξεκινήσεις, χρειάζεσαι μόνο ένα companion (έτσι ονομάζει το MeshCore τον ρόλο του ασυρμάτου στην πλευρά του παραλήπτη). Βρίσκεις ένα από 15 ευρώ, και ένα καλό κοστίζει συνήθως περίπου 40. Δεν υπάρχουν πάγια έξοδα όπως συνδρομή, και δεν χρειάζεται να εγγραφείς.",
+    "value": "Για να ξεκινήσεις σου φτάνει ένας companion: το μικρό ραδιόφωνο με το οποίο στέλνεις τα μηνύματά σου. Βρίσκεις έναν από 15 ευρώ, και ένας καλός κοστίζει 25 έως 60. Δεν υπάρχουν πάγια έξοδα όπως μια συνδρομή, και δεν χρειάζεται να εγγραφείς.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Για να ακουστεί ένας τέτοιος κόμβος, στείλε το advert του ως flood ή βάλε έναν αναμεταδότη στην εμβέλειά του. Ο Placement Advisor προτείνει θέσεις.",
@@ -38708,10 +38730,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Σβήνει το σύστημα αρχείων του κόμβου, μαζί με τις ρυθμίσεις και την ταυτότητά του, μόνο από σειριακή. Χρησιμοποίησέ την για εργοστασιακή επαναφορά, επειδή δεν αναιρείται.",
+    "value": "Σβήνει τον αποθηκευτικό χώρο του κόμβου, μαζί με τις ρυθμίσεις και την ταυτότητα. Δουλεύει μόνο μέσω USB. Χρησιμοποίησέ το για επαναφορά εργοστασιακών ρυθμίσεων, γιατί δεν αναιρείται.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Πακέτα + μαθημένες",
@@ -42459,10 +42480,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "Το meshcore-info.eu εξηγεί το MeshCore για την Ευρώπη, σε 33 γλώσσες: τις ρυθμίσεις, τους οδηγούς και τα εργαλεία που μοιράζονται τα τοπικά mesh. Εθελοντές συντηρούν την ιστοσελίδα, και κάθε βοήθεια είναι ευπρόσδεκτη.",
+    "value": "Το meshcore-info.eu εξηγεί το MeshCore για την Ευρώπη, σε 34 γλώσσες: τις ρυθμίσεις, τους οδηγούς και τα εργαλεία που μοιράζονται τα τοπικά mesh. Εθελοντές κρατούν τον ιστότοπο ζωντανό, και κάθε βοήθεια είναι ευπρόσδεκτη.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "Το meshcore-info.eu υπάρχει σε 34 γλώσσες. Διάβασε τη δική σου γλώσσα. Δεν χρειάζεται να προγραμματίζεις.",
@@ -42823,6 +42843,11 @@
     "value": "κόμβοι που ακούστηκαν απευθείας",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "κόμβοι που ακούστηκαν τις τελευταίες 7 ημέρες",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "κόμβοι που ακούστηκαν ανά ώρα",
@@ -48963,6 +48988,11 @@
     "value": "{n} θέσεις σε αυτή την περίοδο",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} προγραμματισμένες",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} δημοσιεύτηκαν",

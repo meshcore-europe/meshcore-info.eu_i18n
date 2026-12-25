@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Żid il-link sħiħ għall-paġna tar-reġistrazzjoni, li jibda b'https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Żid l-isem tal-grupp tiegħek.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Il-{n} laqgħat kollha",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Kollha {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Kulħadd jista' jissieħeb f'din il-laqgħa, mingħajr stedina.",
+    "value": "Kulħadd jista' jiġi għal din il-laqgħa, mingħajr stedina. Tista' wkoll tirreġistra minn qabel.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Kulħadd jista' jaqra l-messaġġi fil-kanal pubbliku u fil-kanali hashtag bħal #privacy. F'kanal hashtag l-isem hu ċ-ċavetta: min jaf l-isem jaqra, fuq ir-radju tiegħu u hawn. Aħsibha bħal forum pubbliku, jew ittra lill-editur f'gazzetta stampata.",
@@ -8566,10 +8575,9 @@
     "_seeded": "2026-12-24"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Kull żona hawn taħt għandha s-settings tar-radju tagħha. Agħżel tiegħek.",
+    "value": "Kull żona għandha s-settings tar-radju tagħha. Agħżel tiegħek.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Kull assi jitkejjel kontra l-aqwa node fil-grupp tal-pari, allura 100% huwa dak in-node. L-assi tat-traffiku juri wkoll is-sehem nej mit-total għall-kodiċi tal-ajruport tiegħu, li huwa n-numru iżgħar.",
@@ -12585,6 +12593,11 @@
     "value": "Kif intbagħtu l-frames FUOTA",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Kif MeshCore jikkripta l-messaġġi privati, il-kanali u l-logins tar-repeaters, għal nies li jibnu għodod: it-tqassim tal-pakkett, iċ-ċwievet u eżempji f'Python. Miktub f'Jannar 2026 għall-firmware ta' dak iż-żmien, għalhekk iċċekkja d-dettalji mal-kodiċi sors attwali.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Kif jaħdem il-link tal-kalendarju ta' grupp",
@@ -30436,6 +30449,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Sign up first": {
+    "value": "Irreġistra l-ewwel",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Paġna tar-reġistrazzjoni, jekk trid tirreġistra l-ewwel",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35492,10 +35515,9 @@
     "_seeded": "2026-12-24"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Biex tibda, għandek bżonn companion biss (l-isem li MeshCore jagħti lir-rwol tar-radju fit-tarf li jirċievi). Issib wieħed minn 15-il euro, u wieħed tajjeb normalment jiswa madwar 40. M'hemmx spejjeż kontinwi bħal abbonament, u m'għandekx bżonn tirreġistra.",
+    "value": "Biex tibda, biżżejjed companion: ir-radju żgħir li bih tibgħat il-messaġġi tiegħek. Issib wieħed minn 15-il ewro, u wieħed tajjeb jiswa bejn 25 u 60. M'hemmx spejjeż kontinwi bħal abbonament, u m'għandekx għalfejn tirreġistra.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Biex node bħal dan jinstema', ibgħat l-advert tiegħu bħala flood, jew poġġi repeater fil-firxa tiegħu. Il-Placement Advisor jissuġġerixxi siti.",
@@ -38703,10 +38725,9 @@
     "_seeded": "2026-12-24"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Iħassar is-sistema tal-fajls tan-node, inklużi s-settings u l-identità tiegħu, mis-serjali biss. Użah għal factory reset, għax ma tistax treġġgħu lura.",
+    "value": "Iħassar il-ħażna tan-node, inklużi s-settings u l-identità. Jaħdem biss permezz tal-USB. Użah għal factory reset, għax ma jistax jitreġġa' lura.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Wire + mitgħallma",
@@ -42454,10 +42475,9 @@
     "_seeded": "2026-12-24"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu jispjega MeshCore għall-Ewropa, f'33 lingwa: is-settings, il-gwidi u l-għodod li jaqsmu l-meshes lokali. Voluntiera jżommu s-sit għaddej, u l-għajnuna hija milqugħa.",
+    "value": "meshcore-info.eu jispjega MeshCore għall-Ewropa, f'34 lingwa: is-settings, il-gwidi u l-għodod li jaqsmu bejniethom il-meshes lokali. Voluntiera jżommu s-sit għaddej u kull għajnuna hija milqugħa.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu huwa f'34 lingwa. Aqra l-lingwa tiegħek; m'għandekx bżonn tipprogramma.",
@@ -42818,6 +42838,11 @@
     "value": "nodes li nstemgħu direttament",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "nodes li nstemgħu fl-aħħar 7 ijiem",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "nodes li nstemgħu kull siegħa",
@@ -48958,6 +48983,11 @@
     "value": "{n} postijiet f'dan il-perjodu",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} planned": {
+    "value": "{n} li ġejjin",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} ippubblikati",
