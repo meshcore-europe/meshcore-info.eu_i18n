@@ -361,7 +361,9 @@
   "A map of where this message was heard, with its text and the sender's name. Everyone on the channel can read both.": "Een kaart van waar dit bericht is gehoord, met de tekst en de naam van de afzender. Iedereen op het kanaal kan beide lezen.",
   "A map of where this packet was heard, with its kind and who sent it.": "Een kaart van waar dit pakket is gehoord, met het soort pakket en de afzender.",
   "A mapper app asks for a one-time code, signs its readings with the radio's key (Ed25519) and sends them. The code is valid for 5 minutes and works once, so nobody measures in someone else's name.": "Een mapper-app vraagt een eenmalige code op, ondertekent de metingen met de sleutel van de radio (Ed25519) en stuurt ze op. De code is 5 minuten geldig en werkt één keer, zodat niemand namens een ander meet.",
+  "A mapper got a direct answer on {n} days, more than 100 km away": "Een mapper kreeg op {n} dagen rechtstreeks antwoord, meer dan 100 km verderop",
   "A mapper heard it directly": "Een mapper hoorde hem rechtstreeks",
+  "A mapper heard it directly, far from this position": "Een mapper hoorde hem rechtstreeks, ver van deze positie",
   "A message board for your area": {
     "value": "Een prikbord voor je omgeving",
     "_ai": true,
@@ -16625,6 +16627,7 @@
   "{kind} · opens at {site} · link works until {date}": "{kind} · opent op {site} · link werkt tot {date}",
   "{km} km": "{km} km",
   "{km} km away": "{km} km verderop",
+  "{km} km away, on {n} days": "{km} km verderop, op {n} dagen",
   "{km} km away, {n} neighbours, last {days} days": "{km} km verderop, {n} buren, laatste {days} dagen",
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": "{km} km van waar {n} buren hem horen. Pas de positie aan in de instellingen van de node; de volgende advert neemt de nieuwe mee.",
   "{km} km from where {n} neighbours hear it. The dashed area shows where they place it, within about {area} km.": "{km} km van waar {n} buren hem horen. Het gestippelde gebied laat zien waar zij hem plaatsen, binnen ongeveer {area} km.",

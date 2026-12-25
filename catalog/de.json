@@ -361,7 +361,9 @@
   "A map of where this message was heard, with its text and the sender's name. Everyone on the channel can read both.": "Eine Karte, wo diese Nachricht gehört wurde, mit ihrem Text und dem Namen des Absenders. Alle im Kanal können beides lesen.",
   "A map of where this packet was heard, with its kind and who sent it.": "Eine Karte, wo dieses Paket gehört wurde, mit seiner Art und dem Absender.",
   "A mapper app asks for a one-time code, signs its readings with the radio's key (Ed25519) and sends them. The code is valid for 5 minutes and works once, so nobody measures in someone else's name.": "Eine Mapper-App holt sich einen Einmalcode, signiert ihre Messungen mit dem Schlüssel des Funkgeräts (Ed25519) und schickt sie. Der Code gilt 5 Minuten und funktioniert einmal, damit niemand im Namen eines anderen misst.",
+  "A mapper got a direct answer on {n} days, more than 100 km away": "Ein Mapper bekam an {n} Tagen direkt Antwort, mehr als 100 km entfernt",
   "A mapper heard it directly": "Ein Mapper hat ihn direkt gehört",
+  "A mapper heard it directly, far from this position": "Ein Mapper hörte ihn direkt, weit von dieser Position",
   "A message board for your area": {
     "value": "Ein Schwarzes Brett für deine Gegend",
     "_ai": true,
@@ -16621,6 +16623,7 @@
   "{kind} · opens at {site} · link works until {date}": "{kind} · öffnet unter {site} · Link gilt bis {date}",
   "{km} km": "{km} km",
   "{km} km away": "{km} km entfernt",
+  "{km} km away, on {n} days": "{km} km entfernt, an {n} Tagen",
   "{km} km away, {n} neighbours, last {days} days": "{km} km entfernt, {n} Nachbarn, letzte {days} Tage",
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": "{km} km von dort, wo {n} Nachbarn den Node hören. Korrigiere die Position in den Einstellungen des Nodes; sein nächster Advert bringt die neue mit.",
   "{km} km from where {n} neighbours hear it. The dashed area shows where they place it, within about {area} km.": "{km} km von dort, wo {n} Nachbarn den Node hören. Der gestrichelte Bereich zeigt, wo sie ihn einordnen, auf etwa {area} km genau.",
