@@ -273,7 +273,7 @@
     "_seeded": "2026-10-26"
   },
   "A board, the app and the settings for your country. You are on the mesh within an hour.": {
-    "value": "Een board, de app en de instellingen voor je land. De meeste mensen zitten binnen een uur op het mesh.",
+    "value": "Een board, de app en de instellingen voor je land. Je zit binnen een uur op de mesh.",
     "_ai": true,
     "_seeded": "2026-10-27"
   },
@@ -755,7 +755,7 @@
     "_seeded": "2026-12-12"
   },
   "Add the regions your repeater serves: HanseMesh, Hamburg and northern Germany. Leave out de, because the repeaters in Hamburg block it.": {
-    "value": "Voeg de regio's toe die je repeater bedient: HanseMesh, Hamburg en Noord-Duitsland. Laat de weg, want de repeaters in Hamburg blokkeren die.",
+    "value": "Voeg de regio's toe die je repeater bedient: HanseMesh, Hamburg en Noord-Duitsland. Laat de regio de weg, want de repeaters in Hamburg blokkeren die.",
     "_ai": true,
     "_seeded": "2026-12-12"
   },
@@ -1157,7 +1157,7 @@
   "Answers": "Antwoorden",
   "Antenna at {a} points": "Antenne bij {a} wijst",
   "Antenna guide": {
-    "value": "Antennehandleiding",
+    "value": "Antennegids",
     "_ai": true,
     "_seeded": "2026-10-26"
   },
@@ -1495,7 +1495,7 @@
   },
   "Board places": "Plekken per bord",
   "Board with GPS and a solar connector. It transmits up to 28 dBm, above the European limit with most antennas: the repeater guide shows how to stay within it.": {
-    "value": "Board met GPS en een aansluiting voor een zonnepaneel. Het zendt tot 28 dBm, boven de Europese limiet met de meeste antennes: de repeaterhandleiding laat zien hoe je eronder blijft.",
+    "value": "Board met GPS en een aansluiting voor een zonnepaneel. Het zendt tot 28 dBm, boven de Europese limiet met de meeste antennes: de repeatergids laat zien hoe je eronder blijft.",
     "_ai": true,
     "_seeded": "2026-10-26"
   },
@@ -8360,7 +8360,7 @@
   "Open {region} in": "Open {region} in",
   "Open {url}.": "Open {url}.",
   "Open-source board with battery and solar inputs. It transmits up to 30 dBm, above the European limit: the repeater guide shows how to stay within it.": {
-    "value": "Open-source board met aansluitingen voor accu en zonnepaneel. Het zendt tot 30 dBm, boven de Europese limiet: de repeaterhandleiding laat zien hoe je eronder blijft.",
+    "value": "Open-source board met aansluitingen voor accu en zonnepaneel. Het zendt tot 30 dBm, boven de Europese limiet: de repeatergids laat zien hoe je eronder blijft.",
     "_ai": true,
     "_seeded": "2026-10-26"
   },
@@ -9759,7 +9759,7 @@
     "_seeded": "2026-10-26"
   },
   "Repeater guide\u0004guides_card_repeater_title": {
-    "value": "Repeaterhandleiding",
+    "value": "Repeatergids",
     "_ai": true,
     "_seeded": "2026-10-26"
   },
@@ -12251,7 +12251,7 @@
   "The hash of the repeater the sender really uses, 2 or 3 bytes in hex, such as c337. Matches a message whose path starts with hops that do not fit the network and then begins at that repeater. The analyser reads this about a minute after a message arrives, for the last 7 days.": "De hash van de repeater die de afzender echt gebruikt, 2 of 3 bytes in hex, zoals c337. Vangt een bericht waarvan het pad begint met hops die niet in het netwerk passen en daarna bij die repeater begint. De analyzer leest dit ongeveer een minuut nadat een bericht binnenkomt, voor de laatste 7 dagen.",
   "The hash usage matrix counts repeaters only, since path hops resolve against relaying nodes. In the 1-byte view every repeater sits under its first byte, including those configured for 2 or 3 bytes, because a 1-byte hop collides on that byte whatever the repeater uses. The 2- and 3-byte views only hold repeaters configured that wide.": "De hash-gebruiksmatrix telt alleen repeaters, omdat pad-hops naar doorsturende nodes verwijzen. In de 1-byte weergave staat elke repeater onder zijn eerste byte, ook die voor 2 of 3 bytes zijn ingesteld, want een 1-byte hop botst op die byte wat de repeater ook gebruikt. De 2- en 3-byte weergaven bevatten alleen repeaters die zo breed zijn ingesteld.",
   "The high-power version transmits up to 28 dBm, above the European limit with most antennas: the repeater guide shows how to stay within it. The basic version costs under 25 euros, the high-power version more. The R8 version has more memory and needs its own firmware build.": {
-    "value": "De high-power versie zendt tot 28 dBm, boven de Europese limiet met de meeste antennes: de repeaterhandleiding laat zien hoe je eronder blijft. De basisversie kost minder dan 25 euro, de high-power versie meer. De R8-versie heeft meer geheugen en heeft een eigen firmwarebuild nodig.",
+    "value": "De high-power versie zendt tot 28 dBm, boven de Europese limiet met de meeste antennes: de repeatergids laat zien hoe je eronder blijft. De basisversie kost minder dan 25 euro, de high-power versie meer. De R8-versie heeft meer geheugen en heeft een eigen firmwarebuild nodig.",
     "_ai": true,
     "_seeded": "2026-10-26"
   },
@@ -13182,12 +13182,12 @@
     "_seeded": "2026-10-26"
   },
   "Transmits up to 30 dBm, above the European limit: the repeater guide shows how to stay within it. Each version runs either on a battery or on 5 V, check the label.": {
-    "value": "Zendt tot 30 dBm, boven de Europese limiet: de repeaterhandleiding laat zien hoe je eronder blijft. Elke versie werkt óf op een accu óf op 5 V, kijk op het label.",
+    "value": "Zendt tot 30 dBm, boven de Europese limiet: de repeatergids laat zien hoe je eronder blijft. Elke versie werkt óf op een accu óf op 5 V, kijk op het label.",
     "_ai": true,
     "_seeded": "2026-10-26"
   },
   "Transmits up to 32 dBm, far above the European limit: the repeater guide shows how to stay within it. Needs a 7.4 V battery, which it does not charge.": {
-    "value": "Zendt tot 32 dBm, ver boven de Europese limiet: de repeaterhandleiding laat zien hoe je eronder blijft. Heeft een accu van 7,4 V nodig, die het niet oplaadt.",
+    "value": "Zendt tot 32 dBm, ver boven de Europese limiet: de repeatergids laat zien hoe je eronder blijft. Heeft een accu van 7,4 V nodig, die het niet oplaadt.",
     "_ai": true,
     "_seeded": "2026-10-26"
   },
@@ -13814,7 +13814,7 @@
     "_seeded": "2026-10-21"
   },
   "Weatherproof metal case with three cells and a 10 W solar panel, made for repeaters. GPS is optional. The 30 dBm version is above the European limit: the repeater guide shows how to stay within it.": {
-    "value": "Weerbestendige metalen behuizing met drie cellen en een zonnepaneel van 10 W, gemaakt voor repeaters. GPS is optioneel. De 30 dBm versie zit boven de Europese limiet: de repeaterhandleiding laat zien hoe je eronder blijft.",
+    "value": "Weerbestendige metalen behuizing met drie cellen en een zonnepaneel van 10 W, gemaakt voor repeaters. GPS is optioneel. De 30 dBm versie zit boven de Europese limiet: de repeatergids laat zien hoe je eronder blijft.",
     "_ai": true,
     "_seeded": "2026-10-26"
   },
@@ -14101,12 +14101,12 @@
   "Where radio noise drowns the mesh": "Waar radioruis de mesh overstemt",
   "Where the load comes from": "Waar de requests vandaan komen",
   "Where the mesh reaches": {
-    "value": "Hoe ver het mesh reikt",
+    "value": "Hoe ver de mesh reikt",
     "_ai": true,
     "_seeded": "2026-10-27"
   },
   "Where the mesh reaches\u0004menu_network_card_title": {
-    "value": "Hoe ver het mesh reikt",
+    "value": "Hoe ver de mesh reikt",
     "_ai": true,
     "_seeded": "2026-10-27"
   },

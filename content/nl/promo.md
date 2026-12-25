@@ -18,7 +18,7 @@ translation:
 ## Posters {#posters}
 
 Twee A4-posters voor een prikbord, een clubhuis of een etalage. Beide
-printen op een printer thuis met weinig inkt, en beide hebben een leeg vak
+print je thuis met weinig inkt, en beide hebben een leeg vak
 voor hoe mensen je lokale groep bereiken.
 
 - [![Een poster met de stad van bovenaf, de naam MeshCore, een QR-code en een leeg vak voor je groep](/media/poster/meshcore-info-poster-a-thumb.webp) Poster met de stad (pdf, A4)](/media/poster/meshcore-info-poster-a-en.pdf)

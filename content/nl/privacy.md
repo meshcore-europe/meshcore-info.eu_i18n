@@ -50,8 +50,8 @@ Wis de sitegegevens in je browser om die taal te verwijderen.
 ## Wat de site aan andere servers vraagt {#requests}
 
 De startpagina en de pagina Netwerk tonen live cijfers van
-[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Diezelfde groep
-vrijwilligers beheert die server. De pagina Kanalen vinden vraagt bij die server de kanalen op van het
+[meshcore-analyzer.eu](https://meshcore-analyzer.eu). Die server is van dezelfde groep
+vrijwilligers. De pagina Kanalen vinden vraagt bij die server de kanalen op van het
 land dat je kiest. Elk verzoek bevat je IP-adres en de naam en versie van je browser
 (de user agent). Op Kanalen vinden bevat het ook het land dat je hebt gekozen. Geen
 andere pagina neemt contact op met een andere server.

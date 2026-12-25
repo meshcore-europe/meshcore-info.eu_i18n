@@ -1,6 +1,6 @@
 ---
 title: Als de stroom dagenlang uitvalt
-lead: MeshCore heeft geen internet en geen netstroom nodig, maar alleen als je het instelt voordat de stroom uitvalt. Wat je nu regelt, en hoe je de mesh gebruikt zolang de stroom weg is.
+lead: MeshCore werkt zonder internet en zonder netstroom, als je het instelt voordat de stroom uitvalt. Wat je nu regelt, en hoe je de mesh gebruikt zolang de stroom weg is.
 description: 'Bereid MeshCore voor op een lange stroomstoring: laad en test je companion, ken het kanaal van je lokale groep, houd je repeater draaiend op een accu of de zon, en zend minder zolang de stroom weg is.'
 # Fixed a translation? Set status: human below, or the next change to the English page can overwrite your fix.
 translation:
@@ -32,7 +32,7 @@ heen, hun accu's en de drukte.
 - **Bewaar je contacten en kanalen.** Voeg de mensen die je wilt bereiken toe
   als contact, en neem deel aan je lokale kanalen. Tijdens de storing is er
   geen website om ze op te zoeken.
-- **Spreek een kanaal af met je huishouden.** Kies één kanaal en een moment om
+- **Spreek thuis een kanaal af.** Kies één kanaal en een moment om
   te kijken, zoals elk heel uur. Schrijf het op papier.
 - **Ken je lokale groep.** Je [lokale groep](/community/) weet welke repeaters
   een accu hebben, en heeft er misschien een kanaal voor. Vraag het nu.
