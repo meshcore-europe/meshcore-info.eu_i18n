@@ -113,7 +113,8 @@ Berichten in een kanaal zijn niet aan één adres gericht, dus ze gaan altijd al
 Niemand bevestigt ze: je ziet niet wie er een ontving, en een node buiten bereik mist
 het voorgoed. Alleen een [room server](#roles) bewaart berichten voor later.
 
-Repeaters onthouden wat ze kort geleden hebben doorgegeven. Komt een kopie via een andere route nog eens binnen, dan gooien ze die weg. Een bericht kan via maximaal 64 repeaters gaan, of 32 als de preset ID's van 2 bytes gebruikt.
+Repeaters onthouden wat ze kort geleden hebben doorgegeven. Komt een kopie via een andere route nog eens binnen, dan gooien ze die weg.
+Een bericht kan via maximaal 64 repeaters gaan, of 32 als de preset ID's van 2 bytes gebruikt.
 
 ## Versleuteling en privacy {#encryption}
 

@@ -55,7 +55,7 @@ nodes staan die je wilt bereiken:
 - **Dipool.** Korter, met minder versterking en een hoge bundel. Hij
   bereikt nodes onder en boven je beter dan een collineaire antenne,
   bijvoorbeeld vanaf een heuvel boven een dal.
-- **Yagi.** Een boom met dwarselementen, gericht op één plek. Hij bereikt
+- **Yagi.** Een draagbuis met dwarselementen, gericht op één plek. Hij bereikt
   één verre repeater en weinig anders. Monteer hem met de elementen
   rechtop, want zijn polarisatie volgt de elementen.
 

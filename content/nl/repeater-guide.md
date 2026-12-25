@@ -108,7 +108,7 @@ in plaats van die van MeshCore.
 
 - **Board.** Kies een zuinig nRF52-board, zoals de
   [Heltec T114](/devices/), RAK WisBlock of de SenseCAP Solar Node. ESP32-boards
-  gebruiken meer stroom (de apparatenpagina markeert ze als High). Daardoor is
+  gebruiken meer stroom (de apparatenpagina geeft die aan met Hoog). Daardoor is
   draaien op zonne-energie lastig.
 - **Antenne.** Gebruik een antenne die gemaakt is voor 868 MHz, en monteer die verticaal. De
   [antennegids](/guides/antenna/) behandelt typen, connectoren, kabel en
@@ -177,7 +177,7 @@ voordat je een paneel koopt:
 - De Heltec MeshSolar heeft een paneel van
   [18 tot 24 V](https://resource.heltec.cn/download/MeshSolar/datasheet/MeshSolar_V1.0.0.pdf) nodig.
 
-Tussen het paneel en de accu hoort een laadregelaar die geschikt is voor een paneel van 12 V.
+Een paneel van 12 V heeft een laadregelaar nodig die daarvoor gemaakt is, tussen het paneel en de accu.
 
 ## Stel hem in {#config}
 
