@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Vastaa voimakkaasti: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Vastaa, vielä heikosti: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Antenni kohteessa {a} osoittaa",
     "_ai": true,
@@ -10719,6 +10729,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Löytyi {km} km:n päästä ilmoitetusta paikasta. Paikka on tallennettu 100 m:n tarkkuudella.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Löytyi. Se on täällä, ei siellä missä se ilmoittaa.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Nelikielinen sveitsiläinen sivusto, jossa on laite-, alue- ja kanavaohjeita sekä yhteisöfoorumi kysymyksille ja pyynnöille.",
     "_ai": true,
@@ -13799,6 +13819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Vastaa",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Se ei vastannut. Se voi olla pois päältä, joten tämä ei kerro sen sijainnista mitään. Emme tallentaneet mitään.",
     "_ai": true,
@@ -14528,6 +14553,16 @@
     "value": "Viimeisin testi: {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Viimeksi {v} dBm. Olet tulossa lähemmäs.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Viimeksi {v} dBm. Olet menossa kauemmas.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Viimeisin lähetys",
@@ -25724,6 +25759,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Radiot kuulevat sen tällä ± {r} km:n alueella. Itse se ilmoittaa sijainnin {km} km:n päässä. Kun olet täällä Mapper päällä, radiosi kuuntelee, vastaako se.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Kuullut radiot",
     "_ai": true,
@@ -31063,6 +31103,11 @@
     "value": "Järjestetty sen mukaan, mitä kukin tarkkailija ilmoittaa nyt.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Etsitään",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Ääni",
@@ -39259,6 +39304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Olet laitteen {name} alueella. Ei vielä vastausta.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Olet yli 250 m:n päässä ilmoitetusta sijainnista. Sivu kertoo, että sijainti on likimääräinen, ilman etäisyyttä.",
     "_ai": true,
@@ -39895,10 +39945,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Radiosi kysyy silloin tällöin, mitkä toistimet kuulevat sinut. Kun ohitat sellaisen ja sen sijainti on oikein, tallennamme sen. Kun jokin vastaa suoraan, vaikka se ilmoittaa sijainnin yli 100 km:n päässä, lähetämme sen etäisyyden ja solun, jossa olet, saman kuin kuuluvuutta varten.",
+    "value": "Radiosi kysyy silloin tällöin, mitkä toistimet kuulevat sinut. Kun ohitat sellaisen ja sen sijainti on oikein, tallennamme sen. Kun jokin vastaa suoraan, vaikka se ilmoittaa sijainnin yli 100 km:n päässä, lähetämme sen etäisyyden ja solun, jossa olet, saman kuin kuuluvuutta varten. Kun jokin vastaa hyvin voimakkaasti yli 1 km:n päässä ilmoittamastaan paikasta, tallennamme paikan, josta löysit sen, 100 m:n tarkkuudella.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Radiovalintasi piilottaa {n} solmua",
@@ -41584,6 +41633,11 @@
     "value": "kuultu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "kuultu näillä main",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "kuultu aiemmin, ei tällä viikolla",

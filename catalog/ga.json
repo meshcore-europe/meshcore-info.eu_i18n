@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Ag freagairt go láidir: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Ag freagairt, lag fós: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Díríonn an t-aeróg ag {a}",
     "_ai": true,
@@ -10714,6 +10724,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Aimsithe {km} km ón áit a thuairiscíonn sé. Sábháladh an áit, slánaithe go 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Aimsithe. Tá sé anseo, ní san áit a thuairiscíonn sé.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Suíomh Eilvéiseach i gceithre theanga le comhairle faoi ghléasanna, réigiúin agus cainéil agus fóram pobail do cheisteanna agus d'iarratais.",
     "_ai": true,
@@ -13794,6 +13814,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Ag freagairt",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Níor fhreagair sé. B'fhéidir go bhfuil sé múchta, mar sin ní deir sé seo dada faoina shuíomh. Níor shábhálamar aon rud.",
     "_ai": true,
@@ -14523,6 +14548,16 @@
     "value": "Tástáil dheireanach: {time}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "An uair dheireanach {v} dBm. Tá tú ag teacht níos gaire.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "An uair dheireanach {v} dBm. Tá tú ag imeacht uaidh.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Uaslódáil dheireanach",
@@ -25719,6 +25754,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Cloiseann raidiónna é sa limistéar seo de ± {r} km. Tuairiscíonn sé féin suíomh {km} km ar shiúl. Nuair atá tú anseo agus an Mapper ar siúl, éisteann do raidió lena fhreagra.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Raidiónna cloiste",
     "_ai": true,
@@ -31058,6 +31098,11 @@
     "value": "Sórtáilte de réir a dtuairiscíonn gach breathnóir anois.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Á lorg",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Fuaim",
@@ -39254,6 +39299,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Tá tú i limistéar {name}. Gan freagra fós.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Tá tú níos mó ná 250 m ón suíomh tuairiscithe. Déarfaidh an leathanach gur garbh-mheastachán é, gan fad.",
     "_ai": true,
@@ -39890,10 +39940,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Fiafraíonn do raidió ó am go chéile cé na hathsheoltóirí a chloiseann thú. Nuair a théann tú thar cheann agus a shuíomh ceart, sábhálaimid é sin. Nuair a fhreagraíonn ceann go díreach agus suíomh níos mó ná 100 km uait á thuairisciú aige, seolaimid an fad sin agus an chill ina bhfuil tú, an ceann céanna leis an gclúdach.",
+    "value": "Fiafraíonn do raidió ó am go chéile cé na hathsheoltóirí a chloiseann thú. Nuair a théann tú thar cheann agus a shuíomh ceart, sábhálaimid é sin. Nuair a fhreagraíonn ceann go díreach agus suíomh níos mó ná 100 km uait á thuairisciú aige, seolaimid an fad sin agus an chill ina bhfuil tú, an ceann céanna leis an gclúdach. Má fhreagraíonn ceann go han-láidir níos mó ná 1 km ón áit a thuairiscíonn sé, sábhálaimid an áit ar aimsigh tú é, slánaithe go 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Cuireann do rogha raidió {n} nód i bhfolach",
@@ -41579,6 +41628,11 @@
     "value": "cloiste",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "heard around here": {
+    "value": "cloiste thart anseo",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "cloiste roimhe, ní an tseachtain seo",

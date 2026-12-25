@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Erősen válaszol: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Válaszol, még gyengén: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Az antenna {a} helyén erre mutat:",
     "_ai": true,
@@ -10719,6 +10729,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Megvan, {km} km-re attól, ahol jelzi. A helyet elmentettük, 100 m-re kerekítve.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Megvan. Itt áll, nem ott, ahol jelzi.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Négynyelvű svájci oldal eszköz-, régió- és csatornaútmutatóval, valamint közösségi fórummal kérdésekhez és kérésekhez.",
     "_ai": true,
@@ -13799,6 +13819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Válaszol",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Nem válaszolt. Lehet, hogy ki van kapcsolva, így ez semmit sem mond a helyéről. Nem mentettünk semmit.",
     "_ai": true,
@@ -14528,6 +14553,16 @@
     "value": "Utolsó teszt: {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Legutóbb {v} dBm. Közeledsz.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Legutóbb {v} dBm. Távolodsz.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Utolsó feltöltés",
@@ -25724,6 +25759,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "A rádiók ebben a ± {r} km-es körzetben hallják. Ő maga {km} km-rel arrébb jelez helyet. Ha itt vagy bekapcsolt Mapperrel, a rádiód figyeli, válaszol-e.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Hallott rádiók",
     "_ai": true,
@@ -31063,6 +31103,11 @@
     "value": "Aszerint rendezve, amit az egyes megfigyelők most jelentenek.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Keresett",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Hang",
@@ -39259,6 +39304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "{name} körzetében vagy. Még nincs válasz.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Több mint 250 m-re vagy a jelentett pozíciótól. Az oldal azt fogja írni, hogy hozzávetőleges, távolság nélkül.",
     "_ai": true,
@@ -39895,10 +39945,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "A rádiód időnként megkérdezi, mely átjátszók hallanak téged. Ha elhaladsz egy mellett, és a helye pontos, azt elmentjük. Ha egy közvetlenül válaszol, miközben több mint 100 km-re lévő helyet jelent, ezt a távolságot és azt a cellát küldjük el, amelyben vagy, ugyanazt, mint a lefedettséghez.",
+    "value": "A rádiód időnként megkérdezi, mely átjátszók hallanak téged. Ha elhaladsz egy mellett, és a helye pontos, azt elmentjük. Ha egy közvetlenül válaszol, miközben több mint 100 km-re lévő helyet jelent, ezt a távolságot és azt a cellát küldjük el, amelyben vagy, ugyanazt, mint a lefedettséghez. Ha valamelyik nagyon erősen válaszol több mint 1 km-re attól, ahol jelzi, elmentjük, hol találtad meg, 100 m-re kerekítve.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "A rádióválasztásod {n} csomópontot rejt el",
@@ -41584,6 +41633,11 @@
     "value": "hallott",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "itt a környéken hallották",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "korábban hallott, ezen a héten nem",

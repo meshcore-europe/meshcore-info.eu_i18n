@@ -3299,6 +3299,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "يجيب بقوة: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "يجيب، ما زال ضعيفًا: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "الهوائي في {a} يتّجه إلى",
     "_ai": true,
@@ -10749,6 +10759,16 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "وُجد على بعد {km} كم من حيث يبلّغ. حُفظ المكان، مقرّبًا إلى 100 م.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "وُجد. هو هنا، لا حيث يبلّغ.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "موقع سويسري بأربع لغات، فيه إرشادات عن الأجهزة والمناطق والقنوات ومنتدى للأسئلة والطلبات.",
     "_ai": true,
@@ -13834,6 +13854,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "يجيب",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "لم يردّ. ربما يكون مطفأ، لذا لا يقول هذا شيئًا عن موقعه. لم نحفظ شيئًا.",
     "_ai": true,
@@ -14573,6 +14598,16 @@
     "value": "آخر اختبار: {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "المرة السابقة {v} dBm. أنت تقترب.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "المرة السابقة {v} dBm. أنت تبتعد.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "آخر رفع",
@@ -25784,6 +25819,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "تسمعه أجهزة الراديو في هذه المنطقة بقطر ± {r} كم. هو يبلّغ عن موقع يبعد {km} كم. عندما تكون هنا و Mapper يعمل، يستمع جهازك إلى جوابه.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "راديوهات مسموعة",
     "_ai": true,
@@ -31143,6 +31183,11 @@
     "value": "مرتّبة حسب ما يبلغ عنه كل مراقب الآن.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "مطلوب",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "الصوت",
@@ -39349,6 +39394,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "أنت في منطقة {name}. لا جواب بعد.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "أنت على بعد أكثر من 250 م من الموقع المبلَّغ عنه. ستذكر الصفحة أنه تقريبي، دون مسافة.",
     "_ai": true,
@@ -39985,10 +40035,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "يسأل راديوك من حين إلى آخر أي المكرّرات تسمعك. عندما تمر بأحدها ويكون موقعه صحيحًا، نحفظ ذلك. عندما يجيب أحدها مباشرة وهو يبلّغ عن موقع يبعد أكثر من 100 كم، نرسل تلك المسافة والخلية التي أنت فيها، وهي نفسها المستخدمة للتغطية.",
+    "value": "يسأل راديوك من حين إلى آخر أي المكرّرات تسمعك. عندما تمر بأحدها ويكون موقعه صحيحًا، نحفظ ذلك. عندما يجيب أحدها مباشرة وهو يبلّغ عن موقع يبعد أكثر من 100 كم، نرسل تلك المسافة والخلية التي أنت فيها، وهي نفسها المستخدمة للتغطية. وإذا أجاب أحدها بقوة شديدة على بعد أكثر من 1 كم من حيث يبلّغ، نحفظ المكان الذي وجدته فيه، مقرّبًا إلى 100 م.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "اختيارك للراديو يخفي {n} من العقد",
@@ -41674,6 +41723,11 @@
     "value": "مسموعة",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "سُمع في هذه الأنحاء",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "سُمعت سابقًا، لا هذا الأسبوع",

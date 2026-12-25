@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Svarer kraftigt: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Svarer, stadig svagt: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Antennen ved {a} peger",
     "_ai": true,
@@ -10719,6 +10729,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Fundet {km} km fra hvor den melder. Stedet er gemt, afrundet til 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Fundet. Den står her, ikke hvor den melder.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Firesproget schweizisk side med vejledning om enheder, regioner og kanaler og et forum til spørgsmål og ønsker.",
     "_ai": true,
@@ -13799,6 +13819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Svarer",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Den svarede ikke. Den kan være slukket, så det siger intet om dens position. Vi gemte intet.",
     "_ai": true,
@@ -14528,6 +14553,16 @@
     "value": "Seneste test: {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Sidste gang {v} dBm. Du kommer tættere på.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Sidste gang {v} dBm. Du bevæger dig væk.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Seneste upload",
@@ -25724,6 +25759,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Radioer hører den i dette område på ± {r} km. Selv melder den en position {km} km væk. Når du er her med Mapper tændt, lytter din radio efter dens svar.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Radioer hørt",
     "_ai": true,
@@ -31063,6 +31103,11 @@
     "value": "Sorteret efter det, hver observer rapporterer nu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Eftersøgt",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Lyd",
@@ -39259,6 +39304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Du er i området for {name}. Intet svar endnu.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Du er mere end 250 m fra den meldte position. Siden vil vise, at den er omtrentlig, uden en afstand.",
     "_ai": true,
@@ -39895,10 +39945,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Din radio spørger en gang imellem, hvilke repeatere der hører dig. Når du passerer en, og dens position passer, gemmer vi det. Når en svarer direkte, mens den melder en position mere end 100 km væk, sender vi den afstand og den celle, du er i, den samme som til dækningen.",
+    "value": "Din radio spørger en gang imellem, hvilke repeatere der hører dig. Når du passerer en, og dens position passer, gemmer vi det. Når en svarer direkte, mens den melder en position mere end 100 km væk, sender vi den afstand og den celle, du er i, den samme som til dækningen. Svarer en meget kraftigt mere end 1 km fra hvor den melder, gemmer vi, hvor du fandt den, afrundet til 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Dit radiovalg skjuler {n} noder",
@@ -41584,6 +41633,11 @@
     "value": "hørt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "hørt her omkring",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "hørt før, ikke denne uge",

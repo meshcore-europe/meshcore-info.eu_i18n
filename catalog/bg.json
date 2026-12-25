@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Отговаря силно: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Отговаря, още слабо: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Антената при {a} сочи",
     "_ai": true,
@@ -10719,6 +10729,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Намерен на {km} km от мястото, което съобщава. Мястото е запазено, закръглено до 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Намерен. Стои тук, не където съобщава.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Швейцарски сайт на четири езика с насоки за устройства, региони и канали и общностен форум за въпроси и заявки.",
     "_ai": true,
@@ -13799,6 +13819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Отговаря",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Не отговори. Може да е изключен, така че това не казва нищо за мястото му. Не сме запазили нищо.",
     "_ai": true,
@@ -14528,6 +14553,16 @@
     "value": "Последен тест: {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Миналия път {v} dBm. Приближаваш се.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Миналия път {v} dBm. Отдалечаваш се.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Последно качване",
@@ -25724,6 +25759,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Радиата го чуват в тази област от ± {r} km. Той съобщава място на {km} km оттук. Когато си тук с включен Mapper, радиото ти слуша дали отговаря.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Чути радиа",
     "_ai": true,
@@ -31063,6 +31103,11 @@
     "value": "Подредено по това, което всеки наблюдател отчита сега.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Търси се",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Звук",
@@ -39259,6 +39304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "В областта на {name} си. Още няма отговор.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Намираш се на повече от 250 m от съобщената позиция. Страницата ще посочи, че тя е приблизителна, без разстояние.",
     "_ai": true,
@@ -39895,10 +39945,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "От време на време радиото ти пита кои ретранслатори те чуват. Когато минеш покрай някой и мястото му е вярно, запазваме това. Когато някой отговори директно, а съобщава място на повече от 100 км, изпращаме това разстояние и клетката, в която си, същата като за покритието.",
+    "value": "От време на време радиото ти пита кои ретранслатори те чуват. Когато минеш покрай някой и мястото му е вярно, запазваме това. Когато някой отговори директно, а съобщава място на повече от 100 км, изпращаме това разстояние и клетката, в която си, същата като за покритието. Ако някой отговори много силно на повече от 1 km от мястото, което съобщава, запазваме къде си го намерил, закръглено до 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Изборът ти на радио скрива {n} възела",
@@ -41584,6 +41633,11 @@
     "value": "чути",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "чут някъде тук",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "чувани преди, но не тази седмица",

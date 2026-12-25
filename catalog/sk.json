@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Odpovedá silno: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Odpovedá, zatiaľ slabo: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Anténa na {a} mieri",
     "_ai": true,
@@ -10719,6 +10729,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Nájdený {km} km od miesta, ktoré hlási. Miesto je uložené, zaokrúhlené na 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Nájdený. Stojí tu, nie tam, kde hlási.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Švajčiarska stránka v štyroch jazykoch s radami k zariadeniam, regiónom a kanálom a s komunitným fórom na otázky a požiadavky.",
     "_ai": true,
@@ -13799,6 +13819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Odpovedá",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Neodpovedal. Možno je vypnutý, takže to o jeho polohe nič nehovorí. Nič sme neuložili.",
     "_ai": true,
@@ -14528,6 +14553,16 @@
     "value": "Posledný test: {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Minule {v} dBm. Blížiš sa.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Minule {v} dBm. Vzďaľuješ sa.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Posledné nahrávanie",
@@ -25724,6 +25759,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Rádiá ho počujú v tejto oblasti ± {r} km. Sám hlási polohu {km} km odtiaľto. Keď si tu so zapnutým Mapperom, tvoje rádio počúva, či odpovie.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Počuté rádiá",
     "_ai": true,
@@ -31063,6 +31103,11 @@
     "value": "Zoradené podľa toho, čo každý observer hlási teraz.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Hľadá sa",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Zvuk",
@@ -39259,6 +39304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Si v oblasti {name}. Zatiaľ bez odpovede.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Si viac ako 250 m od hlásenej polohy. Stránka uvedie, že je približná, bez vzdialenosti.",
     "_ai": true,
@@ -39895,10 +39945,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Tvoje rádio sa občas pýta, ktoré repeatery ťa počujú. Keď okolo niektorého prejdeš a jeho poloha sedí, uložíme to. Keď niektorý odpovie priamo, hoci hlási polohu ďalej než 100 km, pošleme tú vzdialenosť a bunku, v ktorej si, rovnakú ako pre pokrytie.",
+    "value": "Tvoje rádio sa občas pýta, ktoré repeatery ťa počujú. Keď okolo niektorého prejdeš a jeho poloha sedí, uložíme to. Keď niektorý odpovie priamo, hoci hlási polohu ďalej než 100 km, pošleme tú vzdialenosť a bunku, v ktorej si, rovnakú ako pre pokrytie. Keď niektorý odpovie veľmi silno viac ako 1 km od miesta, ktoré hlási, uložíme, kde si ho našiel, zaokrúhlene na 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Tvoj výber rádia skrýva {n} uzlov",
@@ -41584,6 +41633,11 @@
     "value": "zachytené",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "počutý niekde tu",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "počuté predtým, nie tento týždeň",

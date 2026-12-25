@@ -3294,6 +3294,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Answers loud: {v} dBm": {
+    "value": "Απαντά δυνατά: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Answers, still weak: {v} dBm": {
+    "value": "Απαντά, ακόμα αδύναμα: {v} dBm",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Antenna at {a} points": {
     "value": "Η κεραία στο {a} δείχνει",
     "_ai": true,
@@ -10719,6 +10729,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Found {km} km from where it reports. The place is saved, rounded to 100 m.": {
+    "value": "Βρέθηκε {km} km από εκεί που δηλώνει. Το σημείο αποθηκεύτηκε, στρογγυλεμένο στα 100 m.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Found. It stands here, not where it reports.": {
+    "value": "Βρέθηκε. Είναι εδώ, όχι εκεί που δηλώνει.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Four-language Swiss site with device, region and channel guidance and a community forum for questions and requests.": {
     "value": "Τετράγλωσσος ελβετικός ιστότοπος με οδηγίες για συσκευές, περιοχές και κανάλια, και κοινοτικό φόρουμ για ερωτήσεις και αιτήματα.",
     "_ai": true,
@@ -13799,6 +13819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It answers": {
+    "value": "Απαντά",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It did not answer. It may be switched off, so this says nothing about its position. We saved nothing.": {
     "value": "Δεν απάντησε. Μπορεί να είναι κλειστός, άρα αυτό δεν λέει τίποτα για τη θέση του. Δεν αποθηκεύσαμε τίποτα.",
     "_ai": true,
@@ -14528,6 +14553,16 @@
     "value": "Τελευταία δοκιμή: {time}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last time {v} dBm. You are getting closer.": {
+    "value": "Την προηγούμενη φορά {v} dBm. Πλησιάζεις.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Last time {v} dBm. You are moving away.": {
+    "value": "Την προηγούμενη φορά {v} dBm. Απομακρύνεσαι.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Last upload": {
     "value": "Τελευταία αποστολή",
@@ -25724,6 +25759,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Radios hear it in this area of ± {r} km. It reports a position {km} km away. When you are here with the Mapper on, your radio listens for its answer.": {
+    "value": "Οι ασύρματοι τον ακούν σε αυτή την περιοχή των ± {r} km. Ο ίδιος δηλώνει θέση {km} km μακριά. Όταν είσαι εδώ με το Mapper ανοιχτό, ο ασύρματός σου ακούει αν απαντά.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Radios heard": {
     "value": "Ασύρματοι που ακούστηκαν",
     "_ai": true,
@@ -31063,6 +31103,11 @@
     "value": "Ταξινόμηση με βάση όσα αναφέρει τώρα κάθε παρατηρητής.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sought": {
+    "value": "Αναζητείται",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Sound": {
     "value": "Ήχος",
@@ -39259,6 +39304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are in the area of {name}. No answer yet.": {
+    "value": "Είσαι στην περιοχή του {name}. Καμία απάντηση ακόμα.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Είσαι πάνω από 250 m από την αναφερόμενη θέση. Η σελίδα θα λέει ότι είναι κατά προσέγγιση, χωρίς απόσταση.",
     "_ai": true,
@@ -39895,10 +39945,9 @@
     "_seeded": "2026-12-24"
   },
   "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage. When one answers very loud more than 1 km from where it reports, we save where you found it, rounded to 100 m.": {
-    "value": "Ο πομποδέκτης σου ρωτά πού και πού ποιοι αναμεταδότες σε ακούνε. Όταν περνάς από έναν και η θέση του είναι σωστή, το αποθηκεύουμε. Όταν κάποιος απαντά απευθείας ενώ δηλώνει θέση πάνω από 100 km μακριά, στέλνουμε αυτή την απόσταση και το κελί όπου βρίσκεσαι, το ίδιο με αυτό της κάλυψης.",
+    "value": "Ο πομποδέκτης σου ρωτά πού και πού ποιοι αναμεταδότες σε ακούνε. Όταν περνάς από έναν και η θέση του είναι σωστή, το αποθηκεύουμε. Όταν κάποιος απαντά απευθείας ενώ δηλώνει θέση πάνω από 100 km μακριά, στέλνουμε αυτή την απόσταση και το κελί όπου βρίσκεσαι, το ίδιο με αυτό της κάλυψης. Αν κάποιος απαντήσει πολύ δυνατά πάνω από 1 km από εκεί που δηλώνει, αποθηκεύουμε πού τον βρήκες, στρογγυλεμένο στα 100 m.",
     "_ai": true,
-    "_seeded": "2026-12-25",
-    "_source": "df49f2df"
+    "_seeded": "2026-12-25"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Η επιλογή ραδιοφώνου σου κρύβει {n} κόμβους",
@@ -41584,6 +41633,11 @@
     "value": "ακούστηκαν",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard around here": {
+    "value": "ακούστηκε κάπου εδώ",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "heard before, not this week": {
     "value": "ακούστηκαν παλιότερα, όχι αυτή την εβδομάδα",
