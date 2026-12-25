@@ -13799,6 +13799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "It is heard far from the position it reports.": {
+    "value": "Messze hallják attól a pozíciótól, amelyet jelent.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "A feljebb lépéshez több kétirányú szomszéd kell neki.",
     "_ai": true,
@@ -13853,6 +13858,11 @@
     "value": "A szomszédai úgy hallják, mint az előző hetekben.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "A szomszédai máshol hallják",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "A szomszédai ott hallják, ahol mondja magáról",
@@ -16464,6 +16474,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured position": {
+    "value": "Mért pozíció",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "Mérve {since} óta.",
     "_ai": true,
@@ -17489,6 +17504,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "A legtöbb rádió, amely közvetlenül hallja, több mint 100 km-re van. Ez lehet helyes, például egy hegycsúcson.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "Legutóbbiak",
     "_ai": true,
@@ -17818,6 +17838,16 @@
     "value": "Legközelebbi cél",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Needs a check": {
+    "value": "Ellenőrizni kell",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "Ellenőrizni kell",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "Beavatkozást igényel",
@@ -19184,6 +19214,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer hears it directly": {
+    "value": "Egy megfigyelő sem hallja közvetlenül",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "Itt egy megfigyelő sem felel meg ennek: {q}.",
     "_ai": true,
@@ -19253,6 +19288,11 @@
     "value": "Nincs ilyen nevű megfigyelő, de van:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "1000 km-en belül egy megfigyelő sem hallja",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "Egyetlen 20 km-en belüli megfigyelő sem hallott hashtag-csatornát az elmúlt 7 napban. Egy megfigyelő a közeledben ezen változtatna.",
@@ -24698,6 +24738,11 @@
     "value": "A pozíciójeladók legfeljebb az elmúlt 30 napot mutatják.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position wrong": {
+    "value": "Hibás pozíció",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "Lehetséges egyezés, ellenőrizd",
@@ -31139,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "Mellette állsz? Rögzítsd a helyét a rádióddal",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "Csillagozás",
     "_ai": true,
@@ -35538,6 +35588,11 @@
     "value": "Túl kevés megfigyelő jelentett az első és az utolsó napon is ahhoz, hogy bármit mondjunk: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "Túl kevés rádió hallja közvetlenül ahhoz, hogy meg lehessen határozni a helyét. Ez semmit sem mond arról, hogy a pozíció helyes-e.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "Túl kevés mérés ebben az időszakban.",
@@ -40304,6 +40359,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "{pos} környékén, {km} km-en belül, {n} szomszéd szerint",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "állapot: {date}",
     "_ai": true,
@@ -41193,6 +41253,11 @@
     "value": "továbbítja a kéréseket ({requests} közül {relayed}): nem tudja visszafejteni őket, tehát vagy nem ez a cél, vagy a küldő nincs a hozzáférési listáján",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "found on site, within {n} m": {
+    "value": "a helyszínen megtalálva, {n} m-en belül",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "töredék",
@@ -42109,6 +42174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "elmúlt 3 nap, a legközelebbi megfigyelő {km} km-re van",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "elmúlt 30 nap",
     "_ai": true,
@@ -42193,6 +42263,11 @@
     "value": "utolsó teljes nap",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "elmúlt {days} nap, {need} kell",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "utolsó {range}",
@@ -45654,6 +45729,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "{km} km-en belül, {n} szomszéd szerint",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "régió nélkül",
     "_ai": true,
@@ -46213,6 +46293,11 @@
     "value": "{km} km-re",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "{km} km-re, {n} szomszéd, elmúlt {days} nap",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "{km} km-re attól, ahol {n} szomszéd hallja. Javítsd a pozíciót a csomópont beállításaiban, a következő advertje már az újat viszi.",
@@ -48379,6 +48464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} neighbour hears it directly": {
+    "value": "{n} szomszéd hallja közvetlenül",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "{n} koordináták nélküli szomszéd nem látszik",
     "_ai": true,
@@ -48388,6 +48478,11 @@
     "value": "{n} szomszéd",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "{n} szomszéd hallja közvetlenül",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "{n} koordináták nélküli szomszéd nem látszik",
@@ -48549,6 +48644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "{n} megfigyelő közvetlenül hallja, messziről",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "{n} megfigyelő",
     "_ai": true,
@@ -48568,6 +48668,11 @@
     "value": "Most {n} megfigyelő tölt fel Európa-szerte ugyanabba az adatba. A határt átlépő csomag egy csomag marad.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "{n} megfigyelő közvetlenül hallja, messziről",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "{n} megfigyelő hallotta közvetlenül",

@@ -13830,6 +13830,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "It is heard far from the position it reports.": {
+    "value": "تُسمَع بعيدًا عن الموقع الذي تُبلّغ عنه.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "يحتاج إلى جيران أكثر مرتبطين في الاتجاهين ليصعد.",
     "_ai": true,
@@ -13884,6 +13889,11 @@
     "value": "يسمعها جيرانها كما في الأسابيع السابقة.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "يسمعها جيرانها في مكان آخر",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "يسمعها جيرانها حيث تقول إنها موجودة",
@@ -16515,6 +16525,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured position": {
+    "value": "الموقع المَقيس",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "مُقاس منذ {since}.",
     "_ai": true,
@@ -17540,6 +17555,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "معظم أجهزة الراديو التي تسمعها مباشرة تبعد أكثر من 100 كم. قد يكون ذلك صحيحًا، على قمة جبل مثلًا.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "الأحدث",
     "_ai": true,
@@ -17869,6 +17889,16 @@
     "value": "أقرب هدف",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Needs a check": {
+    "value": "يحتاج إلى تحقق",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "يحتاج إلى تحقق",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "يحتاج إلى إجراء",
@@ -19235,6 +19265,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer hears it directly": {
+    "value": "لا يسمعها أي مراقب مباشرة",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "لا يوجد مراقب هنا يطابق {q}.",
     "_ai": true,
@@ -19304,6 +19339,11 @@
     "value": "لا مراقب بهذا الاسم، لكن يوجد:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "لا يسمعها أي مراقب ضمن 1000 كم",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "لم يسمع أي مراقب ضمن 20 كم قناة وسوم في آخر 7 أيام. مراقب قربك سيغيّر ذلك.",
@@ -24754,6 +24794,11 @@
     "value": "تعرض إشارات الموقع آخر 30 d كحد أقصى.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position wrong": {
+    "value": "الموقع غير صحيح",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "تطابق محتمل، تحقق منه",
@@ -31215,6 +31260,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "هل تقف بجانبها؟ ثبّت مكانها بجهاز الراديو لديك",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "ميّز بنجمة",
     "_ai": true,
@@ -35625,6 +35675,11 @@
     "value": "عدد المراقبين الذين أبلغوا في اليوم الأول والأخير معًا قليل جدًا لاستنتاج شيء: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "أجهزة الراديو التي تسمعها مباشرة أقل من أن تحدد مكانها. هذا لا يقول شيئًا عن صحة الموقع.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "القراءات قليلة جدًا في هذه الفترة.",
@@ -40392,6 +40447,11 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "حول {pos}، ضمن {km} كم، بحسب {n} جيران",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "حتى {date}",
     "_ai": true,
@@ -41281,6 +41341,11 @@
     "value": "يمرّر الطلبات ({relayed} من {requests}): لا يستطيع فك تشفيرها، فإما أنه ليس الهدف وإما أن المرسِل ليس في قائمة الوصول لديه",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "found on site, within {n} m": {
+    "value": "وُجد في الموقع، ضمن {n} م",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "جزء",
@@ -42197,6 +42262,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "آخر 3 أيام، أقرب مراقب يبعد {km} كم",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "آخر 30 يومًا",
     "_ai": true,
@@ -42281,6 +42351,11 @@
     "value": "آخر يوم كامل",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "آخر {days} يوم، يلزم {need}",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "آخر {range}",
@@ -45738,6 +45813,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "ضمن {km} كم، بحسب {n} جيران",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "بلا منطقة",
     "_ai": true,
@@ -46297,6 +46377,11 @@
     "value": "على بُعد {km} كم",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "على بعد {km} كم، {n} جيران، آخر {days} يوم",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "على بعد {km} كم من حيث يسمعها {n} جيران. صحّح الموقع في إعدادات العقدة، وإشعارها التالي يحمل الموقع الجديد.",
@@ -48463,6 +48548,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} neighbour hears it directly": {
+    "value": "يسمعها {n} جار مباشرة",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "{n} جار بلا إحداثيات غير معروض",
     "_ai": true,
@@ -48472,6 +48562,11 @@
     "value": "{n} جيران",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "يسمعها {n} جيران مباشرة",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "{n} جيران بلا إحداثيات غير معروضين",
@@ -48633,6 +48728,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "يسمعها {n} مراقب مباشرة، من بعيد",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "{n} مراقبين",
     "_ai": true,
@@ -48652,6 +48752,11 @@
     "value": "يرفع {n} مراقبين في أنحاء أوروبا إلى البيانات نفسها الآن. الحزمة التي تعبر حدودًا تبقى حزمة واحدة.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "يسمعها {n} مراقبين مباشرة، من بعيد",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "{n} مراقبين سمعوه مباشرة",

@@ -13799,6 +13799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "It is heard far from the position it reports.": {
+    "value": "Je slyšet daleko od polohy, kterou hlásí.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Aby se posunul výš, potřebuje víc sousedů se spojením oběma směry.",
     "_ai": true,
@@ -13853,6 +13858,11 @@
     "value": "Sousedé ho slyší stejně jako v předchozích týdnech.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "Sousedé ho slyší jinde",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "Sousedé ho slyší tam, kde tvrdí, že je",
@@ -16464,6 +16474,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured position": {
+    "value": "Změřená poloha",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "Měřeno od {since}.",
     "_ai": true,
@@ -17489,6 +17504,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "Většina rádií, která ho slyší přímo, stojí víc než 100 km daleko. Může to být správně, třeba na vrcholu hory.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "Nejnovější",
     "_ai": true,
@@ -17818,6 +17838,16 @@
     "value": "Nejbližší cíl",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Needs a check": {
+    "value": "Ke kontrole",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "Ke kontrole",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "Vyžaduje zásah",
@@ -19184,6 +19214,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer hears it directly": {
+    "value": "Žádný observer ho neslyší přímo",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "Žádný observer tady neodpovídá {q}.",
     "_ai": true,
@@ -19253,6 +19288,11 @@
     "value": "Žádný observer s tímto názvem, ale je tu:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "Žádný observer do 1000 km ho neslyší",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "Žádný observer do 20 km nezachytil za posledních 7 dní hashtagový kanál. Observer ve tvém okolí by to změnil.",
@@ -24698,6 +24738,11 @@
     "value": "Polohové beacony ukazují nejvýš posledních 30 d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position wrong": {
+    "value": "Poloha nesedí",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "Možná shoda, zkontroluj ji",
@@ -31139,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "Stojíš vedle něj? Urči jeho místo svým rádiem",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "Označit hvězdičkou",
     "_ai": true,
@@ -35538,6 +35588,11 @@
     "value": "Příliš málo observerů hlásilo první i poslední den, aby šlo něco říct: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "Příliš málo rádií ho slyší přímo na to, aby šlo určit jeho místo. To neříká nic o tom, jestli je poloha správně.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "V tomto období je málo měření.",
@@ -40304,6 +40359,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "kolem {pos}, do {km} km, podle {n} sousedů",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "k {date}",
     "_ai": true,
@@ -41193,6 +41253,11 @@
     "value": "přeposílá požadavky ({relayed} z {requests}): neumí je dešifrovat, takže buď není cíl, nebo odesílatel není v jeho seznamu přístupů",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "found on site, within {n} m": {
+    "value": "nalezeno na místě, do {n} m",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "fragment",
@@ -42109,6 +42174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "poslední 3 dny, nejbližší observer stojí {km} km daleko",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "posledních 30 dní",
     "_ai": true,
@@ -42193,6 +42263,11 @@
     "value": "poslední celý den",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "posledních {days} dní, je potřeba {need}",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "posledních {range}",
@@ -45654,6 +45729,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "do {km} km, podle {n} sousedů",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "bez regionu",
     "_ai": true,
@@ -46213,6 +46293,11 @@
     "value": "{km} km daleko",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "{km} km daleko, {n} sousedů, posledních {days} dní",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "{km} km od místa, kde ho slyší {n} sousedů. Oprav polohu v nastavení uzlu; jeho další advert ponese tu novou.",
@@ -48379,6 +48464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} neighbour hears it directly": {
+    "value": "{n} soused ho slyší přímo",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "{n} soused bez souřadnic není zobrazen",
     "_ai": true,
@@ -48388,6 +48478,11 @@
     "value": "Sousedé: {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "{n} sousedů ho slyší přímo",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "{n} sousedů bez souřadnic není zobrazeno",
@@ -48549,6 +48644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "{n} observer ho slyší přímo, zdaleka",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "Observery: {n}",
     "_ai": true,
@@ -48568,6 +48668,11 @@
     "value": "{n} observerů po celé Evropě teď nahrává do stejných dat. Paket, který překročí hranici, zůstává jedním paketem.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "{n} observerů ho slyší přímo, zdaleka",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "Observery, které ho slyšely přímo: {n}",

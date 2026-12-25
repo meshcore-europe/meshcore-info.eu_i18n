@@ -13786,6 +13786,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "It is heard far from the position it reports.": {
+    "value": "Seda kuuldakse kaugel asukohast, mille see teatab.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Kõrgemale tõusmiseks vajab see rohkem mõlemas suunas ühendatud naabreid.",
     "_ai": true,
@@ -13840,6 +13845,11 @@
     "value": "Naabrid kuulevad seda nagu eelmistel nädalatel.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Its neighbours hear it somewhere else": {
+    "value": "Naabrid kuulevad seda mujal",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Its neighbours hear it where it says it is": {
     "value": "Naabrid kuulevad seda seal, kus see ütleb end olevat",
@@ -16451,6 +16461,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured position": {
+    "value": "Mõõdetud asukoht",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Measured since {since}.": {
     "value": "Mõõdetud alates {since}.",
     "_ai": true,
@@ -17476,6 +17491,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Most radios that hear it directly stand more than 100 km away. That can be right, on a mountain top for instance.": {
+    "value": "Enamik raadioid, mis seda otse kuulevad, asub rohkem kui 100 km kaugusel. See võib õige olla, näiteks mäetipus.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Most recent": {
     "value": "Viimased",
     "_ai": true,
@@ -17805,6 +17825,16 @@
     "value": "Lähim siht",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Needs a check": {
+    "value": "Vajab kontrolli",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Needs a check\u0004nx_pos_v_check": {
+    "value": "Vajab kontrolli",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Needs action": {
     "value": "Vajab tegutsemist",
@@ -19171,6 +19201,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer hears it directly": {
+    "value": "Ükski vaatleja ei kuule seda otse",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No observer here matches {q}.": {
     "value": "Siin ei vasta ükski vaatleja otsingule {q}.",
     "_ai": true,
@@ -19240,6 +19275,11 @@
     "value": "Selle nimega vaatlejat pole, kuid on olemas:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer within 1000 km hears it": {
+    "value": "Ükski vaatleja 1000 km piires ei kuule seda",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "No observer within 20 km heard a hashtag channel in the last 7 days. An observer near you would change that.": {
     "value": "Ükski vaatleja 20 km raadiuses pole viimase 7 päeva jooksul teemaviitega kanalit kuulnud. Sinu lähedal olev vaatleja muudaks seda.",
@@ -24685,6 +24725,11 @@
     "value": "Asukohamajakad näitavad kõige rohkem viimast 30 päeva.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position wrong": {
+    "value": "Asukoht ei klapi",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Possible match, check it": {
     "value": "Võimalik vaste, kontrolli seda",
@@ -31116,6 +31161,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Standing next to it? Fix its place with your radio": {
+    "value": "Seisad selle kõrval? Pane selle koht oma raadioga paika",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Star": {
     "value": "Lisa tärn",
     "_ai": true,
@@ -35516,6 +35566,11 @@
     "value": "Nii esimesel kui viimasel päeval teatas liiga vähe vaatlejaid, et midagi öelda: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Too few radios hear it directly to place it. That says nothing about whether the position is right.": {
+    "value": "Liiga vähe raadioid kuuleb seda otse, et selle kohta määrata. See ei ütle midagi selle kohta, kas asukoht on õige.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Too few readings in this period.": {
     "value": "Selles perioodis on liiga vähe näite.",
@@ -40283,6 +40338,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "around {pos}, within {km} km, by {n} neighbours": {
+    "value": "koha {pos} ümbruses, {km} km piires, {n} naabri järgi",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "as of {date}": {
     "value": "seisuga {date}",
     "_ai": true,
@@ -41172,6 +41232,11 @@
     "value": "edastab päringud ({relayed}/{requests}): ei saa neid dekrüpteerida, seega pole see siht või pole saatja tema juurdepääsuloendis",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "found on site, within {n} m": {
+    "value": "kohapeal leitud, {n} m piires",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "fragment": {
     "value": "fragment",
@@ -42088,6 +42153,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "last 3 days, the nearest observer stands {km} km away": {
+    "value": "viimased 3 päeva, lähim vaatleja asub {km} km kaugusel",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "last 30 days": {
     "value": "viimased 30 päeva",
     "_ai": true,
@@ -42172,6 +42242,11 @@
     "value": "viimane täispäev",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "last {days} days, it takes {need}": {
+    "value": "viimased {days} päeva, vaja on {need}",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "last {range}": {
     "value": "viimased {range}",
@@ -45629,6 +45704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "within {km} km, by {n} neighbours": {
+    "value": "{km} km piires, {n} naabri järgi",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "without a region": {
     "value": "ilma piirkonnata",
     "_ai": true,
@@ -46188,6 +46268,11 @@
     "value": "{km} km kaugusel",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{km} km away, {n} neighbours, last {days} days": {
+    "value": "{km} km kaugusel, {n} naabrit, viimased {days} päeva",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{km} km from where {n} neighbours hear it. Correct the position in the node's settings; its next advert carries the new one.": {
     "value": "{km} km kaugusel kohast, kus {n} naabrit seda kuulevad. Paranda asukoht sõlme seadetes; selle järgmine kuulutus kannab uut asukohta.",
@@ -48354,6 +48439,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} neighbour hears it directly": {
+    "value": "{n} naaber kuuleb seda otse",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} neighbour without coordinates not shown": {
     "value": "{n} koordinaatideta naaber pole näidatud",
     "_ai": true,
@@ -48363,6 +48453,11 @@
     "value": "{n} naabrit",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} neighbours hear it directly": {
+    "value": "{n} naabrit kuuleb seda otse",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} neighbours without coordinates not shown": {
     "value": "{n} koordinaatideta naabrit pole näidatud",
@@ -48524,6 +48619,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} observer hears it directly, from far": {
+    "value": "{n} vaatleja kuuleb seda otse, kaugelt",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} observers": {
     "value": "{n} vaatlejat",
     "_ai": true,
@@ -48543,6 +48643,11 @@
     "value": "Praegu laadivad {n} vaatlejat üle Euroopa üles samadesse andmetesse. Piiri ületav pakett jääb üheks paketiks.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} observers hear it directly, from far": {
+    "value": "{n} vaatlejat kuuleb seda otse, kaugelt",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} observers heard it directly": {
     "value": "{n} vaatlejat kuulsid seda otse",
