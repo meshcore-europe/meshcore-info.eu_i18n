@@ -39849,10 +39849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance, not where you are.": {
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage.": {
     "value": "Ir-radju tiegħek kultant jistaqsi liema repeaters jisimgħuk. Meta tgħaddi minn ħdejn wieħed u l-post tiegħu jkun korrett, nissalvaw dan. Meta wieħed iwieġeb direttament waqt li jirrapporta post aktar minn 100 km 'il bogħod, nibagħtu dik id-distanza, mhux fejn qiegħed.",
     "_ai": true,
-    "_seeded": "2026-12-25"
+    "_seeded": "2026-12-25",
+    "_source": "9aff26f8"
   },
   "Your radio choice hides {n} nodes": {
     "value": "L-għażla tar-radju tiegħek taħbi {n} nodes",

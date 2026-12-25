@@ -39849,10 +39849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance, not where you are.": {
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage.": {
     "value": "Däi Radio freet heiansdo, wéi eng Repeateren dech héieren. Wann s du laanscht ee kënns a seng Positioun stëmmt, späichere mir dat. Wann een direkt äntwert, obwuel hien eng Positioun méi wéi 100 km ewech mellt, schécke mir dës Distanz, net wou s du bass.",
     "_ai": true,
-    "_seeded": "2026-12-25"
+    "_seeded": "2026-12-25",
+    "_source": "9aff26f8"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Deng Radio-Auswiel verstoppt {n} Noden",

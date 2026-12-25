@@ -39849,10 +39849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance, not where you are.": {
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage.": {
     "value": "A túa radio pregunta de cando en vez que repetidores te escoitan. Cando pasas xunto a un e a súa posición é correcta, gardámolo. Cando un responde directamente aínda que indica unha posición a máis de 100 km, enviamos esa distancia, non onde estás.",
     "_ai": true,
-    "_seeded": "2026-12-25"
+    "_seeded": "2026-12-25",
+    "_source": "9aff26f8"
   },
   "Your radio choice hides {n} nodes": {
     "value": "A túa escolla de radio agocha {n} nodos",

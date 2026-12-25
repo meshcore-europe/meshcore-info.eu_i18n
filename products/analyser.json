@@ -12575,7 +12575,7 @@
   "nx_mapper_prog_wait": "Asked. Waiting for the answer.",
   "nx_mapper_prog_weak": "It answered at {v}. That is too weak, so your radio asks once more.",
   "nx_mapper_auto": "Check repeaters on the way",
-  "nx_mapper_auto_d": "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance, not where you are.",
+  "nx_mapper_auto_d": "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance and the cell you are in, the same one as for coverage.",
   "nx_mapper_sound_ambient": "With music",
   "nx_mapper_sound_mood": "Mood",
   "nx_mapper_sound_f": "The sound did not load. Tap the button to try again.",
