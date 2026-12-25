@@ -1949,6 +1949,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Add meg a jelentkezési oldal teljes linkjét, amely így kezdődik: https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Add meg a csoportod nevét.",
     "_ai": true,
@@ -2824,6 +2829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Mind a(z) {n} találkozó",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Mind a(z) {n} →",
     "_ai": true,
@@ -3345,10 +3355,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Bárki csatlakozhat ehhez a találkozóhoz, meghívó nélkül.",
+    "value": "Erre a találkozóra bárki eljöhet, meghívó nélkül. Nyugodtan jelentkezhetsz előre.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "A nyilvános csatornán és a hashtag csatornákon, például a #privacy csatornán, bárki olvashatja az üzeneteket. Hashtag csatornán a név a kulcs: aki ismeri a nevet, olvassa, a saját rádióján és itt is. Gondolj rá úgy, mint egy nyilvános fórumra vagy egy olvasói levélre egy nyomtatott újságban.",
@@ -8561,10 +8570,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Az alábbi területek mindegyikének saját rádióbeállításai vannak. Válaszd ki a sajátodat.",
+    "value": "Minden környéknek megvannak a saját rádióbeállításai. Válaszd ki a tiédet.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Minden tengelyt a társcsoport legerősebb csomópontjához mérünk, így 100% az a csomópont. A forgalmi tengely a reptérkódja teljes forgalmából vett nyers arányt is megadja, ez a kisebb szám.",
@@ -12580,6 +12588,11 @@
     "value": "Hogyan küldték a FUOTA kereteket",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Hogyan titkosítja a MeshCore a privát üzeneteket, a csatornákat és az átjátszókra való bejelentkezést, eszközfejlesztőknek: a csomag felépítése, a kulcsok és Python-példák. 2026 januárjában készült az akkori firmware-hez, ezért a részleteket ellenőrizd az aktuális forráskódban.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Hogyan működik egy csoport naptárlinkje",
@@ -30366,6 +30379,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Előbb jelentkezz",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Jelentkezési oldal, ha előbb jelentkezni kell",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35412,10 +35435,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Az induláshoz csak egy companion kell (a MeshCore így nevezi a fogadó oldali rádió szerepét). 15 eurótól kapsz ilyet, egy jó általában kb. 40 euróba kerül. Nincsenek folyamatos költségek, például előfizetés, és regisztrálnod sem kell.",
+    "value": "A kezdéshez elég egy companion: a kis rádió, amellyel az üzeneteidet küldöd. Már 15 eurótól kapható, egy jó pedig 25–60 euróba kerül. Nincsenek rendszeres költségek, például előfizetés, és nem kell regisztrálnod.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Hogy egy ilyen csomópontot halljanak, küldd az advertjét floodként, vagy tegyél átjátszót a hatótávolságán belülre. A Placement Advisor helyszíneket javasol.",
@@ -38618,10 +38640,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Törli a csomópont fájlrendszerét, a beállításaival és identitásával együtt, csak soros kapcsolaton. Gyári visszaállításra használd, mert nem vonható vissza.",
+    "value": "Törli a csomópont tárhelyét, a beállításokkal és az identitással együtt. Csak USB-n működik. Gyári visszaállításhoz használd, mert nem vonható vissza.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Vezetékes + tanult",
@@ -42349,10 +42370,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "A meshcore-info.eu 33 nyelven mutatja be a MeshCore-t Európának: a helyi mesh hálózatok közös beállításait, útmutatóit és eszközeit. Önkéntesek tartják fenn az oldalt, és minden segítséget szívesen fogadnak.",
+    "value": "A meshcore-info.eu Európának magyarázza el a MeshCore-t, 34 nyelven: a beállításokat, az útmutatókat és az eszközöket, amelyeket a helyi meshek megosztanak. Az oldalt önkéntesek tartják fenn, és minden segítség jól jön.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "A meshcore-info.eu 34 nyelven érhető el. Olvasd át a saját nyelvedet; programoznod nem kell.",
@@ -42713,6 +42733,11 @@
     "value": "közvetlenül hallott csomópontok",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "hallott csomópont az elmúlt 7 napban",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "óránként hallott csomópontok",
@@ -48818,6 +48843,11 @@
     "value": "{n} hely ebben az időszakban",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} tervezett",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} közzétéve",

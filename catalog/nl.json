@@ -725,6 +725,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Vul de volledige link naar de aanmeldpagina in, beginnend met https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the login": "Login toevoegen",
   "Add the name of your group.": {
     "value": "Vul de naam van je groep in.",
@@ -1041,6 +1046,11 @@
   "All {n} hops resolved": "Alle {n} hops herleid",
   "All {n} links between repeaters in {place}, {when}.": "Alle {n} verbindingen tussen repeaters in {place}, {when}.",
   "All {n} links of {name}, {when}.": "Alle {n} verbindingen van {name}, {when}.",
+  "All {n} meetings": {
+    "value": "Alle {n} bijeenkomsten",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} sites follow this.": "Alle {n} sites volgen dit.",
   "All {n} →": "Alle {n} →",
   "Allow again": "Weer toestaan",
@@ -1185,10 +1195,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Iedereen kan aan deze bijeenkomst meedoen, zonder uitnodiging.",
+    "value": "Iedereen mag naar deze bijeenkomst komen, zonder uitnodiging. Eerst aanmelden mag wel.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can open the page at /#content?slug={slug}. Unticked, it shows nowhere.": "Iedereen kan de pagina openen op /#content?slug={slug}. Zonder vinkje staat ze nergens.",
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": "Berichten in het openbare kanaal en in hashtagkanalen zoals #privacy kan iedereen lezen. Bij een hashtagkanaal is de naam de sleutel: wie de naam kent, leest mee, op zijn eigen radio en hier. Zie het als een openbaar forum, of als een ingezonden brief in een papieren krant.",
@@ -3234,10 +3243,9 @@
   "E": "O",
   "EU community list": "EU-gemeenschapslijst",
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Elk gebied hieronder heeft zijn eigen radio-instellingen. Kies het jouwe.",
+    "value": "Elk gebied heeft zijn eigen radio-instellingen. Kies die van jou.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": "Elke as wordt gemeten tegen de sterkste node in de peergroep, dus 100% is die node. De verkeersas noemt daarnaast het ruwe aandeel van het totaal voor zijn luchthavencode, dat is het kleinere getal.",
   "Each bar covers {span}.": "Elke balk beslaat {span}.",
@@ -4756,6 +4764,11 @@
   "Hours of this observer": "Uren van deze observer",
   "Hours with uploads": "Uren met uploads",
   "How FUOTA frames were sent": "Hoe FUOTA-frames zijn verstuurd",
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Hoe MeshCore privéberichten, kanalen en logins op repeaters versleutelt, voor mensen die tools bouwen: de opbouw van een pakket, de sleutels en voorbeelden in Python. Geschreven in januari 2026 voor de firmware van toen, dus controleer details in de huidige broncode.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "How a group's calendar link works": {
     "value": "Hoe de agendalink van een groep werkt",
     "_ai": true,
@@ -9006,10 +9019,9 @@
   },
   "Posted a new button message on Discord": "Nieuw knopbericht op Discord geplaatst",
   "Posters, a booklet, colouring pages and wallpapers": {
-    "value": "Posters, een boekje en een tekst om de mesh te laten zien",
+    "value": "Posters, een boekje, kleurplaten en achtergronden",
     "_ai": true,
-    "_seeded": "2026-12-18",
-    "_source": "15182a32"
+    "_seeded": "2026-12-25"
   },
   "Posts": "Berichten",
   "Posts a message in the room as the room server itself. Everyone in the room receives it like any other post.": {
@@ -11222,8 +11234,18 @@
   "Sign in with a password": "Inloggen met een wachtwoord",
   "Sign in with your account to administer this site.": "Log in met je account om deze site te beheren.",
   "Sign out": "Uitloggen",
+  "Sign up first": {
+    "value": "Eerst aanmelden",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Sign-in unlocked": "Inloggen vrijgegeven",
   "Sign-up": "Aanmelding",
+  "Sign-up page, if people must sign up first": {
+    "value": "Aanmeldpagina, als mensen zich eerst moeten aanmelden",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Sign-ups for the SF7 test week in Berlin and Brandenburg. Nobody checks whether a node belongs to the person who signed it up, so this is where you remove spam. Removing a sign-up also removes its votes.": "Aanmeldingen voor de SF7-testweek in Berlijn en Brandenburg. Niemand controleert of een node van de aanmelder is. Spam haal je daarom hier weg. Met een aanmelding verdwijnen ook de stemmen ervan.",
   "Signal": {
     "value": "Signal",
@@ -13096,7 +13118,7 @@
   },
   "To confirm a group, tell a system admin. The distance uses the position stored for each day.": "Wil je een groep laten bevestigen, vertel het dan een systeembeheerder. De afstand gebruikt de positie die voor elke dag is opgeslagen.",
   "To fix it, add a second path around the repeater. The Placement Advisor suggests sites for a new repeater.": "Voeg om dit op te lossen een tweede pad rond de repeater toe. Het Plaatsingsadvies stelt locaties voor een nieuwe repeater voor.",
-  "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": "Om te beginnen heb je genoeg aan een companion (de naam die MeshCore gebruikt voor de radio aan de kant van de ontvanger). Die koop je vanaf 15 euro, een goede kost meestal zo'n 40 euro. Vaste kosten zoals een abonnement zijn er niet, en registreren hoeft ook niet.",
+  "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": "Om te beginnen heb je genoeg aan een companion: de kleine radio waarmee je je berichten stuurt. Die koop je vanaf 15 euro, en een goede kost 25 tot 60 euro. Vaste kosten zoals een abonnement zijn er niet, en registreren hoeft ook niet.",
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": "Om zo een node gehoord te krijgen, verstuur je zijn advert als flood, of zet je een repeater binnen zijn bereik. Het Plaatsingsadvies stelt locaties voor.",
   "To give someone the role for a broker we already read, open All users and pick Broker role.": "Wil je iemand de rol geven voor een broker die we al lezen, open dan Alle gebruikers en kies Brokerrol.",
   "To now": "Naar nu",
@@ -14318,10 +14340,9 @@
   "Wind": "Wind",
   "Window": "Periode",
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Wist het bestandssysteem van de node, inclusief instellingen en identiteit, alleen via serieel. Gebruik het voor een fabrieksreset, want je kunt het niet ongedaan maken.",
+    "value": "Wist de opslag van de node, inclusief de instellingen en de identiteit. Het werkt alleen via USB. Gebruik het voor een fabrieksreset, want je kunt het niet ongedaan maken.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": "Wire + geleerd",
   "Wire only": "Alleen wire",
@@ -15607,7 +15628,7 @@
   "median of the direct hearers we can read, per day": "mediaan van de directe luisteraars die we kunnen lezen, per dag",
   "median of {n} of {m} direct hearers": "mediaan van {n} van {m} directe luisteraars",
   "medium confidence": "gemiddelde betrouwbaarheid",
-  "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": "meshcore-info.eu legt MeshCore uit voor Europa, in 33 talen: de instellingen, handleidingen en tools die de lokale meshes delen. Vrijwilligers houden de site bij, en hulp is welkom.",
+  "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": "meshcore-info.eu legt MeshCore uit voor Europa, in 34 talen: de instellingen, handleidingen en tools die de lokale meshes delen. Vrijwilligers houden de site bij, en hulp is welkom.",
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": "meshcore-info.eu staat in 34 talen. Lees je eigen taal na; programmeren hoeft niet.",
   "meshcore-info.eu is run by volunteers and is not affiliated with the MeshCore firmware developers.": {
     "value": "meshcore-info.eu wordt gerund door vrijwilligers en is niet verbonden aan de ontwikkelaars van de MeshCore-firmware.",
@@ -15704,6 +15725,11 @@
   "nodes cut off by one repeater": "nodes die één repeater afsnijdt",
   "nodes ever heard": "nodes ooit gehoord",
   "nodes heard directly": "direct gehoorde nodes",
+  "nodes heard in the last 7 days": {
+    "value": "nodes gehoord in de laatste 7 dagen",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "nodes heard per hour": "nodes gehoord per uur",
   "nodes in this area, all time": "nodes in dit vlak, altijd",
   "nodes in view": "nodes in beeld",
@@ -17178,6 +17204,11 @@
   "{n} picked": "{n} gekozen",
   "{n} places ahead of {name} on average": "Gemiddeld {n} plekken voor op {name}",
   "{n} places in this period": "{n} plekken in deze periode",
+  "{n} planned": {
+    "value": "{n} gepland",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "{n} published": "{n} verzonden",
   "{n} px": "{n} px",
   "{n} quiet for more than 60 min": "{n} stil langer dan 60 min",

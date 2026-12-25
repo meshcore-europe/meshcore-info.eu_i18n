@@ -1949,6 +1949,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Adaugă linkul complet către pagina de înscriere, care începe cu https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Adaugă numele grupului tău.",
     "_ai": true,
@@ -2824,6 +2829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Toate cele {n} întâlniri",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Toți {n} →",
     "_ai": true,
@@ -3345,10 +3355,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Oricine poate participa la această întâlnire, fără invitație.",
+    "value": "Oricine poate veni la această întâlnire, fără invitație. Te poți înscrie înainte, dacă vrei.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Oricine poate citi mesajele de pe canalul public și de pe canalele hashtag, cum ar fi #privacy. Pe un canal hashtag numele este cheia: cine știe numele citește, pe propriul radio și aici. Gândește-te la el ca la un forum public sau la o scrisoare către redacția unui ziar tipărit.",
@@ -8561,10 +8570,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Fiecare zonă de mai jos are propriile setări radio. Alege-o pe a ta.",
+    "value": "Fiecare zonă are propriile setări radio. Alege-le pe ale tale.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Fiecare axă se măsoară față de cel mai puternic nod din grupul de comparație, deci 100% este acel nod. Axa de trafic arată și ponderea brută din total pentru codul ei de aeroport, adică numărul mai mic.",
@@ -12580,6 +12588,11 @@
     "value": "Cum au fost trimise cadrele FUOTA",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Cum criptează MeshCore mesajele private, canalele și autentificările pe repetoare, pentru cei care construiesc instrumente: structura pachetului, cheile și exemple în Python. Scris în ianuarie 2026 pentru firmware-ul de atunci, așa că verifică detaliile în codul sursă actual.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Cum funcționează linkul de calendar al unui grup",
@@ -30366,6 +30379,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Înscrie-te înainte",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Pagina de înscriere, dacă trebuie să te înscrii înainte",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35412,10 +35435,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Ca să începi, ai nevoie doar de un companion (numele dat în MeshCore radioului de la capătul care primește). Găsești unul de la 15 euro, iar unul bun costă de obicei în jur de 40. Nu ai costuri lunare, cum ar fi un abonament, și nu trebuie să te înregistrezi.",
+    "value": "Ca să începi, îți ajunge un companion: micul radio cu care îți trimiți mesajele. Găsești unul de la 15 euro, iar unul bun costă între 25 și 60. Nu există costuri recurente, cum ar fi un abonament, și nu trebuie să te înregistrezi.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Ca un astfel de nod să fie auzit, trimite-i anunțul ca flood sau pune un repetor în raza lui. Placement Advisor propune locuri.",
@@ -38618,10 +38640,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Șterge sistemul de fișiere al nodului, inclusiv setările și identitatea, doar prin serial. Folosește-o pentru o resetare din fabrică, pentru că nu o poți anula.",
+    "value": "Șterge memoria nodului, inclusiv setările și identitatea. Funcționează doar prin USB. Folosește-o pentru o resetare din fabrică, pentru că nu poate fi anulată.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Transmisie + învățate",
@@ -42349,10 +42370,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu explică MeshCore pentru Europa, în 33 de limbi: setările, ghidurile și instrumentele pe care le folosesc împreună rețelele mesh locale. Voluntarii întrețin site-ul, iar orice ajutor e binevenit.",
+    "value": "meshcore-info.eu explică MeshCore pentru Europa, în 34 de limbi: setările, ghidurile și instrumentele pe care mesh-urile locale le împart. Voluntarii țin site-ul în viață, iar ajutorul este binevenit.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu este în 34 de limbi. Citește-ți limba. Nu trebuie să știi să programezi.",
@@ -42713,6 +42733,11 @@
     "value": "noduri auzite direct",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "noduri auzite în ultimele 7 zile",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "noduri auzite pe oră",
@@ -48818,6 +48843,11 @@
     "value": "{n} locuri în această perioadă",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} programate",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} publicate",

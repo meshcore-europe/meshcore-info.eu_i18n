@@ -1949,6 +1949,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Adiciona a ligação completa para a página de inscrição, a começar por https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Indica o nome do teu grupo.",
     "_ai": true,
@@ -2824,6 +2829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Todos os {n} encontros",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Todos os {n} →",
     "_ai": true,
@@ -3345,10 +3355,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Qualquer pessoa pode participar neste encontro, sem convite.",
+    "value": "Qualquer pessoa pode ir a este encontro, sem convite. Inscrever-se antes não faz mal.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Qualquer pessoa pode ler mensagens no canal público e em canais de hashtag como #privacy. Num canal de hashtag, o nome é a chave: quem sabe o nome lê tudo, no próprio rádio e aqui. Pensa nisso como um fórum público, ou uma carta ao diretor num jornal impresso.",
@@ -8561,10 +8570,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Cada zona abaixo tem as suas próprias definições de rádio. Escolhe a tua.",
+    "value": "Cada zona tem as suas próprias definições de rádio. Escolhe as tuas.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Cada eixo é medido face ao nó mais forte do grupo de pares, por isso 100% é esse nó. O eixo do tráfego indica também a parte bruta do total para o seu código de aeroporto, que é o número mais pequeno.",
@@ -12580,6 +12588,11 @@
     "value": "Como foram enviados os frames FUOTA",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Como o MeshCore cifra mensagens privadas, canais e inícios de sessão em repetidores, para quem constrói ferramentas: a estrutura do pacote, as chaves e exemplos em Python. Escrito em janeiro de 2026 para o firmware dessa altura, por isso verifica os detalhes no código-fonte atual.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Como funciona o link de calendário de um grupo",
@@ -30366,6 +30379,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Inscreve-te antes",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Página de inscrição, se for preciso inscrever-se antes",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35412,10 +35435,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Para começar, só precisas de um companion (o nome que o MeshCore dá ao papel do rádio do lado de quem recebe). Arranjas um a partir de 15 euros, e um bom custa normalmente cerca de 40. Não há custos fixos, como uma assinatura, e não precisas de te registar.",
+    "value": "Para começar só precisas de um companion: o pequeno rádio com que envias as tuas mensagens. Arranjas um a partir de 15 euros, e um bom custa 25 a 60. Não há custos fixos como uma subscrição, e não precisas de te registar.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Para que um nó destes seja ouvido, envia o anúncio dele como flood ou põe um repetidor ao seu alcance. O Placement Advisor sugere locais.",
@@ -38618,10 +38640,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Apaga o sistema de ficheiros do nó, incluindo as definições e a identidade, só por série. Usa-o para uma reposição de fábrica, porque não o podes anular.",
+    "value": "Apaga o armazenamento do nó, incluindo as definições e a identidade. Só funciona por USB. Usa-o para uma reposição de fábrica, porque não o podes desfazer.",
     "_ai": true,
-    "_seeded": "2026-10-26",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Pacotes + aprendidas",
@@ -42337,10 +42358,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "O meshcore-info.eu explica o MeshCore para a Europa, em 33 línguas: as definições, guias e ferramentas que as meshes locais partilham. Voluntários mantêm o site, e a tua ajuda é bem-vinda.",
+    "value": "meshcore-info.eu explica o MeshCore para a Europa, em 34 línguas: as definições, os guias e as ferramentas que as meshes locais partilham. Voluntários mantêm o site, e a ajuda é bem-vinda.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "O meshcore-info.eu está em 34 línguas. Revê a tua língua; não precisas de programar.",
@@ -42701,6 +42721,11 @@
     "value": "nós ouvidos diretamente",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "nós ouvidos nos últimos 7 dias",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "nós ouvidos por hora",
@@ -48806,6 +48831,11 @@
     "value": "{n} locais neste período",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} marcados",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} publicados",
