@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Dodaj celotno povezavo do strani za prijavo, ki se začne s https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Dodaj ime svoje skupine.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Vsa srečanja ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Vseh {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Temu srečanju se lahko pridruži vsak, brez povabila.",
+    "value": "Na to srečanje lahko pride vsak, brez vabila. Lahko se tudi prijaviš vnaprej.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Sporočila v javnem kanalu in v hashtag kanalih, kot je #privacy, lahko bere vsak. V hashtag kanalu je ime ključ: kdor pozna ime, bere zraven, na svojem radiu in tukaj. Predstavljaj si javni forum ali pismo bralcev v tiskanem časopisu.",
@@ -8571,10 +8580,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Vsako spodnje območje ima svoje radijske nastavitve. Izberi svoje.",
+    "value": "Vsako območje ima svoje radijske nastavitve. Izberi svoje.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Vsaka os je merjena glede na najmočnejše vozlišče v primerjalni skupini, zato je 100 % to vozlišče. Os prometa navaja tudi surov delež skupnega prometa za svojo letališko kodo, to je manjše število.",
@@ -12590,6 +12598,11 @@
     "value": "Kako so bili poslani okvirji FUOTA",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Kako MeshCore šifrira zasebna sporočila, kanale in prijave v repetitorje, za ljudi, ki izdelujejo orodja: zgradba paketa, ključi in primeri v Pythonu. Napisano januarja 2026 za takratno vdelano programsko opremo, zato podrobnosti preveri v trenutni izvorni kodi.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Kako deluje povezava za koledar skupine",
@@ -30441,6 +30454,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Najprej se prijavi",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Stran za prijavo, če se je treba najprej prijaviti",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35497,10 +35520,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Za začetek potrebuješ le companion (tako MeshCore imenuje vlogo radia na sprejemni strani). Dobiš ga že od 15 evrov, dober pa običajno stane okoli 40. Ni tekočih stroškov, kot je naročnina, in registracija ni potrebna.",
+    "value": "Za začetek zadostuje companion: majhen radio, s katerim pošiljaš sporočila. Dobiš ga od 15 evrov naprej, dober pa stane od 25 do 60. Ni stalnih stroškov, kot je naročnina, in ni se ti treba registrirati.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Da tako vozlišče postane slišno, pošlji njegovo najavo s poplavljanjem ali postavi repetitor v njegov doseg. Placement Advisor predlaga lokacije.",
@@ -38708,10 +38730,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Izbriše datotečni sistem vozlišča, skupaj z nastavitvami in identiteto, samo prek serijske povezave. Uporabi ga za tovarniško ponastavitev, ker tega ne moreš razveljaviti.",
+    "value": "Izbriše shrambo vozlišča, vključno z nastavitvami in identiteto. Deluje samo prek USB. Uporabi ga za ponastavitev na tovarniške nastavitve, saj ga ni mogoče razveljaviti.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Iz paketov + naučene",
@@ -42459,10 +42480,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu razlaga MeshCore za Evropo v 33 jezikih: nastavitve, vodnike in orodja, ki si jih delijo lokalne mreže. Stran vzdržujejo prostovoljci, pomoč je dobrodošla.",
+    "value": "meshcore-info.eu razlaga MeshCore za Evropo, v 34 jezikih: nastavitve, vodnike in orodja, ki si jih delijo lokalne mreže. Stran vzdržujejo prostovoljci in vsaka pomoč je dobrodošla.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu je v 34 jezikih. Preberi svoj jezik; programirati ti ni treba.",
@@ -42823,6 +42843,11 @@
     "value": "neposredno slišana vozlišča",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "vozlišč, slišanih v zadnjih 7 dneh",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "slišana vozlišča na uro",
@@ -48963,6 +48988,11 @@
     "value": "{n} mest v tem obdobju",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} prihajajočih",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} objavljenih",

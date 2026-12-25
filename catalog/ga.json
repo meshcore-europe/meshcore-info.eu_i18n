@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Cuir isteach an nasc iomlán chuig an leathanach clárúcháin, ag tosú le https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Cuir ainm do ghrúpa leis.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Gach ceann de na {n} cruinniú",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Gach ceann de {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Is féidir le duine ar bith páirt a ghlacadh sa chruinniú seo, gan chuireadh.",
+    "value": "Is féidir le duine ar bith teacht chuig an gcruinniú seo, gan chuireadh. Is féidir clárú roimh ré freisin.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Is féidir le duine ar bith teachtaireachtaí a léamh sa chainéal poiblí agus i gcainéil haischlibe ar nós #privacy. I gcainéal haischlibe is é an t-ainm an eochair: léann gach duine a bhfuil an t-ainm ar eolas aige iad, ar a raidió féin agus anseo. Smaoinigh air mar fhóram poiblí, nó litir chuig an eagarthóir i nuachtán clóite.",
@@ -8566,10 +8575,9 @@
     "_seeded": "2026-12-24"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Tá a shocruithe raidió féin ag gach ceantar thíos. Roghnaigh do cheantar féin.",
+    "value": "Tá a socruithe raidió féin ag gach ceantar. Roghnaigh do cheann féin.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Tomhaistear gach ais i gcoinne an nóid is láidre sa phiarghrúpa, mar sin is é 100% an nód sin. Luann ais an tráchta freisin an sciar amh den iomlán dá chód aerfoirt, arb é an uimhir is lú é.",
@@ -12585,6 +12593,11 @@
     "value": "Conas a seoladh frámaí FUOTA",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Conas a chriptíonn MeshCore teachtaireachtaí príobháideacha, cainéil agus logáil isteach in athsheoltóirí, do dhaoine a thógann uirlisí: leagan amach an phaicéid, na heochracha agus samplaí Python. Scríobhadh é in Eanáir 2026 do dhochtearraí na linne sin, mar sin seiceáil na sonraí sa chód foinseach reatha.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Conas a oibríonn nasc féilire grúpa",
@@ -30436,6 +30449,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Sign up first": {
+    "value": "Cláraigh ar dtús",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Leathanach clárúcháin, más gá clárú ar dtús",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35492,10 +35515,9 @@
     "_seeded": "2026-12-24"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Le tosú, níl ag teastáil uait ach compánach (ainm MeshCore ar ról an raidió ag an taobh glactha). Is féidir leat ceann a fháil ó 15 euro, agus cosnaíonn ceann maith thart ar 40 de ghnáth. Níl costais reatha ann, mar shíntiús, agus ní gá duit clárú.",
+    "value": "Chun tosú, is leor compánach: an raidió beag lena seolann tú do theachtaireachtaí. Gheobhaidh tú ceann ó 15 euro, agus cosnaíonn ceann maith 25 go 60. Níl aon chostais leanúnacha ann, ar nós síntiúis, agus ní gá duit clárú.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Chun go gcloisfear nód den sórt sin, seol a fhógra mar thuile, nó cuir athsheoltóir laistigh dá raon. Molann an Placement Advisor láithreacha.",
@@ -38703,10 +38725,9 @@
     "_seeded": "2026-12-24"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Glanann sé córas comhad an nóid, a shocruithe agus a chéannacht san áireamh, ón gconsól sraitheach amháin. Úsáid é le haghaidh athshocrú monarchan, mar ní féidir leat é a chealú.",
+    "value": "Scriosann sé stóras an nóid, na socruithe agus an fhéiniúlacht san áireamh. Ní oibríonn sé ach thar USB. Úsáid é chun athshocrú monarchan a dhéanamh, mar ní féidir é a chealú.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Sreang + foghlamtha",
@@ -42454,10 +42475,9 @@
     "_seeded": "2026-12-24"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "Míníonn meshcore-info.eu MeshCore don Eoraip, i 33 teanga: na socruithe, na treoracha agus na huirlisí a roinneann na mogalraí áitiúla. Coinníonn oibrithe deonacha an suíomh ar siúl, agus tá fáilte roimh chabhair.",
+    "value": "Míníonn meshcore-info.eu MeshCore don Eoraip, i 34 teanga: na socruithe, na treoracha agus na huirlisí a roinneann líonraí áitiúla. Coinníonn oibrithe deonacha an suíomh ar bun agus tá fáilte roimh gach cúnamh.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "Tá meshcore-info.eu i 34 teanga. Léigh do theanga féin; ní gá duit ríomhchlárú.",
@@ -42818,6 +42838,11 @@
     "value": "nóid a chualathas go díreach",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "nód cloiste le 7 lá anuas",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "nóid a chualathas in aghaidh na huaire",
@@ -48958,6 +48983,11 @@
     "value": "{n} áit sa tréimhse seo",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} planned": {
+    "value": "{n} le teacht",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} foilsithe",

@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Gehitu izen-emate orriaren esteka osoa, https:// hasierarekin.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Gehitu zure taldearen izena.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "{n} topaketa guztiak",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "{n} guztiak →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Edonor bat daiteke bilera honetara, gonbidapenik gabe.",
+    "value": "Edonor etor daiteke topaketa honetara, gonbidapenik gabe. Aurretik izena ematea ere ondo dago.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Edonork irakur ditzake kanal publikoko eta #privacy bezalako traola-kanaletako mezuak. Traola-kanal batean izena da gakoa: izena dakienak irakurtzen du, bere irratian eta hemen. Pentsa ezazu foro publiko bat dela, edo egunkari inprimatu bateko irakurleen gutun bat.",
@@ -8566,10 +8575,9 @@
     "_seeded": "2026-12-24"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Beheko ingurune bakoitzak bere irrati-ezarpenak ditu. Aukeratu zurea.",
+    "value": "Inguru bakoitzak bere irrati-ezarpenak ditu. Aukeratu zureak.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Ardatz bakoitza talde berdinkideko nodo indartsuenarekin neurtzen da, beraz % 100 nodo hori da. Trafiko-ardatzak bere aireportu-kodearen guztizkoaren zati gordina ere ematen du, zenbaki txikiagoa.",
@@ -12585,6 +12593,11 @@
     "value": "Nola bidali ziren FUOTA frameak",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Nola zifratzen dituen MeshCore-k mezu pribatuak, kanalak eta errepikagailuetako saio-hasierak, tresnak egiten dituztenentzat: paketearen egitura, gakoak eta Python adibideak. 2026 urteko urtarrilean idatzia garai hartako firmwarerako, beraz egiaztatu xehetasunak uneko iturburu-kodean.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Nola dabilen talde baten egutegiko esteka",
@@ -30436,6 +30449,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Sign up first": {
+    "value": "Eman izena lehenik",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Izen-emate orria, lehenik izena eman behar bada",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35492,10 +35515,9 @@
     "_seeded": "2026-12-24"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Hasteko, companion bat behar duzu (MeshCore-k horrela deitzen dio jasotzen duen muturreko irratiaren rolari). 15 eurotik aurrera lor dezakezu, eta on batek 40 inguru balio du normalean. Ez dago harpidetza bezalako gastu finkorik, eta ez duzu izena eman behar.",
+    "value": "Hasteko, nahikoa duzu companion bat: zure mezuak bidaltzeko irrati txikia. 15 eurotik aurrera aurkituko duzu bat, eta on batek 25 eta 60 artean balio du. Ez dago etengabeko kosturik, harpidetzarik adibidez, eta ez duzu izena eman beharrik.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Horrelako nodo bat entzunarazteko, bidali haren iragarkia flood gisa, edo jarri errepikagailu bat haren irismenean. Placement Advisor-ek lekuak proposatzen ditu.",
@@ -38703,10 +38725,9 @@
     "_seeded": "2026-12-24"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Nodoaren fitxategi-sistema ezabatzen du, ezarpenak eta identitatea barne, seriekotik bakarrik. Erabili fabrikako berrezartzerako, ezin baituzu desegin.",
+    "value": "Nodoaren biltegia ezabatzen du, ezarpenak eta identitatea barne. USB bidez bakarrik dabil. Erabili fabrikako ezarpenetara itzultzeko, ezin baita desegin.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Haria + ikasitakoa",
@@ -42454,10 +42475,9 @@
     "_seeded": "2026-12-24"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu-k MeshCore azaltzen du Europarako, 33 hizkuntzatan: tokiko mesh sareek partekatzen dituzten ezarpenak, gidak eta tresnak. Boluntarioek mantentzen dute webgunea, eta laguntza ongi etorria da.",
+    "value": "meshcore-info.eu guneak MeshCore azaltzen du Europarako, 34 hizkuntzatan: tokiko mesh sareek partekatzen dituzten ezarpenak, gidak eta tresnak. Boluntarioek mantentzen dute gunea eta laguntza oro ongi etorria da.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu 34 hizkuntzatan dago. Irakurri zure hizkuntza; ez duzu programatu beharrik.",
@@ -42818,6 +42838,11 @@
     "value": "zuzenean entzundako nodoak",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "nodo entzun dira azken 7 egunetan",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "orduko entzundako nodoak",
@@ -48958,6 +48983,11 @@
     "value": "{n} leku aldi honetan",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} planned": {
+    "value": "{n} datozenak",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} argitaratuta",

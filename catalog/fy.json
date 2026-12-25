@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Foegje de folsleine keppeling nei de oanmeldside ta, dy't begjint mei https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Folje de namme fan dyn groep yn.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Alle {n} gearkomsten",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Alle {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Elkenien kin oan dizze gearkomste meidwaan, sûnder útnoeging.",
+    "value": "Elkenien mei nei dizze gearkomste komme, sûnder útnoeging. Earst oanmelde is goed.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Elkenien kin berjochten lêze yn it iepenbiere kanaal en yn hashtagkanalen lykas #privacy. Yn in hashtagkanaal is de namme de kaai: wa't de namme ken, lêst mei, op de eigen radio en hjir. Sjoch it as in iepenbier foarum, of in ynstjoerd stik yn in printe krante.",
@@ -8571,10 +8580,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Elk gebiet hjirûnder hat syn eigen radio-ynstellingen. Kies dyn gebiet.",
+    "value": "Elk gebiet hat eigen radioynstellings. Kies dines.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Elke as wurdt metten tsjin de sterkste node yn de fergelikingsgroep, dus 100% is dy node. De ferkearsas jout ek it rauwe diel fan it totaal foar syn fleanfjildkoade, dat is it lytsere getal.",
@@ -12590,6 +12598,11 @@
     "value": "Hoe't FUOTA-frames stjoerd binne",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Hoe't MeshCore priveeberjochten, kanalen en oanmeldingen op repeaters fersiferet, foar minsken dy't ark bouwe: de opbou fan it pakket, de kaaien en foarbylden yn Python. Skreaun yn jannewaris 2026 foar de firmware fan doe, dus sjoch de details nei yn de aktuele boarnekoade.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Hoe't de agindakeppeling fan in groep wurket",
@@ -30441,6 +30454,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Meld dy earst oan",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Oanmeldside, as men jin earst oanmelde moat",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35497,10 +35520,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Om te begjinnen hast allinnich in companion nedich (de namme fan MeshCore foar de rol fan de radio oan de ûntfangende kant). Do kinst ien krije fan 15 euro ôf, en in goede kostet meastal sa'n 40. Der binne gjin trochrinnende kosten lykas in abonnemint, en do hoechst dy net te registrearjen.",
+    "value": "Om te begjinnen hasto genôch oan in companion: de lytse radio dêr'tsto dyn berjochten mei stjoerst. Dy keapesto fan 15 euro ôf, en in goede kostet 25 oant 60. Der binne gjin fêste kosten lykas in abonnemint, en do hoechst dy net te registrearjen.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Om sa'n node heard te krijen, stjoer syn advert as flood, of set in repeater binnen syn berik. De Placement Advisor stelt plakken foar.",
@@ -38708,10 +38730,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Wisket it bestânsysteem fan de node, ynklusyf ynstellings en identiteit, allinnich fia serieel. Brûk it foar in fabrieksreset, want do kinst it net ûngedien meitsje.",
+    "value": "Wisket de opslach fan de node, mei ynstellings en identiteit. Wurket allinnich oer USB. Brûk it foar in fabryksreset, want do kinst it net weromdraaie.",
     "_ai": true,
-    "_seeded": "2026-10-31",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Pakketdata + leard",
@@ -42459,10 +42480,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu leit MeshCore út foar Europa, yn 33 talen: de ynstellingen, hantliedingen en ark dy't de pleatslike meshes diele. Frijwilligers hâlde de side by, en help is wolkom.",
+    "value": "meshcore-info.eu leit MeshCore út foar Europa, yn 34 talen: de ynstellings, gidsen en ark dy't lokale meshes diele. Frijwilligers hâlde de side yn de loft, en help is wolkom.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu is yn 34 talen. Lês dyn eigen taal nei; do hoechst net te programmearjen.",
@@ -42823,6 +42843,11 @@
     "value": "direkt hearde nodes",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "nodes heard yn de lêste 7 dagen",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "nodes heard yn it oere",
@@ -48963,6 +48988,11 @@
     "value": "{n} plakken yn dizze perioade",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} pland",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} publisearre",

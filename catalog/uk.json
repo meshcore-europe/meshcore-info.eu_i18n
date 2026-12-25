@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Додай повне посилання на сторінку реєстрації, що починається з https://.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Додай назву своєї групи.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "Усі зустрічі ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "Усі {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Будь-хто може долучитися до цієї зустрічі без запрошення.",
+    "value": "На цю зустріч може прийти кожен, без запрошення. Можна й зареєструватися заздалегідь.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Будь-хто може читати повідомлення в публічному каналі й у хештег-каналах, як-от #privacy. У хештег-каналі назва і є ключем: хто знає назву, той читає, на своєму радіо і тут. Уяви це як публічний форум або лист до редакції друкованої газети.",
@@ -8571,10 +8580,9 @@
     "_seeded": "2026-12-23"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "Кожна місцевість нижче має власні налаштування радіо. Вибери свою.",
+    "value": "Кожна місцевість має власні радіоналаштування. Обери свої.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "Кожна вісь вимірюється відносно найсильнішого вузла в групі, тож 100% – це той вузол. Вісь трафіку також показує сиру частку від загального обсягу для його коду аеропорту, це менше число.",
@@ -12590,6 +12598,11 @@
     "value": "Як надсилалися кадри FUOTA",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Як MeshCore шифрує приватні повідомлення, канали та входи на ретранслятори, для людей, які створюють інструменти: будова пакета, ключі та приклади на Python. Написано в січні 2026 року для тодішньої прошивки, тож перевір подробиці в поточному вихідному коді.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Як працює посилання на календар групи",
@@ -30441,6 +30454,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign up first": {
+    "value": "Спершу зареєструйся",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Сторінка реєстрації, якщо спершу треба зареєструватися",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35497,10 +35520,9 @@
     "_seeded": "2026-12-23"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Для початку тобі потрібен лише компаньйон (так у MeshCore називають роль радіостанції на боці отримувача). Його можна придбати від 15 євро, а добрий зазвичай коштує приблизно 40. Постійних витрат, як-от абонплати, немає, і реєструватися не потрібно.",
+    "value": "Для початку досить компаньйона: невеликого радіо, з якого ти надсилаєш повідомлення. Його можна знайти від 15 євро, а добрий коштує від 25 до 60. Немає постійних витрат, як-от абонплати, і реєструватися не треба.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Щоб такий вузол почули, надішли його анонс як flood або постав ретранслятор у його зоні досяжності. Placement Advisor пропонує місця.",
@@ -38708,10 +38730,9 @@
     "_seeded": "2026-12-23"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Стирає файлову систему вузла, зокрема налаштування й ідентичність, лише через послідовну консоль. Застосовуй її для скидання до заводських налаштувань, бо скасувати це неможливо.",
+    "value": "Стирає сховище вузла, разом із налаштуваннями та ідентичністю. Працює лише через USB. Використовуй для скидання до заводських налаштувань, бо скасувати це неможливо.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Ефір + вивчені",
@@ -42459,10 +42480,9 @@
     "_seeded": "2026-12-23"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu пояснює MeshCore для Європи 33 мовами: налаштування, посібники та інструменти, спільні для місцевих мереж. Сайт підтримують волонтери, і допомога вітається.",
+    "value": "meshcore-info.eu пояснює MeshCore для Європи, 34 мовами: налаштування, посібники та інструменти, якими діляться місцеві мережі. Сайт підтримують волонтери, і будь-яка допомога вітається.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu доступний 34 мовами. Вичитай свою мову; програмувати не потрібно.",
@@ -42823,6 +42843,11 @@
     "value": "вузли, почуті напряму",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "вузлів почуто за останні 7 днів",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "вузлів почуто за годину",
@@ -48963,6 +48988,11 @@
     "value": "{n} місць у цьому періоді",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} planned": {
+    "value": "{n} попереду",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} опубліковано",

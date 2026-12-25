@@ -1954,6 +1954,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Add the full link to the sign-up page, starting with https://.": {
+    "value": "Setz de komplette Link op d'Umeldungssäit derbäi, dee mat https:// ufänkt.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Add the name of your group.": {
     "value": "Gëff den Numm vun denger Grupp un.",
     "_ai": true,
@@ -2829,6 +2834,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All {n} meetings": {
+    "value": "All {n} Treffen",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "All {n} →": {
     "value": "All {n} →",
     "_ai": true,
@@ -3355,10 +3365,9 @@
     "_seeded": "2026-11-04"
   },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
-    "value": "Jidderee ka bei dësem Treffe matmaachen, ouni Invitatioun.",
+    "value": "Jiddereen kann op dëst Treffe kommen, ouni Invitatioun. Sech virdrun umellen ass och an der Rei.",
     "_ai": true,
-    "_seeded": "2026-11-04",
-    "_source": "974467c3"
+    "_seeded": "2026-12-25"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Jiddereen kann d'Messagen am ëffentleche Kanal an an Hashtag-Kanäl wéi #privacy liesen. An engem Hashtag-Kanal ass den Numm de Schlëssel: wien den Numm kennt, liest mat, op sengem eegene Radio an hei. Stell der et vir wéi en ëffentlecht Forum, oder e Lieserbréif an enger gedréckter Zeitung.",
@@ -8566,10 +8575,9 @@
     "_seeded": "2026-12-24"
   },
   "Each area has its own radio settings. Pick yours.": {
-    "value": "All Géigend hei ënnendrënner huet hir eege Funkastellungen. Wiel deng.",
+    "value": "All Géigend huet hir eege Radio-Astellungen. Wiel deng.",
     "_ai": true,
-    "_seeded": "2026-11-10",
-    "_source": "00d1b44c"
+    "_seeded": "2026-12-25"
   },
   "Each axis is measured against the strongest node in the peer group, so 100% is that node. The traffic axis also states the raw share of the total for its airport code, which is the smaller number.": {
     "value": "All Achs gëtt um stäerkste Node vun der Vergläichsgrupp gemooss, also ass 100% deen Node. D'Traffic-Achs weist och de reelle Undeel um Total fir säin Fluchhafecode, dat ass déi méi kleng Zuel.",
@@ -12585,6 +12593,11 @@
     "value": "Wéi FUOTA-Frames geschéckt goufen",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How MeshCore encrypts private messages, channels and repeater logins, for people who build tools: the packet layout, the keys and Python examples. Written in January 2026 against the firmware of that time, so check details against the current source.": {
+    "value": "Wéi MeshCore privat Messagen, Kanäl a Repeater-Logine verschlësselt, fir Leit, déi Tools bauen: den Opbau vum Pak, d'Schlësselen a Python-Beispiller. Am Januar 2026 fir d'Firmware vun deemools geschriwwen, also kontrolléier d'Detailer mam aktuelle Quellcode.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "How a group's calendar link works": {
     "value": "Wéi de Kalenner-Link vun enger Grupp funktionéiert",
@@ -30436,6 +30449,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Sign up first": {
+    "value": "Mell dech virdrun un",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "Sign-up page, if people must sign up first": {
+    "value": "Umeldungssäit, wann ee sech virdrun umelle muss",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Signal": {
     "value": "Signal",
     "_ai": true,
@@ -35492,10 +35515,9 @@
     "_seeded": "2026-12-24"
   },
   "To get started, all you need is a companion: the small radio you send your messages with. You can get one from 15 euros, and a good one costs 25 to 60. There are no running costs such as a subscription, and you do not need to register.": {
-    "value": "Fir unzefänken, brauchs du nëmmen e Companion (sou nennt MeshCore d'Roll vum Radio um Empfängerenn). Du kriss een ab 15 Euro, an e gudden kascht meeschtens ongeféier 40. Et gëtt keng lafend Käschte wéi en Abonnement, an du muss dech net registréieren.",
+    "value": "Fir unzefänken, geet e Companion duer: de klenge Radio, mat deem s du deng Messagë schécks. Du fënns ee vu 15 Euro un, an e gudde kascht 25 bis 60. Et gëtt keng lafend Käschten, wéi en Abonnement, an du muss dech net umellen.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c2904f1a"
+    "_seeded": "2026-12-25"
   },
   "To get such a node heard, send its advert as a flood, or put a repeater within its range. The Placement Advisor suggests sites.": {
     "value": "Fir esou en Node héieren ze kréien, schéck säin Advert als Flood, oder stell e Repeater a seng Reechwäit. De Placement Advisor proposéiert Plazen.",
@@ -38703,10 +38725,9 @@
     "_seeded": "2026-12-24"
   },
   "Wipes the node's storage, including its settings and identity. It works over USB only. Use it for a factory reset, because you cannot undo it.": {
-    "value": "Läscht de Dateiesystem vum Node, mat Astellungen an Identitéit, nëmmen iwwer serial. Benotz et fir e Factory-Reset, well du et net réckgängeg maache kanns.",
+    "value": "Läscht de Späicher vum Node, och d'Astellungen an d'Identitéit. Geet nëmmen iwwer USB. Benotz et, fir op d'Wierksastellungen zeréckzesetzen, well et kann net réckgängeg gemaach ginn.",
     "_ai": true,
-    "_seeded": "2026-11-02",
-    "_source": "e781518d"
+    "_seeded": "2026-12-25"
   },
   "Wire + learned": {
     "value": "Wire + geléiert",
@@ -42454,10 +42475,9 @@
     "_seeded": "2026-12-24"
   },
   "meshcore-info.eu explains MeshCore for Europe, in 34 languages: the settings, guides and tools the local meshes share. Volunteers keep the site up, and help is welcome.": {
-    "value": "meshcore-info.eu erkläert MeshCore fir Europa, an 33 Sproochen: d'Astellungen, Uleedungen an Tools, déi déi lokal Meshes deelen. Fräiwëlleger halen d'Säit um Lafen, an Hëllef ass wëllkomm.",
+    "value": "meshcore-info.eu erkläert MeshCore fir Europa, a 34 Sproochen: d'Astellungen, d'Guiden an d'Tools, déi lokal Meshes deelen. Fräiwëlleger halen de Site um Lafen, an all Hëllef ass wëllkomm.",
     "_ai": true,
-    "_seeded": "2026-11-11",
-    "_source": "c149933d"
+    "_seeded": "2026-12-25"
   },
   "meshcore-info.eu is in 34 languages. Read your own language; you do not have to program.": {
     "value": "meshcore-info.eu gëtt et an 34 Sproochen. Lies deng eege Sprooch; du muss net programméieren.",
@@ -42818,6 +42838,11 @@
     "value": "Noden direkt héieren",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "nodes heard in the last 7 days": {
+    "value": "Nodes an de leschte 7 Deeg héieren",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "nodes heard per hour": {
     "value": "Noden héieren pro Stonn",
@@ -48958,6 +48983,11 @@
     "value": "{n} Plazen an dëser Period",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} planned": {
+    "value": "{n} geplangt",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{n} published": {
     "value": "{n} publizéiert",
