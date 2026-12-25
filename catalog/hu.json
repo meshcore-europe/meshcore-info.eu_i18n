@@ -2879,6 +2879,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Also passed": {
+    "value": "Ezek mellett is elhaladtál",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "Also repeater {n}": {
     "value": "Átjátszó is ({n})",
     "_ai": true,
@@ -5449,6 +5454,11 @@
     "value": "Ellenőrizve: {time}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Checked before, on {date}.": {
+    "value": "Korábban ellenőrizve: {date}.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Checked on site": {
     "value": "Helyszínen ellenőrizve",
@@ -13686,6 +13696,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "It answered at {v}. A check needs {min} dBm, so get closer to its antenna.": {
+    "value": "{v} jelszinttel válaszolt. Az ellenőrzéshez {min} dBm kell, ezért menj közelebb az antennájához.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "It answered, but its position may be wrong. We saved nothing.": {
     "value": "Válaszolt, de a helyzete hibás lehet. Semmit nem mentettünk.",
     "_ai": true,
@@ -19486,6 +19501,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No repeater checked on this ride": {
+    "value": "Ezen az úton egy átjátszó sem lett ellenőrizve",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
   "No repeater has answered here yet.": {
     "value": "Itt még egy átjátszó sem válaszolt.",
     "_ai": true,
@@ -21240,6 +21260,11 @@
     "value": "Foglalt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
+    "value": "Az ismert helyzet nélküli átjátszóról csak annyit tudunk, hogy hallottad útközben. Lehet, hogy máshol áll.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Of the last hop, directly or over a repeater.": {
     "value": "Az utolsó ugrásé, közvetlenül vagy átjátszón át.",
@@ -43630,6 +43655,11 @@
     "value": "pozíció megadva",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "position not known": {
+    "value": "helyzete nem ismert",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "power on or by the software": {
     "value": "bekapcsolás vagy szoftveres",
