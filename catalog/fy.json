@@ -39829,10 +39829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that.": {
+  "Your radio asks every now and then which repeaters hear you. When you pass one and its position is right, we save that. When one answers directly while it reports a position over 100 km away, we send that distance, not where you are.": {
     "value": "Dyn radio freget no en dan hokker repeaters dy hearre. Komst by ien lâns en kloppet syn plak, dan bewarje wy dat.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "daa910e6"
   },
   "Your radio choice hides {n} nodes": {
     "value": "Dyn radiokeuze ferberget {n} nodes",
