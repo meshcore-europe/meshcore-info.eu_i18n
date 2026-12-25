@@ -70,6 +70,7 @@
   "1 byte": "1 Byte",
   "1 byte, ambiguous": "1 Byte, mehrdeutig",
   "1 cell": "1 Feld",
+  "1 cell mapped": "1 Zelle kartiert",
   "1 change": "1 Änderung",
   "1 channel heard in {country}.": {
     "value": "1 Kanal in {country} gehört.",
@@ -4931,6 +4932,8 @@
     "_ai": true,
     "_seeded": "2026-10-23"
   },
+  "I mapped 1 cell of the MeshCore mesh.": "Ich habe 1 Zelle des MeshCore-Netzes kartiert.",
+  "I mapped {n} cells of the MeshCore mesh.": "Ich habe {n} Zellen des MeshCore-Netzes kartiert.",
   "I moved the antenna of my observer Ams Zuidas on 9 December. Has the noise changed since?": "Ich habe am 9. Dezember die Antenne meines Observers Ams Zuidas versetzt. Hat sich das Rauschen seitdem verändert?",
   "I understand": "Verstanden",
   "IATA and other topics": "IATA und andere Topics",
@@ -10897,6 +10900,7 @@
   "Share the Wrapped": "Wrapped teilen",
   "Share this key": "Diesen Schlüssel teilen",
   "Share this part": "Diesen Teil teilen",
+  "Share this trip": "Diese Tour teilen",
   "Share your data, read-only": "Teile deine Daten, nur lesend",
   "Share {name}": "{name} teilen",
   "Share {title}": "{title} teilen",
@@ -12560,6 +12564,7 @@
   "The period of every page. A new pick applies to every page.": "Der Zeitraum jeder Seite. Eine neue Wahl gilt für jede Seite.",
   "The person signs in as this account to use the link, and the login is linked to it. No account yet? Invite them on the All users screen first.": "Die Person meldet sich mit diesem Konto an, um den Link zu nutzen, und der Login wird damit verbunden. Noch kein Konto? Lade die Person zuerst auf der Seite Alle Nutzer ein.",
   "The person who invited you tells you the address of the feed.": "Die Person, die dich eingeladen hat, sagt dir die Adresse des Feeds.",
+  "The picture could not be made. Try again.": "Das Bild konnte nicht erstellt werden. Versuch es noch einmal.",
   "The polling device, where the packets name it: its full key from a login it sends to the target, or its own radio logging its own requests. A dash when neither does.": "Das pollende Gerät, wo die Pakete es benennen: sein voller Schlüssel aus einem Login an das Ziel, oder sein eigenes Funkgerät, das seine eigenen Requests loggt. Ein Strich, wenn keins von beiden.",
   "The port could not be opened. Close the other program or tab that uses it, then try again.": {
     "value": "Der Port konnte nicht geöffnet werden. Schließe das andere Programm oder den anderen Tab, das bzw. der ihn nutzt, und versuche es erneut.",
@@ -15028,6 +15033,7 @@
   "behind observers\u0004nx_node_dir_behind": "hinter den Observern",
   "below {v} dB: drops": "unter {v} dB: fällt weg",
   "best SNR, last hop": "bester SNR, letzter Hop",
+  "best signal, dBm": "bestes Signal, dBm",
   "best {v}": "bester {v}",
   "bits {bits}:": "Bits {bits}:",
   "block {n}": "Block {n}",
@@ -16091,6 +16097,7 @@
   "repeaters checked": "geprüfte Repeater",
   "repeaters have all {pages} pages": "Repeater haben alle {pages} Seiten",
   "repeaters have the whole update": "Repeater haben das gesamte Update",
+  "repeaters heard": "Repeater gehört",
   "repeaters heard in the last 7 days": {
     "value": "Repeater in den letzten 7 Tagen gehört",
     "_ai": true,
@@ -16993,6 +17000,7 @@
   "{n} candidate paths found.": "{n} Kandidatenpfade gefunden.",
   "{n} candidate paths found; paths marked speculative rely on links nobody has seen in use.": "{n} Kandidatenpfade gefunden; als spekulativ markierte Pfade stützen sich auf Verbindungen, die niemand in Gebrauch gesehen hat.",
   "{n} cells": "{n} Felder",
+  "{n} cells mapped": "{n} Zellen kartiert",
   "{n} change": "{n} Änderung",
   "{n} changes": "{n} Änderungen",
   "{n} changes recorded": "{n} Änderungen erfasst",
