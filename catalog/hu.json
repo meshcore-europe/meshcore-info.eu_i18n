@@ -37570,10 +37570,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Csak ehhez az ellenőrzéshez használjuk, és a telefonodon marad. A böngésződ engedélyt kér.",
+    "value": "Csak ehhez az ellenőrzéshez használjuk. A telefonodon marad, kivéve ha a csomópont több mint 1 km-re áll attól, amit jelent: ekkor elküldjük, hol állsz, 100 m-re kerekítve. A böngésződ engedélyt kér.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Az e-mail-címedet csak a bejelentkezésedhez használjuk.",
@@ -38249,6 +38248,11 @@
     "value": "Hol segítene a legtöbbet egy új átjátszó és/vagy megfigyelő?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "A mostani helyedet elküldjük, 100 m-re kerekítve. Az oldal ezután megmutatja, hol áll ez a csomópont.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Hol jelenik meg a megfigyelőd, és mit tegyél, ha nem jelenik meg.",
@@ -40126,10 +40130,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "{n} m pontossággal, a telefonodon marad",
+    "value": "{n} m pontossággal",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "aktív megfigyelők",
@@ -49645,6 +49648,11 @@
     "value": "{pool} különböző, minden alkalommal más.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, a helyszínen megtalálva",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "a vételek {p} része",

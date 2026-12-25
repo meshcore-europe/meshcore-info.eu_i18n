@@ -37565,10 +37565,9 @@
     "_seeded": "2026-12-24"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Egiaztapen honetarako bakarrik erabiltzen dugu eta zure telefonoan geratzen da. Zure nabigatzaileak baimena eskatzen du.",
+    "value": "Egiaztapen honetarako bakarrik erabiltzen dugu. Zure telefonoan geratzen da, nodoa dioen lekutik 1 km baino urrunago dagoenean izan ezik: orduan zauden lekua bidaltzen da, 100 m-ra biribilduta. Zure nabigatzaileak baimena eskatzen du.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Zure helbide elektronikoa saioa hasteko bakarrik erabiltzen dugu.",
@@ -38244,6 +38243,11 @@
     "value": "Non lagunduko luke gehien errepikagailu eta/edo behatzaile berri batek?",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Orain zauden lekua bidaltzen da, 100 m-ra biribilduta. Orduan orriak nodo hau non dagoen erakusten du.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Non agertzen den zure behatzailea, eta zer egin agertzen ez denean.",
@@ -40121,10 +40125,9 @@
     "_seeded": "2026-12-24"
   },
   "accurate to {n} m": {
-    "value": "{n} m-ko zehaztasuna, zure telefonoan geratzen da",
+    "value": "{n} m-ko zehaztasuna",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "behatzaile aktiboak",
@@ -49640,6 +49643,11 @@
     "value": "{pool} desberdin, aldi bakoitzean aldatzen.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, lekuan aurkitua",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "harreren {p}",

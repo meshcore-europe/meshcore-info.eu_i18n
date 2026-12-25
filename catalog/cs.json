@@ -37570,10 +37570,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Použijeme ji jen pro tuto kontrolu a zůstane v tvém telefonu. Prohlížeč tě požádá o povolení.",
+    "value": "Použijeme ji jen pro tuto kontrolu. Zůstane v tvém telefonu, ledaže uzel stojí víc než 1 km od místa, které hlásí: pak se odešle, kde stojíš, zaokrouhleno na 100 m. Prohlížeč tě požádá o povolení.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Tvou e-mailovou adresu používáme jen k přihlášení.",
@@ -38249,6 +38248,11 @@
     "value": "Kde by nový repeater a/nebo observer pomohl nejvíc?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Odešle se, kde teď stojíš, zaokrouhleno na 100 m. Stránka pak ukáže, kde tento uzel stojí.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Kde se tvůj observer objeví a co dělat, když se neobjeví.",
@@ -40126,10 +40130,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "přesnost {n} m, zůstává v tvém telefonu",
+    "value": "přesnost {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "aktivní observery",
@@ -49645,6 +49648,11 @@
     "value": "{pool} různých, pokaždé jiné.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, nalezeno na místě",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} příjmů",

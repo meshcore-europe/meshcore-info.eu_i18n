@@ -37570,10 +37570,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Ją naudojame tik šiam patikrinimui, ir ji lieka tavo telefone. Naršyklė paprašys leidimo.",
+    "value": "Ją naudojame tik šiam patikrinimui. Ji lieka tavo telefone, nebent mazgas stovi toliau nei 1 km nuo vietos, kurią praneša: tada siunčiama, kur stovi, suapvalinta iki 100 m. Naršyklė paprašys leidimo.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Tavo el. pašto adresą naudojame tik prisijungimui.",
@@ -38249,6 +38248,11 @@
     "value": "Kur naujas retransliatorius ir (arba) stebėtojas padėtų labiausiai?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Siunčiama, kur dabar stovi, suapvalinta iki 100 m. Tada puslapis rodo, kur stovi šis mazgas.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Kur atsiranda tavo stebėtojas ir ką daryti, kai jo nėra.",
@@ -40126,10 +40130,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "{n} m tikslumu, lieka tavo telefone",
+    "value": "{n} m tikslumu",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "aktyvūs stebėtojai",
@@ -49645,6 +49648,11 @@
     "value": "{pool} skirtingi, kaskart vis kiti.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, rasta vietoje",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} priėmimų",

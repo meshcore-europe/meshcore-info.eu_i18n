@@ -37570,10 +37570,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Vi bruger den kun til dette tjek, og den bliver på din telefon. Din browser beder om tilladelse.",
+    "value": "Vi bruger den kun til dette tjek. Den bliver på din telefon, medmindre noden står mere end 1 km fra det sted, den oplyser: så sendes det med, hvor du står, afrundet til 100 m. Din browser beder om tilladelse.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Vi bruger kun din e-mailadresse til at logge dig ind.",
@@ -38249,6 +38248,11 @@
     "value": "Hvor ville en ny repeater og/eller observer hjælpe mest?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Hvor du står nu, sendes med, afrundet til 100 m. Så viser siden, hvor denne node står.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Hvor din observer dukker op, og hvad du gør, når den ikke gør.",
@@ -40126,10 +40130,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "nøjagtig til {n} m, bliver på din telefon",
+    "value": "nøjagtig til {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "aktive observers",
@@ -49645,6 +49648,11 @@
     "value": "{pool} forskellige, som skifter hver gang.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, fundet på stedet",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} af modtagelserne",

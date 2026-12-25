@@ -37570,10 +37570,9 @@
     "_seeded": "2026-12-23"
   },
   "We use it for this check only. It stays on your phone, unless the node stands more than 1 km from where it says: then where you are is sent along, rounded to 100 m. Your browser asks for permission.": {
-    "value": "Vi använder den bara för den här kontrollen och den stannar på din telefon. Webbläsaren ber om tillstånd.",
+    "value": "Vi använder den bara för den här kontrollen. Den stannar på din telefon, om inte noden står mer än 1 km från platsen den uppger: då skickas det med var du står, avrundat till 100 m. Webbläsaren ber om tillstånd.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "bc866c96"
+    "_seeded": "2026-12-25"
   },
   "We use your email address only to sign you in.": {
     "value": "Vi använder din e-postadress bara för att logga in dig.",
@@ -38249,6 +38248,11 @@
     "value": "Var skulle en ny repeater och/eller observer hjälpa mest?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Where you are now is sent along, rounded to 100 m. The page then shows where this node stands.": {
+    "value": "Var du står nu skickas med, avrundat till 100 m. Sidan visar då var den här noden står.",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "Where your observer shows up, and what to do when it does not.": {
     "value": "Var din observer dyker upp, och vad du gör när den inte gör det.",
@@ -40126,10 +40130,9 @@
     "_seeded": "2026-12-23"
   },
   "accurate to {n} m": {
-    "value": "noggrann till {n} m, stannar på din telefon",
+    "value": "noggrann till {n} m",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "4240df53"
+    "_seeded": "2026-12-25"
   },
   "active observers": {
     "value": "aktiva observers",
@@ -49645,6 +49648,11 @@
     "value": "{pool} olika, som byts varje gång.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{pos}, found on site": {
+    "value": "{pos}, hittad på plats",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   },
   "{p} of receptions": {
     "value": "{p} av mottagningarna",
